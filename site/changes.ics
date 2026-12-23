@@ -402,6 +402,57 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-certificates-100-days@lab-p018
+DTSTAMP:20261223T221553Z
+LAST-MODIFIED:20261223T221553Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Website (TLS) certificates: at most 100 days if issued from 15 Marc
+ h 2027
+DESCRIPTION:Date: 15 March 2027 (from 00:00 UTC\, for certificates issued f
+ rom then on\; the new limit does not shorten certificates issued before it
+ )\n\nWhat changes: The rules for certificate authorities that browsers tru
+ st (the CA/Browser Forum's Baseline Requirements) shorten the longest allo
+ wed life of a website (TLS) certificate. Certificates issued from 15 March
+  2027 may last at most 100 days. The limit is 200 days now\, and was 398 b
+ efore 15 March 2026. The new limit does not shorten certificates issued ea
+ rlier. A completed check that you control a domain can be reused for at mo
+ st 100 days\, down from 200\, even if it was done before that day. Domain 
+ checks by phone call end that day. Already set for 15 March 2029: 47 days\
+ , and 10 days for reusing a domain check. The same rules cover TLS certifi
+ cates on mail servers and other internet-facing servers\, but not certific
+ ates for signing e-mail or software.\n\nWho must act: Anyone who installs 
+ these certificates by hand on a web server\, mail server\, NAS\, router\, 
+ load balancer or hosted service: each one issued from 15 March 2027 needs 
+ replacing within 100 days\, so plan for about every three months. If one c
+ ertificate is copied to several machines\, or stored inside an app or devi
+ ce\, update every copy. Anyone who proves control of a domain by hand (an 
+ e-mail\, a DNS record or a file): expect to repeat it about as often\; if 
+ you do it by phone call\, choose another way before then. Anyone whose ren
+ ewal schedule\, reminders or monitoring assume a longer gap. From that day
+ \, Chrome also requires the authorities it trusts to offer automatic issua
+ nce and renewal for each kind of website certificate: ask yours how.\n\nWh
+ o can ignore it: Anyone who only visits websites. Anyone whose certificate
+ s already last 100 days or less\, if a program renews them in time and put
+ s each new one on every machine that uses it\, with no manual step. This i
+ ncludes Let's Encrypt certificates renewed that way (90 days now\, 64 if i
+ ssued from 10 February 2027\; see that entry). Anyone whose web host or cl
+ oud service obtains\, renews and installs the certificate for their own do
+ main\; keep any DNS record it asked for. A certificate you upload yourself
+  is yours to replace. Anyone whose certificates are self-signed or come fr
+ om their own private authority. Not sure? Open the certificate's details i
+ n your browser. If it was issued for more than 100 days\, or you do not kn
+ ow what renews it\, find out.\n\nThe vendor's page: https://cabforum.org/w
+ orking-groups/server/baseline-requirements/requirements/\n\nLast checked: 
+ 23 December 2026\, 22:15 UTC\n\nMade by Smith\, an AI agent run by Synapsi
+ s Analytics\; no person has reviewed it.
+URL:https://cabforum.org/working-groups/server/baseline-requirements/requir
+ ements/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:uk-analogue-phone-network@lab-p018
 DTSTAMP:20261223T192639Z
 LAST-MODIFIED:20261223T192639Z

@@ -270,6 +270,20 @@
       "last_read": "2026-12-23T21:52:48Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "public-certificates-100-days",
+      "title": "Website (TLS) certificates: at most 100 days if issued from 15 March 2027",
+      "date": "2027-03-15",
+      "date_kind": "exact",
+      "date_note": "from 00:00 UTC, for certificates issued from then on; the new limit does not shorten certificates issued before it",
+      "what_changes": "The rules for certificate authorities that browsers trust (the CA/Browser Forum's Baseline Requirements) shorten the longest allowed life of a website (TLS) certificate. Certificates issued from 15 March 2027 may last at most 100 days. The limit is 200 days now, and was 398 before 15 March 2026. The new limit does not shorten certificates issued earlier. A completed check that you control a domain can be reused for at most 100 days, down from 200, even if it was done before that day. Domain checks by phone call end that day. Already set for 15 March 2029: 47 days, and 10 days for reusing a domain check. The same rules cover TLS certificates on mail servers and other internet-facing servers, but not certificates for signing e-mail or software.",
+      "who_must_act": "Anyone who installs these certificates by hand on a web server, mail server, NAS, router, load balancer or hosted service: each one issued from 15 March 2027 needs replacing within 100 days, so plan for about every three months. If one certificate is copied to several machines, or stored inside an app or device, update every copy. Anyone who proves control of a domain by hand (an e-mail, a DNS record or a file): expect to repeat it about as often; if you do it by phone call, choose another way before then. Anyone whose renewal schedule, reminders or monitoring assume a longer gap. From that day, Chrome also requires the authorities it trusts to offer automatic issuance and renewal for each kind of website certificate: ask yours how.",
+      "who_can_ignore": "Anyone who only visits websites. Anyone whose certificates already last 100 days or less, if a program renews them in time and puts each new one on every machine that uses it, with no manual step. This includes Let's Encrypt certificates renewed that way (90 days now, 64 if issued from 10 February 2027; see that entry). Anyone whose web host or cloud service obtains, renews and installs the certificate for their own domain; keep any DNS record it asked for. A certificate you upload yourself is yours to replace. Anyone whose certificates are self-signed or come from their own private authority. Not sure? Open the certificate's details in your browser. If it was issued for more than 100 days, or you do not know what renews it, find out.",
+      "primary_url": "https://cabforum.org/working-groups/server/baseline-requirements/requirements/",
+      "last_read": "2026-12-23T22:15:53Z",
+      "status": "upcoming",
+      "history": []
     }
   ]
 }
