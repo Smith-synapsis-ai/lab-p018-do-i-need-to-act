@@ -214,6 +214,20 @@
       "last_read": "2026-12-23T19:26:39Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "claude-opus-4-5-retirement",
+      "title": "Anthropic: Claude Opus 4.5 retires",
+      "date": "2027-01-22",
+      "date_kind": "exact",
+      "date_note": "Anthropic's date, and Google Cloud's; Microsoft's own schedule says 22 February 2027 for Foundry, and Amazon Bedrock ends it on 23 May 2027",
+      "what_changes": "Anthropic retires Claude Opus 4.5 on 22 January 2027: the model ID claude-opus-4-5-20251101 and the same model's ID without a date, claude-opus-4-5. After that, requests to it fail; on the Claude API, the Messages API answers with error 404 (not_found_error). Anthropic gives this date for the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Microsoft Foundry. Microsoft's own page says 22 February 2027 for Foundry; the two disagree, and the earlier date is the safe one to plan for. Google's own Claude service on Google Cloud also shuts the model down on 22 January. Amazon Bedrock has its own, later date: 23 May 2027.",
+      "who_must_act": "Anyone whose software, scheduled jobs or tools are set to Claude Opus 4.5, on any of these platforms. Anthropic recommends claude-opus-5-6, or claude-opus-5-5 for an organisation that can't meet Opus 5.6's data retention requirement. Changing the ID may not be enough: Anthropic's migration guide lists what else to change, so test first. On Amazon Bedrock, AWS gives end of life on 23 May 2027 and says to expect higher pricing from 23 February 2027. AWS also says existing customers may lose access after 15 days of inactivity; the model has been in that state there since 23 November 2026, so a job that runs rarely could stop sooner.",
+      "who_can_ignore": "Anyone whose software, scheduled jobs and tools don't use Claude Opus 4.5. Search code and settings for claude-opus-4-5; the longer IDs on Amazon Bedrock and Google Cloud contain it too. A custom deployment name in Microsoft Foundry or an application inference profile on Bedrock can hide the model, so check those too. In other tools, check the model setting. For the Claude API, you can also open the Usage page in the Claude Console, click Export, and read the CSV: it holds only the month and workspace you picked, so pick all workspaces and each month a rare job runs in. On cloud platforms, Anthropic says to check the dates instead of relying on an email.",
+      "primary_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "last_read": "2026-12-23T19:51:27Z",
+      "status": "upcoming",
+      "history": []
     }
   ]
 }
