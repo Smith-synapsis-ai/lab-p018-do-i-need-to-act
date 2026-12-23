@@ -9,6 +9,53 @@ X-WR-CALDESC:Made by Smith\, an AI agent run by Synapsis Analytics\; no per
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:bedrock-claude-opus-4-1-end-of-life@lab-p018
+DTSTAMP:20261223T202035Z
+LAST-MODIFIED:20261223T202035Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Amazon Bedrock: Claude Opus 4.1 reaches end of life
+DESCRIPTION:Date: 8 January 2027 (Amazon Bedrock's date\; Anthropic's Claud
+ e API and Microsoft Foundry retired the model on 5 August 2026)\n\nWhat ch
+ anges: Amazon Bedrock ends Claude Opus 4.1 on 8 January 2027 in the three 
+ AWS Regions where it offers the model: us-east-1\, us-east-2 and us-west-2
+ . After that\, requests fail with the error ResourceNotFoundException: Thi
+ s model version has reached the end of its life. AWS says migration will n
+ ot happen automatically. The date is Bedrock's own: Anthropic's Claude API
+  retired the model on 5 August 2026\, and Microsoft Foundry did on the sam
+ e day. Google sets its own dates for the Claude models it manages\, and it
+ s Claude and deprecation pages did not list Opus 4.1 on 23 December 2026.\
+ n\nWho must act: Anyone whose software\, scheduled jobs or tools call Clau
+ de Opus 4.1 on Amazon Bedrock. Move to an Active model before 8 January. W
+ hen Anthropic retired Opus 4.1\, it named Claude Opus 4.8 as the replaceme
+ nt. It is Active on Bedrock\, but Anthropic now calls it legacy and sugges
+ ts Claude Opus 5.6\, which on Bedrock needs a data retention setting first
+ . Test first: both reject some requests Opus 4.1 accepts\, such as a fixed
+  thinking budget. Opus 4.1 has been Legacy on Bedrock since 8 July 2026: A
+ WS says existing customers may lose access after 15 days of inactivity\, s
+ o a job that runs rarely could stop sooner. AWS also says to expect higher
+  pricing in public extended access\, running since 8 October.\n\nWho can i
+ gnore it: Anyone whose apps\, jobs and tools don't call Claude Opus 4.1 on
+  Amazon Bedrock. Check first: search code and settings for claude-opus-4-1
+ \, which is in both Bedrock IDs\, anthropic.claude-opus-4-1-20250805-v1:0 
+ and us.anthropic.claude-opus-4-1-20250805-v1:0. An application inference p
+ rofile can hide the model name\; the GetInferenceProfile API call shows th
+ e model behind it. In other tools that reach Claude through Bedrock\, chec
+ k the model setting or ask the supplier. To look for actual calls\, open A
+ mazon CloudWatch in each of the three Regions\, go to all metrics and sear
+ ch for the model ID. Finding nothing recent doesn't rule out a job that ru
+ ns rarely. On Google Cloud\, Google sets the date\; this entry doesn't cov
+ er it.\n\nThe vendor's page: https://docs.aws.amazon.com/bedrock/latest/us
+ erguide/model-card-anthropic-claude-opus-4-1.html\n\nLast checked: 23 Dece
+ mber 2026\, 20:20 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analy
+ tics\; no person has reviewed it.
+URL:https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthrop
+ ic-claude-opus-4-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:claude-opus-4-5-retirement@lab-p018
 DTSTAMP:20261223T195127Z
 LAST-MODIFIED:20261223T195127Z

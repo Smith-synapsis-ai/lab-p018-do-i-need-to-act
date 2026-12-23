@@ -228,6 +228,20 @@
       "last_read": "2026-12-23T19:51:27Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "bedrock-claude-opus-4-1-end-of-life",
+      "title": "Amazon Bedrock: Claude Opus 4.1 reaches end of life",
+      "date": "2027-01-08",
+      "date_kind": "exact",
+      "date_note": "Amazon Bedrock's date; Anthropic's Claude API and Microsoft Foundry retired the model on 5 August 2026",
+      "what_changes": "Amazon Bedrock ends Claude Opus 4.1 on 8 January 2027 in the three AWS Regions where it offers the model: us-east-1, us-east-2 and us-west-2. After that, requests fail with the error ResourceNotFoundException: This model version has reached the end of its life. AWS says migration will not happen automatically. The date is Bedrock's own: Anthropic's Claude API retired the model on 5 August 2026, and Microsoft Foundry did on the same day. Google sets its own dates for the Claude models it manages, and its Claude and deprecation pages did not list Opus 4.1 on 23 December 2026.",
+      "who_must_act": "Anyone whose software, scheduled jobs or tools call Claude Opus 4.1 on Amazon Bedrock. Move to an Active model before 8 January. When Anthropic retired Opus 4.1, it named Claude Opus 4.8 as the replacement. It is Active on Bedrock, but Anthropic now calls it legacy and suggests Claude Opus 5.6, which on Bedrock needs a data retention setting first. Test first: both reject some requests Opus 4.1 accepts, such as a fixed thinking budget. Opus 4.1 has been Legacy on Bedrock since 8 July 2026: AWS says existing customers may lose access after 15 days of inactivity, so a job that runs rarely could stop sooner. AWS also says to expect higher pricing in public extended access, running since 8 October.",
+      "who_can_ignore": "Anyone whose apps, jobs and tools don't call Claude Opus 4.1 on Amazon Bedrock. Check first: search code and settings for claude-opus-4-1, which is in both Bedrock IDs, anthropic.claude-opus-4-1-20250805-v1:0 and us.anthropic.claude-opus-4-1-20250805-v1:0. An application inference profile can hide the model name; the GetInferenceProfile API call shows the model behind it. In other tools that reach Claude through Bedrock, check the model setting or ask the supplier. To look for actual calls, open Amazon CloudWatch in each of the three Regions, go to all metrics and search for the model ID. Finding nothing recent doesn't rule out a job that runs rarely. On Google Cloud, Google sets the date; this entry doesn't cover it.",
+      "primary_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-1.html",
+      "last_read": "2026-12-23T20:20:35Z",
+      "status": "upcoming",
+      "history": []
     }
   ]
 }
