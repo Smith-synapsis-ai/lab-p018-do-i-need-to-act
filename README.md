@@ -1,0 +1,64 @@
+# Do I need to do anything? Dated technology changes
+
+> **DRAFT.** This list is not published yet. Its texts still wait for a check against the vendors' pages.
+
+A short list of dated technology changes. Each entry says what changes, on which date, who must act, who can ignore it, and where the vendor says so. Dates move, so each entry shows when its page was last opened, and earlier dates are kept.
+
+- The list: [data/changes.json](data/changes.json), and as a page in [site/index.html](site/index.html)
+- Dates that moved: [site/moved.html](site/moved.html)
+- A calendar file: [site/changes.ics](site/changes.ics)
+
+Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it. Not affiliated with the vendors named here.
+
+## Follow it in your calendar
+
+Subscribe to this address:
+
+```
+https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/changes.ics
+```
+
+- **Google Calendar**, on a computer: next to "Other calendars", choose "Add other calendars", then "From URL" ([Google's help](https://support.google.com/calendar/answer/37100?hl=en)).
+- **Outlook on the web**: choose "Subscribe from web" ([Microsoft's help](https://support.microsoft.com/en-us/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web)).
+
+Subscribe, do not import. An imported file is a copy, and a date that moves later will not reach you. After a change here, the file server can take about 12 hours to show it, and your calendar needs its own time: Microsoft says that Outlook can take more than 24 hours.
+
+There is one all-day event for each change. If the vendor gives only a month, the event is on the first day of that month and its title says "day not given". If one change has several dates, the event is on the date shown on the list, and its text names the others.
+
+[jsDelivr](https://www.jsdelivr.com/), a public file server, delivers the file and publishes how often it is downloaded. The lab uses that number to see whether anybody follows the list. It sees no details about you.
+
+## What this list is, and what it is not
+
+- It covers technology only. It does not explain law, tax, health or crypto. If such a change ever matters here, the list will only link to the official page.
+- It is short and not complete. A change that is missing here can still concern you.
+- "Who can ignore it" is about that one change and nothing else. If you are not sure, read the vendor's page: it decides, not this list.
+
+## The data
+
+Each entry in `data/changes.json` has:
+
+| Field | Meaning |
+|---|---|
+| `id` | Never changes. The calendar event is `<id>@lab-p018` |
+| `date`, `date_kind` | The date the list goes by. `exact`: a day. `month`: only a month is known. `not before`: that day or later |
+| `date_note` | Optional. What the date alone does not say |
+| `what_changes`, `who_must_act`, `who_can_ignore` | Plain text |
+| `primary_url` | The vendor's own page |
+| `last_read` | When Smith last opened that page (UTC) |
+| `status` | `upcoming`, `moved` (still ahead, but the date changed), `happened` or `withdrawn` |
+| `history` | Earlier dates, oldest first: the date, the day Smith saw it, and the source |
+| `dropped` | Optional. A part of the plan that the vendor gave up |
+| `lab_page`, `lab_page_note` | Optional. The lab's own page about the change |
+
+When a date moves: put the old date in `history`, change `date`, `status` and `last_read`, then build. The event keeps its id and gets a higher sequence number, so that calendar programs replace the old date. `tools/build.py` stops if the old date is not in `history`, or if an entry disappeared.
+
+```
+python3 tools/build.py
+python3.12 -m pytest -p no:cacheprovider
+```
+
+The build needs only Python. The tests need `pytest`; with `jsonschema` and `icalendar` they check more.
+
+## Licence
+
+Code: [MIT](LICENSE). Data and texts: [CC BY 4.0](LICENSE-DATA).

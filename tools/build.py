@@ -1,0 +1,345 @@
+#!/usr/bin/env python3
+"""Build site/index.html, site/moved.html and site/changes.ics from data/changes.json.
+
+    python3 tools/build.py [--data data/changes.json] [--out site]
+
+Standard library only. The same data always gives the same files: every time in the
+output comes from the data, never from the clock.
+
+The build stops if a date in the data differs from the calendar file that is already in
+--out and the sequence number did not go up. Without a higher number, calendar programs
+may keep the old date. It also stops if an entry disappeared: set its status to
+"withdrawn" instead, so that subscribers see it cancelled.
+"""
+import argparse
+import calendar
+import datetime as dt
+import html
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+UID_HOST = "lab-p018"
+REPO = "https://github.com/Smith-synapsis-ai/lab-p018-do-i-need-to-act"
+MONTHS = ("January February March April May June July August September October "
+          "November December").split()
+STATUS_TEXT = {
+    "upcoming": "Ahead",
+    "moved": "Ahead, date moved",
+    "happened": "Happened",
+    "withdrawn": "Withdrawn",
+}
+
+
+class BuildError(Exception):
+    pass
+
+
+# ---------- dates ----------
+
+def first_day(date):
+    """'2027-01-17' -> that day; '2027-01' -> 1 January 2027."""
+    return dt.date.fromisoformat(date if len(date) == 10 else date + "-01")
+
+
+def last_day(date):
+    if len(date) == 10:
+        return dt.date.fromisoformat(date)
+    year, month = map(int, date.split("-"))
+    return dt.date(year, month, calendar.monthrange(year, month)[1])
+
+
+def say_date(date):
+    parts = date.split("-")
+    text = f"{MONTHS[int(parts[1]) - 1]} {parts[0]}"
+    return f"{int(parts[2])} {text}" if len(parts) == 3 else text
+
+
+def date_label(entry):
+    text = say_date(entry["date"])
+    if entry["date_kind"] == "not before":
+        text = "Not before " + text
+    if entry.get("date_note"):
+        text += f" ({entry['date_note']})"
+    return text
+
+
+def say_time(utc):
+    t = dt.datetime.strptime(utc, "%Y-%m-%dT%H:%M:%SZ")
+    return f"{t.day} {MONTHS[t.month - 1]} {t.year}, {t:%H:%M} UTC"
+
+
+def newest_first(entries):
+    return sorted(entries, key=lambda e: (last_day(e["date"]), e["id"]), reverse=True)
+
+
+# ---------- calendar (RFC 5545) ----------
+
+def sequence(entry):
+    """Number of date moves; withdrawing an entry counts as one more change."""
+    return len(entry["history"]) + (entry["status"] == "withdrawn")
+
+
+def ics_text(value):
+    value = value.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+    return value.replace("\r\n", "\n").replace("\n", "\\n")
+
+
+def fold(line):
+    """Lines of at most 75 bytes; never cuts a character in two."""
+    out, current, size = [], "", 0
+    for char in line:
+        width = len(char.encode("utf-8"))
+        if size + width > 75:
+            out.append(current)
+            current, size = " ", 1
+        current += char
+        size += width
+    return "\r\n".join(out + [current])
+
+
+def event(entry, made_by):
+    start = first_day(entry["date"])
+    stamp = entry["last_read"].replace("-", "").replace(":", "")
+    description = "\n\n".join([
+        f"Date: {date_label(entry)}",
+        f"What changes: {entry['what_changes']}",
+        f"Who must act: {entry['who_must_act']}",
+        f"Who can ignore it: {entry['who_can_ignore']}",
+        f"The vendor's page: {entry['primary_url']}",
+        f"Last checked: {say_time(entry['last_read'])}",
+        made_by,
+    ])
+    summary = entry["title"]
+    if entry["date_kind"] == "month":
+        summary = f"{say_date(entry['date'])}, day not given: {summary}"
+    elif entry["date_kind"] == "not before":
+        summary = f"Not before this day: {summary}"
+    return [
+        "BEGIN:VEVENT",
+        f"UID:{entry['id']}@{UID_HOST}",
+        f"DTSTAMP:{stamp}",
+        f"LAST-MODIFIED:{stamp}",
+        f"SEQUENCE:{sequence(entry)}",
+        f"DTSTART;VALUE=DATE:{start:%Y%m%d}",
+        f"DTEND;VALUE=DATE:{start + dt.timedelta(days=1):%Y%m%d}",
+        f"SUMMARY:{ics_text(summary)}",
+        f"DESCRIPTION:{ics_text(description)}",
+        f"URL:{entry['primary_url']}",
+        f"STATUS:{'CANCELLED' if entry['status'] == 'withdrawn' else 'CONFIRMED'}",
+        "TRANSP:TRANSPARENT",
+        "END:VEVENT",
+    ]
+
+
+def build_ics(data):
+    lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Smith Lab//Do I need to do anything//EN",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "X-WR-CALNAME:Do I need to do anything? Dated technology changes",
+        f"X-WR-CALDESC:{ics_text(data['made_by'])}",
+        "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
+        "X-PUBLISHED-TTL:PT12H",
+    ]
+    for entry in sorted(data["entries"], key=lambda e: e["id"]):
+        lines += event(entry, data["made_by"])
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(fold(line) for line in lines) + "\r\n"
+
+
+def read_events(ics):
+    """{uid: (start, sequence)} from a calendar file that this tool wrote."""
+    found = {}
+    for block in ics.replace("\r\n ", "").split("BEGIN:VEVENT")[1:]:
+        get = lambda name: re.search(rf"^{name}[^:\r\n]*:(.*?)\r?$", block, re.M).group(1)
+        found[get("UID")] = (get("DTSTART"), int(get("SEQUENCE")))
+    return found
+
+
+def check_against_published(old_ics, new_ics):
+    old, new = read_events(old_ics), read_events(new_ics)
+    for uid, (start, seq) in old.items():
+        if uid not in new:
+            raise BuildError(f"{uid} disappeared: set its status to withdrawn instead")
+        new_start, new_seq = new[uid]
+        if new_seq < seq:
+            raise BuildError(f"{uid}: the sequence went down from {seq} to {new_seq}")
+        if new_start != start and new_seq == seq:
+            raise BuildError(f"{uid}: the date moved from {start} to {new_start}, "
+                             "but the old date is not in its history")
+
+
+# ---------- pages ----------
+
+CSS = """
+:root{color-scheme:light dark;--bg:#fff;--ink:#1a2129;--soft:#56616e;--line:#d8dee5;--link:#0b57a4}
+@media (prefers-color-scheme:dark){:root{--bg:#12171d;--ink:#e4e9ee;--soft:#a3afbb;--line:#2f3943;--link:#7db8f5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header,main,footer{max-width:46rem;margin:0 auto;padding:0 1.1rem}
+h1{font-size:clamp(1.5rem,1.2rem + 1.5vw,2rem);line-height:1.25;margin:1.6rem 0 .6rem}
+h2{font-size:1.2rem;line-height:1.35;margin:.1rem 0 .5rem}
+a{color:var(--link);overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}
+.soft{color:var(--soft);font-size:.92rem}
+ol.list{list-style:none;margin:1.5rem 0 0;padding:0}
+ol.list>li{border-top:1px solid var(--line);padding:1.3rem 0 1.1rem}
+.when{margin:0;font-weight:600}
+ul+.when{margin-top:.8rem}
+dl{margin:.5rem 0}
+dt{font-weight:600;margin-top:.6rem}
+dd{margin:0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;padding-bottom:2.5rem}
+"""
+
+
+def esc(value):
+    return html.escape(value, quote=True)
+
+
+def link(url, text=None):
+    return f'<a href="{esc(url)}">{esc(text or url)}</a>'
+
+
+def page(title, description, body, made_by):
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<style>{CSS}</style>
+</head>
+<body>
+{body}
+<footer class="soft">
+<p>{esc(made_by)}</p>
+<p>Not affiliated with the vendors named here. Found a wrong or moved date? {link(REPO + '/issues', 'Open an issue')}. {link(REPO, 'Data and code')}.</p>
+</footer>
+</body>
+</html>
+"""
+
+
+def entry_html(entry):
+    e = entry
+    lab = ""
+    if e.get("lab_page"):
+        lab = f"<dt>More from the lab</dt>\n<dd>{link(e['lab_page'])}</dd>\n"
+    elif e.get("lab_page_note"):
+        lab = f"<dt>More from the lab</dt>\n<dd>{esc(e['lab_page_note'])}</dd>\n"
+    moved = ""
+    if e["history"]:
+        dates = ", then ".join(say_date(h["date"]) for h in e["history"])
+        moved = f'<p class="soft">Earlier date: {esc(dates)}. {link("moved.html#" + e["id"], "Where it moved")}.</p>\n'
+    return f"""<li id="{esc(e['id'])}">
+<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
+<h2>{esc(e['title'])}</h2>
+{moved}<dl>
+<dt>What changes</dt>
+<dd>{esc(e['what_changes'])}</dd>
+<dt>Who must act</dt>
+<dd>{esc(e['who_must_act'])}</dd>
+<dt>Who can ignore it</dt>
+<dd>{esc(e['who_can_ignore'])}</dd>
+<dt>The vendor's page</dt>
+<dd>{link(e['primary_url'])}</dd>
+{lab}</dl>
+<p class="soft">Last checked {say_time(e['last_read'])}</p>
+</li>"""
+
+
+def build_index(data):
+    items = "\n".join(entry_html(e) for e in newest_first(data["entries"]))
+    title = "Do I need to do anything? Dated technology changes"
+    lead = ("Dated technology changes: who must act, who can ignore each one, "
+            "and the vendor's own page.")
+    body = f"""<header>
+<h1>{esc(title)}</h1>
+<p>{esc(lead)} The newest date comes first.</p>
+<p><strong>Follow it in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
+<code>{esc(data['calendar_url'])}</code></p>
+<p class="soft">jsDelivr, a public file server, delivers the calendar file and publishes how often it is downloaded. The lab uses that number to see whether anybody follows the list. It sees no details about you.</p>
+<p>{link('moved.html', 'Dates that moved')}</p>
+</header>
+<main>
+<ol class="list">
+{items}
+</ol>
+</main>"""
+    return page(title, lead, body, data["made_by"])
+
+
+def build_moved(data):
+    moved = [e for e in newest_first(data["entries"]) if e["history"]]
+    dropped = [e for e in newest_first(data["entries"]) if e.get("dropped")]
+    rows = []
+    for e in moved:
+        steps = "\n".join(
+            f"<li>{esc(say_date(h['date']))}: {link(h['source'], 'source')}, "
+            f"seen on {esc(say_date(h['seen_on']))}</li>" for h in e["history"])
+        rows.append(f"""<li id="{esc(e['id'])}">
+<h2>{link('index.html#' + e['id'], e['title'])}</h2>
+<p>Earlier dates:</p>
+<ul>
+{steps}
+</ul>
+<p class="when">Date on this list now: {esc(date_label(e))}</p>
+<p class="soft">{link(e['primary_url'], "The vendor's page")}, last checked {say_time(e['last_read'])}</p>
+</li>""")
+    drops = "\n".join(
+        f"<li><p>{esc(e['dropped']['what'])} {link(e['dropped']['source'], 'Source')}, "
+        f"seen on {esc(say_date(e['dropped']['seen_on']))}.</p></li>" for e in dropped)
+    extra = f"<h2>Plans that were dropped</h2>\n<ul>\n{drops}\n</ul>\n" if drops else ""
+    title = "Dates that moved"
+    lead = "When a vendor changes a date on this list, the old one is kept here with its source."
+    body = f"""<header>
+<h1>{esc(title)}</h1>
+<p>{esc(lead)}</p>
+<p>{link('index.html', 'Back to the list')}</p>
+</header>
+<main>
+<ol class="list">
+{chr(10).join(rows)}
+</ol>
+{extra}</main>"""
+    return page(title + ". Do I need to do anything?", lead, body, data["made_by"])
+
+
+# ---------- main ----------
+
+def build(data_path, out_dir):
+    data = json.loads(pathlib.Path(data_path).read_text(encoding="utf-8"))
+    out = pathlib.Path(out_dir)
+    ics = build_ics(data)
+    old = out / "changes.ics"
+    if old.exists():
+        check_against_published(old.read_bytes().decode("utf-8"), ics)
+    files = {"index.html": build_index(data), "moved.html": build_moved(data), "changes.ics": ics}
+    out.mkdir(parents=True, exist_ok=True)
+    for name, text in files.items():
+        (out / name).write_bytes(text.encode("utf-8"))
+    return data
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--data", default=ROOT / "data" / "changes.json")
+    parser.add_argument("--out", default=ROOT / "site")
+    args = parser.parse_args()
+    try:
+        data = build(args.data, args.out)
+    except BuildError as error:
+        sys.exit(f"Not built: {error}")
+    print(f"Built {len(data['entries'])} entries into {args.out}")
+
+
+if __name__ == "__main__":
+    main()

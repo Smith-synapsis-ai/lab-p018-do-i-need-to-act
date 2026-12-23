@@ -1,0 +1,297 @@
+"""python3.12 -m pytest -p no:cacheprovider"""
+import copy
+import datetime as dt
+import html
+import importlib.util
+import json
+import pathlib
+import re
+
+import pytest
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+spec = importlib.util.spec_from_file_location("build", ROOT / "tools" / "build.py")
+build = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(build)
+
+DATA = json.loads((ROOT / "data" / "changes.json").read_text(encoding="utf-8"))
+SCHEMA = json.loads((ROOT / "data" / "schema.json").read_text(encoding="utf-8"))
+MADE_BY = "Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it"
+IDS = [e["id"] for e in DATA["entries"]]
+
+
+def run(data, folder):
+    """Build into folder, as tools/build.py does, and return the three files."""
+    folder.mkdir(parents=True, exist_ok=True)
+    source = folder / "changes.json"
+    source.write_text(json.dumps(data), encoding="utf-8")
+    build.build(source, folder / "site")
+    return {p.name: p.read_bytes() for p in (folder / "site").iterdir()}
+
+
+def parse(raw):
+    """A small strict reader for RFC 5545, separate from the code that writes the file."""
+    text = raw.decode("utf-8")
+    assert text.endswith("\r\n")
+    assert "\n" not in text.replace("\r\n", ""), "a line does not end with CRLF"
+    assert "\r" not in text.replace("\r\n", "")
+    lines = []
+    for line in text[:-2].split("\r\n"):
+        assert line, "empty line"
+        assert len(line.encode("utf-8")) <= 75, line
+        if line.startswith(" "):
+            lines[-1] += line[1:]
+        else:
+            lines.append(line)
+    assert lines[0] == "BEGIN:VCALENDAR" and lines[-1] == "END:VCALENDAR"
+    head, events, current = {}, [], None
+    for line in lines[1:-1]:
+        name, value = line.split(":", 1)
+        assert re.fullmatch(r"[A-Z-]+(;[A-Z-]+=[^;:]+)*", name), line
+        if line == "BEGIN:VEVENT":
+            assert current is None
+            current = {}
+        elif line == "END:VEVENT":
+            events.append(current)
+            current = None
+        else:
+            target = head if current is None else current
+            assert name not in target, f"{name} twice"
+            target[name] = value
+    assert current is None
+    return head, events
+
+
+def plain(value):
+    return re.sub(r"\\(.)", lambda m: "\n" if m[1] in "nN" else m[1], value)
+
+
+def by_uid(raw):
+    return {e["UID"]: e for e in parse(raw)[1]}
+
+
+@pytest.fixture(scope="module")
+def files(tmp_path_factory):
+    return run(DATA, tmp_path_factory.mktemp("now"))
+
+
+# ---------- data ----------
+
+def test_data_follows_the_schema():
+    jsonschema = pytest.importorskip("jsonschema")
+    jsonschema.Draft202012Validator.check_schema(SCHEMA)
+    jsonschema.Draft202012Validator(SCHEMA).validate(DATA)
+
+
+@pytest.mark.parametrize("break_it", [
+    lambda e: e.pop("primary_url"),
+    lambda e: e.pop("last_read"),
+    lambda e: e.update(date="2027-02-30x"),
+    lambda e: e.update(date="2027-02", date_kind="exact"),
+    lambda e: e.update(date="2027-02-01", date_kind="month"),
+    lambda e: e.update(status="soon"),
+    lambda e: e.update(primary_url="http://example.com"),
+    lambda e: e.update(histroy=[]),
+])
+def test_schema_refuses_a_broken_entry(break_it):
+    jsonschema = pytest.importorskip("jsonschema")
+    data = copy.deepcopy(DATA)
+    break_it(data["entries"][0])
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.Draft202012Validator(SCHEMA).validate(data)
+
+
+def test_ids_are_unique():
+    assert len(IDS) == len(set(IDS))
+
+
+@pytest.mark.parametrize("entry", DATA["entries"], ids=IDS)
+def test_entry_makes_sense(entry):
+    assert entry["primary_url"].startswith("https://")
+    read = dt.datetime.strptime(entry["last_read"], "%Y-%m-%dT%H:%M:%SZ")
+    build.first_day(entry["date"])
+    dates = [h["date"] for h in entry["history"]] + [entry["date"]]
+    assert all(a != b for a, b in zip(dates, dates[1:])), "a move needs two different dates"
+    for old in entry["history"]:
+        build.first_day(old["date"])
+        assert dt.date.fromisoformat(old["seen_on"]) <= read.date()
+    if entry["status"] == "happened":
+        assert build.first_day(entry["date"]) <= read.date()
+    if entry["status"] in ("upcoming", "moved"):
+        assert build.last_day(entry["date"]) >= read.date()
+        assert (entry["status"] == "moved") == bool(entry["history"])
+
+
+# ---------- calendar ----------
+
+def test_calendar_is_valid(files):
+    head, events = parse(files["changes.ics"])
+    assert head["VERSION"] == "2.0" and head["PRODID"]
+    assert len(events) == len(DATA["entries"])
+    for event in events:
+        assert re.fullmatch(r"\d{8}T\d{6}Z", event["DTSTAMP"])
+        start = dt.datetime.strptime(event["DTSTART;VALUE=DATE"], "%Y%m%d")
+        end = dt.datetime.strptime(event["DTEND;VALUE=DATE"], "%Y%m%d")
+        assert end - start == dt.timedelta(days=1)
+
+
+def test_an_independent_reader_accepts_the_calendar(files):
+    icalendar = pytest.importorskip("icalendar")
+    calendar = icalendar.Calendar.from_ical(files["changes.ics"])
+    events = list(calendar.walk("VEVENT"))
+    assert {str(e["UID"]) for e in events} == {f"{i}@lab-p018" for i in IDS}
+    for event in events:
+        assert not event.errors
+        entry = next(e for e in DATA["entries"] if str(event["UID"]) == f"{e['id']}@lab-p018")
+        assert event.decoded("DTSTART") == build.first_day(entry["date"])
+        assert entry["who_must_act"] in str(event["DESCRIPTION"])
+
+
+@pytest.mark.parametrize("entry", DATA["entries"], ids=IDS)
+def test_event_carries_the_entry(files, entry):
+    event = by_uid(files["changes.ics"])[f"{entry['id']}@lab-p018"]
+    text = plain(event["DESCRIPTION"])
+    for part in (entry["who_must_act"], entry["who_can_ignore"], entry["primary_url"], MADE_BY):
+        assert part in text
+    assert event["URL"] == entry["primary_url"]
+    assert int(event["SEQUENCE"]) == len(entry["history"])
+    if entry["date_kind"] == "month":
+        assert "day not given" in event["SUMMARY"]
+
+
+def test_long_lines_with_wide_characters_fold_and_unfold():
+    line = "SUMMARY:" + "é€😀" * 60
+    folded = build.fold(line)
+    assert all(len(part.encode("utf-8")) <= 75 for part in folded.split("\r\n"))
+    assert folded.replace("\r\n ", "") == line
+
+
+def test_two_builds_are_identical(tmp_path, files):
+    assert run(DATA, tmp_path) == files
+
+
+# ---------- a date moves ----------
+
+def move(data, number=0, date="2027-04-20", history=True):
+    data = copy.deepcopy(data)
+    entry = data["entries"][number]
+    if history:
+        entry["history"].append({"date": entry["date"], "seen_on": "2027-01-02",
+                                 "source": entry["primary_url"]})
+    entry.update(date=date, date_kind="exact", status="moved", last_read="2027-01-02T09:00:00Z")
+    entry.pop("date_note", None)
+    return data
+
+
+@pytest.mark.parametrize("number", range(len(IDS)), ids=IDS)
+def test_a_moved_date_reaches_a_subscribed_calendar(tmp_path, number):
+    uid = f"{IDS[number]}@lab-p018"
+    before = by_uid(run(DATA, tmp_path)["changes.ics"])
+    after_files = run(move(DATA, number), tmp_path)
+    after = by_uid(after_files["changes.ics"])
+    assert set(after) == set(before)
+    assert after[uid]["DTSTART;VALUE=DATE"] == "20270420"
+    assert int(after[uid]["SEQUENCE"]) == int(before[uid]["SEQUENCE"]) + 1
+    assert after[uid]["DTSTAMP"] > before[uid]["DTSTAMP"]
+    others = set(before) - {uid}
+    assert {u: after[u] for u in others} == {u: before[u] for u in others}
+    moved = after_files["moved.html"].decode("utf-8")
+    assert f'<li id="{IDS[number]}">' in moved and "20 April 2027" in moved
+
+
+def test_a_moved_date_without_history_is_refused(tmp_path):
+    before = run(DATA, tmp_path)
+    with pytest.raises(build.BuildError, match="history"):
+        run(move(DATA, history=False), tmp_path)
+    assert (tmp_path / "site" / "changes.ics").read_bytes() == before["changes.ics"]
+
+
+def test_an_entry_cannot_disappear(tmp_path):
+    run(DATA, tmp_path)
+    data = copy.deepcopy(DATA)
+    data["entries"].pop()
+    with pytest.raises(build.BuildError, match="withdrawn"):
+        run(data, tmp_path)
+
+
+def test_a_withdrawn_entry_is_cancelled(tmp_path):
+    uid = f"{IDS[0]}@lab-p018"
+    before = by_uid(run(DATA, tmp_path)["changes.ics"])[uid]
+    data = copy.deepcopy(DATA)
+    data["entries"][0]["status"] = "withdrawn"
+    after = by_uid(run(data, tmp_path)["changes.ics"])[uid]
+    assert after["STATUS"] == "CANCELLED"
+    assert int(after["SEQUENCE"]) > int(before["SEQUENCE"])
+
+
+def test_the_calendar_address_can_change():
+    """jsDelivr keeps the file of a version tag or a commit for ever, so a moved date would
+    never reach anybody who subscribed to one. The address must name a branch."""
+    ref = re.search(r"@([^/]+)/site/changes\.ics$", DATA["calendar_url"])
+    assert ref and ref[1] == "main"
+
+
+# ---------- pages ----------
+
+def visible(raw):
+    text = re.sub(r"<style>.*?</style>", "", raw.decode("utf-8"), flags=re.S)
+    return html.unescape(re.sub(r"<[^>]+>", "", text))
+
+
+def test_page_carries_each_entry(files):
+    text = visible(files["index.html"])
+    for e in DATA["entries"]:
+        for part in (e["title"], build.date_label(e), e["what_changes"], e["who_must_act"],
+                     e["who_can_ignore"], e["primary_url"], "Last checked " + build.say_time(e["last_read"])):
+            assert part in text
+    assert DATA["calendar_url"] in text
+
+
+def test_page_has_the_newest_date_first(files):
+    order = re.findall(r'<li id="([^"]+)">', files["index.html"].decode("utf-8"))
+    days = [build.last_day(next(e for e in DATA["entries"] if e["id"] == i)["date"]) for i in order]
+    assert sorted(order) == sorted(IDS) and days == sorted(days, reverse=True)
+
+
+def test_moved_page_lists_each_earlier_date(files):
+    page = files["moved.html"].decode("utf-8")
+    for e in DATA["entries"]:
+        assert (f'<li id="{e["id"]}">' in page) == bool(e["history"])
+        for old in e["history"]:
+            assert build.say_date(old["date"]) in page and html.escape(old["source"]) in page
+        if e.get("dropped"):
+            assert e["dropped"]["what"] in visible(files["moved.html"])
+
+
+@pytest.mark.parametrize("name", ["index.html", "moved.html", "changes.ics"])
+def test_each_file_says_who_made_it(files, name):
+    text = plain(re.sub("\r\n ", "", files[name].decode("utf-8")))
+    assert MADE_BY in text
+
+
+def test_text_from_the_data_cannot_become_markup(tmp_path):
+    data = copy.deepcopy(DATA)
+    data["entries"][0]["title"] = "<script>alert(1)</script>"
+    assert b"<script" not in run(data, tmp_path)["index.html"]
+
+
+def test_links_inside_the_site_exist(files):
+    for name in ("index.html", "moved.html"):
+        for href in re.findall(r'href="([^"]+)"', files[name].decode("utf-8")):
+            if href.startswith("https://"):
+                continue
+            target, _, anchor = href.partition("#")
+            assert target in files
+            assert not anchor or f'id="{anchor}"' in files[target].decode("utf-8")
+
+
+def test_site_in_the_repository_is_up_to_date(files):
+    for name, content in files.items():
+        assert (ROOT / "site" / name).read_bytes() == content, f"run tools/build.py: {name}"
+
+
+def test_readme():
+    lines = (ROOT / "README.md").read_text(encoding="utf-8").splitlines()
+    assert "draft" not in lines[0].lower()
+    text = "\n".join(lines)
+    assert DATA["calendar_url"] in text and MADE_BY in text

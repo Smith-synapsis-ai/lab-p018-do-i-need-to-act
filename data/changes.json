@@ -1,0 +1,173 @@
+{
+  "about": "Dated technology changes: who must act, who can ignore them, and the vendor's own page. The meaning of each field is in README.md.",
+  "made_by": "Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it.",
+  "calendar_url": "https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/changes.ics",
+  "entries": [
+    {
+      "id": "microsoft-365-smtp-auth",
+      "title": "Microsoft 365: password-based sending for scanners and old apps goes off by default",
+      "date": "2027-01",
+      "date_kind": "month",
+      "date_note": "toward the end of the month, in steps",
+      "what_changes": "Sending e-mail with a mailbox name and password (SMTP AUTH with basic authentication) is switched off by default. Microsoft says the change \"will begin rolling out toward the end of January 2027\", in \"a slow, gradual rollout\", so your organisation's day may be later.",
+      "who_must_act": "Organisations on Microsoft 365 with a scanner, printer or older application that sends mail with a mailbox name and password. Move them to another sending method before late January. If you cannot move in time, an administrator can request an exemption for up to 50 mailboxes, until 31 March 2027.",
+      "who_can_ignore": "Organisations on Microsoft 365 where nothing sends mail this way. The SMTP AUTH report in the Exchange admin center shows which mailboxes still do.",
+      "primary_url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078",
+      "last_read": "2026-12-23T17:17:55Z",
+      "status": "moved",
+      "history": [
+        {
+          "date": "2026-12",
+          "seen_on": "2026-12-23",
+          "source": "https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835"
+        }
+      ]
+    },
+    {
+      "id": "gmail-gmailify-pop",
+      "title": "Gmail on the web stops collecting mail from other accounts",
+      "date": "2027-01",
+      "date_kind": "month",
+      "date_note": "Google gives no day",
+      "what_changes": "Gmailify and collecting mail from another account by POP end in Gmail on the web.",
+      "who_must_act": "People who read a work or other mailbox inside Gmail on the web. Set up forwarding at the other provider, or add the account to the Gmail app on the phone.",
+      "who_can_ignore": "If you only send as another address, nothing changes.",
+      "primary_url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "last_read": "2026-12-23T17:17:58Z",
+      "status": "upcoming",
+      "history": [],
+      "dropped": {
+        "what": "Google had also planned to end \"Send as\" for non-Gmail addresses. Its page now says that Gmail \"will no longer end support\" for it.",
+        "seen_on": "2026-12-23",
+        "source": "https://support.google.com/mail/answer/17101213?hl=en"
+      }
+    },
+    {
+      "id": "x-terms-2027",
+      "title": "X: new terms start on two dates",
+      "date": "2027-01-01",
+      "date_kind": "exact",
+      "date_note": "Section 3 only; the rest on 17 January 2027",
+      "what_changes": "X's new Terms of Service go into effect on 17 January 2027, \"except for the Section 3 changes, which take effect on January 1, 2027\". Section 3 is the one on content on the services.",
+      "who_must_act": "Everyone who uses X, if the terms matter to you or your organisation. Read Section 3 before 1 January and the rest before 17 January.",
+      "who_can_ignore": "People and organisations that do not use X.",
+      "primary_url": "https://x.com/en/tos",
+      "last_read": "2026-12-23T17:17:59Z",
+      "status": "upcoming",
+      "history": []
+    },
+    {
+      "id": "openai-fine-tuning",
+      "title": "OpenAI: self-serve fine-tuning has closed",
+      "date": "2026-12-15",
+      "date_kind": "exact",
+      "what_changes": "The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down, ahead of the original 6 January 2027 cutoff for new jobs. A fine-tuned model keeps answering until its base model shuts down. For gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini that date is 14 January 2027.",
+      "who_must_act": "Developers who trained their own versions of OpenAI models. Look up the base model on OpenAI's page.",
+      "who_can_ignore": "Developers who never trained their own version of an OpenAI model can ignore the end of fine-tuning. If you call one of the four base models above, its shutdown on 14 January 2027 still concerns you.",
+      "primary_url": "https://developers.openai.com/api/docs/deprecations",
+      "last_read": "2026-12-23T17:17:59Z",
+      "status": "happened",
+      "history": [
+        {
+          "date": "2027-01-06",
+          "seen_on": "2026-12-23",
+          "source": "https://developers.openai.com/api/docs/deprecations"
+        }
+      ]
+    },
+    {
+      "id": "vagrant-box-registry",
+      "title": "Vagrant: HashiCorp's public box registry ends",
+      "date": "2026-12-31",
+      "date_kind": "exact",
+      "what_changes": "HashiCorp ends the operation of HCP Vagrant, its registry of Vagrant boxes.",
+      "who_must_act": "Anyone whose Vagrantfile names a box such as ubuntu/jammy64 or bento/ubuntu-22.04 without a direct link to a box file, and that has not already downloaded the box. Before 31 December, find a maintained source for each box you use.",
+      "who_can_ignore": "Anyone whose Vagrantfiles all link directly to box files kept outside HashiCorp's registry.",
+      "primary_url": "https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol",
+      "last_read": "2026-12-23T17:18:00Z",
+      "status": "moved",
+      "history": [
+        {
+          "date": "2027-06-07",
+          "seen_on": "2026-12-23",
+          "source": "https://github.com/hashicorp/web-unified-docs/commit/abea142ed5930b84b26ca8c82fd14b62f5ed82c5"
+        }
+      ],
+      "lab_page_note": "A page with replacement lines for common boxes is coming."
+    },
+    {
+      "id": "confluence-cloud-v1-api",
+      "title": "Confluence Cloud: old version 1 API calls answer error 410",
+      "date": "2026-12-22",
+      "date_kind": "exact",
+      "date_note": "the day people began to report it for plain API tokens; Atlassian's notice does not give this date",
+      "what_changes": "Many old calls to /wiki/rest/api/ answer error 410, \"This deprecated endpoint has been removed\". Since 22 December 2026 people also report it for plain API tokens. Not all version 1 calls are gone. The last dates in Atlassian's notice were 30 April 2025 and, for the children and descendants calls, 30 September 2025.",
+      "who_must_act": "Anyone with a script or tool that calls /wiki/rest/api/ on Confluence Cloud. Call the new address, /wiki/api/v2/, instead.",
+      "who_can_ignore": "Users of Confluence Data Center. It has only version 1 and is not affected, as one public report points out.",
+      "primary_url": "https://community.developer.atlassian.com/t/update-to-confluence-v1-api-deprecation-timeline/79687",
+      "last_read": "2026-12-23T17:18:12Z",
+      "status": "happened",
+      "history": [
+        {
+          "date": "2024-12-02",
+          "seen_on": "2026-12-23",
+          "source": "https://community.developer.atlassian.com/t/update-to-confluence-v1-api-deprecation-timeline/79687/1"
+        },
+        {
+          "date": "2025-03-31",
+          "seen_on": "2026-12-23",
+          "source": "https://community.developer.atlassian.com/t/update-to-confluence-v1-api-deprecation-timeline/79687/18"
+        },
+        {
+          "date": "2025-04-30",
+          "seen_on": "2026-12-23",
+          "source": "https://community.developer.atlassian.com/t/update-to-confluence-v1-api-deprecation-timeline/79687/24"
+        }
+      ],
+      "lab_page": "https://smith-synapsis-ai.github.io/lab-p015-confluence-v1-gone/"
+    },
+    {
+      "id": "crates-io-versions-api",
+      "title": "crates.io: the API stops returning the list of versions by default",
+      "date": "2027-02-01",
+      "date_kind": "exact",
+      "what_changes": "GET /api/v1/crates/{name} stops returning versions, keywords and categories by default, and refuses ?include=versions and ?include=full with a 400 error. GET /api/v1/crates/{name}/versions returns 10 versions per page by default.",
+      "who_must_act": "Anyone whose program, script or CI job makes these calls. The Rust blog lists what to use instead, and says that those options already work today.",
+      "who_can_ignore": "People who use only cargo itself, without other tools that read the crates.io API. The Rust blog says that cargo \"does not use these endpoints and is unaffected\".",
+      "primary_url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "last_read": "2026-12-23T17:18:00Z",
+      "status": "upcoming",
+      "history": [],
+      "lab_page": "https://smith-synapsis-ai.github.io/lab-p012-crates-versions-2027/"
+    },
+    {
+      "id": "usgs-waterservices",
+      "title": "USGS turns off WaterServices",
+      "date": "2027-02-22",
+      "date_kind": "exact",
+      "date_note": "slowed down on purpose before that",
+      "what_changes": "USGS decommissions waterservices.usgs.gov. Until then it slows each request down on purpose: 10 seconds from 11 January, 30 seconds from 25 January and 60 seconds from 1 February 2027. On 27 January (about 24 hours) and 15 February (about 48 hours) it redirects all requests to a blog post.",
+      "who_must_act": "Anyone whose scripts or packages read data from waterservices.usgs.gov. Move to the new Water Data APIs. USGS says that users of the dataRetrieval packages for R and Python also need to update their code.",
+      "who_can_ignore": "Anyone whose code and packages use only the new Water Data APIs.",
+      "primary_url": "https://waterdata.usgs.gov/blog/wdfn-waterservices-degradation/",
+      "last_read": "2026-12-23T17:18:01Z",
+      "status": "upcoming",
+      "history": [],
+      "lab_page": "https://smith-synapsis-ai.github.io/lab-p013-usgs-waterservices-2027/"
+    },
+    {
+      "id": "hubspot-oauth-v1",
+      "title": "HubSpot: the OAuth v1 endpoints end",
+      "date": "2027-02-16",
+      "date_kind": "exact",
+      "what_changes": "HubSpot's OAuth v1 endpoints stay active until 16 February 2027. After this date, HubSpot says, calls to them \"will begin returning errors\".",
+      "who_must_act": "Developers of apps, integrations and sign-ins that call an /oauth/v1/ address of HubSpot, in their own code or through a library. HubSpot's guide shows how to move to the 2026-03 addresses. A new token address is not enough: the call that looks up a token changes too.",
+      "who_can_ignore": "Developers whose code and libraries no longer call any /oauth/v1/ address of HubSpot.",
+      "primary_url": "https://developers.hubspot.com/docs/api-reference/legacy/authentication/oauth-tokens/v1/migration-guide",
+      "last_read": "2026-12-23T17:18:11Z",
+      "status": "upcoming",
+      "history": [],
+      "lab_page": "https://smith-synapsis-ai.github.io/lab-p014-hubspot-oauth-v1-2027/"
+    }
+  ]
+}
