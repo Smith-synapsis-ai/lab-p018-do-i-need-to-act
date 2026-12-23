@@ -89,6 +89,21 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 </dl>
 <p class="soft">Last checked 23 December 2026, 20:20 UTC</p>
 </li>
+<li id="windows-10-enterprise-ltsc-2021">
+<p class="when">12 January 2027 (Microsoft&#x27;s announcement says 12 January, the day the last monthly update is due; its reminders of November and December 2026 say 13 January. Plan for 12 January) <span class="soft">· Ahead</span></p>
+<h2>Windows 10 Enterprise LTSC 2021: security updates end (the IoT edition continues)</h2>
+<dl>
+<dt>What changes</dt>
+<dd>Windows 10 Enterprise LTSC 2021 reaches end of support on 12 January 2027. Its last monthly security update is due that day (already 13 January in East Asia and Australia). After that it gets no security updates, other fixes or technical support, except on PCs covered by paid Extended Security Updates (ESU): critical and important security fixes only, for at most three years, until 8 January 2030. This version had five years of support; Windows 10 Enterprise LTSC 2019 has ten, to 9 January 2029. Windows 10 IoT Enterprise LTSC 2021 is a separate edition and keeps getting security updates until 13 January 2032. The PCs keep working, but without updates they are not protected against newly found threats.</dd>
+<dt>Who must act</dt>
+<dd>Anyone with a PC on Windows 10 Enterprise LTSC 2021: for example a kiosk, till, factory or medical PC, or an ordinary computer someone set up with LTSC. Check in Settings, System, About: the edition says Windows 10 Enterprise LTSC, without &quot;IoT&quot;, and the version says 21H2. Then plan a move. Microsoft recommends Windows 11 Enterprise LTSC 2024; Windows 11 needs a supported 64-bit processor, 4 GB of memory, 64 GB of storage, Secure Boot and a TPM 2.0 security chip. Check your software too. Organisations that need more time can buy ESU through volume licensing or a Microsoft Cloud Solution Provider. Ask for the LTSC 2021 offer: the ESU for home users does not cover this version. If a supplier looks after the machine, ask them now.</dd>
+<dt>Who can ignore it</dt>
+<dd>PCs whose About page says Windows 10 IoT Enterprise LTSC, version 21H2: security updates continue until 13 January 2032, without ESU. PCs on Windows 10 Enterprise LTSC, version 1809 (LTSC 2019): updates continue until 9 January 2029. This date is also not about Windows 11, whose versions have their own end dates. Do not stop here if you see one of these, because support has already ended: Windows 10 Home, Pro or Enterprise without &quot;LTSC&quot; in the name (14 October 2025 or earlier), and the older Windows 10 LTSB versions 1607 (13 October 2026) and 1507 (14 October 2025). Those PCs need a newer Windows or, where offered, ESU. Not sure, or cannot open Settings? Ask whoever supplied or looks after the PC.</dd>
+<dt>The vendor's page</dt>
+<dd><a href="https://techcommunity.microsoft.com/blog/windows-itpro-blog/plan-for-windows-10-enterprise-ltsc-2021-end-of-support/4539866">https://techcommunity.microsoft.com/blog/windows-itpro-blog/plan-for-windows-10-enterprise-ltsc-2021-end-of-support/4539866</a></dd>
+</dl>
+<p class="soft">Last checked 23 December 2026, 23:22 UTC</p>
+</li>
 <li id="windows-server-2016">
 <p class="when">12 January 2027 (one sentence in Microsoft&#x27;s ESU FAQ says &quot;January 12, 2026&quot;; the table on the same page and the lifecycle page say 2027) <span class="soft">· Ahead</span></p>
 <h2>Windows Server 2016: free security updates end</h2>
@@ -212,6 +227,21 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 <dd><a href="https://smith-synapsis-ai.github.io/lab-p012-crates-versions-2027/">https://smith-synapsis-ai.github.io/lab-p012-crates-versions-2027/</a></dd>
 </dl>
 <p class="soft">Last checked 23 December 2026, 18:22 UTC</p>
+</li>
+<li id="entra-sms-voice-retirement">
+<p class="when">1 February 2027 (the start: Microsoft switches organisations over gradually from this date and gives no exact day for each; Global Administrators (only while the role is active) and external users follow from 1 July 2027; this covers Microsoft&#x27;s public cloud and GCC) <span class="soft">· Ahead</span></p>
+<h2>Microsoft 365 and other work accounts (Microsoft Entra ID): sign-in codes by text message or phone call end</h2>
+<dl>
+<dt>What changes</dt>
+<dd>Microsoft stops sending its own sign-in codes by text message (SMS) and phone call for Microsoft Entra ID, the account system behind Microsoft 365 work and school accounts. This covers the second step of sign-in (MFA) and signing in with a text code instead of a password. Password reset by text or call ends 50 days after the change reaches your organisation. A person whose only second step is a text or call is stopped at sign-in and must register a passkey; that prompt cannot be skipped. Some VPN connections and apps cannot use passkeys, so sign-in there can fail. Organisations can keep texts or calls as a second step through their own telephony provider, which costs money. That does not cover text codes used instead of a password.</dd>
+<dt>Who must act</dt>
+<dd>Organisations with Microsoft 365 or other Microsoft work or school accounts where anyone uses a text or phone call to sign in, confirm sign-in, connect to a VPN or reset a password. Before 1 February, set up and test another method on each device used: a passkey, Windows Hello or a security key (Microsoft&#x27;s advice), or an authenticator app. Check admin and emergency accounts, guests, password reset and Conditional Access rules too. People who sign in with a text code instead of a password do not get Microsoft&#x27;s passkey reminders by default: find them yourself. Microsoft&#x27;s PowerShell script shows which groups may use texts or calls, not who relies on them. Is a text or call your only second step? Ask your IT contact now which method to add.</dd>
+<dt>Who can ignore it</dt>
+<dd>Organisations that have already switched off text and call codes for sign-in and password reset, including in older MFA and password reset settings, and where everyone has another method that works. If you already sign in another way, such as with an authenticator app, on every device and app you use, you will not be blocked, though you may see a passkey reminder you can skip; check that your password reset does not need a text. Organisations using another company&#x27;s MFA product, if nobody is also set up for Microsoft&#x27;s texts or calls. Customer accounts in Azure AD B2C or Microsoft Entra External ID do not change now. Personal Microsoft accounts are separate: Microsoft is phasing out text codes there too, with no end date given.</dd>
+<dt>The vendor's page</dt>
+<dd><a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement">https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement</a></dd>
+</dl>
+<p class="soft">Last checked 23 December 2026, 23:22 UTC</p>
 </li>
 <li id="lets-encrypt-64-day-certificates">
 <p class="when">10 February 2027 (for certificates issued or renewed on or after that day, unless you chose a 45-day or 6-day profile; no hour given) <span class="soft">· Ahead</span></p>
