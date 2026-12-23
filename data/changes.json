@@ -200,6 +200,20 @@
       "last_read": "2026-12-23T18:53:21Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "uk-analogue-phone-network",
+      "title": "UK landlines: BT's old analogue phone network closes",
+      "date": "2027-01-31",
+      "date_kind": "exact",
+      "date_note": "the closing date of BT Group's network, which lines on Openreach's network use. A government letter of 30 November 2026 says Virgin Media O2 and KCOM (Hull area) close their own old phone networks later in 2027. Openreach plans to move or end leftover lines from 1 February 2027",
+      "what_changes": "BT Group closes its old analogue phone network, the PSTN, on 31 January 2027, and ISDN lines go with it. Landline calls move to a digital service, usually through the broadband router instead of the wall socket. A small number of broadband services still depend on the old network too. After that date, lines not yet moved may be put on a limited, temporary, voice-only service (EVAc) or may be cut off. Openreach warns that alarms, care alarms and card machines may lose service, and ISDN has no such safety net. A digital landline does not work in a power cut unless there is a back-up such as a battery.",
+      "who_must_act": "UK homes and organisations with an old-style landline, an ISDN line, or broadband sold with a landline, even if nobody uses the phone. In each building you run, list what uses a phone line: fire, burglar and care alarms, card machines, lift phones, door entry, CCTV, fax. Ask the company that bills you which lines have not moved, and when; if a landlord pays, ask them. Ask each device's supplier what it needs, and test it after the move. Care alarm? Call the phone provider and the alarm provider now: GOV.UK says free engineer visits and battery back-ups are offered where needed. No broadband? Ask about a landline-only service.",
+      "who_can_ignore": "Anyone with no premises in the UK. In the UK, those with no landline or ISDN line, no alarm, lift phone, card machine or other device on a phone line in any building they run, and broadband that their provider confirms does not depend on an old phone line. Also those whose provider confirms that all their lines have moved, including spare and alarm lines, and whose devices were tested after the move. These alone are not enough: not using the landline, having full fibre, a phone plugged into the router, or someone else paying for the lift or alarm line. Not sure? Ask the company that bills you.",
+      "primary_url": "https://www.openreach.com/big-switch-off",
+      "last_read": "2026-12-23T19:26:39Z",
+      "status": "upcoming",
+      "history": []
     }
   ]
 }

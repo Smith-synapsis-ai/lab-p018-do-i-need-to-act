@@ -218,6 +218,51 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:uk-analogue-phone-network@lab-p018
+DTSTAMP:20261223T192639Z
+LAST-MODIFIED:20261223T192639Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:UK landlines: BT's old analogue phone network closes
+DESCRIPTION:Date: 31 January 2027 (the closing date of BT Group's network\,
+  which lines on Openreach's network use. A government letter of 30 Novembe
+ r 2026 says Virgin Media O2 and KCOM (Hull area) close their own old phone
+  networks later in 2027. Openreach plans to move or end leftover lines fro
+ m 1 February 2027)\n\nWhat changes: BT Group closes its old analogue phone
+  network\, the PSTN\, on 31 January 2027\, and ISDN lines go with it. Land
+ line calls move to a digital service\, usually through the broadband route
+ r instead of the wall socket. A small number of broadband services still d
+ epend on the old network too. After that date\, lines not yet moved may be
+  put on a limited\, temporary\, voice-only service (EVAc) or may be cut of
+ f. Openreach warns that alarms\, care alarms and card machines may lose se
+ rvice\, and ISDN has no such safety net. A digital landline does not work 
+ in a power cut unless there is a back-up such as a battery.\n\nWho must ac
+ t: UK homes and organisations with an old-style landline\, an ISDN line\, 
+ or broadband sold with a landline\, even if nobody uses the phone. In each
+  building you run\, list what uses a phone line: fire\, burglar and care a
+ larms\, card machines\, lift phones\, door entry\, CCTV\, fax. Ask the com
+ pany that bills you which lines have not moved\, and when\; if a landlord 
+ pays\, ask them. Ask each device's supplier what it needs\, and test it af
+ ter the move. Care alarm? Call the phone provider and the alarm provider n
+ ow: GOV.UK says free engineer visits and battery back-ups are offered wher
+ e needed. No broadband? Ask about a landline-only service.\n\nWho can igno
+ re it: Anyone with no premises in the UK. In the UK\, those with no landli
+ ne or ISDN line\, no alarm\, lift phone\, card machine or other device on 
+ a phone line in any building they run\, and broadband that their provider 
+ confirms does not depend on an old phone line. Also those whose provider c
+ onfirms that all their lines have moved\, including spare and alarm lines\
+ , and whose devices were tested after the move. These alone are not enough
+ : not using the landline\, having full fibre\, a phone plugged into the ro
+ uter\, or someone else paying for the lift or alarm line. Not sure? Ask th
+ e company that bills you.\n\nThe vendor's page: https://www.openreach.com/
+ big-switch-off\n\nLast checked: 23 December 2026\, 19:26 UTC\n\nMade by Sm
+ ith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.openreach.com/big-switch-off
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:usgs-waterservices@lab-p018
 DTSTAMP:20261223T182218Z
 LAST-MODIFIED:20261223T182218Z
