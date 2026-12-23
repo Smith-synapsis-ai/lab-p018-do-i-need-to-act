@@ -134,6 +134,21 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 </dl>
 <p class="soft">Last checked 23 December 2026, 19:51 UTC</p>
 </li>
+<li id="gemini-api-preview-tts-shutdown">
+<p class="when">30 January 2027 (9:00 AM Pacific time, 17:00 UTC, on each model&#x27;s own page; Google Cloud gives other dates) <span class="soft">· Ahead</span></p>
+<h2>Gemini API: three preview text-to-speech models shut down</h2>
+<dl>
+<dt>What changes</dt>
+<dd>On 30 January 2027 at 9:00 AM Pacific time (17:00 UTC), Google shuts down three preview text-to-speech models in its Gemini API: gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview. Each model&#x27;s own page gives that day and hour and says requests will return errors. Google&#x27;s deprecations table lists the same day, with a general note that its dates are the earliest possible ones. The replacements Google names are gemini-3.8-flash-tts and gemini-3.8-flash-lite-tts, generally available since 22 September 2026.</dd>
+<dt>Who must act</dt>
+<dd>Anyone whose app, voice agent, script or tool calls one of these three models through the Gemini API. Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, follow Google&#x27;s migration guide and test: changing the name alone can break things. Directions such as &#x27;say cheerfully&#x27; and labels such as &#x27;Speaker 1:&#x27; may be read aloud if they stay in the text; they now go in separate style and speaker fields. Non-streaming requests now return a complete WAV file, not raw audio, so code that adds its own WAV header must stop doing that or ask for raw audio (audio/l16). With version 3.0 or later of Google&#x27;s Python or JavaScript library, set the API version to v1beta, or the call fails with a 404 error.</dd>
+<dt>Who can ignore it</dt>
+<dd>Anyone whose apps, scripts and tools don&#x27;t call these three models through the Gemini API. Check first: search code, settings and environment variables for preview-tts and tts-preview. A tool or plugin may use one as its default, or show only a name such as &#x27;Gemini 2.5 Flash Preview TTS&#x27;: check its model setting or ask the supplier. Gemini speech on Google Cloud (Vertex AI or Cloud Text-to-Speech) has its own dates, and this entry does not cover them: Google Cloud says it will retire gemini-2.5-flash-lite-preview-tts on 28 January 2027 and gemini-3.1-flash-tts-preview on 28 February 2027.</dd>
+<dt>The vendor's page</dt>
+<dd><a href="https://aistudio.google.com/docs/deprecations">https://aistudio.google.com/docs/deprecations</a></dd>
+</dl>
+<p class="soft">Last checked 23 December 2026, 21:21 UTC</p>
+</li>
 <li id="gmail-gmailify-pop">
 <p class="when">January 2027, day not given <span class="soft">· Ahead, date moved</span></p>
 <h2>Gmail on the web stops collecting mail from other accounts</h2>

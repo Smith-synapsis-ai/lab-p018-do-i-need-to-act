@@ -170,6 +170,49 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gemini-api-preview-tts-shutdown@lab-p018
+DTSTAMP:20261223T212150Z
+LAST-MODIFIED:20261223T212150Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Gemini API: three preview text-to-speech models shut down
+DESCRIPTION:Date: 30 January 2027 (9:00 AM Pacific time\, 17:00 UTC\, on ea
+ ch model's own page\; Google Cloud gives other dates)\n\nWhat changes: On 
+ 30 January 2027 at 9:00 AM Pacific time (17:00 UTC)\, Google shuts down th
+ ree preview text-to-speech models in its Gemini API: gemini-2.5-flash-prev
+ iew-tts\, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview. Eac
+ h model's own page gives that day and hour and says requests will return e
+ rrors. Google's deprecations table lists the same day\, with a general not
+ e that its dates are the earliest possible ones. The replacements Google n
+ ames are gemini-3.8-flash-tts and gemini-3.8-flash-lite-tts\, generally av
+ ailable since 22 September 2026.\n\nWho must act: Anyone whose app\, voice
+  agent\, script or tool calls one of these three models through the Gemini
+  API. Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts\, follow G
+ oogle's migration guide and test: changing the name alone can break things
+ . Directions such as 'say cheerfully' and labels such as 'Speaker 1:' may 
+ be read aloud if they stay in the text\; they now go in separate style and
+  speaker fields. Non-streaming requests now return a complete WAV file\, n
+ ot raw audio\, so code that adds its own WAV header must stop doing that o
+ r ask for raw audio (audio/l16). With version 3.0 or later of Google's Pyt
+ hon or JavaScript library\, set the API version to v1beta\, or the call fa
+ ils with a 404 error.\n\nWho can ignore it: Anyone whose apps\, scripts an
+ d tools don't call these three models through the Gemini API. Check first:
+  search code\, settings and environment variables for preview-tts and tts-
+ preview. A tool or plugin may use one as its default\, or show only a name
+  such as 'Gemini 2.5 Flash Preview TTS': check its model setting or ask th
+ e supplier. Gemini speech on Google Cloud (Vertex AI or Cloud Text-to-Spee
+ ch) has its own dates\, and this entry does not cover them: Google Cloud s
+ ays it will retire gemini-2.5-flash-lite-preview-tts on 28 January 2027 an
+ d gemini-3.1-flash-tts-preview on 28 February 2027.\n\nThe vendor's page: 
+ https://aistudio.google.com/docs/deprecations\n\nLast checked: 23 December
+  2026\, 21:21 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics
+ \; no person has reviewed it.
+URL:https://aistudio.google.com/docs/deprecations
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gmail-gmailify-pop@lab-p018
 DTSTAMP:20261223T182219Z
 LAST-MODIFIED:20261223T182219Z
