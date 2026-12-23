@@ -293,7 +293,62 @@ def test_moved_page_lists_each_earlier_date(files):
             assert e["dropped"]["what"] in visible(files["moved.html"])
 
 
-@pytest.mark.parametrize("name", ["index.html", "moved.html", "changes.ics"])
+def test_each_change_has_its_own_page(files):
+    for e in DATA["entries"]:
+        raw = files[e["id"] + ".html"]
+        text = visible(raw)
+        for part in (e["title"], build.date_label(e), e["what_changes"], e["who_must_act"],
+                     e["who_can_ignore"], e["primary_url"], "Last checked " + build.say_time(e["last_read"]),
+                     build.STATUS_TEXT[e["status"]], build.SCOPE_NOTE, DATA["calendar_url"]):
+            assert part in text, (e["id"], part[:40])
+        page = raw.decode("utf-8")
+        address = html.escape(build.SITE + e["id"] + ".html")
+        assert f'<link rel="canonical" href="{address}">' in page
+        assert f'<meta property="og:url" content="{address}">' in page
+        title = re.search(r"<title>(.*?)</title>", page)[1]
+        assert html.unescape(title) == build.page_title(e)
+        assert html.unescape(title).count(build.say_date(e["date"])) == 1
+        assert page.count("<h1>") == 1
+
+
+def test_the_description_of_a_page_is_short_and_true(files):
+    for e in DATA["entries"]:
+        page = files[e["id"] + ".html"].decode("utf-8")
+        description = html.unescape(re.search(r'<meta name="description" content="([^"]*)">', page)[1])
+        assert len(description) <= 200
+        assert description.count(build.say_date(e["date"])) == 1, e["id"]
+        rest = description
+        if description.lower().startswith(build.short_date(e).lower() + ". "):
+            rest = description[len(build.short_date(e)) + 2:]
+        assert e["what_changes"].startswith(rest.rstrip("\u2026").rstrip(".")), e["id"]
+
+
+def test_the_list_links_each_page(files):
+    page = files["index.html"].decode("utf-8")
+    for e in DATA["entries"]:
+        assert f'<h2><a href="{e["id"]}.html">' in page
+
+
+def test_the_sitemap_lists_every_page(files):
+    sitemap = files["sitemap.xml"].decode("utf-8")
+    found = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", sitemap))
+    newest = max(e["last_read"] for e in DATA["entries"])[:10]
+    assert found.pop(build.SITE) == newest and found.pop(build.SITE + "moved.html") == newest
+    assert found == {build.SITE + e["id"] + ".html": e["last_read"][:10] for e in DATA["entries"]}
+
+
+def test_an_id_that_is_not_a_page_name_is_refused(tmp_path):
+    data = copy.deepcopy(DATA)
+    data["entries"][0]["id"] = "index"
+    with pytest.raises(build.BuildError):
+        run(data, tmp_path)
+
+
+def test_site_holds_nothing_the_build_does_not_make(files):
+    assert {p.name for p in (ROOT / "site").iterdir()} == set(files)
+
+
+@pytest.mark.parametrize("name", ["index.html", "moved.html", "changes.ics"] + [i + ".html" for i in IDS])
 def test_each_file_says_who_made_it(files, name):
     text = plain(re.sub("\r\n ", "", files[name].decode("utf-8")))
     assert MADE_BY in text
@@ -302,11 +357,13 @@ def test_each_file_says_who_made_it(files, name):
 def test_text_from_the_data_cannot_become_markup(tmp_path):
     data = copy.deepcopy(DATA)
     data["entries"][0]["title"] = "<script>alert(1)</script>"
-    assert b"<script" not in run(data, tmp_path)["index.html"]
+    made = run(data, tmp_path)
+    assert b"<script" not in made["index.html"]
+    assert b"<script" not in made[data["entries"][0]["id"] + ".html"]
 
 
 def test_links_inside_the_site_exist(files):
-    for name in ("index.html", "moved.html"):
+    for name in sorted(n for n in files if n.endswith(".html")):
         for href in re.findall(r'href="([^"]+)"', files[name].decode("utf-8")):
             if href.startswith("https://"):
                 continue

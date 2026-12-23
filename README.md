@@ -1,8 +1,9 @@
 # Do I need to do anything? Dated technology changes
 
-A short list of dated technology changes. Each entry says what changes, on which date, who must act, who can ignore it, and where the vendor says so. Dates move, so each entry shows when its page was last opened, and dates given before are kept.
+A short list of dated technology changes. Each entry says what changes, on which date, who must act, who can ignore it, and where the vendor says so. Dates move, so each entry shows when the vendor's page was last opened, and dates given before are kept.
 
 - The list: [data/changes.json](data/changes.json), and as a page in [site/index.html](site/index.html)
+- One page for each change, named after its `id`: for example [Windows Server 2016](https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/windows-server-2016.html)
 - Dates that moved: [site/moved.html](site/moved.html)
 - A calendar file: [site/changes.ics](site/changes.ics)
 
@@ -37,7 +38,7 @@ Each entry in `data/changes.json` has:
 
 | Field | Meaning |
 |---|---|
-| `id` | Never changes. The calendar event is `<id>@lab-p018` |
+| `id` | Never changes. The calendar event is `<id>@lab-p018`, and the change's page is `<id>.html` |
 | `date`, `date_kind` | The date the list goes by. `exact`: a day. `month`: only a month is known. `not before`: that day or later. `reported`: the day comes from public reports, not from the vendor |
 | `date_note` | Optional. What the date alone does not say |
 | `what_changes`, `who_must_act`, `who_can_ignore` | Plain text |

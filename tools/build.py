@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build site/index.html, site/moved.html and site/changes.ics from data/changes.json.
+"""Build site/index.html, site/moved.html, one page per change and site/changes.ics from data/changes.json.
 
     python3 tools/build.py [--data data/changes.json] [--out site]
 
@@ -34,6 +34,11 @@ STATUS_TEXT = {
 }
 
 
+LIST_NAME = "Do I need to do anything?"
+SCOPE_NOTE = ("\u201cWho can ignore it\u201d is about this one change and nothing else. "
+              "If you are not sure, read the vendor's page: it decides, not this list.")
+
+
 class BuildError(Exception):
     pass
 
@@ -56,6 +61,18 @@ def say_date(date):
     parts = date.split("-")
     text = f"{MONTHS[int(parts[1]) - 1]} {parts[0]}"
     return f"{int(parts[2])} {text}" if len(parts) == 3 else text
+
+
+def short_date(entry):
+    """The date and its kind, without the note: for page titles."""
+    text = say_date(entry["date"])
+    if entry["date_kind"] == "not before":
+        return "not before " + text
+    if entry["date_kind"] == "month":
+        return text + ", day not given"
+    if entry["date_kind"] == "reported":
+        return text + ", from public reports"
+    return text
 
 
 def date_label(entry):
@@ -230,7 +247,7 @@ def link(url, text=None):
     return f'<a href="{esc(url)}">{esc(text or url)}</a>'
 
 
-def page(title, description, body, made_by, path=""):
+def page(title, description, body, made_by, path="", kind="website"):
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -239,6 +256,11 @@ def page(title, description, body, made_by, path=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(SITE + path)}">
+<meta property="og:type" content="{kind}">
+<meta property="og:site_name" content="{esc(LIST_NAME)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{esc(SITE + path)}">
 <style>{CSS}</style>
 </head>
 <body>
@@ -252,7 +274,30 @@ def page(title, description, body, made_by, path=""):
 """
 
 
-def entry_html(entry):
+def page_name(entry):
+    return f"{entry['id']}.html"
+
+
+def page_title(entry):
+    """The change and its date, unless the title already says the date."""
+    if say_date(entry["date"]) in entry["title"]:
+        return entry["title"]
+    return f"{entry['title']}, {short_date(entry)}"
+
+
+def describe(entry):
+    """For search results and link previews: the first sentence of what changes,
+    after the date unless that sentence already says it."""
+    first = entry["what_changes"].split(". ")[0].rstrip(".") + "."
+    text = first
+    if say_date(entry["date"]) not in first:
+        text = f"{short_date(entry)[:1].upper()}{short_date(entry)[1:]}. {first}"
+    if len(text) > 200:
+        text = text[:199].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+    return text
+
+
+def entry_details(entry):
     e = entry
     lab = ""
     if e.get("lab_page"):
@@ -263,10 +308,7 @@ def entry_html(entry):
     if e["history"]:
         dates = ", then ".join(say_date(h["date"]) for h in e["history"])
         moved = f'<p class="soft">Date given before: {esc(dates)}. {link("moved.html#" + e["id"], "Sources")}.</p>\n'
-    return f"""<li id="{esc(e['id'])}">
-<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
-<h2>{esc(e['title'])}</h2>
-{moved}<dl>
+    return moved, f"""<dl>
 <dt>What changes</dt>
 <dd>{esc(e['what_changes'])}</dd>
 <dt>Who must act</dt>
@@ -276,8 +318,37 @@ def entry_html(entry):
 <dt>The vendor's page</dt>
 <dd>{link(e['primary_url'])}</dd>
 {lab}</dl>
-<p class="soft">Last checked {say_time(e['last_read'])}</p>
+<p class="soft">Last checked {say_time(e['last_read'])}</p>"""
+
+
+def entry_html(entry):
+    e = entry
+    moved, details = entry_details(e)
+    return f"""<li id="{esc(e['id'])}">
+<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
+<h2>{link(page_name(e), e['title'])}</h2>
+{moved}{details}
 </li>"""
+
+
+def build_entry_page(data, entry):
+    e = entry
+    moved, details = entry_details(e)
+    title = page_title(e)
+    body = f"""<header>
+<p class="soft">{link('index.html#' + e['id'], LIST_NAME)} · a short list of dated technology changes</p>
+<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
+<h1>{esc(e['title'])}</h1>
+{moved}</header>
+<main>
+{details}
+<p>{esc(SCOPE_NOTE)}</p>
+<p><strong>Follow the list in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
+<code>{esc(data['calendar_url'])}</code><br>
+{link(REPO + '#follow-it-in-your-calendar', 'How to subscribe in Google Calendar and Outlook')}</p>
+<p>{link('index.html', 'All the changes on the list')}</p>
+</main>"""
+    return page(title, describe(e), body, data["made_by"], page_name(e), "article")
 
 
 def build_index(data):
@@ -340,10 +411,13 @@ def build_moved(data):
 
 
 def build_sitemap(data):
-    """Both pages, dated by the newest time a vendor's page was read (from the data, not the clock)."""
+    """Every page. The list and the moved dates carry the newest time a vendor's page was read,
+    each change's page its own (from the data, not the clock)."""
     newest = max(e["last_read"] for e in data["entries"])[:10]
-    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{newest}</lastmod></url>\n"
-                   for p in ("", "moved.html"))
+    pages = [("", newest), ("moved.html", newest)]
+    pages += [(page_name(e), e["last_read"][:10]) for e in sorted(data["entries"], key=lambda e: e["id"])]
+    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{day}</lastmod></url>\n"
+                   for p, day in pages)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             f"{urls}</urlset>\n")
@@ -360,6 +434,10 @@ def build(data_path, out_dir):
         check_against_published(old.read_bytes().decode("utf-8"), ics, data["entries"])
     files = {"index.html": build_index(data), "moved.html": build_moved(data), "changes.ics": ics,
              "sitemap.xml": build_sitemap(data), ".nojekyll": ""}
+    for e in data["entries"]:
+        if page_name(e) in files or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", e["id"]):
+            raise BuildError(f"{e['id']}: cannot be the name of a page")
+        files[page_name(e)] = build_entry_page(data, e)
     out.mkdir(parents=True, exist_ok=True)
     for name, text in files.items():
         (out / name).write_bytes(text.encode("utf-8"))
