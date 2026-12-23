@@ -256,6 +256,20 @@
       "last_read": "2026-12-23T21:21:50Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "lets-encrypt-64-day-certificates",
+      "title": "Let's Encrypt: new certificates last 64 days instead of 90",
+      "date": "2027-02-10",
+      "date_kind": "exact",
+      "date_note": "for certificates issued or renewed on or after that day, unless you chose a 45-day or 6-day profile; no hour given",
+      "what_changes": "From 10 February 2027, Let's Encrypt certificates last 64 days by default instead of 90. This covers certificates issued or renewed from that day, unless your ACME client (the program that fetches them) asks for a shorter profile (45 or 6 days). Let's Encrypt will not revoke valid certificates for this change, and expects the last 90-day one to expire on 11 May 2027. The same step cuts how long a completed domain check can be reused, from 30 days to 10. Its test (staging) service has issued 64-day certificates since 14 October 2026. Let's Encrypt says this change does not affect rate limits, ACME addresses or certificate chains. On 16 February 2028 the default drops to 45 days and the reuse period to 7 hours.",
+      "who_must_act": "Anyone whose renewals run a fixed number of days after the last one. Every 80 or 83 days is too late; every 60 days leaves four days to fix a failure. acme.sh 3.1.2, for example, renews every 60 days by default (3.1.3 changed that to 30; 3.1.4 added ARI). Let's Encrypt advises renewing at about two thirds of the lifetime (about day 43) and searching cron jobs, scripts and runbooks for 83, 80 or 60. Anyone who renews by hand, or copies certificates by hand to a NAS, router or other device: plan for about every six weeks. Anyone whose own tool relies on reusing a domain check for up to 30 days: it will last 10. An alarm set at 30 days before expiry may go off before each normal renewal, since renewing at two thirds leaves about 21 days.",
+      "who_can_ignore": "Anyone whose ACME client runs by itself at least once a day and uses ARI (ACME Renewal Information), which lets Let's Encrypt tell it when to renew. Check its documentation: ARI may need switching on. By simple arithmetic, also anyone whose client checks daily and renews when a third of the lifetime, or 30 days, is left. In both cases the new certificate must also reach your web server or device without manual work. Anyone already on the 45-day or 6-day profile. Anyone who does not use Let's Encrypt; it says all public certificate authorities will make similar changes, and this entry does not cover them. Not sure? Check now: Let's Encrypt stopped sending expiry e-mails in June 2025, so no warning will come.",
+      "primary_url": "https://letsencrypt.org/2026/10/07/64-day-certs",
+      "last_read": "2026-12-23T21:52:48Z",
+      "status": "upcoming",
+      "history": []
     }
   ]
 }
