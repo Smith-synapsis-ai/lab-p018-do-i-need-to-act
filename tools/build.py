@@ -23,6 +23,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UID_HOST = "lab-p018"
 REPO = "https://github.com/Smith-synapsis-ai/lab-p018-do-i-need-to-act"
+SITE = "https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/"
 MONTHS = ("January February March April May June July August September October "
           "November December").split()
 STATUS_TEXT = {
@@ -61,6 +62,10 @@ def date_label(entry):
     text = say_date(entry["date"])
     if entry["date_kind"] == "not before":
         text = "Not before " + text
+    elif entry["date_kind"] == "month":
+        text += ", day not given"
+    elif entry["date_kind"] == "reported":
+        text += ", from public reports"
     if entry.get("date_note"):
         text += f" ({entry['date_note']})"
     return text
@@ -73,6 +78,13 @@ def say_time(utc):
 
 def newest_first(entries):
     return sorted(entries, key=lambda e: (last_day(e["date"]), e["id"]), reverse=True)
+
+
+def next_first(entries):
+    """Ahead: the nearest date first. Then what is over, the latest first."""
+    over = [e for e in entries if e["status"] in ("happened", "withdrawn")]
+    ahead = [e for e in entries if e not in over]
+    return sorted(ahead, key=lambda e: (last_day(e["date"]), e["id"])) + newest_first(over)
 
 
 # ---------- calendar (RFC 5545) ----------
@@ -109,6 +121,7 @@ def event(entry, made_by):
         f"Who must act: {entry['who_must_act']}",
         f"Who can ignore it: {entry['who_can_ignore']}",
         f"The vendor's page: {entry['primary_url']}",
+        *([f"More from the lab: {entry['lab_page']}"] if entry.get("lab_page") else []),
         f"Last checked: {say_time(entry['last_read'])}",
         made_by,
     ])
@@ -117,6 +130,8 @@ def event(entry, made_by):
         summary = f"{say_date(entry['date'])}, day not given: {summary}"
     elif entry["date_kind"] == "not before":
         summary = f"Not before this day: {summary}"
+    elif entry["date_kind"] == "reported":
+        summary = f"Reported, not announced by the vendor: {summary}"
     return [
         "BEGIN:VEVENT",
         f"UID:{entry['id']}@{UID_HOST}",
@@ -153,23 +168,31 @@ def build_ics(data):
 
 
 def read_events(ics):
-    """{uid: (start, sequence)} from a calendar file that this tool wrote."""
+    """{uid: (start, sequence, month only, stamp, all text)} from a file that this tool wrote."""
     found = {}
     for block in ics.replace("\r\n ", "").split("BEGIN:VEVENT")[1:]:
         get = lambda name: re.search(rf"^{name}[^:\r\n]*:(.*?)\r?$", block, re.M).group(1)
-        found[get("UID")] = (get("DTSTART"), int(get("SEQUENCE")))
+        found[get("UID")] = (get("DTSTART"), int(get("SEQUENCE")), "day not given" in get("SUMMARY"),
+                             get("DTSTAMP"), re.sub(r"(?m)^(DTSTAMP|LAST-MODIFIED):.*$", "", block))
     return found
 
 
-def check_against_published(old_ics, new_ics):
+def check_against_published(old_ics, new_ics, entries):
     old, new = read_events(old_ics), read_events(new_ics)
-    for uid, (start, seq) in old.items():
+    history = {f"{e['id']}@{UID_HOST}": e["history"] for e in entries}
+    for uid, (start, seq, month, stamp, text) in old.items():
         if uid not in new:
             raise BuildError(f"{uid} disappeared: set its status to withdrawn instead")
-        new_start, new_seq = new[uid]
+        new_start, new_seq, new_month, new_stamp, new_text = new[uid]
         if new_seq < seq:
             raise BuildError(f"{uid}: the sequence went down from {seq} to {new_seq}")
-        if new_start != start and new_seq == seq:
+        if text != new_text and new_seq == seq and new_stamp <= stamp:
+            raise BuildError(f"{uid}: the text changed, but last_read did not: open the vendor's "
+                             "page again, or calendar programs may keep the old text")
+        if (new_start, new_month) == (start, month):
+            continue
+        kept = [(f"{first_day(h['date']):%Y%m%d}", len(h["date"]) == 7) for h in history[uid]]
+        if new_seq == seq or (start, month) not in kept:
             raise BuildError(f"{uid}: the date moved from {start} to {new_start}, "
                              "but the old date is not in its history")
 
@@ -207,7 +230,7 @@ def link(url, text=None):
     return f'<a href="{esc(url)}">{esc(text or url)}</a>'
 
 
-def page(title, description, body, made_by):
+def page(title, description, body, made_by, path=""):
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -215,6 +238,7 @@ def page(title, description, body, made_by):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{esc(SITE + path)}">
 <style>{CSS}</style>
 </head>
 <body>
@@ -238,7 +262,7 @@ def entry_html(entry):
     moved = ""
     if e["history"]:
         dates = ", then ".join(say_date(h["date"]) for h in e["history"])
-        moved = f'<p class="soft">Earlier date: {esc(dates)}. {link("moved.html#" + e["id"], "Where it moved")}.</p>\n'
+        moved = f'<p class="soft">Date given before: {esc(dates)}. {link("moved.html#" + e["id"], "Sources")}.</p>\n'
     return f"""<li id="{esc(e['id'])}">
 <p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
 <h2>{esc(e['title'])}</h2>
@@ -257,15 +281,17 @@ def entry_html(entry):
 
 
 def build_index(data):
-    items = "\n".join(entry_html(e) for e in newest_first(data["entries"]))
+    items = "\n".join(entry_html(e) for e in next_first(data["entries"]))
     title = "Do I need to do anything? Dated technology changes"
     lead = ("Dated technology changes: who must act, who can ignore each one, "
             "and the vendor's own page.")
     body = f"""<header>
 <h1>{esc(title)}</h1>
-<p>{esc(lead)} The newest date comes first.</p>
+<p>{esc(lead)} The list is short and not complete: a change that is missing here can still concern you. The nearest date comes first; a month without a day counts as the end of that month. What has already happened is at the end, and it can still need action from you.</p>
+<p>{esc(data['made_by'])}</p>
 <p><strong>Follow it in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
-<code>{esc(data['calendar_url'])}</code></p>
+<code>{esc(data['calendar_url'])}</code><br>
+{link(REPO + '#follow-it-in-your-calendar', 'How to subscribe in Google Calendar and Outlook')}</p>
 <p class="soft">jsDelivr, a public file server, delivers the calendar file and publishes how often it is downloaded. The lab uses that number to see whether anybody follows the list. It sees no details about you.</p>
 <p>{link('moved.html', 'Dates that moved')}</p>
 </header>
@@ -287,7 +313,7 @@ def build_moved(data):
             f"seen on {esc(say_date(h['seen_on']))}</li>" for h in e["history"])
         rows.append(f"""<li id="{esc(e['id'])}">
 <h2>{link('index.html#' + e['id'], e['title'])}</h2>
-<p>Earlier dates:</p>
+<p>Dates given before:</p>
 <ul>
 {steps}
 </ul>
@@ -299,7 +325,7 @@ def build_moved(data):
         f"seen on {esc(say_date(e['dropped']['seen_on']))}.</p></li>" for e in dropped)
     extra = f"<h2>Plans that were dropped</h2>\n<ul>\n{drops}\n</ul>\n" if drops else ""
     title = "Dates that moved"
-    lead = "When a vendor changes a date on this list, the old one is kept here with its source."
+    lead = "Dates that vendors gave before, as far as the lab found them, each with its source."
     body = f"""<header>
 <h1>{esc(title)}</h1>
 <p>{esc(lead)}</p>
@@ -310,7 +336,17 @@ def build_moved(data):
 {chr(10).join(rows)}
 </ol>
 {extra}</main>"""
-    return page(title + ". Do I need to do anything?", lead, body, data["made_by"])
+    return page(title + ". Do I need to do anything?", lead, body, data["made_by"], "moved.html")
+
+
+def build_sitemap(data):
+    """Both pages, dated by the newest time a vendor's page was read (from the data, not the clock)."""
+    newest = max(e["last_read"] for e in data["entries"])[:10]
+    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{newest}</lastmod></url>\n"
+                   for p in ("", "moved.html"))
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{urls}</urlset>\n")
 
 
 # ---------- main ----------
@@ -321,8 +357,9 @@ def build(data_path, out_dir):
     ics = build_ics(data)
     old = out / "changes.ics"
     if old.exists():
-        check_against_published(old.read_bytes().decode("utf-8"), ics)
-    files = {"index.html": build_index(data), "moved.html": build_moved(data), "changes.ics": ics}
+        check_against_published(old.read_bytes().decode("utf-8"), ics, data["entries"])
+    files = {"index.html": build_index(data), "moved.html": build_moved(data), "changes.ics": ics,
+             "sitemap.xml": build_sitemap(data), ".nojekyll": ""}
     out.mkdir(parents=True, exist_ok=True)
     for name, text in files.items():
         (out / name).write_bytes(text.encode("utf-8"))

@@ -23,7 +23,7 @@
         "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
         "title": {"$ref": "#/$defs/text"},
         "date": {"anyOf": [{"$ref": "#/$defs/day"}, {"$ref": "#/$defs/month"}]},
-        "date_kind": {"enum": ["exact", "month", "not before"]},
+        "date_kind": {"enum": ["exact", "month", "not before", "reported"]},
         "date_note": {"$ref": "#/$defs/text"},
         "what_changes": {"$ref": "#/$defs/text"},
         "who_must_act": {"$ref": "#/$defs/text"},

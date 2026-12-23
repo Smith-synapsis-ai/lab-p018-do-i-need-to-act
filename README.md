@@ -1,8 +1,6 @@
 # Do I need to do anything? Dated technology changes
 
-> **DRAFT.** This list is not published yet. Its texts still wait for a check against the vendors' pages.
-
-A short list of dated technology changes. Each entry says what changes, on which date, who must act, who can ignore it, and where the vendor says so. Dates move, so each entry shows when its page was last opened, and earlier dates are kept.
+A short list of dated technology changes. Each entry says what changes, on which date, who must act, who can ignore it, and where the vendor says so. Dates move, so each entry shows when its page was last opened, and dates given before are kept.
 
 - The list: [data/changes.json](data/changes.json), and as a page in [site/index.html](site/index.html)
 - Dates that moved: [site/moved.html](site/moved.html)
@@ -21,9 +19,9 @@ https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/sit
 - **Google Calendar**, on a computer: next to "Other calendars", choose "Add other calendars", then "From URL" ([Google's help](https://support.google.com/calendar/answer/37100?hl=en)).
 - **Outlook on the web**: choose "Subscribe from web" ([Microsoft's help](https://support.microsoft.com/en-us/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web)).
 
-Subscribe, do not import. An imported file is a copy, and a date that moves later will not reach you. After a change here, the file server can take about 12 hours to show it, and your calendar needs its own time: Microsoft says that Outlook can take more than 24 hours.
+Subscribe, do not import. An imported file is a copy, and a date that moves later will not reach you. After a change here, the file server can take 12 hours or longer to show it, and your calendar needs its own time: Microsoft says that Outlook can take more than 24 hours.
 
-There is one all-day event for each change. If the vendor gives only a month, the event is on the first day of that month and its title says "day not given". If one change has several dates, the event is on the date shown on the list, and its text names the others.
+There is one all-day event for each change. If the vendor gives only a month, the event is on the first day of that month and its title and text say "day not given". If one change has several dates, the event is on the date shown on the list, and its text names the others.
 
 [jsDelivr](https://www.jsdelivr.com/), a public file server, delivers the file and publishes how often it is downloaded. The lab uses that number to see whether anybody follows the list. It sees no details about you.
 
@@ -40,17 +38,17 @@ Each entry in `data/changes.json` has:
 | Field | Meaning |
 |---|---|
 | `id` | Never changes. The calendar event is `<id>@lab-p018` |
-| `date`, `date_kind` | The date the list goes by. `exact`: a day. `month`: only a month is known. `not before`: that day or later |
+| `date`, `date_kind` | The date the list goes by. `exact`: a day. `month`: only a month is known. `not before`: that day or later. `reported`: the day comes from public reports, not from the vendor |
 | `date_note` | Optional. What the date alone does not say |
 | `what_changes`, `who_must_act`, `who_can_ignore` | Plain text |
 | `primary_url` | The vendor's own page |
 | `last_read` | When Smith last opened that page (UTC) |
 | `status` | `upcoming`, `moved` (still ahead, but the date changed), `happened` or `withdrawn` |
-| `history` | Earlier dates, oldest first: the date, the day Smith saw it, and the source |
+| `history` | Dates given before, oldest first: the date, the day Smith saw it, and the source |
 | `dropped` | Optional. A part of the plan that the vendor gave up |
 | `lab_page`, `lab_page_note` | Optional. The lab's own page about the change |
 
-When a date moves: put the old date in `history`, change `date`, `status` and `last_read`, then build. The event keeps its id and gets a higher sequence number, so that calendar programs replace the old date. `tools/build.py` stops if the old date is not in `history`, or if an entry disappeared.
+When a date moves: put the old date in `history`, change `date`, `status` and `last_read`, then build. The event keeps its id and gets a higher sequence number, so that calendar programs replace the old date. `tools/build.py` stops if the old date is not in `history`, if a text changed and `last_read` did not, or if an entry disappeared.
 
 ```
 python3 tools/build.py

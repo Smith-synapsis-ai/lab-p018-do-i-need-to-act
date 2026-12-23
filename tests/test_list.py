@@ -156,7 +156,10 @@ def test_event_carries_the_entry(files, entry):
     assert event["URL"] == entry["primary_url"]
     assert int(event["SEQUENCE"]) == len(entry["history"])
     if entry["date_kind"] == "month":
-        assert "day not given" in event["SUMMARY"]
+        assert "day not given" in event["SUMMARY"] and "day not given" in text
+        assert "day not given" in build.date_label(entry)
+    if entry["date_kind"] == "reported":
+        assert "not announced by the vendor" in event["SUMMARY"] and "from public reports" in text
 
 
 def test_long_lines_with_wide_characters_fold_and_unfold():
@@ -206,6 +209,28 @@ def test_a_moved_date_without_history_is_refused(tmp_path):
     assert (tmp_path / "site" / "changes.ics").read_bytes() == before["changes.ics"]
 
 
+def month_becomes_a_day(entry):
+    entry.update(date=entry["date"] + "-01", date_kind="exact", last_read="2027-01-02T09:00:00Z")
+
+
+def wrong_old_date(entry):
+    entry["history"].append({"date": "2020-01-01", "seen_on": "2027-01-02", "source": "https://example.com/"})
+    entry.update(date="2027-04-20", date_kind="exact", last_read="2027-01-02T09:00:00Z")
+
+
+def text_without_a_new_reading(entry):
+    entry["who_can_ignore"] = "Nobody."
+
+
+@pytest.mark.parametrize("change", [month_becomes_a_day, wrong_old_date, text_without_a_new_reading])
+def test_an_unsafe_change_is_refused(tmp_path, change):
+    run(DATA, tmp_path)
+    data = copy.deepcopy(DATA)
+    change(next(e for e in data["entries"] if e["date_kind"] == "month"))
+    with pytest.raises(build.BuildError):
+        run(data, tmp_path)
+
+
 def test_an_entry_cannot_disappear(tmp_path):
     run(DATA, tmp_path)
     data = copy.deepcopy(DATA)
@@ -247,10 +272,15 @@ def test_page_carries_each_entry(files):
     assert DATA["calendar_url"] in text
 
 
-def test_page_has_the_newest_date_first(files):
+def test_page_has_the_nearest_date_first(files):
     order = re.findall(r'<li id="([^"]+)">', files["index.html"].decode("utf-8"))
     days = [build.last_day(next(e for e in DATA["entries"] if e["id"] == i)["date"]) for i in order]
-    assert sorted(order) == sorted(IDS) and days == sorted(days, reverse=True)
+    over = [next(e for e in DATA["entries"] if e["id"] == i)["status"] in ("happened", "withdrawn")
+            for i in order]
+    ahead = over.count(False)
+    assert sorted(order) == sorted(IDS) and over == sorted(over)
+    assert days[:ahead] == sorted(days[:ahead])
+    assert days[ahead:] == sorted(days[ahead:], reverse=True)
 
 
 def test_moved_page_lists_each_earlier_date(files):
