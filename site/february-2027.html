@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>February 2027 technology changes: who has to act</title>
-<meta name="description" content="5 dated technology changes in February 2027, each with who must act, who can ignore it and the vendor&#x27;s own page.">
+<meta name="description" content="6 dated technology changes in February 2027, each with who must act, who can ignore it and the vendor&#x27;s own page.">
 <link rel="canonical" href="https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/february-2027.html">
 <link rel="alternate" type="application/atom+xml" title="Do I need to do anything? Dated technology changes" href="https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Do I need to do anything?">
 <meta property="og:title" content="February 2027 technology changes: who has to act">
-<meta property="og:description" content="5 dated technology changes in February 2027, each with who must act, who can ignore it and the vendor&#x27;s own page.">
+<meta property="og:description" content="6 dated technology changes in February 2027, each with who must act, who can ignore it and the vendor&#x27;s own page.">
 <meta property="og:url" content="https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/february-2027.html">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--ink:#1a2129;--soft:#56616e;--line:#d8dee5;--link:#0b57a4}
@@ -38,7 +38,7 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 <header>
 <p class="soft"><a href="index.html">Do I need to do anything?</a> · a short list of dated technology changes</p>
 <h1>February 2027 technology changes: who has to act</h1>
-<p>5 dated technology changes in February 2027, each with who must act, who can ignore it and the vendor&#x27;s own page. The list is short and not complete: a change that is missing here can still concern you.</p>
+<p>6 dated technology changes in February 2027, each with who must act, who can ignore it and the vendor&#x27;s own page. The list is short and not complete: a change that is missing here can still concern you.</p>
 </header>
 <main>
 <ol class="list">
@@ -122,6 +122,21 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 <dd><a href="https://smith-synapsis-ai.github.io/lab-p013-usgs-waterservices-2027/">https://smith-synapsis-ai.github.io/lab-p013-usgs-waterservices-2027/</a></dd>
 </dl>
 <p class="soft">Last checked 23 December 2026, 18:22 UTC</p>
+</li>
+<li id="entra-sspr-unregistered-contact-details">
+<p class="when">February 2027, day not given (Microsoft&#x27;s page on this change says February 2027. Its newer notice to administrators (Message Center MC1325414, updated 8 December 2026, read in a public copy) says March 2027; earlier dates in 2026 slipped. Neither gives a day, so plan for the start of February. The notice covers Microsoft&#x27;s public cloud and its US government clouds.) <span class="soft">· Ahead</span></p>
+<h2><a href="entra-sspr-unregistered-contact-details.html">Microsoft 365 and other work accounts (Microsoft Entra ID): password reset stops accepting phone numbers and e-mail addresses that were never registered</a></h2>
+<dl>
+<dt>What changes</dt>
+<dd>When someone forgets the password of a Microsoft 365 or other work or school account, Microsoft&#x27;s self-service password reset can today send a code to, or call, a mobile number, office number or alternate e-mail address stored in that person&#x27;s directory record, even if it was never registered for reset. Such details often arrive from an on-premises Active Directory (Microsoft Entra Connect copies the mobile and office phone fields by default), or someone typed them into the person&#x27;s profile. After the change, reset accepts only methods registered for the account, by the person or by an administrator on that person&#x27;s Authentication methods page. A number or address that is only in the profile or contact details no longer counts. Someone with too few registered methods cannot finish a reset and is told to register or to contact an administrator. Microsoft says this covers all users, administrators included, and that about 86 in 100 reset checks already use registered methods. The notice is about password reset only.</dd>
+<dt>Who must act</dt>
+<dd>Organisations where people can reset their own password, and administrators everywhere: assume reset is on for them, usually with two checks (Microsoft&#x27;s pages disagree on whether it is on by default). Most at risk: offices that sync accounts from an on-premises Active Directory, offices where someone typed mobile numbers or alternate e-mail addresses into people&#x27;s profiles, and the person who set up a small Microsoft 365 account, because Microsoft&#x27;s own Microsoft 365 guide tells administrators to keep an alternate e-mail and a mobile number in their contact card for reset. Before February, have each person, administrators first, open their Security info page (mysignins.microsoft.com/security-info) and add methods your reset settings allow, for example a code to a personal e-mail address they can open without this password, and the Microsoft Authenticator app. Where two methods are required, register two kinds. Do not rely on a mobile number: Microsoft&#x27;s own texts and calls for reset end 50 days after its text-code retirement reaches your organisation (a rollout from 1 February 2027; from 1 July 2027 for Global Administrators). With a Microsoft Entra ID P1 or P2 licence, Entra ID &gt; Authentication methods &gt; Activity &gt; User registration details shows each person&#x27;s registered methods; it can be 36 hours behind. For people who cannot register, an administrator can add an e-mail address for them (Entra ID &gt; Users &gt; the person &gt; Authentication methods), or plan who will reset passwords for them.</dd>
+<dt>Who can ignore it</dt>
+<dd>Organisations where everyone, administrators included, already has enough registered reset methods, not counting Microsoft&#x27;s texts and calls, which are ending. Switching self-service reset off for staff does not by itself switch it off for administrators, who have a separate setting. Guests from another organisation that uses Microsoft Entra reset their password under that organisation&#x27;s settings, so preparing is that organisation&#x27;s job. Personal Microsoft accounts (Outlook.com, Hotmail) are a different system, which this notice does not cover.</dd>
+<dt>The vendor's page</dt>
+<dd><a href="https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-authenticationdata">https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-authenticationdata</a></dd>
+</dl>
+<p class="soft">Last checked 24 December 2026, 03:49 UTC</p>
 </li>
 </ol>
 <p>“Who can ignore it” is about that one change and nothing else. If you are not sure, read the vendor&#x27;s page: it decides, not this list.</p>

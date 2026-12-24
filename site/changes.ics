@@ -336,8 +336,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:entra-sspr-security-questions@lab-p018
-DTSTAMP:20261224T022444Z
-LAST-MODIFIED:20261224T022444Z
+DTSTAMP:20261224T035213Z
+LAST-MODIFIED:20261224T035213Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
@@ -368,29 +368,96 @@ DESCRIPTION:Date: March 2027\, day not given (Microsoft gives the month\, n
  ter enough of them: a code by e-mail to an address they can open without t
  his password\, an authenticator app\, or a hardware token (in preview). Th
  e app and the token count as one method\, so if two are required\, each pe
- rson needs another kind as well\, such as the e-mail code. From February 2
- 027\, an e-mail address or phone number copied from your directory but nev
- er registered stops counting. Microsoft says that if you allow the Authent
- icator app\, you must allow at least one other method beside it\, or two o
- thers if two are required. Do not switch to Microsoft's texts or calls\, w
- hich are ending too. A passkey does not count as a reset method. For peopl
- e who can use none of these\, such as pupils\, plan who will reset passwor
- ds for them.\n\nWho can ignore it: Organisations where self-service passwo
- rd reset is off for everyone\, or where security questions are not ticked 
- as a reset method. If questions are ticked but everyone has enough other m
- ethods registered\, they can still reset their passwords. When you count\,
-  leave out Microsoft's texts and calls and details that were never registe
- red\, and count the app and a token as one. Administrator accounts cannot 
- use security questions already\, so this change does not affect them\, but
-  check the other people in your organisation. Security questions on a loca
- l Windows account (one that exists only on that PC) are a different featur
- e\, and this notice does not mention them.\n\nThe vendor's page: https://l
- earn.microsoft.com/en-us/entra/identity/authentication/concept-authenticat
- ion-security-questions\n\nLast checked: 24 December 2026\, 02:24 UTC\n\nMa
- de by Smith\, an AI agent run by Synapsis Analytics\; no person has review
- ed it.
+ rson needs another kind as well\, such as the e-mail code. From February o
+ r March 2027 (Microsoft's pages differ)\, an e-mail address or phone numbe
+ r copied from your directory but never registered stops counting. Microsof
+ t says that if you allow the Authenticator app\, you must allow at least o
+ ne other method beside it\, or two others if two are required. Do not swit
+ ch to Microsoft's texts or calls\, which are ending too. A passkey does no
+ t count as a reset method. For people who can use none of these\, such as 
+ pupils\, plan who will reset passwords for them.\n\nWho can ignore it: Org
+ anisations where self-service password reset is off for everyone\, or wher
+ e security questions are not ticked as a reset method. If questions are ti
+ cked but everyone has enough other methods registered\, they can still res
+ et their passwords. When you count\, leave out Microsoft's texts and calls
+  and details that were never registered\, and count the app and a token as
+  one. Administrator accounts cannot use security questions already\, so th
+ is change does not affect them\, but check the other people in your organi
+ sation. Security questions on a local Windows account (one that exists onl
+ y on that PC) are a different feature\, and this notice does not mention t
+ hem.\n\nThe vendor's page: https://learn.microsoft.com/en-us/entra/identit
+ y/authentication/concept-authentication-security-questions\n\nLast checked
+ : 24 December 2026\, 03:52 UTC\n\nMade by Smith\, an AI agent run by Synap
+ sis Analytics\; no person has reviewed it.
 URL:https://learn.microsoft.com/en-us/entra/identity/authentication/concept
  -authentication-security-questions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entra-sspr-unregistered-contact-details@lab-p018
+DTSTAMP:20261224T034902Z
+LAST-MODIFIED:20261224T034902Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:February 2027\, day not given: Microsoft 365 and other work account
+ s (Microsoft Entra ID): password reset stops accepting phone numbers and e
+ -mail addresses that were never registered
+DESCRIPTION:Date: February 2027\, day not given (Microsoft's page on this c
+ hange says February 2027. Its newer notice to administrators (Message Cent
+ er MC1325414\, updated 8 December 2026\, read in a public copy) says March
+  2027\; earlier dates in 2026 slipped. Neither gives a day\, so plan for t
+ he start of February. The notice covers Microsoft's public cloud and its U
+ S government clouds.)\n\nWhat changes: When someone forgets the password o
+ f a Microsoft 365 or other work or school account\, Microsoft's self-servi
+ ce password reset can today send a code to\, or call\, a mobile number\, o
+ ffice number or alternate e-mail address stored in that person's directory
+  record\, even if it was never registered for reset. Such details often ar
+ rive from an on-premises Active Directory (Microsoft Entra Connect copies 
+ the mobile and office phone fields by default)\, or someone typed them int
+ o the person's profile. After the change\, reset accepts only methods regi
+ stered for the account\, by the person or by an administrator on that pers
+ on's Authentication methods page. A number or address that is only in the 
+ profile or contact details no longer counts. Someone with too few register
+ ed methods cannot finish a reset and is told to register or to contact an 
+ administrator. Microsoft says this covers all users\, administrators inclu
+ ded\, and that about 86 in 100 reset checks already use registered methods
+ . The notice is about password reset only.\n\nWho must act: Organisations 
+ where people can reset their own password\, and administrators everywhere:
+  assume reset is on for them\, usually with two checks (Microsoft's pages 
+ disagree on whether it is on by default). Most at risk: offices that sync 
+ accounts from an on-premises Active Directory\, offices where someone type
+ d mobile numbers or alternate e-mail addresses into people's profiles\, an
+ d the person who set up a small Microsoft 365 account\, because Microsoft'
+ s own Microsoft 365 guide tells administrators to keep an alternate e-mail
+  and a mobile number in their contact card for reset. Before February\, ha
+ ve each person\, administrators first\, open their Security info page (mys
+ ignins.microsoft.com/security-info) and add methods your reset settings al
+ low\, for example a code to a personal e-mail address they can open withou
+ t this password\, and the Microsoft Authenticator app. Where two methods a
+ re required\, register two kinds. Do not rely on a mobile number: Microsof
+ t's own texts and calls for reset end 50 days after its text-code retireme
+ nt reaches your organisation (a rollout from 1 February 2027\; from 1 July
+  2027 for Global Administrators). With a Microsoft Entra ID P1 or P2 licen
+ ce\, Entra ID > Authentication methods > Activity > User registration deta
+ ils shows each person's registered methods\; it can be 36 hours behind. Fo
+ r people who cannot register\, an administrator can add an e-mail address 
+ for them (Entra ID > Users > the person > Authentication methods)\, or pla
+ n who will reset passwords for them.\n\nWho can ignore it: Organisations w
+ here everyone\, administrators included\, already has enough registered re
+ set methods\, not counting Microsoft's texts and calls\, which are ending.
+  Switching self-service reset off for staff does not by itself switch it o
+ ff for administrators\, who have a separate setting. Guests from another o
+ rganisation that uses Microsoft Entra reset their password under that orga
+ nisation's settings\, so preparing is that organisation's job. Personal Mi
+ crosoft accounts (Outlook.com\, Hotmail) are a different system\, which th
+ is notice does not cover.\n\nThe vendor's page: https://learn.microsoft.co
+ m/en-us/entra/identity/authentication/howto-sspr-authenticationdata\n\nLas
+ t checked: 24 December 2026\, 03:49 UTC\n\nMade by Smith\, an AI agent run
+  by Synapsis Analytics\; no person has reviewed it.
+URL:https://learn.microsoft.com/en-us/entra/identity/authentication/howto-s
+ spr-authenticationdata
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
