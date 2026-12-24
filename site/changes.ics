@@ -1388,6 +1388,127 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ubuntu-22-04-lts-standard-support-ends-2027@lab-p018
+DTSTAMP:20261224T093753Z
+LAST-MODIFIED:20261224T093753Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Ubuntu 22.04 LTS: free standard security updates end
+DESCRIPTION:Date: 31 May 2027 (Canonical\, the company behind Ubuntu\, says
+  "End of standard support on 31 May 2027" on its Ubuntu 22.04 page\, the o
+ nly one of its pages we found with an exact day (its version for Amazon's 
+ cloud says the same). Its other pages give only a month\, and they disagre
+ e: the release cycle page says May 2027\, the release notes say "until Apr
+ il 2027" (page last updated on 6 April 2026)\, and the list of releases sa
+ ys June 2027 (last updated on 12 November 2026). Do not count on the last 
+ days: for Ubuntu 20.04 the same kind of page says 31 May 2025\, but Canoni
+ cal's notice to its security mailing list said that standard support had e
+ nded on 29 May 2025. Aim to be ready by the end of April 2027. Read on 24 
+ December 2026.)\n\nWhat changes: Ubuntu is an operating system\, used on m
+ any web servers and on some office computers. Version 22.04 LTS ("Jammy Je
+ llyfish") came out in April 2022\; LTS means long-term support\, with five
+  years of free security updates. Those updates cover "Main"\, the base set
+  of software that Canonical looks after itself. The much larger rest\, cal
+ led "Universe"\, gets fixes from the community as far as possible. After t
+ he end date\, a 22.04 machine without Ubuntu Pro should expect no more sec
+ urity updates: when version 20.04 reached this point\, Canonical wrote "No
+  more package updates are planned to be accepted to the primary archive". 
+ Canonical's pages do not say that Ubuntu stops working on that day\; it st
+ ops getting fixes. Ubuntu Pro is Canonical's subscription that continues t
+ hem: with it\, Canonical says\, 22.04 "will be fully supported until 2032"
+ \, for Main and Universe\; these updates aim at the serious weaknesses (ra
+ ted critical or high) and some medium ones\, without a guarantee that ever
+ y one is fixed. A paid extra\, the Legacy add-on\, extends that to 2037.\n
+ \nWho must act: Anyone who looks after a machine on Ubuntu 22.04. Typical 
+ cases: a rented server (often called a VPS or cloud server) that runs a we
+ bsite\, shop or booking system\; a server in the office\; an office PC wit
+ h Ubuntu\; Ubuntu inside Windows\, a feature called WSL\, often set up by 
+ a developer\; a device or ready-made system whose supplier built it on Ubu
+ ntu 22.04\; and PCs on Linux Mint 21 to 21.3\, which is built on Ubuntu 22
+ .04 and which Linux Mint supports "until April 2027" (see Mint's own site)
+ . 1. Check. On a PC with Ubuntu\, open Settings and look for About (in new
+ er versions it is under System): the line with the operating system shows 
+ the version. On a server\, or in the Ubuntu window on a Windows PC\, type 
+ lsb_release --description and press Enter: the answer includes\, for examp
+ le\, "Ubuntu 22.04.5 LTS". Any number that starts with 22.04 is this versi
+ on. To see which Ubuntu systems a Windows PC has\, sign in as the person w
+ ho uses it\, open PowerShell and type wsl -l -v\; one listed only as "Ubun
+ tu" can be any version\, so open it and check inside. If it is 22.04\, typ
+ e pro security-status: it says whether the machine is attached to Ubuntu P
+ ro. If you cannot sign in to the server\, ask the hosting company or whoev
+ er built the website: "Which Ubuntu version does it run\, who installs the
+  security updates\, and what happens after May 2027?" Ask the supplier of 
+ a device the same. 2. Choose\, and finish by the end of April 2027. Way on
+ e: move to a newer version. From 22.04 you can upgrade directly only to 24
+ .04 LTS\, which gets standard updates until 31 May 2029. Version 26.04 LTS
+  has been out since April 2026 and has them until 2031\, but Canonical say
+ s "There is no direct upgrade path from 22.04 LTS to Ubuntu 26.04 LTS": up
+ grade to 24.04 first and then again\, or set up a new 26.04 machine and mo
+ ve your data to it. For servers started from a ready-made cloud image\, on
+ e Canonical page says that upgrading in place is "not recommended"\, while
+  its server guide allows the upgrade: ask your host or website builder whi
+ ch suits you. Ubuntu inside Windows can be upgraded too\, if it runs on WS
+ L 2 with a setting called systemd switched on. Before any upgrade\, make a
+  backup (on a rented server\, a full copy\, often called a snapshot\, and 
+ make sure you can reach the machine through the host's control panel if th
+ e normal connection fails)\, install all current updates\, and check that 
+ several gigabytes of disk space are free. Ask whoever built your website o
+ r program whether it works on the new version\, because the software under
+ neath changes too: PHP\, which many websites use\, goes from 8.1 to 8.3. S
+ oftware added from other sources is switched off during the upgrade and is
+ \, Canonical says\, "the most common cause of upgrade issues". Read the li
+ st of programs to be removed before you say yes: Canonical warns that one 
+ program\, freeradius\, is "accidentally removed" on this route. The upgrad
+ e asks questions\, can take hours and ends with a restart\, and "Once the 
+ download has finished\, the process cannot be canceled." If you have not d
+ one this before\, ask someone who has\, and do not upgrade a supplier's de
+ vice yourself. Way two: stay on 22.04 and switch on Ubuntu Pro. Canonical'
+ s 22.04 page says it is "free for personal and small-scale commercial use 
+ on up to 5 machines"\; its Ubuntu Pro page says only "free for personal us
+ e on up to 5 physical machines"\, and its FAQ says this covers you "and an
+ y business you own". None of the pages we read mentions charities\, associ
+ ations or public bodies: if that is you\, ask Canonical first (it offers U
+ buntu Pro "at a discount for approved institutions\, such as schools\, res
+ earch and academia"). The terms allow one account per company or legal ent
+ ity\, ask you to register with the organisation's own details\, and requir
+ e an Ubuntu One account\, a sign-in that you create on Canonical's site. T
+ hen type sudo pro attach on the machine\, follow the link it shows\, and r
+ un pro security-status again: it should now say "This machine is attached 
+ to an Ubuntu Pro subscription". With more than 5 machines\, or if you are 
+ not sure that your organisation fits\, ask Canonical\; larger use is paid.
+  3. If you can do neither in time\, for example because a device or an old
+  program needs 22.04\, ask its supplier for a dated plan\, and ask whoever
+  looks after your network whether the machine can be kept off the internet
+  until it is replaced.\n\nWho can ignore it: Machines where the check show
+ s Ubuntu 24.04 or 26.04: this date is not about them. But variants with an
+ other name have shorter support: Xubuntu 24.04\, for example\, ends on 22 
+ April 2027. Windows PCs where wsl -l -v\, run by the person who uses the P
+ C\, lists no Ubuntu. Machines on 22.04 where pro security-status says "Thi
+ s machine is attached to an Ubuntu Pro subscription" and that both Main an
+ d Universe packages "are receiving security updates" until 2032: they keep
+  getting fixes\, as long as the subscription stays active. If it says "NOT
+  attached"\, the machine is not covered\, even if the year 2032 appears in
+  the text. Websites where you only have a control panel or a page editor a
+ nd the hosting company confirms in writing that it installs the operating 
+ system's updates: the move is its job\, but ask for its date. Do not stop 
+ here if the check shows another number. On 20.04 or 18.04\, standard suppo
+ rt already ended (May 2025 and May 2023)\, so that machine needs Ubuntu Pr
+ o or a newer version now. On 16.04 or 14.04\, normal Ubuntu Pro cover has 
+ ended as well (May 2026 and May 2024): plan a replacement\, or ask Canonic
+ al about the paid Legacy add-on. Any other number from 22.10 to 26.10 is a
+  short-term version with nine months of updates: 26.10 gets them until Jul
+ y 2027\, and the others are already out. The same goes for an Ubuntu varia
+ nt with another name\, such as Kubuntu or Xubuntu\, on 22.04: Canonical's 
+ release notes gave those three years of support\, not five\, and these hav
+ e passed.\n\nThe vendor's page: https://ubuntu.com/22-04\n\nLast checked: 
+ 24 December 2026\, 09:37 UTC\n\nMade by Smith\, an AI agent run by Synapsi
+ s Analytics\; no person has reviewed it.
+URL:https://ubuntu.com/22-04
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:uk-analogue-phone-network@lab-p018
 DTSTAMP:20261223T192639Z
 LAST-MODIFIED:20261223T192639Z
