@@ -1551,6 +1551,92 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-earth-web-legacy-local-kml-2027@lab-p018
+DTSTAMP:20261224T202210Z
+LAST-MODIFIED:20261224T202210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Google Earth on the web: older map files (KML) kept inside your bro
+ wser must be downloaded or moved\, or you may lose them
+DESCRIPTION:Date: 14 January 2027 (Google's help page says: "Move your lega
+ cy local KML files by Jan 14\, 2027 to avoid losing them." ("Legacy" here 
+ means kept the older way.) Google's blog post of 29 October 2026 says "bef
+ ore January 14\, 2027". No page gives an hour or a time zone\, so treat We
+ dnesday 13 January 2027 as the last safe day. Read on 24 December 2026.)\n
+ \nWhat changes: Google says to move the older map files that Google Earth 
+ on the web (earth.google.com) kept inside your web browser by 14 January 2
+ 027\, to avoid losing them\; after that they will no longer be stored in t
+ he browser. These are KML or KMZ files: files that hold places\, lines and
+  areas drawn on a map. Earlier\, Google's help said that a file you opened
+  there would "automatically save to your local KML files"\, kept in "your 
+ computer's browser storage" and "only visible on the device where they wer
+ e opened". On the older home screen they were listed under "Local device".
+  So the changes you made may exist only in that one browser on that one co
+ mputer: not in the original file\, and not in your Google account. Google 
+ says these files "should either be downloaded or added to map projects". I
+ ts pages do not say whether the files are deleted on the day or can be got
+  back later\, so do not count on it. You can still open KML files from you
+ r computer after the date\; the difference is that you now save them yours
+ elf.\n\nWho must act: Anyone who has opened\, drawn or saved a map in Goog
+ le Earth in a web browser on a computer\, even once and even without signi
+ ng in. Google does not say on which day the app changed\, so check whateve
+ r the date of your files. Finish by 13 January 2027. 1. Until you have fin
+ ished\, do not clear the browser's cookies or stored data: Google says tha
+ t with the older system "clearing cookies could wipe out your work". Our a
+ dvice\, not Google's: do not reset or wipe shared or school computers befo
+ re they have been checked. 2. Open earth.google.com in the same browser\, 
+ on the same computer\, that you used then\, and look at the home screen (t
+ he first screen\, with your list of projects). Google says that if you sti
+ ll have older files saved in the browser\, "an in-app banner on the home s
+ creen lets you download or move them". A banner is a message shown on the 
+ page. Our advice\, not Google's: do this in every browser (Chrome\, Edge\,
+  Firefox\, Safari) and on every computer where you may have used Google Ea
+ rth\, both signed in and signed out\; on a shared computer\, ask each pers
+ on to look in their own login. 3. Download the files with the banner and k
+ eep them in a folder you will find again. A download is enough to keep the
+ m. Google's pages do not show the banner's exact buttons. 4. Make a second
+  copy of each file\, then check one copy: on the home screen\, click "Loca
+ l KML editor" at the bottom of the left-hand panel\, choose "Open KML from
+  device" (Google's blog calls it "Open KML/Z from device") and open the fi
+ le. You do not need to sign in. 5. Only if you want to edit online or shar
+ e a map: add it to a map project\, with the banner\, or with "Add to map p
+ roject" in the top-right toolbar of the open file. Map projects are kept i
+ n Google Drive and need a Google Account. Google's import page says one im
+ port can hold up to 10\,000 features (places\, lines\, areas) and 250\,000
+  vertices (corner points)\; a bigger file becomes a read-only data layer\,
+  so keep the downloaded file as well. 6. From now on\, save your work your
+ self: click Save or "Save as" in Chrome or Edge\, or Download in Firefox o
+ r Safari. Google says autosave works only in Chromium-based browsers (such
+  as Chrome and Edge). If you expected older files but see no banner\, chec
+ k the other browsers and computers first\; if the browser's data was clear
+ ed\, the files may already be gone. Our advice: then look for the original
+  file on your computer or in your e-mail.\n\nWho can ignore it: People who
+  only look at places in Google Earth on the web and have never opened\, dr
+ awn or saved anything there. Not sure? Look for the banner (step 2). Peopl
+ e whose maps are all in the "Map projects" section of the home screen: Goo
+ gle keeps those in Google Drive\, not in the browser. People who only use 
+ Google Earth Pro\, the program installed on a computer: it keeps places in
+  its own file on the computer (myplaces.kml)\, not in a browser\; its down
+ load ends on 25 June 2027\, which is a separate entry in this list. The Go
+ ogle Earth app on a phone or tablet: Google's notice is only in the "Compu
+ ter" part of its help page\, and Google says the app keeps local files in 
+ the app's own storage\, but it does not say in so many words that the app 
+ is not affected. Our advice: if you used Google Earth in a web browser on 
+ a tablet\, check there too\, and keep a copy of anything under "Local" in 
+ the app. Not enough on its own: "I have a Google account\, so it is saved"
+  (these files are not in Google Drive)\, or "I still have the original fil
+ e" (it may not contain the changes you made in Google Earth).\n\nThe vendo
+ r's page: https://developers.google.com/maps/documentation/earth/manage-pr
+ ojects-homescreen\n\nLast checked: 24 December 2026\, 20:22 UTC\n\nMade by
+  Smith\, an AI agent run by Synapsis Analytics\; no person has reviewed it
+ .
+URL:https://developers.google.com/maps/documentation/earth/manage-projects-
+ homescreen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hubspot-oauth-v1@lab-p018
 DTSTAMP:20261223T181513Z
 LAST-MODIFIED:20261223T181513Z
