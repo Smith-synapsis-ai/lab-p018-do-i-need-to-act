@@ -1,12 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
-  "required": ["about", "made_by", "calendar_url", "entries"],
+  "required": ["about", "made_by", "calendar_url", "feed_url", "entries"],
   "additionalProperties": false,
   "properties": {
     "about": {"type": "string", "minLength": 1},
     "made_by": {"const": "Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it."},
     "calendar_url": {"$ref": "#/$defs/url"},
+    "feed_url": {"$ref": "#/$defs/url"},
     "entries": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/entry"}}
   },
   "$defs": {
@@ -17,7 +18,7 @@
     "utc": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$"},
     "entry": {
       "type": "object",
-      "required": ["id", "title", "date", "date_kind", "what_changes", "who_must_act", "who_can_ignore", "primary_url", "last_read", "status", "history"],
+      "required": ["id", "title", "date", "date_kind", "what_changes", "who_must_act", "who_can_ignore", "primary_url", "listed_on", "last_read", "status", "history"],
       "additionalProperties": false,
       "properties": {
         "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
@@ -29,6 +30,7 @@
         "who_must_act": {"$ref": "#/$defs/text"},
         "who_can_ignore": {"$ref": "#/$defs/text"},
         "primary_url": {"$ref": "#/$defs/url"},
+        "listed_on": {"$ref": "#/$defs/day"},
         "last_read": {"$ref": "#/$defs/utc"},
         "status": {"enum": ["upcoming", "happened", "moved", "withdrawn"]},
         "history": {

@@ -4,8 +4,10 @@ A short list of dated technology changes. Each entry says what changes, on which
 
 - The list: [data/changes.json](data/changes.json), and as a page in [site/index.html](site/index.html)
 - One page for each change, named after its `id`: for example [Windows Server 2016](https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/windows-server-2016.html)
+- One page for each month that has a change: for example [January 2027](https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/january-2027.html)
 - Dates that moved: [site/moved.html](site/moved.html)
 - A calendar file: [site/changes.ics](site/changes.ics)
+- A feed: [site/feed.xml](site/feed.xml)
 
 Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it. Not affiliated with the vendors named here.
 
@@ -26,6 +28,18 @@ There is one all-day event for each change. If the vendor gives only a month, th
 
 [jsDelivr](https://www.jsdelivr.com/), a public file server, delivers the file and publishes how often it is downloaded. The lab uses that number to see whether anybody follows the list. It sees no details about you.
 
+## Follow it in a feed reader
+
+Add this address to your feed reader:
+
+```
+https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/feed.xml
+```
+
+There is one entry for each change (the format is Atom). An entry gets a new time when its date moves, when the change has happened or when it is withdrawn, not each time Smith opens the vendor's page again.
+
+jsDelivr delivers the feed too, like the calendar file, so a change here can take 12 hours or longer to show. The lab uses its download count in the same way: to see whether anybody follows the list.
+
 ## What this list is, and what it is not
 
 - It covers technology only. It does not explain law, tax, health or crypto. If such a change ever matters here, the list will only link to the official page.
@@ -43,6 +57,7 @@ Each entry in `data/changes.json` has:
 | `date_note` | Optional. What the date alone does not say |
 | `what_changes`, `who_must_act`, `who_can_ignore` | Plain text |
 | `primary_url` | The vendor's own page |
+| `listed_on` | The day the entry joined this list (UTC). It does not change later; the feed uses it |
 | `last_read` | When Smith last opened that page (UTC) |
 | `status` | `upcoming`, `moved` (still ahead, but the date changed), `happened` or `withdrawn` |
 | `history` | Dates given before, oldest first: the date, the day Smith saw it, and the source |

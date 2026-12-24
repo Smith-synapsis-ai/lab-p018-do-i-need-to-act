@@ -2,6 +2,7 @@
   "about": "Dated technology changes: who must act, who can ignore them, and the vendor's own page. The meaning of each field is in README.md.",
   "made_by": "Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it.",
   "calendar_url": "https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/changes.ics",
+  "feed_url": "https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/feed.xml",
   "entries": [
     {
       "id": "microsoft-365-smtp-auth",
@@ -13,6 +14,7 @@
       "who_must_act": "Organisations on Microsoft 365 with a scanner, printer, older application or script that sends mail with a mailbox name and password. This includes mailboxes for which an administrator has switched SMTP AUTH on: Microsoft says that no setting grants an exemption. Move them to another sending method before late January. If you cannot move in time, an administrator can request an exemption for up to 50 mailboxes with the diagnostic that Microsoft's page links. The exemption ends on 31 March 2027.",
       "who_can_ignore": "Organisations where no device, application or script sends mail through Microsoft 365 with a mailbox name and password. An empty SMTP AUTH report in the Exchange admin center is not proof: it shows the last 7 days unless you change the range, and 90 days at most, so a device that rarely sends can be missing.",
       "primary_url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:21Z",
       "status": "moved",
       "history": [
@@ -32,6 +34,7 @@
       "who_must_act": "People whose Gmail collects mail from another account through Gmailify or the setting \"Check mail from other accounts\", also if they read that mail only on a phone. To check, open Gmail on a computer: Settings, \"See all settings\", then the tab \"Accounts and import\" or \"Accounts\". Set up forwarding at the other provider, or read that account in its own website, in a mail program or in the Gmail app on the phone.",
       "who_can_ignore": "People who use neither Gmailify nor the setting \"Check mail from other accounts\". Mail that another provider forwards to Gmail still arrives, and \"Send as\" with another address keeps working.",
       "primary_url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:19Z",
       "status": "moved",
       "history": [
@@ -57,6 +60,7 @@
       "who_must_act": "Everyone who uses X, if the terms matter to you or your organisation. Read Section 3 before 1 January and the rest before 17 January. There is one version for the EU, the EFTA states and the UK, and one for everywhere else.",
       "who_can_ignore": "People and organisations that do not use X in any way: no account, no visits to x.com, no app or API, and no X buttons or embedded posts on their website. X's terms cover those too.",
       "primary_url": "https://x.com/en/tos",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:18Z",
       "status": "upcoming",
       "history": []
@@ -70,6 +74,7 @@
       "who_must_act": "Developers whose software calls a fine-tuned OpenAI model or the fine-tuning API. Look up the base model on OpenAI's page and move to another model before its shutdown date.",
       "who_can_ignore": "Developers whose software calls no fine-tuned OpenAI model and does not use the fine-tuning API. It does not matter who trained the model: if a supplier trained it for you, this concerns you. The base models have shutdown dates of their own, on the same page.",
       "primary_url": "https://developers.openai.com/api/docs/deprecations",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:15:24Z",
       "status": "happened",
       "history": [
@@ -89,6 +94,7 @@
       "who_must_act": "Anyone whose software, or a tool that uses their OpenAI key, calls one of them. OpenAI recommends gpt-6-luna for all four; test it first.",
       "who_can_ignore": "Anyone whose software and tools call none of these models. OpenAI's page is about its API, not the ChatGPT app; Microsoft's Azure has its own dates for these models. Other OpenAI models have other dates on the same page, some of them earlier: gpt-4o-mini-tts, for example, shuts down on 6 January 2027.",
       "primary_url": "https://developers.openai.com/api/docs/deprecations",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:18Z",
       "status": "upcoming",
       "history": []
@@ -102,6 +108,7 @@
       "who_must_act": "Anyone whose Vagrantfile, or a tool that writes one (Test Kitchen, for example), names a box such as ubuntu/jammy64 or bento/ubuntu-22.04 without a direct link to a box file, or links to a file on vagrantcloud.com or app.vagrantup.com: those addresses are HashiCorp's registry too. Before 31 December, find a maintained source for each box you use. A computer that already has the box keeps it; a new computer, a CI run or a cleaned cache does not have it. Also anyone who publishes boxes in the registry: HashiCorp gives you until 31 December 2026 to move them.",
       "who_can_ignore": "Anyone who has no boxes of their own in the registry, and whose Vagrantfiles and tools load each box from a file or server outside HashiCorp's registry.",
       "primary_url": "https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:18Z",
       "status": "moved",
       "history": [
@@ -123,6 +130,7 @@
       "who_must_act": "Anyone with a script or tool that calls /wiki/rest/api/ on Confluence Cloud. Move the calls that read or write pages to /wiki/api/v2/. Search, attachment upload and adding labels are still in Atlassian's version 1 description, so do not change those without a test. If somebody else made the tool, look for an update.",
       "who_can_ignore": "Organisations on Confluence Cloud where no script, app or connected tool calls /wiki/rest/api/. Also organisations that use only Confluence Data Center, which they host themselves: Atlassian's notice is about Confluence Cloud, and one public report says that Data Center is not affected. If your Confluence address ends in atlassian.net, you are on Cloud. Cloud can also have an address of your own, so another address does not prove that you are on Data Center.",
       "primary_url": "https://community.developer.atlassian.com/t/update-to-confluence-v1-api-deprecation-timeline/79687",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:19Z",
       "status": "happened",
       "history": [
@@ -153,6 +161,7 @@
       "who_must_act": "Anyone whose program, script, release tool or CI job makes one of these calls and reads versions, keywords or categories from the answer, or asks for ?include=versions or ?include=full. Check this too if you do not use those fields: they become null, and a program that expects lists there can fail. A program that ignores meta.next_page will miss versions without an error. The Rust blog lists what to use instead, and says that those options already work today.",
       "who_can_ignore": "People who use only cargo itself: the Rust blog says that cargo \"does not use these endpoints and is unaffected\". Add-on commands for cargo, release tools and CI actions are separate programs, and some of them do make these calls.",
       "primary_url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:18Z",
       "status": "upcoming",
       "history": [],
@@ -168,6 +177,7 @@
       "who_must_act": "Anyone whose scripts or packages read data from waterservices.usgs.gov. Move to the new Water Data APIs. Users of the dataRetrieval packages for R and Python also need to update their code, and for them the date can already be past: the old NWIS functions stop with an error by default since version 2.7.27 for R, and the nwis module is gone since version 1.5.0 for Python.",
       "who_can_ignore": "Anyone whose code, and each package it uses, already reads only from the new Water Data APIs (api.waterdata.usgs.gov). An up-to-date package can still call the old service: look at the address it uses.",
       "primary_url": "https://waterdata.usgs.gov/blog/wdfn-waterservices-degradation/",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:22:18Z",
       "status": "upcoming",
       "history": [],
@@ -182,6 +192,7 @@
       "who_must_act": "Developers of apps, integrations and sign-ins that call an /oauth/v1/ address of HubSpot, in their own code or through a library. HubSpot's guide shows how to move to the 2026-03 addresses. A new token address is not enough: the calls that look up or revoke a token change too. If somebody else made the tool that connects to HubSpot, look for an update.",
       "who_can_ignore": "Developers and organisations with no /oauth/v1/ call to HubSpot left in their code, libraries, scripts and connected tools. HubSpot's guide suggests where to search.",
       "primary_url": "https://developers.hubspot.com/docs/api-reference/legacy/authentication/oauth-tokens/v1/migration-guide",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:15:13Z",
       "status": "upcoming",
       "history": [],
@@ -197,6 +208,7 @@
       "who_must_act": "Organisations with a server, virtual machine or container image on Windows Server 2016, including ones that a provider or a cloud runs for them. Hyper-V Server 2016 and Windows Storage Server 2016 (for example on a storage box) end on the same day. Before 12 January, choose: move to a supported version, or buy ESU if you can. ESU is only for Windows Server 2016 Standard and Datacenter. Outside Azure, it also needs Software Assurance, a subscription licence, or a licence rented from your provider: ask whoever sold you the licence. In Azure, ESU is paid too (for Windows Server 2012 it was free there) and must be switched on for each virtual machine. Essentials cannot have ESU, and Microsoft says not to count on its Remote Web Access after that day.",
       "who_can_ignore": "Organisations with no Windows Server 2016, Hyper-V Server 2016 or Windows Storage Server 2016 left: on their own machines and storage boxes, on servers or virtual machines that a provider or a cloud runs for them, and in container images (look for the tag ltsc2016). To check a server, run winver on it and on each virtual machine it hosts: Windows Server 2016 is version 1607, OS build 14393. Windows 10 version 1607 has the same numbers, so read the name too. If a provider runs the server, ask them.",
       "primary_url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T18:53:21Z",
       "status": "upcoming",
       "history": []
@@ -211,6 +223,7 @@
       "who_must_act": "UK homes and organisations with an old-style landline, an ISDN line, or broadband sold with a landline, even if nobody uses the phone. In each building you run, list what uses a phone line: fire, burglar and care alarms, card machines, lift phones, door entry, CCTV, fax. Ask the company that bills you which lines have not moved, and when; if a landlord pays, ask them. Ask each device's supplier what it needs, and test it after the move. Care alarm? Call the phone provider and the alarm provider now: GOV.UK says free engineer visits and battery back-ups are offered where needed. No broadband? Ask about a landline-only service.",
       "who_can_ignore": "Anyone with no premises in the UK. In the UK, those with no landline or ISDN line, no alarm, lift phone, card machine or other device on a phone line in any building they run, and broadband that their provider confirms does not depend on an old phone line. Also those whose provider confirms that all their lines have moved, including spare and alarm lines, and whose devices were tested after the move. These alone are not enough: not using the landline, having full fibre, a phone plugged into the router, or someone else paying for the lift or alarm line. Not sure? Ask the company that bills you.",
       "primary_url": "https://www.openreach.com/big-switch-off",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T19:26:39Z",
       "status": "upcoming",
       "history": []
@@ -225,6 +238,7 @@
       "who_must_act": "Anyone whose software, scheduled jobs or tools are set to Claude Opus 4.5, on any of these platforms. Anthropic recommends claude-opus-5-6, or claude-opus-5-5 for an organisation that can't meet Opus 5.6's data retention requirement. Changing the ID may not be enough: Anthropic's migration guide lists what else to change, so test first. On Amazon Bedrock, AWS gives end of life on 23 May 2027 and says to expect higher pricing from 23 February 2027. AWS also says existing customers may lose access after 15 days of inactivity; the model has been in that state there since 23 November 2026, so a job that runs rarely could stop sooner.",
       "who_can_ignore": "Anyone whose software, scheduled jobs and tools don't use Claude Opus 4.5. Search code and settings for claude-opus-4-5; the longer IDs on Amazon Bedrock and Google Cloud contain it too. A custom deployment name in Microsoft Foundry or an application inference profile on Bedrock can hide the model, so check those too. In other tools, check the model setting. For the Claude API, you can also open the Usage page in the Claude Console, click Export, and read the CSV: it holds only the month and workspace you picked, so pick all workspaces and each month a rare job runs in. On cloud platforms, Anthropic says to check the dates instead of relying on an email.",
       "primary_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T19:51:27Z",
       "status": "upcoming",
       "history": []
@@ -239,6 +253,7 @@
       "who_must_act": "Anyone whose software, scheduled jobs or tools call Claude Opus 4.1 on Amazon Bedrock. Move to an Active model before 8 January. When Anthropic retired Opus 4.1, it named Claude Opus 4.8 as the replacement. It is Active on Bedrock, but Anthropic now calls it legacy and suggests Claude Opus 5.6, which on Bedrock needs a data retention setting first. Test first: both reject some requests Opus 4.1 accepts, such as a fixed thinking budget. Opus 4.1 has been Legacy on Bedrock since 8 July 2026: AWS says existing customers may lose access after 15 days of inactivity, so a job that runs rarely could stop sooner. AWS also says to expect higher pricing in public extended access, running since 8 October.",
       "who_can_ignore": "Anyone whose apps, jobs and tools don't call Claude Opus 4.1 on Amazon Bedrock. Check first: search code and settings for claude-opus-4-1, which is in both Bedrock IDs, anthropic.claude-opus-4-1-20250805-v1:0 and us.anthropic.claude-opus-4-1-20250805-v1:0. An application inference profile can hide the model name; the GetInferenceProfile API call shows the model behind it. In other tools that reach Claude through Bedrock, check the model setting or ask the supplier. To look for actual calls, open Amazon CloudWatch in each of the three Regions, go to all metrics and search for the model ID. Finding nothing recent doesn't rule out a job that runs rarely. On Google Cloud, Google sets the date; this entry doesn't cover it.",
       "primary_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-1.html",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T20:20:35Z",
       "status": "upcoming",
       "history": []
@@ -253,6 +268,7 @@
       "who_must_act": "Anyone whose app, voice agent, script or tool calls one of these three models through the Gemini API. Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, follow Google's migration guide and test: changing the name alone can break things. Directions such as 'say cheerfully' and labels such as 'Speaker 1:' may be read aloud if they stay in the text; they now go in separate style and speaker fields. Non-streaming requests now return a complete WAV file, not raw audio, so code that adds its own WAV header must stop doing that or ask for raw audio (audio/l16). With version 3.0 or later of Google's Python or JavaScript library, set the API version to v1beta, or the call fails with a 404 error.",
       "who_can_ignore": "Anyone whose apps, scripts and tools don't call these three models through the Gemini API. Check first: search code, settings and environment variables for preview-tts and tts-preview. A tool or plugin may use one as its default, or show only a name such as 'Gemini 2.5 Flash Preview TTS': check its model setting or ask the supplier. Gemini speech on Google Cloud (Vertex AI or Cloud Text-to-Speech) has its own dates, and this entry does not cover them: Google Cloud says it will retire gemini-2.5-flash-lite-preview-tts on 28 January 2027 and gemini-3.1-flash-tts-preview on 28 February 2027.",
       "primary_url": "https://aistudio.google.com/docs/deprecations",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T21:21:50Z",
       "status": "upcoming",
       "history": []
@@ -267,6 +283,7 @@
       "who_must_act": "Anyone whose renewals run a fixed number of days after the last one. Every 80 or 83 days is too late; every 60 days leaves four days to fix a failure. acme.sh 3.1.2, for example, renews every 60 days by default (3.1.3 changed that to 30; 3.1.4 added ARI). Let's Encrypt advises renewing at about two thirds of the lifetime (about day 43) and searching cron jobs, scripts and runbooks for 83, 80 or 60. Anyone who renews by hand, or copies certificates by hand to a NAS, router or other device: plan for about every six weeks. Anyone whose own tool relies on reusing a domain check for up to 30 days: it will last 10. An alarm set at 30 days before expiry may go off before each normal renewal, since renewing at two thirds leaves about 21 days.",
       "who_can_ignore": "Anyone whose ACME client runs by itself at least once a day and uses ARI (ACME Renewal Information), which lets Let's Encrypt tell it when to renew. Check its documentation: ARI may need switching on. By simple arithmetic, also anyone whose client checks daily and renews when a third of the lifetime, or 30 days, is left. In both cases the new certificate must also reach your web server or device without manual work. Anyone already on the 45-day or 6-day profile. Anyone who does not use Let's Encrypt; it says all public certificate authorities will make similar changes, and this entry does not cover them. Not sure? Check now: Let's Encrypt stopped sending expiry e-mails in June 2025, so no warning will come.",
       "primary_url": "https://letsencrypt.org/2026/10/07/64-day-certs",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T21:52:48Z",
       "status": "upcoming",
       "history": []
@@ -281,6 +298,7 @@
       "who_must_act": "Anyone who installs these certificates by hand on a web server, mail server, NAS, router, load balancer or hosted service: each one issued from 15 March 2027 needs replacing within 100 days, so plan for about every three months. If one certificate is copied to several machines, or stored inside an app or device, update every copy. Anyone who proves control of a domain by hand (an e-mail, a DNS record or a file): expect to repeat it about as often; if you do it by phone call, choose another way before then. Anyone whose renewal schedule, reminders or monitoring assume a longer gap. From that day, Chrome also requires the authorities it trusts to offer automatic issuance and renewal for each kind of website certificate: ask yours how.",
       "who_can_ignore": "Anyone who only visits websites. Anyone whose certificates already last 100 days or less, if a program renews them in time and puts each new one on every machine that uses it, with no manual step. This includes Let's Encrypt certificates renewed that way (90 days now, 64 if issued from 10 February 2027; see that entry). Anyone whose web host or cloud service obtains, renews and installs the certificate for their own domain; keep any DNS record it asked for. A certificate you upload yourself is yours to replace. Anyone whose certificates are self-signed or come from their own private authority. Not sure? Open the certificate's details in your browser. If it was issued for more than 100 days, or you do not know what renews it, find out.",
       "primary_url": "https://cabforum.org/working-groups/server/baseline-requirements/requirements/",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T22:15:53Z",
       "status": "upcoming",
       "history": []
@@ -295,6 +313,7 @@
       "who_must_act": "Anyone with a PC on Windows 10 Enterprise LTSC 2021: for example a kiosk, till, factory or medical PC, or an ordinary computer someone set up with LTSC. Check in Settings, System, About: the edition says Windows 10 Enterprise LTSC, without \"IoT\", and the version says 21H2. Then plan a move. Microsoft recommends Windows 11 Enterprise LTSC 2024; Windows 11 needs a supported 64-bit processor, 4 GB of memory, 64 GB of storage, Secure Boot and a TPM 2.0 security chip. Check your software too. Organisations that need more time can buy ESU through volume licensing or a Microsoft Cloud Solution Provider. Ask for the LTSC 2021 offer: the ESU for home users does not cover this version. If a supplier looks after the machine, ask them now.",
       "who_can_ignore": "PCs whose About page says Windows 10 IoT Enterprise LTSC, version 21H2: security updates continue until 13 January 2032, without ESU. PCs on Windows 10 Enterprise LTSC, version 1809 (LTSC 2019): updates continue until 9 January 2029. This date is also not about Windows 11, whose versions have their own end dates. Do not stop here if you see one of these, because support has already ended: Windows 10 Home, Pro or Enterprise without \"LTSC\" in the name (14 October 2025 or earlier), and the older Windows 10 LTSB versions 1607 (13 October 2026) and 1507 (14 October 2025). Those PCs need a newer Windows or, where offered, ESU. Not sure, or cannot open Settings? Ask whoever supplied or looks after the PC.",
       "primary_url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/plan-for-windows-10-enterprise-ltsc-2021-end-of-support/4539866",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T23:22:45Z",
       "status": "upcoming",
       "history": []
@@ -309,6 +328,7 @@
       "who_must_act": "Organisations with Microsoft 365 or other Microsoft work or school accounts where anyone uses a text or phone call to sign in, confirm sign-in, connect to a VPN or reset a password. Before 1 February, set up and test another method on each device used: a passkey, Windows Hello or a security key (Microsoft's advice), or an authenticator app. Check admin and emergency accounts, guests, password reset and Conditional Access rules too. People who sign in with a text code instead of a password do not get Microsoft's passkey reminders by default: find them yourself. Microsoft's PowerShell script shows which groups may use texts or calls, not who relies on them. Is a text or call your only second step? Ask your IT contact now which method to add.",
       "who_can_ignore": "Organisations that have already switched off text and call codes for sign-in and password reset, including in older MFA and password reset settings, and where everyone has another method that works. If you already sign in another way, such as with an authenticator app, on every device and app you use, you will not be blocked, though you may see a passkey reminder you can skip; check that your password reset does not need a text. Organisations using another company's MFA product, if nobody is also set up for Microsoft's texts or calls. Customer accounts in Azure AD B2C or Microsoft Entra External ID do not change now. Personal Microsoft accounts are separate: Microsoft is phasing out text codes there too, with no end date given.",
       "primary_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
+      "listed_on": "2026-12-23",
       "last_read": "2026-12-23T23:22:45Z",
       "status": "upcoming",
       "history": []

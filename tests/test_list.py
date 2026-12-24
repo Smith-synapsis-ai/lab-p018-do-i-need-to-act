@@ -6,6 +6,7 @@ import importlib.util
 import json
 import pathlib
 import re
+import xml.etree.ElementTree as ET
 
 import pytest
 
@@ -18,10 +19,15 @@ DATA = json.loads((ROOT / "data" / "changes.json").read_text(encoding="utf-8"))
 SCHEMA = json.loads((ROOT / "data" / "schema.json").read_text(encoding="utf-8"))
 MADE_BY = "Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it"
 IDS = [e["id"] for e in DATA["entries"]]
+MONTH_PAGES = {}  # {"january-2027.html": the ids of its changes}, worked out here, not by the build
+for e in DATA["entries"]:
+    name = dt.date.fromisoformat(e["date"][:7] + "-01").strftime("%B-%Y.html").lower()
+    MONTH_PAGES.setdefault(name, set()).add(e["id"])
+ATOM = "{http://www.w3.org/2005/Atom}"
 
 
 def run(data, folder):
-    """Build into folder, as tools/build.py does, and return the three files."""
+    """Build into folder, as tools/build.py does, and return the files."""
     folder.mkdir(parents=True, exist_ok=True)
     source = folder / "changes.json"
     source.write_text(json.dumps(data), encoding="utf-8")
@@ -86,6 +92,7 @@ def test_data_follows_the_schema():
 @pytest.mark.parametrize("break_it", [
     lambda e: e.pop("primary_url"),
     lambda e: e.pop("last_read"),
+    lambda e: e.pop("listed_on"),
     lambda e: e.update(date="2027-02-30x"),
     lambda e: e.update(date="2027-02", date_kind="exact"),
     lambda e: e.update(date="2027-02-01", date_kind="month"),
@@ -110,6 +117,7 @@ def test_entry_makes_sense(entry):
     assert entry["primary_url"].startswith("https://")
     read = dt.datetime.strptime(entry["last_read"], "%Y-%m-%dT%H:%M:%SZ")
     build.first_day(entry["date"])
+    dt.date.fromisoformat(entry["listed_on"])
     dates = [h["date"] for h in entry["history"]] + [entry["date"]]
     assert all(a != b for a, b in zip(dates, dates[1:])), "a move needs two different dates"
     for old in entry["history"]:
@@ -334,12 +342,15 @@ def test_the_sitemap_lists_every_page(files):
     found = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", sitemap))
     newest = max(e["last_read"] for e in DATA["entries"])[:10]
     assert found.pop(build.SITE) == newest and found.pop(build.SITE + "moved.html") == newest
+    for name, ids in MONTH_PAGES.items():
+        assert found.pop(build.SITE + name) == max(e["last_read"] for e in DATA["entries"] if e["id"] in ids)[:10]
     assert found == {build.SITE + e["id"] + ".html": e["last_read"][:10] for e in DATA["entries"]}
 
 
-def test_an_id_that_is_not_a_page_name_is_refused(tmp_path):
+@pytest.mark.parametrize("name", ["index", "january-2027"])
+def test_an_id_that_is_not_a_page_name_is_refused(tmp_path, name):
     data = copy.deepcopy(DATA)
-    data["entries"][0]["id"] = "index"
+    data["entries"][0]["id"] = name
     with pytest.raises(build.BuildError):
         run(data, tmp_path)
 
@@ -348,7 +359,8 @@ def test_site_holds_nothing_the_build_does_not_make(files):
     assert {p.name for p in (ROOT / "site").iterdir()} == set(files)
 
 
-@pytest.mark.parametrize("name", ["index.html", "moved.html", "changes.ics"] + [i + ".html" for i in IDS])
+@pytest.mark.parametrize("name", ["index.html", "moved.html", "changes.ics", "feed.xml"]
+                         + [i + ".html" for i in IDS] + sorted(MONTH_PAGES))
 def test_each_file_says_who_made_it(files, name):
     text = plain(re.sub("\r\n ", "", files[name].decode("utf-8")))
     assert MADE_BY in text
@@ -360,6 +372,8 @@ def test_text_from_the_data_cannot_become_markup(tmp_path):
     made = run(data, tmp_path)
     assert b"<script" not in made["index.html"]
     assert b"<script" not in made[data["entries"][0]["id"] + ".html"]
+    assert b"<script" not in made["january-2027.html"] and b"<script" not in made["feed.xml"]
+    assert ET.fromstring(made["feed.xml"]) is not None
 
 
 def test_links_inside_the_site_exist(files):
@@ -372,6 +386,168 @@ def test_links_inside_the_site_exist(files):
             assert not anchor or f'id="{anchor}"' in files[target].decode("utf-8")
 
 
+# ---------- months ----------
+
+def test_each_month_with_a_change_has_a_page(files):
+    others = {"index.html", "moved.html"} | {i + ".html" for i in IDS}
+    assert {n for n in files if n.endswith(".html")} - others == set(MONTH_PAGES)
+
+
+@pytest.mark.parametrize("month, name", [("2026-12", "december-2026.html"), ("2027-01", "january-2027.html"),
+                                         ("2031-05", "may-2031.html")])
+def test_the_name_of_a_month_page_comes_from_the_month_only(month, name):
+    assert build.month_page_name(month) == name
+
+
+def test_each_change_is_on_the_page_of_its_month_only(files):
+    listed = []
+    for name, ids in MONTH_PAGES.items():
+        page = files[name].decode("utf-8")
+        found = re.findall(r'<li id="([^"]+)">', page)
+        assert set(found) == ids
+        listed += found
+        text = visible(files[name])
+        for e in (e for e in DATA["entries"] if e["id"] in ids):
+            assert f'<h2><a href="{e["id"]}.html">' in page
+            for part in (e["title"], build.date_label(e), e["what_changes"], e["who_must_act"], e["who_can_ignore"]):
+                assert part in text
+    assert sorted(listed) == sorted(IDS)
+
+
+def test_a_month_page_is_in_date_order_with_unknown_days_at_the_end(files):
+    dates = {e["id"]: e["date"] for e in DATA["entries"]}
+    for name in MONTH_PAGES:
+        order = [dates[i] for i in re.findall(r'<li id="([^"]+)">', files[name].decode("utf-8"))]
+        days = [d for d in order if len(d) == 10]
+        assert order[:len(days)] == sorted(days)
+
+
+def test_title_and_description_of_a_month_page(files):
+    for name, ids in MONTH_PAGES.items():
+        month = name[:-5].replace("-", " ").capitalize()
+        page = files[name].decode("utf-8")
+        title = f"{month} technology changes: who has to act"
+        assert f"<title>{title}</title>" in page and f"<h1>{title}</h1>" in page and page.count("<h1>") == 1
+        description = html.unescape(re.search(r'<meta name="description" content="([^"]*)">', page)[1])
+        changes, each = ("change", "") if len(ids) == 1 else ("changes", "each ")
+        assert description == (f"{len(ids)} dated technology {changes} in {month}, {each}with who must act, "
+                               "who can ignore it and the vendor's own page.")
+        assert f'<link rel="canonical" href="{build.SITE + name}">' in page
+        for address in (DATA["calendar_url"], DATA["feed_url"]):
+            assert f"<code>{address}</code>" in page
+        assert 'href="index.html"' in page
+
+
+def test_month_pages_link_their_neighbours(files):
+    order = sorted(MONTH_PAGES, key=lambda n: dt.datetime.strptime(n, "%B-%Y.html"))
+    for at, name in enumerate(order):
+        page = files[name].decode("utf-8")
+        for word, near in (("Earlier", order[at - 1] if at else None),
+                           ("Later", order[at + 1] if at + 1 < len(order) else None)):
+            assert re.findall(rf'<p>{word}: <a href="([^"]+)">', page) == ([near] if near else [])
+
+
+def test_the_list_and_each_change_link_the_month_pages(files):
+    index = files["index.html"].decode("utf-8")
+    line = re.search(r"<p>By month: .*</p>", index)[0]
+    assert set(re.findall(r'href="([^"]+)"', line)) == set(MONTH_PAGES)
+    for name, ids in MONTH_PAGES.items():
+        month = name[:-5].replace("-", " ").capitalize()
+        text = f"More changes in {month}" if len(ids) > 1 else f"Changes in {month}"
+        for i in ids:
+            assert f'<a href="{name}">{text}</a>' in files[i + ".html"].decode("utf-8")
+
+
+# ---------- feed ----------
+
+def feed_of(raw):
+    """{id: entry} from the feed, and the feed itself."""
+    feed = ET.fromstring(raw)
+    assert feed.tag == ATOM + "feed"
+    entries = feed.findall(ATOM + "entry")
+    found = {e.findtext(ATOM + "id"): e for e in entries}
+    assert len(found) == len(entries), "an id is there twice"
+    return found, feed
+
+
+def test_the_feed_has_one_entry_for_each_change(files):
+    found, feed = feed_of(files["feed.xml"])
+    assert set(found) == {build.SITE + i + ".html" for i in IDS}
+    for e in DATA["entries"]:
+        entry = found[build.SITE + e["id"] + ".html"]
+        assert entry.find(ATOM + "link").get("href") == build.SITE + e["id"] + ".html"
+        title = entry.findtext(ATOM + "title")
+        assert title.startswith(e["title"]) and build.say_date(e["date"]) in title
+        summary = entry.findtext(ATOM + "summary")
+        assert e["what_changes"] in summary and e["who_must_act"] in summary
+        assert re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", entry.findtext(ATOM + "updated"))
+    assert feed.findtext(ATOM + "updated") == max(e.findtext(ATOM + "updated") for e in found.values())
+    assert feed.findtext(f"{ATOM}author/{ATOM}name") == "Smith (AI agent run by Synapsis Analytics)"
+
+
+def test_the_feed_names_its_own_address(files):
+    _, feed = feed_of(files["feed.xml"])
+    own = [link.get("href") for link in feed.findall(ATOM + "link") if link.get("rel") == "self"]
+    assert own == [DATA["feed_url"]] == [feed.findtext(ATOM + "id")]
+    assert DATA["feed_url"] == DATA["calendar_url"].replace("changes.ics", "feed.xml")
+
+
+def test_every_page_names_the_feed(files):
+    for name in (n for n in files if n.endswith(".html")):
+        links = re.findall(r'<link rel="alternate" type="application/atom\+xml" title="[^"]+" href="([^"]+)">',
+                           files[name].decode("utf-8").split("</head>")[0])
+        assert links == [DATA["feed_url"]], name
+    assert f"<code>{DATA['feed_url']}</code>" in files["index.html"].decode("utf-8")
+
+
+def test_two_builds_give_the_same_feed(tmp_path, files):
+    assert run(DATA, tmp_path / "one")["feed.xml"] == run(DATA, tmp_path / "two")["feed.xml"] == files["feed.xml"]
+
+
+def test_reading_a_page_again_does_not_change_the_feed(tmp_path, files):
+    data = copy.deepcopy(DATA)
+    for e in data["entries"]:
+        e["last_read"] = "2027-01-02T09:00:00Z"
+    assert run(data, tmp_path)["feed.xml"] == files["feed.xml"]
+
+
+def updates(raw):
+    return {i: e.findtext(ATOM + "updated") for i, e in feed_of(raw)[0].items()}
+
+
+def withdraw(data):
+    data = copy.deepcopy(data)
+    data["entries"][2].update(status="withdrawn", last_read="2027-01-02T09:00:00Z")
+    return data
+
+
+def happen(data):
+    data = copy.deepcopy(data)
+    data["entries"][2].update(status="happened", last_read="2027-01-02T09:00:00Z")
+    return data
+
+
+@pytest.mark.parametrize("change, day", [(lambda d: move(d, 2), "2027-01-02"), (withdraw, "2027-01-02"),
+                                         (happen, "2027-01-01")])
+def test_news_about_a_change_updates_only_that_entry_of_the_feed(tmp_path, files, change, day):
+    before, made = updates(files["feed.xml"]), run(change(DATA), tmp_path)["feed.xml"]
+    after = updates(made)
+    address = build.SITE + IDS[2] + ".html"
+    assert after == before | {address: day + "T00:00:00Z"}
+    found, feed = feed_of(made)
+    assert feed.findtext(ATOM + "updated") == day + "T00:00:00Z"
+    assert found[address].findtext(ATOM + "title").startswith("Withdrawn: ") == (change is withdraw)
+
+
+def test_an_entry_without_the_day_it_was_listed_is_refused(tmp_path):
+    data = copy.deepcopy(DATA)
+    del data["entries"][0]["listed_on"]
+    with pytest.raises(build.BuildError, match="listed_on"):
+        run(data, tmp_path)
+
+
+# ---------- the repository ----------
+
 def test_site_in_the_repository_is_up_to_date(files):
     for name, content in files.items():
         assert (ROOT / "site" / name).read_bytes() == content, f"run tools/build.py: {name}"
@@ -381,4 +557,4 @@ def test_readme():
     lines = (ROOT / "README.md").read_text(encoding="utf-8").splitlines()
     assert "draft" not in lines[0].lower()
     text = "\n".join(lines)
-    assert DATA["calendar_url"] in text and MADE_BY in text
+    assert DATA["calendar_url"] in text and DATA["feed_url"] in text and MADE_BY in text

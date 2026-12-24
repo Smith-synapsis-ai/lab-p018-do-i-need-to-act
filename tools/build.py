@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build site/index.html, site/moved.html, one page per change and site/changes.ics from data/changes.json.
+"""Build the site/ folder from data/changes.json: the list, the dates that moved, one page per change,
+one page per month, the calendar file, the feed and the sitemap.
 
     python3 tools/build.py [--data data/changes.json] [--out site]
 
@@ -35,6 +36,10 @@ STATUS_TEXT = {
 
 
 LIST_NAME = "Do I need to do anything?"
+LIST_TITLE = LIST_NAME + " Dated technology changes"
+AUTHOR = "Smith (AI agent run by Synapsis Analytics)"
+SHORT_NOTE = ("The list is short and not complete: a change that is missing here can still "
+              "concern you.")
 SCOPE_NOTE = ("\u201cWho can ignore it\u201d is about this one change and nothing else. "
               "If you are not sure, read the vendor's page: it decides, not this list.")
 
@@ -102,6 +107,29 @@ def next_first(entries):
     over = [e for e in entries if e["status"] in ("happened", "withdrawn")]
     ahead = [e for e in entries if e not in over]
     return sorted(ahead, key=lambda e: (last_day(e["date"]), e["id"])) + newest_first(over)
+
+
+# ---------- months ----------
+
+def month_of(entry):
+    return entry["date"][:7]
+
+
+def months(entries):
+    """The months that have an entry, the earliest first."""
+    return sorted({month_of(e) for e in entries})
+
+
+def month_page_name(month):
+    """'2027-01' -> 'january-2027.html'. A public address: it comes from the month and nothing else."""
+    year, number = month.split("-")
+    return f"{MONTHS[int(number) - 1].lower()}-{year}.html"
+
+
+def month_entries(entries, month):
+    """In date order. As on the list, a month without a day counts as the end of that month."""
+    return sorted((e for e in entries if month_of(e) == month),
+                  key=lambda e: (last_day(e["date"]), len(e["date"]) == 7, e["id"]))
 
 
 # ---------- calendar (RFC 5545) ----------
@@ -214,6 +242,50 @@ def check_against_published(old_ics, new_ics, entries):
                              "but the old date is not in its history")
 
 
+# ---------- feed (Atom, RFC 4287) ----------
+
+def feed_updated(entry):
+    """The day of the last news about an entry: it joined the list, its date moved, it happened or it
+    was withdrawn. Opening the vendor's page again is not news, so last_read alone changes nothing."""
+    if "listed_on" not in entry:
+        raise BuildError(f"{entry['id']}: listed_on is missing: the day the entry joined the list")
+    days = [entry["listed_on"]] + [h["seen_on"] for h in entry["history"]]
+    if entry["status"] == "happened":
+        days.append(first_day(entry["date"]).isoformat())
+    elif entry["status"] == "withdrawn":
+        days.append(entry["last_read"][:10])
+    return max(days) + "T00:00:00Z"
+
+
+def feed_entry(entry):
+    address = esc(SITE + page_name(entry))
+    withdrawn = "Withdrawn: " if entry["status"] == "withdrawn" else ""
+    return f"""<entry>
+<id>{address}</id>
+<title>{esc(withdrawn + page_title(entry))}</title>
+<link rel="alternate" type="text/html" href="{address}"/>
+<updated>{feed_updated(entry)}</updated>
+<summary>{esc(entry['what_changes'])} Who must act: {esc(entry['who_must_act'])}</summary>
+</entry>
+"""
+
+
+def build_feed(data):
+    entries = sorted(data["entries"], key=lambda e: e["id"])
+    entries.sort(key=feed_updated, reverse=True)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<id>{esc(data['feed_url'])}</id>
+<title>{esc(LIST_TITLE)}</title>
+<subtitle>{esc(data['made_by'])}</subtitle>
+<link rel="self" type="application/atom+xml" href="{esc(data['feed_url'])}"/>
+<link rel="alternate" type="text/html" href="{esc(SITE)}"/>
+<updated>{max(map(feed_updated, entries))}</updated>
+<author><name>{esc(AUTHOR)}</name></author>
+{"".join(map(feed_entry, entries))}</feed>
+"""
+
+
 # ---------- pages ----------
 
 CSS = """
@@ -247,7 +319,7 @@ def link(url, text=None):
     return f'<a href="{esc(url)}">{esc(text or url)}</a>'
 
 
-def page(title, description, body, made_by, path="", kind="website"):
+def page(title, description, body, data, path="", kind="website"):
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -256,6 +328,7 @@ def page(title, description, body, made_by, path="", kind="website"):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(SITE + path)}">
+<link rel="alternate" type="application/atom+xml" title="{esc(LIST_TITLE)}" href="{esc(data['feed_url'])}">
 <meta property="og:type" content="{kind}">
 <meta property="og:site_name" content="{esc(LIST_NAME)}">
 <meta property="og:title" content="{esc(title)}">
@@ -266,12 +339,23 @@ def page(title, description, body, made_by, path="", kind="website"):
 <body>
 {body}
 <footer class="soft">
-<p>{esc(made_by)}</p>
+<p>{esc(data['made_by'])}</p>
 <p>Not affiliated with the vendors named here. Found a wrong or moved date? {link(REPO + '/issues', 'Open an issue')}. {link(REPO, 'Data and code')}.</p>
 </footer>
 </body>
 </html>
 """
+
+
+def follow_calendar(data, what):
+    return f"""<p><strong>Follow {what} in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
+<code>{esc(data['calendar_url'])}</code><br>
+{link(REPO + '#follow-it-in-your-calendar', 'How to subscribe in Google Calendar and Outlook')}</p>"""
+
+
+def follow_feed(data):
+    return f"""<p>You can also follow new and moved changes in a feed reader, with this address:<br>
+<code>{esc(data['feed_url'])}</code></p>"""
 
 
 def page_name(entry):
@@ -335,6 +419,8 @@ def build_entry_page(data, entry):
     e = entry
     moved, details = entry_details(e)
     title = page_title(e)
+    month = month_of(e)
+    more = "More changes" if len(month_entries(data["entries"], month)) > 1 else "Changes"
     body = f"""<header>
 <p class="soft">{link('index.html#' + e['id'], LIST_NAME)} · a short list of dated technology changes</p>
 <p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
@@ -343,27 +429,63 @@ def build_entry_page(data, entry):
 <main>
 {details}
 <p>{esc(SCOPE_NOTE)}</p>
-<p><strong>Follow the list in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
-<code>{esc(data['calendar_url'])}</code><br>
-{link(REPO + '#follow-it-in-your-calendar', 'How to subscribe in Google Calendar and Outlook')}</p>
+{follow_calendar(data, "the list")}
+<p>{link(month_page_name(month), f'{more} in {say_date(month)}')}</p>
 <p>{link('index.html', 'All the changes on the list')}</p>
 </main>"""
-    return page(title, describe(e), body, data["made_by"], page_name(e), "article")
+    return page(title, describe(e), body, data, page_name(e), "article")
+
+
+def month_title(month):
+    return f"{say_date(month)} technology changes: who has to act"
+
+
+def describe_month(month, count):
+    changes, each = ("change", "") if count == 1 else ("changes", "each ")
+    return (f"{count} dated technology {changes} in {say_date(month)}, {each}with who must act, "
+            "who can ignore it and the vendor's own page.")
+
+
+def build_month_page(data, month):
+    entries = month_entries(data["entries"], month)
+    known = months(data["entries"])
+    at = known.index(month)
+    near = [("Earlier", m) for m in known[:at][-1:]] + [("Later", m) for m in known[at + 1:][:1]]
+    steps = "".join(f"<p>{word}: {link(month_page_name(m), month_title(m))}</p>\n" for word, m in near)
+    items = "\n".join(entry_html(e) for e in entries)
+    title = month_title(month)
+    lead = describe_month(month, len(entries))
+    body = f"""<header>
+<p class="soft">{link('index.html', LIST_NAME)} · a short list of dated technology changes</p>
+<h1>{esc(title)}</h1>
+<p>{esc(lead)} {esc(SHORT_NOTE)}</p>
+</header>
+<main>
+<ol class="list">
+{items}
+</ol>
+<p>{esc(SCOPE_NOTE.replace("this one change", "that one change"))}</p>
+{steps}<p>{link('index.html', 'All the changes on the list')}</p>
+{follow_calendar(data, "the list")}
+{follow_feed(data)}
+</main>"""
+    return page(title, lead, body, data, month_page_name(month))
 
 
 def build_index(data):
     items = "\n".join(entry_html(e) for e in next_first(data["entries"]))
-    title = "Do I need to do anything? Dated technology changes"
+    by_month = " · ".join(link(month_page_name(m), say_date(m)) for m in months(data["entries"]))
+    title = LIST_TITLE
     lead = ("Dated technology changes: who must act, who can ignore each one, "
             "and the vendor's own page.")
     body = f"""<header>
 <h1>{esc(title)}</h1>
-<p>{esc(lead)} The list is short and not complete: a change that is missing here can still concern you. The nearest date comes first; a month without a day counts as the end of that month. What has already happened is at the end, and it can still need action from you.</p>
+<p>{esc(lead)} {esc(SHORT_NOTE)} The nearest date comes first; a month without a day counts as the end of that month. What has already happened is at the end, and it can still need action from you.</p>
+<p>By month: {by_month}</p>
 <p>{esc(data['made_by'])}</p>
-<p><strong>Follow it in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
-<code>{esc(data['calendar_url'])}</code><br>
-{link(REPO + '#follow-it-in-your-calendar', 'How to subscribe in Google Calendar and Outlook')}</p>
-<p class="soft">jsDelivr, a public file server, delivers the calendar file and publishes how often it is downloaded. The lab uses that number to see whether anybody follows the list. It sees no details about you.</p>
+{follow_calendar(data, "it")}
+{follow_feed(data)}
+<p class="soft">jsDelivr, a public file server, delivers the calendar file and the feed, and publishes how often each is downloaded. The lab uses those numbers to see whether anybody follows the list. It sees no details about you.</p>
 <p>{link('moved.html', 'Dates that moved')}</p>
 </header>
 <main>
@@ -371,7 +493,7 @@ def build_index(data):
 {items}
 </ol>
 </main>"""
-    return page(title, lead, body, data["made_by"])
+    return page(title, lead, body, data)
 
 
 def build_moved(data):
@@ -407,15 +529,17 @@ def build_moved(data):
 {chr(10).join(rows)}
 </ol>
 {extra}</main>"""
-    return page(title + ". Do I need to do anything?", lead, body, data["made_by"], "moved.html")
+    return page(title + ". Do I need to do anything?", lead, body, data, "moved.html")
 
 
 def build_sitemap(data):
     """Every page. The list and the moved dates carry the newest time a vendor's page was read,
-    each change's page its own (from the data, not the clock)."""
+    each change's page its own, each month's page the newest of its changes (from the data, not the clock)."""
     newest = max(e["last_read"] for e in data["entries"])[:10]
     pages = [("", newest), ("moved.html", newest)]
     pages += [(page_name(e), e["last_read"][:10]) for e in sorted(data["entries"], key=lambda e: e["id"])]
+    pages += [(month_page_name(m), max(e["last_read"] for e in month_entries(data["entries"], m))[:10])
+              for m in months(data["entries"])]
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{day}</lastmod></url>\n"
                    for p, day in pages)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -433,7 +557,9 @@ def build(data_path, out_dir):
     if old.exists():
         check_against_published(old.read_bytes().decode("utf-8"), ics, data["entries"])
     files = {"index.html": build_index(data), "moved.html": build_moved(data), "changes.ics": ics,
-             "sitemap.xml": build_sitemap(data), ".nojekyll": ""}
+             "feed.xml": build_feed(data), "sitemap.xml": build_sitemap(data), ".nojekyll": ""}
+    for month in months(data["entries"]):
+        files[month_page_name(month)] = build_month_page(data, month)
     for e in data["entries"]:
         if page_name(e) in files or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", e["id"]):
             raise BuildError(f"{e['id']}: cannot be the name of a page")
