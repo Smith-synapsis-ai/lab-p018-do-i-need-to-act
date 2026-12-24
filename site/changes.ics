@@ -665,41 +665,44 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:windows-server-2016@lab-p018
-DTSTAMP:20261223T185321Z
-LAST-MODIFIED:20261223T185321Z
+DTSTAMP:20261224T002243Z
+LAST-MODIFIED:20261224T002243Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Windows Server 2016: free security updates end
-DESCRIPTION:Date: 12 January 2027 (one sentence in Microsoft's ESU FAQ says
-  "January 12\, 2026"\; the table on the same page and the lifecycle page s
- ay 2027)\n\nWhat changes: Extended support for Windows Server 2016 (Datace
- nter\, Essentials\, MultiPoint Premium and Standard) ends on 12 January 20
- 27. After that\, only organisations that buy Extended Security Updates (ES
- U) get security updates for it (critical and important ones)\, for at most
-  three years\, until 8 January 2030. The servers do not switch off\, but w
- ithout ESU they stop getting security fixes.\n\nWho must act: Organisation
- s with a server\, virtual machine or container image on Windows Server 201
- 6\, including ones that a provider or a cloud runs for them. Hyper-V Serve
- r 2016 and Windows Storage Server 2016 (for example on a storage box) end 
- on the same day. Before 12 January\, choose: move to a supported version\,
-  or buy ESU if you can. ESU is only for Windows Server 2016 Standard and D
- atacenter. Outside Azure\, it also needs Software Assurance\, a subscripti
- on licence\, or a licence rented from your provider: ask whoever sold you 
- the licence. In Azure\, ESU is paid too (for Windows Server 2012 it was fr
- ee there) and must be switched on for each virtual machine. Essentials can
- not have ESU\, and Microsoft says not to count on its Remote Web Access af
- ter that day.\n\nWho can ignore it: Organisations with no Windows Server 2
- 016\, Hyper-V Server 2016 or Windows Storage Server 2016 left: on their ow
- n machines and storage boxes\, on servers or virtual machines that a provi
- der or a cloud runs for them\, and in container images (look for the tag l
- tsc2016). To check a server\, run winver on it and on each virtual machine
-  it hosts: Windows Server 2016 is version 1607\, OS build 14393. Windows 1
- 0 version 1607 has the same numbers\, so read the name too. If a provider 
- runs the server\, ask them.\n\nThe vendor's page: https://learn.microsoft.
- com/en-us/lifecycle/products/windows-server-2016\n\nLast checked: 23 Decem
- ber 2026\, 18:53 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analyt
- ics\; no person has reviewed it.
+DESCRIPTION:Date: 12 January 2027 (Microsoft's reminder of October 2026 say
+ s 12 January\; its reminders of November and December 2026 say 13 January.
+  Plan for 12 January. One sentence in Microsoft's ESU FAQ says "January 12
+ \, 2026"\; the table on the same page says 12 January 2027. The lifecycle 
+ page shows 12 or 13 January 2027\, depending on your browser's time zone)\
+ n\nWhat changes: Extended support for Windows Server 2016 (Datacenter\, Es
+ sentials\, MultiPoint Premium and Standard) ends on 12 January 2027. After
+  that\, only organisations that buy Extended Security Updates (ESU) get se
+ curity updates for it (critical and important ones)\, for at most three ye
+ ars\, until 8 January 2030. The servers do not switch off\, but without ES
+ U they stop getting security fixes.\n\nWho must act: Organisations with a 
+ server\, virtual machine or container image on Windows Server 2016\, inclu
+ ding ones that a provider or a cloud runs for them. Hyper-V Server 2016 an
+ d Windows Storage Server 2016 (for example on a storage box) end on the sa
+ me day. Before 12 January\, choose: move to a supported version\, or buy E
+ SU if you can. ESU is only for Windows Server 2016 Standard and Datacenter
+ . Outside Azure\, it also needs Software Assurance\, a subscription licenc
+ e\, or a licence rented from your provider: ask whoever sold you the licen
+ ce. In Azure\, ESU is paid too (for Windows Server 2012 it was free there)
+  and must be switched on for each virtual machine. Essentials cannot have 
+ ESU\, and Microsoft says not to count on its Remote Web Access after that 
+ day.\n\nWho can ignore it: Organisations with no Windows Server 2016\, Hyp
+ er-V Server 2016 or Windows Storage Server 2016 left: on their own machine
+ s and storage boxes\, on servers or virtual machines that a provider or a 
+ cloud runs for them\, and in container images (look for the tag ltsc2016).
+  To check a server\, run winver on it and on each virtual machine it hosts
+ : Windows Server 2016 is version 1607\, OS build 14393. Windows 10 version
+  1607 has the same numbers\, so read the name too. If a provider runs the 
+ server\, ask them.\n\nThe vendor's page: https://learn.microsoft.com/en-us
+ /lifecycle/products/windows-server-2016\n\nLast checked: 24 December 2026\
+ , 00:22 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no 
+ person has reviewed it.
 URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-server-201
  6
 STATUS:CONFIRMED
