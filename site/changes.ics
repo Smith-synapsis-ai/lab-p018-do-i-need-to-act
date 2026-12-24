@@ -282,6 +282,171 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:datev-mittelstand-faktura-ends-2026@lab-p018
+DTSTAMP:20261224T121324Z
+LAST-MODIFIED:20261224T121324Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DATEV Mittelstand Faktura (the version without accounting\, Germany
+ ): the program may no longer be used\, and linked DATEV online services cl
+ ose
+DESCRIPTION:Date: 31 December 2026 (DATEV's notice says "Mit Ablauf des 31.
+ 12.2026 endet der Vertrag für DATEV Mittelstand Faktura. Damit endet auch
+  das vertragliche Nutzungsrecht" (the contract ends at the end of 31 Decem
+ ber 2026\, and the right to use the program ends with it). For the linked 
+ online services it gives "ab 01.01.2027" (from 1 January 2027). The DATEV 
+ pages we read agree on the day\, but some mention only the end of "Weitere
+ ntwicklung\, Pflege und Service" (development\, maintenance and service): 
+ do not read that as "only support ends". DATEV asks you to save your data 
+ before 31 December. Read on 24 December 2026\; DATEV's help pages cited be
+ low were read the same day.)\n\nWhat changes: DATEV Mittelstand Faktura is
+  a program for writing quotes and invoices\, installed on Windows PCs in s
+ mall firms\, often through their tax adviser (Steuerberater). DATEV is end
+ ing the version without accounting: article number 93600 (one PC\, unlocke
+ d each year with a code\, the Freischaltcode) and 93500 (called ITU\, for 
+ several PCs)\, plus the add-on "Zusatzmodul Verkauf" used with the ITU ver
+ sion. What you will see differs. ITU version: DATEV says that after 31 Dec
+ ember "ab der ersten Anschaltung an das DATEV-Rechenzentrum" (from the fir
+ st connection to DATEV's data centre) the program can no longer be opened.
+  DATEV does not explain that phrase on the pages we read. Its help pages s
+ ay that licences and updates are fetched from the data centre and that thi
+ s can run automatically every day\, so expect the lock at any moment from 
+ 1 January. Freischaltcode version: it may still open\, but DATEV says that
+  this does not extend your right to use it\, that it "darf [...] nicht meh
+ r genutzt werden" (may no longer be used) and that it must be uninstalled.
+  DATEV Unternehmen online\, the online service that came free with the pac
+ kage\, ends too. Unless you act\, DATEV says these can no longer be opened
+  from 1 January 2027: Auswertungen online (reports)\, Bank online\, Belege
+  online (receipts and invoices\, including the ways of sending them in\, s
+ uch as Upload Mail\, Upload Mobil and the E-Rechnungspostfach\, the mailbo
+ x for e-invoices)\, Belegfreigabe online (approvals)\, Kassenbuch online (
+ cash book)\, Liquiditätsmonitor online and DATEV Personal. We found no of
+ fer of a read-only version for looking up old invoices afterwards.\n\nWho 
+ must act: Firms that write their invoices in DATEV Mittelstand Faktura wit
+ hout accounting\, and tax advisers whose clients do. If you read this in t
+ he last days of December: export your data first (step 2)\, then deal with
+  DATEV Unternehmen online (step 3)\; a new invoicing program can follow la
+ ter. 1. Check which version you have. The part you work in is called DATEV
+  Auftragswesen in every version\, so that name does not settle it. DATEV's
+  way: press the Windows key\, type Programmdeinstallation\, open it\, choo
+ se Ja\, then OK on the message\, and read the list of installed products. 
+ Only look\, remove nothing\, and close the window. "Mittelstand Faktura" o
+ r "Mittelstand Faktura (ITU)" means you are affected. The article numbers 
+ 93600 and 93500 mean the same. If you cannot open the list\, ask your tax 
+ adviser. 2. Finish the quotes and orders you have already started\, as DAT
+ EV asks: they do not move to another program. Then export your data now\, 
+ before 31 December\, even if you have not chosen a new program. Do it for 
+ every company you keep in the program. a) Customers and articles: in DATEV
+  Arbeitsplatz (the DATEV start window) go to Organisation\, then Daten Imp
+ ort | Export\, then Daten-Export Kunden/Lieferanten/Artikel. b) The conten
+ ts of your invoices and other documents: in the same place\, Export Belege
+ \; choose the company\, then use Hinzufügen to select the documents. c) T
+ he list of invoices: in DATEV Auftragswesen\, Auswertungen\, then Rechnung
+ sausgangsjournal. It first shows only this month and last month\, so set t
+ he dates back to your first invoice (Ansicht\, then Eigenschaften) and cho
+ ose Alle Rechnungen und Gutschriften (all invoices and credit notes)\; the
+ n right-click the list\, choose Liste öffnen mit Excel\, and save it. Thi
+ s needs Excel on that PC. Quotes and delivery notes are not in this list: 
+ b) and d) cover them. d) The invoices themselves: in the Dokumentenablage 
+ (document store) select the documents\, right-click\, Exportieren\, then D
+ okumentensammlung\, up to 20\,000 at a time. The export includes a file ca
+ lled _Inhalt.html\, a contents list that opens in a web browser. e) If you
+  may move to DATEV's successor: in DATEV Auftragswesen\, Extras\, then Dat
+ enexport\, and export text blocks and delivery terms\, articles and custom
+ ers (this needs version 14.44 or later). DATEV's export instructions do no
+ t mention unpaid invoices\, so note yourself which ones are still open. Th
+ en open the exported files on another PC\, check that they are complete an
+ d readable\, as DATEV asks\, and keep a second copy. A backup made inside 
+ the program is meant to be loaded back into it\, so do not rely on it inst
+ ead of the export. Uninstall the program only after the exports are checke
+ d and copied. What you must keep\, and for how long\, is a question for yo
+ ur tax adviser. 3. DATEV Unternehmen online. First save what is stored the
+ re: DATEV asks you to save the receipts and the cash movements. If you use
+  Kassenbuch online\, export it: open the cash book\, Optionen\, then Kasse
+ nbewegungen exportieren\, for each cash book and each year. Receipts in th
+ e older Belege online: mark them\, Weitere Aktionen\, then Belege herunter
+ laden\, up to 5\,000 at a time\; a large download comes as a link by e-mai
+ l\, which can take a while. In the new version (Neue Version DATEV Belege 
+ online): Mehrere auswählen\, select the receipts\, then Herunterladen\; w
+ hen a filter is set it preselects only the first 500\, so select the rest 
+ yourself. Compare the number of files with the list. Exporting from Mittel
+ stand Faktura does not cover Unternehmen online: DATEV says they are diffe
+ rent programs. Then\, if you want to keep Unternehmen online and will not 
+ have finished moving to the successor by 31 December\, DATEV needs an e-ma
+ il to mittelstand-faktura@service.datev.de saying that you want to go on u
+ sing DATEV Unternehmen online "(kostenpflichtig)"\, which means for a fee\
+ , with your Beraternummer (your DATEV customer number\; your tax adviser k
+ nows it). DATEV names no separate deadline for the e-mail\, but without it
+  access ends from 1 January 2027. If your DATEV programs are billed throug
+ h your tax adviser\, DATEV says you have no contract of your own with DATE
+ V: ask the adviser to arrange it\, and if you cannot reach them in time\, 
+ send the e-mail yourself and copy them in. Letting it end may not end ever
+ y charge: DATEV's general checklist for ending Unternehmen online says the
+  stored data is not deleted automatically and its storage goes on being ch
+ arged until it is deleted\, and that DATEV Personal has to be ended inside
+  DATEV Personal itself. Ask your tax adviser\, and delete nothing until yo
+ ur copies are checked. 4. Choose how you will write invoices from 1 Januar
+ y. DATEV's successor is DATEV Auftragswesen next\, which runs in the web b
+ rowser with nothing to install. Your tax adviser has to order it and set u
+ p your access\, so call them first. If you already use the new version of 
+ Belege online\, DATEV says the successor cannot be used with it yet and th
+ at this will be possible by the end of February 2027 at the latest: ask yo
+ ur tax adviser which version you have\, and do not count on being ready by
+  31 December. The successor takes over customers\, articles\, text blocks 
+ and delivery terms\, not your old invoices. It also lacks some functions: 
+ DATEV's comparison (help document 1029065\, changed on 23 December 2026) l
+ ists graduated prices (Staffelpreise)\, bulk e-mail (E-Mail Massenversand)
+  and foreign currency (Fremdwährung\, from the Zusatzmodul Verkauf) as no
+ t available\, and reverse-charge invoices (§13b UStG) as "In Umsetzung f
+ ür 2026" (still being built). DATEV's example price\, from its January 20
+ 26 list\, is 22.39 euros a month including DATEV Unternehmen online\; chec
+ k the current price with your tax adviser. You can also ask your tax advis
+ er about a DATEV version with accounting\, which continues. DATEV warns th
+ at this change "kann nicht wiederholt werden" (cannot be repeated) and tha
+ t payment terms\, tax numbers and credit limits stored with customers can 
+ be lost\, so do it only with your tax adviser\, after a backup and the exp
+ ort. Or use another invoicing program. DATEV says the move to its successo
+ r is possible at any time\, so if it cannot be ready by 31 December\, the 
+ export still comes first\; agree with your tax adviser how you will write 
+ invoices until then\, and ask DATEV in your e-mail whether Unternehmen onl
+ ine stays open in the meantime. 5. If you read this after 31 December and 
+ have not exported: do not count on the program still opening. Write to the
+  same DATEV address and call your tax adviser straight away. DATEV's instr
+ uctions are at go.datev.de/umstellung-mittelstand-faktura.\n\nWho can igno
+ re it: Firms where the list in step 1 shows only "Mittel. Fakt. m. RW comp
+ ."\, "Mittel. Fakt. m. RW comp. (ITU)" or "Mittelst. Faktura m. RW." (RW s
+ tands for Rechnungswesen\, accounting)\, or whose article number is 95600\
+ , 95500 or 96000: DATEV says these versions are not affected and can still
+  be used. The same goes for the DATEV Mittelstand Ergänzungspaket (98000)
+ \, used together with DATEV Kanzlei-Rechnungswesen. Firms with no DATEV pr
+ ogram on any PC that also never sign in to DATEV Unternehmen online: if on
+ ly your tax adviser works with DATEV\, there is nothing here for you to ex
+ port. If you use DATEV Unternehmen online but never had Mittelstand Faktur
+ a: DATEV's notice ties the closure to the Mittelstand Faktura package\, so
+  in our reading it is not about your contract\; if you are not sure which 
+ package you have\, ask your tax adviser. Firms that use DATEV Unternehmen 
+ online but never had Mittelstand Faktura: DATEV's notice ends the Unterneh
+ men online contract that came with the Faktura package\; if you are not su
+ re where yours came from\, ask your tax adviser. Do not go by "we get no i
+ nvoice from DATEV": DATEV says that for some clients the programs are list
+ ed on the tax adviser's invoice instead. Do not stop here either if DATEV 
+ runs on DATEV-SmartIT\, DATEV's hosted computer service: SmartIT itself co
+ ntinues\, but Mittelstand Faktura on it ends. In Austria the program (3130
+ _000 and 3130_001) is marked as ending on the same day\, but we found no s
+ eparate Austrian notice: ask DATEV.at or your tax adviser.\n\nThe vendor's
+  page: https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/
+ rund-um-die-datev-programme/kuendigungen-und-leistungsaenderungen-von-prod
+ ukten/datev-mittelstand-faktura\n\nLast checked: 24 December 2026\, 12:13 
+ UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person h
+ as reviewed it.
+URL:https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/rund
+ -um-die-datev-programme/kuendigungen-und-leistungsaenderungen-von-produkte
+ n/datev-mittelstand-faktura
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:entra-connect-sync-application-authentication-2027@lab-p018
 DTSTAMP:20261224T053857Z
 LAST-MODIFIED:20261224T053857Z
