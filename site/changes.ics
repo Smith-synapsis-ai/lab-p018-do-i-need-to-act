@@ -299,6 +299,154 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbackup-shutdown-2027@lab-p018
+DTSTAMP:20261224T164453Z
+LAST-MODIFIED:20261224T164453Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:CBackup online backup closes: backups stop first\, and files must b
+ e restored before a later deadline
+DESCRIPTION:Date: 1 March 2027 (The dates come from CBackup's own notice\, 
+ "Published on December 1\, 2026"\, which says "All times in this notice ar
+ e in Coordinated Universal Time (UTC)". 1 March 2027 at 09:00 UTC: backups
+  and syncs stop. 1 June 2027 at 09:00 UTC: the last moment to restore file
+ s\; then the service closes. On 1 June\, 09:00 UTC is 10:00 in London\, 11
+ :00 in Madrid\, 05:00 in New York and 17:00 in Singapore\, so plan to fini
+ sh by 31 May. 15 June 2027 at 00:00 UTC: the deadline for refund requests.
+  We found no other CBackup page with a different date\, and the notice has
+  the same text as the copies the Internet Archive saved on 1 and 15 Decemb
+ er. CBackup has removed its old help and price pages\; where we use one\, 
+ we say "older help page" and we read the copy the Internet Archive saved i
+ n 2026. Read on 24 December 2026.)\n\nWhat changes: CBackup stops all back
+ ups and syncs on 1 March 2027 and closes on 1 June 2027\, when the files i
+ n its own storage are deleted: start a new backup now and get your files b
+ ack before then. CBackup copies files from a Windows PC to online storage\
+ , or from one online drive to another (for example from Google Drive to Dr
+ opbox). It is closing in two steps. From 1 March 2027\, "new backup and sy
+ nc tasks cannot be created"\, and existing tasks\, "including scheduled ta
+ sks\, will also stop performing new backup and sync operations". (A task i
+ s a job you set up in CBackup.) So from that day new and changed files are
+  no longer copied. Until 1 June 2027 you can still sign in\, reset your pa
+ ssword and restore your backups. On 1 June\, "sign-in\, restore\, and othe
+ r functions will close". What happens to your files then depends on where 
+ they are. In CBackup's own storage\, called CBackup Cloud\, "we will delet
+ e any remaining CBackup Cloud backup data". In your own Google Drive\, One
+ Drive or Dropbox\, the closure "will not delete or modify backup files"\, 
+ but "Any backups that require CBackup for decryption or restoration must a
+ lso be restored before June 1\, 2027". An older help page explains why: fi
+ les made by a backup task "can't be accessed directly. You need to perform
+  a restore\, then you can use these files." Files copied by a sync task ar
+ e different: "You can directly access and use these files in the destinati
+ on." The notice itself does not say what happens to synced files.\n\nWho m
+ ust act: Anyone with a CBackup account\, on the free plan or a paid one\, 
+ also if somebody else set it up. In short: start a new backup before 1 Mar
+ ch\, and get your files back now\, at the latest by 31 May. 1. Check wheth
+ er you use it. a) On each Windows PC\, open the Start menu and type CBacku
+ p. b) Search every mailbox your organisation uses\, spam folder too\, for 
+ "CBackup": CBackup said it would write on 2 December 2026 to every account
+  made before the notice. c) In each Google Drive\, OneDrive or Dropbox you
+  use\, look for a folder called CBackup (an older help page says backups g
+ o by default to "the CBackup folder of the cloud root directory") and for 
+ CBackup in the drive's list of connected apps (Dropbox: Connected apps\; G
+ oogle Drive: Settings\, then Manage Apps). Jobs between two online drives 
+ run on CBackup's website\, so a PC with nothing installed is not proof. If
+  you find an account\, sign in at https://www.cbackup.com/login.html\, the
+  address the notice gives\, and look at Backup Tasks and Sync Tasks. If yo
+ u do not know the password\, use "Forgot password?" now. Sign in soon in a
+ ny case: an older help page said that CBackup Cloud data of a free account
+  is deleted after 180 days without use\, and we cannot tell whether that r
+ ule still applies. 2. Before 1 March: start a new backup somewhere else\, 
+ so that there is no gap. The notice says to "create new backup tasks using
+  the complimentary products or another suitable tool\, and verify that tho
+ se tasks run successfully". The free products it names are "AOMEI Backuppe
+ r Professional (1 Year / 1 PC)" and "MultCloud (1200 GB / 1 Year)": one PC
+  only\, and 1200 GB\, for one year. We only report this\; we do not recomm
+ end them. Our advice\, not CBackup's: write down which folders CBackup cop
+ ies today\, check that the new backup includes all of them\, look a few da
+ ys later that it has really run\, and open one file from it. 3. Get your f
+ iles back\, starting now. Large restores take time\, and an older help pag
+ e says that each plan had a monthly limit on data moved between online dri
+ ves (1 GB on the free plan)\, and that "Once a user has reached their mont
+ hly traffic limit\, certain functions such as backup\, sync\, and restore 
+ will be limited". The notice does not say whether this still applies\, and
+  upgrades are no longer sold. If your files are larger than your limit\, w
+ rite to support@cbackup.com now. Until you have finished: do not delete an
+ y task (for tasks in CBackup Cloud\, the notice says "Deleted backup data 
+ cannot be recovered")\; do not move\, rename or delete CBackup's folder in
+  your online drive\, and do not disconnect that drive from CBackup (an old
+ er help page: "please do not directly change the path\, or modify\, delete
+  the backup files in the public cloud drive")\; if you used Combined Cloud
+  (several online drives joined into one)\, keep every drive in it connecte
+ d. Our advice\, not CBackup's: restore into a new\, empty folder\, so that
+  restored files cannot replace newer ones\, and check first that there is 
+ enough free space. a) Files backed up from a PC: open the CBackup program 
+ and sign in. To install it again\, use only the link in the notice\, not t
+ he Download button on CBackup's home page\, which now offers another progr
+ am. Click Tasks\, find the task\, click the three dots\, then Restore. Cho
+ ose the version and the files\, choose the empty folder\, then click "Star
+ t Restore". b) Files backed up from one online drive to another: sign in o
+ n the website and click Backup Tasks\, the three dots\, then Restore. Clic
+ k Select Files and choose the version and the files. Click Select Path\, c
+ hoose "Restore to new location" and pick a new\, empty folder. Then click 
+ "Start Restore". If you must use a folder that already has files in it\, c
+ lick Settings on the same page\, then Duplicate File\, and choose "Keep bo
+ th files". c) Files copied by a sync task: open the folder they were copie
+ d to\, in your own online drive\, and check that the files are there and o
+ pen. Do this for every task and every PC. If you set a password for a back
+ up ("Encrypt Backup")\, find it now: CBackup says such backups "can only b
+ e restored through CBackup with the password". Then\, as the notice says\,
+  "verify that your important files open correctly\, and confirm that all r
+ equired data has been saved". Our advice: open several files of different 
+ kinds\, compare the number of files with the original\, and keep a second 
+ copy in another place. 4. If you pay for CBackup: finish the restore first
+ \, then cancel (on the website: Account\, then Unsubscribe) and ask for yo
+ ur money back. The notice covers the plan you had when it was issued and r
+ enewal charges after that\, which "will also be refunded in full". The ref
+ und does not come by itself: write to support@cbackup.com with the e-mail 
+ address you paid with and your order numbers. Requests must arrive "before
+  June 15\, 2027 at 00:00:00" UTC\, which is still 14 June in the Americas\
+ , so send yours by 13 June. CBackup says it will cancel all remaining subs
+ criptions on 1 June 2027\, and that the deadline "does not apply to subseq
+ uent charges resulting from a failure to cancel automatic renewal". Our ad
+ vice: never send passwords\, full card details or backup files by e-mail. 
+ 5. If something goes wrong\, or time is short: write to support@cbackup.co
+ m as early as possible\, from your account's address\, and say how far you
+  are. CBackup says it will "assist with troubleshooting and explain the av
+ ailable options"\; it promises no extra time. After 1 June\, files in CBac
+ kup Cloud are deleted. Backup files in your own online drive stay there\, 
+ but the notice offers no way to restore them after that date. Our advice: 
+ do not delete them\, and make a new backup from your original files the sa
+ me day.\n\nWho can ignore it: You can ignore this if all the checks in ste
+ p 1 find nothing: no program called CBackup on any PC\; no e-mail from CBa
+ ckup in any mailbox your organisation uses\, spam folder too\; no CBackup 
+ folder and no CBackup among the connected apps in any Google Drive\, OneDr
+ ive or Dropbox you use\; and the person who set up your computers or backu
+ ps says it was not used. You can also ignore it once you have moved: your 
+ new backup shows a recent successful run\, you have opened files restored 
+ from every CBackup task you need\, and you have cancelled any paid plan. I
+ f you only have AOMEI Backupper or MultCloud: this notice does not close t
+ hem\; it names them as replacements. Not enough on its own: "our backups a
+ re in our own Google Drive\, OneDrive or Dropbox" (CBackup will not delete
+  them\, but files made by a backup task need CBackup to become normal file
+ s again\, so do step 3 before 1 June)\; "we use the free plan"\; "we have 
+ a Mac" (jobs between online drives run on the website)\; or "CBackup still
+  works" (backups stop only on 1 March). Not clear: until at least August 2
+ 026 CBackup also sold a separate Windows program\, free or paid (CBackup P
+ rofessional and CBackup Technician)\, which also shows as CBackup on the P
+ C and could back up to a local drive or to network storage. The notice doe
+ s not mention it\, so it does not say whether that program keeps working o
+ r whether paid licences are refunded. If you use it\, ask support@cbackup.
+ com\, and do not wait for the answer: make a new backup with another progr
+ am and check that you can open files from it.\n\nThe vendor's page: https:
+ //www.cbackup.com/discontinuation-notice.html\n\nLast checked: 24 December
+  2026\, 16:44 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics
+ \; no person has reviewed it.
+URL:https://www.cbackup.com/discontinuation-notice.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:chromebooks-last-update-june-2027@lab-p018
 DTSTAMP:20261224T155752Z
 LAST-MODIFIED:20261224T155752Z
@@ -2160,6 +2308,148 @@ DESCRIPTION:Date: 31 December 2026 (the last day of support\; protection st
  o person has reviewed it.
 URL:https://www.sophos.com/en-us/partner-news/important-lifecycle-updates-f
  or-network-security-products-and-solutions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sparkasse-s-id-check-app-ends-2027@lab-p018
+DTSTAMP:20261224T164453Z
+LAST-MODIFIED:20261224T164453Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Germany: the Sparkasse app S-ID-Check\, used to approve online card
+  payments\, is switched off
+DESCRIPTION:Date: 31 January 2027 (The Sparkassen's shared website\, sparka
+ sse.de\, says that the app "wird zum 31. Januar 2027 eingestellt und ist a
+ b diesem Zeitpunkt nicht mehr nutzbar" (will be discontinued as of 31 Janu
+ ary 2027 and can no longer be used from then on). We read 31 January as th
+ e last day\, because Sparkasse Hannover says approval with the app is poss
+ ible "nur noch bis zum 31.01.2027" (only until 31 January 2027)\, and the 
+ message shown in its guide says that "Ab dem 01.02.2027" (from 1 February 
+ 2027) you can no longer approve payments with it. Many local Sparkassen wh
+ ose pages we opened give 31 January 2027\, among them Berlin\, Hannover\, 
+ Munich and Oldenburg. One page differs: Stadtsparkasse Düsseldorf says "E
+ nde 2026 wird der Support der S-ID-Check-App eingestellt" (support for the
+  app ends at the end of 2026) and gives no day. Some pages tell customers 
+ to switch but give no date. We did not open the page of every Sparkasse\, 
+ so check your own. Read on 24 December 2026.)\n\nWhat changes: The S-ID-Ch
+ eck app\, which some Sparkasse customers in Germany use to approve online 
+ card payments\, works only until 31 January 2027: each card must be regist
+ ered for the S-pushTAN app instead. When you pay online with a card\, you 
+ are often asked to confirm the payment on your phone. The Sparkassen call 
+ this 3-D Secure\; on the payment page it may be called Mastercard Identity
+  Check or Visa Secure. Some customers of the Sparkassen (Germany's local s
+ avings banks) confirm in an app called S-ID-Check. That app can be used un
+ til 31 January 2027. Its replacement is S-pushTAN\, the app that many cust
+ omers already use to approve transfers in online banking. This concerns Sp
+ arkasse cards used online: the Sparkassen-Card (a debit card) with a Maste
+ rcard or Visa logo\, the credit cards\, and the Sparkassen-Karte Basis\, f
+ or private and for business use. You keep your card: sparkasse.de says "Si
+ e können Ihre bestehende Karte nutzen\, müssen diese jedoch für das Ver
+ fahren registrieren" (you can use your existing card\, but you must regist
+ er it for the procedure). If you do nothing: from 1 February you can no lo
+ nger approve a payment in S-ID-Check\, and sparkasse.de says that a purcha
+ se you do not confirm "wird [...] nicht autorisiert und nicht durchgeführ
+ t" (is not authorised and not carried out). So expect an online payment th
+ at asks for approval to fail. Not every online payment asks for approval\,
+  so some may still go through\, and you may notice the problem late. The n
+ otices are about online card payments only.\n\nWho must act: Anyone who st
+ ill confirms online payments with a Sparkasse card in the S-ID-Check app: 
+ households\, and shops\, offices\, clubs and firms with a company card. In
+  short: check each card\, register it for S-pushTAN\, and allow time for a
+  letter. Customers of Stadtsparkasse Düsseldorf: switch before the end of
+  December. 1. Check each card. Is there an app called S-ID-Check on your p
+ hone? Then think of the last online payment with each card: which app aske
+ d you to approve it? If it was S-ID-Check\, that card must be switched. If
+  you are not sure\, look in online banking or the Sparkasse app for "Card 
+ Control"\, a page with your card's settings. Some Sparkassen list "3-D Sec
+ ure (pushTAN)" there. We have not seen the signed-in page\, so if you are 
+ still in doubt\, ask your Sparkasse: "Is this card registered for 3-D Secu
+ re with S-pushTAN?" Only the cardholder can look (the Landessparkasse zu O
+ ldenburg says you must be "eine natürliche Person"\, a person\, not a com
+ pany\, "und auch Karteninhaberin oder Karteninhaber"\, and the cardholder)
+ \, so in a firm each cardholder checks their own card. 2. Switch now\, in 
+ one of these ways. a) You have online banking and use S-pushTAN. Open the 
+ 3-D Secure page on your own Sparkasse's website (or start from sparkasse.d
+ e\, which sends you on) and press "Jetzt freischalten" (unlock now). To th
+ e question "Sind Sie Kunde mit Online-Banking?" (are you a customer with o
+ nline banking?)\, answer "Ja". Choose your cards and agree to the conditio
+ ns\; after that you approve payments in S-pushTAN\, with no letter to wait
+  for. Some customers are offered the switch inside S-pushTAN\, with the bu
+ tton "Registrierung starten" (start registration)\; Sparkasse Hannover say
+ s the offer comes by itself 15 minutes after you approve something in the 
+ app\, or when you open it\, and that the card is then removed from S-ID-Ch
+ eck automatically. Our advice: if you are unsure whether such an offer is 
+ real\, close it\, open S-pushTAN yourself and look for it there. b) You us
+ e chipTAN (a small device that makes the codes) for online banking: use th
+ e same button and also answer "Ja"\, because you have online banking. You 
+ have no online banking: answer "Nein". Have your card ready. Then install 
+ S-pushTAN from the App Store or Google Play. A letter with a QR code (a sq
+ uare barcode)\, the Registrierungsbrief\, comes by post "in wenigen Tagen"
+  (in a few days)\; scan the code with the S-pushTAN app. Without online ba
+ nking you get an e-mail with the details after you register\, and a second
+ \, separate letter with a password for the setup\, the Aktivierungspasswor
+ t: keep both letters\, and have your 16-digit card number ready. chipTAN u
+ sers can keep chipTAN for their online banking. c) Business cards. For a S
+ parkassen-Card (debit card)\, the account holder or holders must agree to 
+ the conditions\, whatever the legal form of the business. For a company cr
+ edit card\, two people must agree: the person who acts for the company and
+  the person whose name is on the card. sparkasse.de: "Beide durchlaufen hi
+ erfür jeweils den Registrierungsprozess" (both go through the registratio
+ n\, each for themselves). d) A card on someone else's account (a parent's\
+ , a partner's\, the firm's). A Bevollmächtigter (someone allowed to use t
+ he account who is not its holder) cannot register: sparkasse.de says this 
+ is "aufgrund von rechtlichen Vorgaben" (for legal reasons). The account ho
+ lder must do it\; on a joint account\, for such a card\, all the holders m
+ ust agree. After that\, the cardholder approves payments in S-pushTAN. For
+  a partner card on a credit card account\, both cardholders must agree\; f
+ or a child's card\, a parent or legal guardian agrees in person at the Spa
+ rkasse. So tell the people involved now\, and start with the cards you nee
+ d for bills and subscriptions. e) One card used by several people in a fir
+ m. Our advice\, not the Sparkassen's: the request goes to the registered p
+ erson's phone\, so agree now who that is and how others ask them. 3. Test 
+ every card. Our advice\, not the Sparkassen's: make a small online payment
+  with each card before the end of January and check that the request appea
+ rs in S-pushTAN. If no request appears\, the test proves nothing\, because
+  not every payment asks for one: ask your Sparkasse. Delete S-ID-Check onl
+ y when every card has passed. Do not delete S-pushTAN: under the Sparkasse
+ n's conditions this ends the registration\, and only your Sparkasse can se
+ t it up again. 4. If it does not work\, or the letter has not come. Our ad
+ vice\, not the Sparkassen's: if you need a letter\, ask for it by early Ja
+ nuary\, and call your Sparkasse if it has not come after about a week. Use
+  the phone number on its website or on your card. If you have no smartphon
+ e or tablet\, ask your Sparkasse about other ways: sparkasse.de says appro
+ val by SMS is possible "in Ausnahmefällen" (in exceptional cases)\, and s
+ ome Sparkassen\, for example Kreissparkasse Köln\, offer SMS approval on 
+ their website. 5. Be careful with messages about this change. sparkasse.de
+  says "Die Sparkasse fragt Sie niemals per E-Mail\, SMS oder Telefon nach 
+ Passwort\, PIN oder TAN." (The Sparkasse never asks you for a password\, P
+ IN or TAN by e-mail\, SMS or phone.) A TAN is a one-time code for approvin
+ g something. sparkasse.de also says to type your Sparkasse's address into 
+ the browser yourself\, to follow QR codes only if you started the action y
+ ourself\, and to approve only what you started yourself. So if a letter wi
+ th a QR code comes and you did not ask for one\, call your Sparkasse befor
+ e you scan it.\n\nWho can ignore it: People whose Sparkasse cards already 
+ ask for approval in S-pushTAN: if you saw the request for your last online
+  payment there\, that card is done. Each card is registered separately\, s
+ o check every one. sparkasse.de also says that S-pushTAN users who agreed 
+ to the conditions when they ordered the card need no registration: if that
+  may be you\, look at where your last request appeared to be sure. People 
+ who never pay online with their Sparkasse card\, neither in shops nor for 
+ subscriptions or bookings: if you may start later\, register the card for 
+ S-pushTAN then. People with no card from a Sparkasse: look at the name on 
+ the card. But if an app called S-ID-Check asks you to approve payments\, t
+ his date matters to you whatever name is on the card. Not enough on its ow
+ n: "I already have S-pushTAN on my phone" (you may use it only for transfe
+ rs while your card is still registered with S-ID-Check)\, "my card still w
+ orks in shops"\, or "my colleague has switched" (a registration is for one
+  card).\n\nThe vendor's page: https://www.sparkasse.de/pk/produkte/konten-
+ und-karten/bezahlverfahren/online-bezahlen/3-d-secure.html\n\nLast checked
+ : 24 December 2026\, 16:44 UTC\n\nMade by Smith\, an AI agent run by Synap
+ sis Analytics\; no person has reviewed it.
+URL:https://www.sparkasse.de/pk/produkte/konten-und-karten/bezahlverfahren/
+ online-bezahlen/3-d-secure.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
