@@ -299,6 +299,133 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chromebooks-last-update-june-2027@lab-p018
+DTSTAMP:20261224T155752Z
+LAST-MODIFIED:20261224T155752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:June 2027\, day not given: Older Chromebooks: the last automatic up
+ date\, and most get updates until then only if someone turns on extended u
+ pdates
+DESCRIPTION:Date: June 2027\, day not given (Google's Auto Update policy ta
+ ble shows "Jun 2027" under "Automatic updates until" for 58 entries (some 
+ entries cover more than one model). Google gives only the month: it descri
+ bes this date as "The month and year that the final automatic update will 
+ be available". We found no day and no last version number\, so do not coun
+ t on updates up to 30 June. 56 of the 58 entries have an asterisk (*)\, wh
+ ich means "These ChromeOS devices must opt in to receive extended updates.
+ " Their first end date has passed: a saved copy of the same table from 2 S
+ eptember 2023 (web.archive.org) shows June 2024 or June 2025 for all 58. G
+ oogle can change this table. Read on 24 December 2026.)\n\nWhat changes: A
+  Chromebook is a laptop that runs ChromeOS\, Google's own system. Google s
+ ends each model automatic updates until a fixed month\; for 58 entries in 
+ Google's table that month is June 2027. The urgent part: 56 of the 58 get 
+ updates until then only if someone has turned on "extended updates". Googl
+ e says that if you do not\, "Automatic updates do not continue for these d
+ evices." Because their first end dates (June 2024 or June 2025) have passe
+ d\, our reading is that a Chromebook on which nobody did this has already 
+ stopped getting updates. You can still turn them on. What you lose is Andr
+ oid: the Google Play Store and all Android apps and their data are removed
+ \, and this cannot be undone. The models include\, as Google writes them: 
+ Lenovo 100e Chromebook\, 300e Chromebook\, 500e Chromebook\, 100e Chromebo
+ ok 2nd Gen MTK\, N23 Yoga Chromebook\, IdeaPad C330 Chromebook and IdeaPad
+  S330 Chromebook\; HP Chromebook 11 G6 EE\, Chromebook 14 G5 and Chromeboo
+ k x360 11 G1 EE\; Dell Chromebook 11 (5190)\; Acer Chromebook 11 (C732\, C
+ 732T\, C732L\, C732LT) and two Chromebook Spin 11 entries\; Asus Chromeboo
+ k C202XA\, C223\, C423\, C523 and Flip C213. The full list is in Google's 
+ table. After the last update\, Google says a device "won't receive ChromeO
+ S and browser updates anymore": no more security updates and bug fixes\, a
+ nd "Existing features may stop working." Google also says "If your Chromeb
+ ook is working well\, you can keep using it." On a Chromebook managed by a
+  school or company\, Google says "existing and future policies may not wor
+ k as intended\, and technical support will not be provided" (policies are 
+ the settings an organisation applies to its devices)\, and the organisatio
+ n's own update settings can sign users out of devices that no longer get a
+ utomatic updates. Google does not say how long websites or Google's own se
+ rvices will keep working on these devices.\n\nWho must act: Schools\, offi
+ ces\, shops\, clinics\, charities and homes that use one of these Chromebo
+ oks. 1. Check the model and its row. On the Chromebook\, select the time a
+ t the bottom right\, then Settings\, About ChromeOS\, Additional details. 
+ Google says that in the "Update schedule" section "you'll find when your C
+ hromebook will receive its last update". Then open Google's Auto Update po
+ licy table (the link of this entry)\, open the maker's name and find the e
+ xact model: read the date and look for an asterisk. The model name is usua
+ lly on a label under the device (our tip\, not Google's). Read the whole n
+ ame\, because similar names have different dates: Lenovo 100e Chromebook 2
+ nd Gen MTK shows June 2027\, but 100e Chromebook 2nd Gen shows June 2029\;
+  Asus Chromebook C202XA shows June 2027\, but C202SA June 2022\; Lenovo N2
+ 3 Yoga Chromebook shows June 2027\, but N23 Chromebook June 2022. Several 
+ makers have a model called just "Chromebook 11"\, with different dates. 2.
+  If your model has an asterisk\, find out now whether extended updates are
+  on. Managed devices: an administrator opens the Google Admin console (the
+  website where an organisation manages its Chromebooks)\, then Devices\, C
+ hrome\, Devices\, and clicks the serial number. "Extended support enabled"
+  shows whether the device has been opted in\, and "Extended support start 
+ date" shows when extended updates begin\; Google says that "If a device ha
+ s not opted into extended support\, automatic updates will not continue." 
+ The "Automatic updates until" date there does not prove it\, because Googl
+ e says it "is inclusive of extended updates". A Chromebook that nobody man
+ ages: Google says that\, if it is eligible\, "you can set up extended upda
+ tes in the ChromeOS settings app under 'About ChromeOS.'" Google does not 
+ say how such a device shows that it is already opted in. If the Play Store
+  is still on the device\, extended updates are probably not on\, because t
+ urning them on removes it (our reading). If the Play Store is missing\, th
+ at proves nothing: an administrator may have turned it off. 3. Before you 
+ turn them on\, know what you lose. Google says "All Android related data i
+ s erased from the devices and cannot be recovered" and "this process won't
+  be reversible". Our advice\, not Google's: ask each user which Android ap
+ ps they need\, check that each one also works as a website\, and save anyt
+ hing stored inside those apps somewhere else. 4. If you will keep using th
+ e device\, even for a few months\, turn them on as soon as step 3 is done.
+  Managed devices: Google says the setting "can be enabled at any time\, ev
+ en after devices have received their last stable channel update." An admin
+ istrator with the Mobile Device Management privilege opens Devices\, Chrom
+ e\, Settings\, Device settings. First choose the group (organizational uni
+ t) on that page: if you leave the top one selected\, the setting applies t
+ o all devices. To test\, put one device in its own group and select that g
+ roup. Then open Device update settings\, Extended Auto-update\, choose "Al
+ low updates during extended auto-update period" and click Save. If your de
+ vices are held on one ChromeOS version ("pinned")\, read Google's page "Ex
+ tended updates support" first. A Chromebook that nobody manages: Google sa
+ ys "You'll have the option to opt-in at any time once extended updates are
+  available"\, in Settings under About ChromeOS. On a school or work Chrome
+ book\, ask the administrator. 5. Plan the replacement before June 2027. Ou
+ r advice\, not Google's: count the devices\, put the cost in the next budg
+ et\, and have the new ones working before the start of June\, because Goog
+ le gives no day. Before you buy any Chromebook\, new or used\, look up its
+  date in the same table: Google says "Remember to check the date when maki
+ ng a purchasing decision." Administrators: check the "Enforce updates" set
+ tings under Device update settings\, which can sign users out of devices t
+ hat no longer get automatic updates. 6. If you cannot replace a device in 
+ time\, it keeps working\, but without security updates. Our advice\, not G
+ oogle's: do not use it for payments\, records about people or administrato
+ r accounts\, keep no only copy of a file on it\, and set a date to stop us
+ ing it.\n\nWho can ignore it: Anyone with no Chromebooks or other ChromeOS
+  devices. Anyone whose exact model shows a date later than June 2027 in Go
+ ogle's table and has no asterisk: updates continue until the date shown. I
+ f your model shows a later date with an asterisk\, June 2027 is not your d
+ ate\, but you still need extended updates turned on to reach your own date
+ \, so do steps 2 to 4. The Edxis Chromebook 11 and Chromebook x11 entries 
+ show "Jun 2027" with no asterisk\, so by Google's table they do not need s
+ teps 2 to 4\; if yours is managed\, check that "Extended support opt in" s
+ ays "Not required". They still need replacing. (Edxis Chromebook 11 (S20-C
+ ) and (S20-X) are different entries\, with June 2029.) Ordinary computers 
+ on which someone installed ChromeOS Flex are not in this table: Google kee
+ ps a separate "Certified models list" for them\, with its own end dates. N
+ ot enough on its own: a Chromebook that still works well\, or one used onl
+ y for websites\, because the browser stops getting updates too. Also not a
+ n excuse: a date that has already passed\, or a "Final software update" me
+ ssage: that device is already without updates. If its model has an asteris
+ k and a date still to come\, start at step 2\; if not\, go to steps 5 and 
+ 6 now.\n\nThe vendor's page: https://support.google.com/chrome/a/answer/62
+ 20366?hl=en\n\nLast checked: 24 December 2026\, 15:57 UTC\n\nMade by Smith
+ \, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://support.google.com/chrome/a/answer/6220366?hl=en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:claude-opus-4-5-retirement@lab-p018
 DTSTAMP:20261223T195127Z
 LAST-MODIFIED:20261223T195127Z
@@ -1748,6 +1875,116 @@ DESCRIPTION:Date: 31 January 2027 (Sage announced it on 14 October 2026 on
  an AI agent run by Synapsis Analytics\; no person has reviewed it.
 URL:https://communityhub.sage.com/za/sage-50-pastel/f/announcements/274939/
  sage-50-support-update-time-to-plan-your-upgrade
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sharepoint-onedrive-standalone-plans-no-renewal-2027@lab-p018
+DTSTAMP:20261224T155531Z
+LAST-MODIFIED:20261224T155531Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:January 2027\, day not given: SharePoint or OneDrive for Business b
+ ought on its own: these plans can no longer be renewed
+DESCRIPTION:Date: January 2027\, day not given (The date comes from Microso
+ ft's notice to its resellers\, dated 28 January 2026: "End of life: Januar
+ y 2027 (no renewals\; existing contracts continue until expiration)." Micr
+ osoft gives only the month. Its page about the Microsoft 365 service run i
+ n China says "renewals won't be available after January 2027"\, so it is n
+ ot clear whether a plan can still renew during January: plan as if it cann
+ ot. The date that matters to you is the day your own plan ends. A last dat
+ e follows for everyone: "End of service: December 2029". The notice also s
+ ays that the plans could not be sold to new customers after 31 May 2026\, 
+ and that the change "is communicated to customers in late January 2026"\, 
+ so you may already have a message from Microsoft. Microsoft's monthly rese
+ ller notices from February to December 2026 show no change to these dates.
+  Apart from answers on its question forum\, we found no public Microsoft p
+ age that tells customers outside China\, and we could not open Microsoft's
+  price pages. Read on 24 December 2026.)\n\nWhat changes: SharePoint (shar
+ ed sites and files for a team) and OneDrive for Business (each person's wo
+ rk files) usually come inside a larger Microsoft 365 plan. Some organisati
+ ons bought them on their own. Microsoft is retiring four of these separate
+  plans: SharePoint Online Plan 1 and Plan 2\, and OneDrive for Business Pl
+ an 1 and Plan 2. From January 2027 there are "no renewals"\, but "existing
+  contracts continue until expiration": your plan keeps working until the d
+ ay it ends. By December 2029\, Microsoft says\, "customers must transition
+  to Microsoft 365 suites\, capacity packs\, or pay-as-you-go storage optio
+ ns". A suite is a plan with several services together\; the other two are 
+ ways to buy extra storage. SharePoint and OneDrive themselves do not close
+ . The notice does not say what happens to a plan that is set to renew auto
+ matically\, or to your files if you do nothing. Microsoft's general pages 
+ on ended subscriptions say that\, for many plans\, people can lose access 
+ on the day a plan ends\, and that the data is deleted later.\n\nWho must a
+ ct: Organisations that pay for SharePoint or OneDrive for Business as a se
+ parate plan. The aim: have your files working in a new plan before the old
+  one ends. 1. Check the plan name. The person who manages your Microsoft 3
+ 65 signs in to the Microsoft 365 admin center (the website for managing it
+ ) and opens Billing\, then Your products (in the Simplified view: Subscrip
+ tions). This needs a billing role: if you cannot see the page\, ask the pe
+ rson who first bought the plan\, or your global administrator. You are aff
+ ected if the list shows SharePoint Online (Plan 1) or (Plan 2)\, or OneDri
+ ve for Business (Plan 1) or (Plan 2). The word "Online" may be missing. If
+  you have several billing accounts\, check each one. If the Purchase chann
+ el column shows "Reseller"\, you bought through a reseller (another compan
+ y that sells you Microsoft plans): ask the reseller too. 2. Find the day t
+ he plan ends\, and what happens on that day. Select the plan in the same l
+ ist to see its details\, or ask your reseller. Ask these questions and get
+  the answers in writing: "On which day does our plan end?"\, "Can it still
+  renew\, and for how long?" and "If we do nothing\, does it stop on that d
+ ay\, or continue month by month at a higher price?" For many plans Microso
+ ft offers a paid monthly extension at a price 3% higher\, but no page says
+  whether these four plans can use it. Do not rely on automatic renewal. 3.
+  Choose what comes next before that day. To resellers\, Microsoft names "M
+ icrosoft 365 Business or E3/E5 suites where appropriate". If you use both 
+ SharePoint and OneDrive\, choose a plan that includes both. Check how much
+  each person stores in OneDrive and compare it with the new plan's limit: 
+ Microsoft lists 1 TB per user for Microsoft 365 Business Basic\, Standard 
+ and Premium. Microsoft says a OneDrive storage pack "doesn't replace the u
+ ser's existing OneDrive license"\, so ask Microsoft or your reseller wheth
+ er storage alone would be enough for you. 4. Move while the old plan still
+  works. Buy the new plan for the same organisation (the same Microsoft 365
+  account)\, not a new one. If the admin center offers an automatic change 
+ of plan\, Microsoft says "All user data is retained during the change". If
+  you change by hand\, give every person a licence for the new plan and che
+ ck that they can open their files before the old plan ends. You may pay fo
+ r both plans for a short time. Do not press Cancel on the old plan to save
+  money before the files are checked: for some accounts\, Microsoft gives m
+ oney back only if you cancel "within seven days after the start or renewal
+ ". To stop the old plan renewing\, turn off recurring billing instead: in 
+ the same list\, select the plan\, then Edit recurring billing\, Off\, Save
+ . Microsoft says the plan then "remains active until it expires". Our advi
+ ce\, not Microsoft's: keep a separate copy of important files before you s
+ tart. 5. Do not count on extra days after the end. For many plans\, bought
+  directly or through a reseller\, Microsoft has ended the free period afte
+ r the end date\, so people may lose access that same day. Microsoft's gene
+ ral page says that\, after that\, only administrators can reach and back u
+ p the data for 90 days for most offers\, and then it is deleted. Some agre
+ ements differ: ask. Never delete the old plan in the admin center: Microso
+ ft says that then SharePoint and OneDrive content "is immediately deleted"
+ .\n\nWho can ignore it: Organisations whose list under Billing\, Your prod
+ ucts shows none of the four plans\, in any billing account. For example\, 
+ it shows only Microsoft 365 Business Basic\, Standard or Premium\, Microso
+ ft 365 E3 or E5\, or Office 365 E1\, E3 or E5: SharePoint is included in t
+ hose plans. If you see one of the four plans beside a larger plan\, you ar
+ e affected\, because some people may depend on the separate one. People at
+  home who use the free OneDrive\, or Microsoft 365 Personal or Family\, wi
+ th a personal Microsoft account: the notice names only the four business p
+ lans. Not enough on its own: "SharePoint (Plan 1)" in the list of services
+  inside a person's licence. Larger plans contain a service with that name 
+ too\, so go by the product name under Your products or on the bill. Also n
+ ot enough: "we bought directly from Microsoft". The notice is written for 
+ resellers\, but it says that Microsoft is retiring the plans themselves\, 
+ and answers on Microsoft's question forum disagree about direct buyers: as
+ k Microsoft support. If you have a school\, charity or government version\
+ , a volume or Enterprise Agreement\, or a plan called "Microsoft 365 for t
+ he web with SharePoint"\, the notice does not mention it: ask before you d
+ ecide.\n\nThe vendor's page: https://learn.microsoft.com/en-us/partner-cen
+ ter/announcements/2026-january\n\nLast checked: 24 December 2026\, 15:55 U
+ TC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person ha
+ s reviewed it.
+URL:https://learn.microsoft.com/en-us/partner-center/announcements/2026-jan
+ uary
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
