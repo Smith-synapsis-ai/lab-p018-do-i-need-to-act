@@ -1826,6 +1826,128 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:paypal-website-payments-standard-buttons@lab-p018
+DTSTAMP:20261224T180222Z
+LAST-MODIFIED:20261224T180222Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:January 2027\, day not given: PayPal: old "Buy Now" and "Add to Car
+ t" website buttons get security fixes only\; PayPal may switch them off af
+ ter 1 January 2028
+DESCRIPTION:Date: January 2027\, day not given (Two dates. January 2027: th
+ e period with security fixes only starts\; PayPal gives the month\, not a 
+ day. After 1 January 2028: "PayPal may retire WPS anytime after January 1\
+ , 2028." (WPS is Website Payments Standard\, PayPal's name for these old b
+ uttons\; "retire" means switch off.) That is not a fixed day\, and not a p
+ romise either: PayPal's general rule says such products "may be retired so
+ oner due to security or compliance issues". Both dates moved by one year: 
+ a copy of the same page saved by the Internet Archive on 11 June 2026 said
+  January 2026 and "anytime after January 1\, 2027"\, and some guides on ot
+ her websites still give the earlier dates. PayPal's page was last updated 
+ on 11 December 2026. It is written for partners (companies whose platforms
+  take PayPal payments for other businesses)\, but it describes the change 
+ to the buttons in general and says PayPal will contact "affected merchants
+ ". We found no PayPal notice for shops that gives a date\; some of PayPal'
+ s help pages did not open for us. PayPal's general lifecycle page (updated
+  17 August 2026) says support for "older integrations" is being phased out
+ \, "with full completion set for the end of 2026". It does not name these 
+ buttons itself\, but PayPal's page for them links to it and already labels
+  them "deprecated". The newer page gives dates for these buttons\, so we f
+ ollow it. Read on 24 December 2026.)\n\nWhat changes: PayPal's old "Buy No
+ w" and "Add to Cart" website buttons are not switched off in January 2027:
+  PayPal says they will "continue to function but will only receive critica
+ l security updates". PayPal calls them Website Payments Standard (WPS) or 
+ PayPal Payments Standard. From January 2027 there are "No new features or 
+ enhancements" and no fixes for problems that are not about security\, and 
+ new websites should not use them. After 1 January 2028 PayPal may switch t
+ hem off at any time\, and it gives no day. So\, by PayPal's page\, nothing
+  stops in January 2027\, but 2027 is the year to replace the buttons\, and
+  a shop or form plugin that uses them may stop sooner. PayPal names two bu
+ ttons\, "Buy Now" and "Add to Cart"\; our reading is that "Pay Now" and "V
+ iew Cart" are included\, because PayPal's other pages treat them as the sa
+ me types. PayPal says: "The Donations and Subscribe buttons will remain un
+ affected." Its page does not mention Automatic Billing buttons: if you use
+  one\, ask PayPal.\n\nWho must act: Any organisation whose website takes p
+ ayments with PayPal's old "Buy Now"\, "Pay Now" or "Add to Cart" buttons\,
+  or through a shop or form plugin (an add-on for your website) that uses "
+ PayPal Standard". If you pasted the buttons into your pages yourself\, you
+  have time: check now and replace them during 2027. If a plugin makes the 
+ button\, ask its maker this week (step 3). 1. Check your website. PayPal's
+  guide says to search the page's code for "paypal.com/cgi-bin/webscr". Our
+  advice on how: on a computer\, open a page with a PayPal button\, right-c
+ lick an empty part of the page and choose "View page source"\, then press 
+ Ctrl+F (Cmd+F on a Mac) and search for cgi-bin/webscr. If you find it\, lo
+ ok nearby for the word "cmd" and read the value after it: _xclick is Buy N
+ ow or Pay Now\; _cart is a cart button (if a separate shop program makes t
+ he cart\, do step 3)\; _donations is Donate\; _xclick-subscriptions is Sub
+ scribe\; _s-xclick can be any of these\, often a button saved in your PayP
+ al account (step 2). Go by the code\, not the words on the button: a butto
+ n that says Donate but has _xclick in its code is a Buy Now button. Do thi
+ s on every page that sells something\, including the last step of an order
+ . If a plugin makes your PayPal payments\, this search can find nothing ev
+ en when the old system is used: do step 3. Our advice: also look for old P
+ ayPal payment links in your e-mails\, newsletters and PDF files. 2. Check 
+ your PayPal account. An older PayPal help page (a copy saved in August 202
+ 5) says: "Go to our PayPal Buttons page" (https://www.paypal.com/buttons)\
+ , then "Click View your saved buttons". Note each button\, its price and o
+ ptions\, and where it is used. A saved button is not always an old one: th
+ e code on your page decides. 3. Check your shop or form plugin. Our advice
+ \, not PayPal's: in its payment settings\, look for "PayPal Standard"\, "P
+ ayPal Payments Standard" or "Website Payments Standard"\, and ask its make
+ r until when it will work and what replaces it. A maker can stop earlier t
+ han PayPal: Gravity Forms\, for example\, says payments through its PayPal
+  Payments Standard Add-On "will fail" after January 2027. That page uses P
+ ayPal's earlier dates\, but follow the maker and move now. With a plugin\,
+  do not paste new buttons yourself: follow the maker's instructions. 4. Re
+ place the buttons. For buttons on your own website\, PayPal's guides recom
+ mend "Payment Links & Buttons"\, and for a cart the "PayPal Shopping Cart 
+ Button"\; you make both in your PayPal business account. First save a full
+  copy of your website: PayPal says "we strongly recommend creating a full 
+ backup". Make one new button for each product\, then put the new code wher
+ e the old code was. With a cart\, change all cart buttons on the same day:
+  PayPal says "different button types cannot share the same cart". PayPal's
+  guides\, which you can send to the person who looks after your website\, 
+ are at https://developer.paypal.com/upgrade/wps/overview/ 5. Test every ne
+ w button before customers use it. PayPal's advice: open the page in a priv
+ ate browser window\, then "Have a friend test the transaction using their 
+ buyer account and refund the test payment afterward". Our advice: check th
+ e price\, the delivery cost\, the tax and the currency\, and check that an
+ ything that happens after a payment (a confirmation e-mail\, a download\, 
+ an order in your shop system) still happens. 6. Watch for news. PayPal say
+ s it "will communicate directly with affected merchants at key milestones"
+ . Our advice: make sure that the e-mail address in your PayPal account is 
+ one that somebody reads\; do not follow links in e-mails about this\, but 
+ type paypal.com yourself\; and plan to finish by autumn 2027\, reading Pay
+ Pal's page again then\, because the dates have already moved once.\n\nWho 
+ can ignore it: People who only pay with PayPal\, or send money to friends:
+  this change is about buttons on sellers' websites. Organisations whose on
+ ly PayPal buttons are Donate or Subscribe in their code (_donations or _xc
+ lick-subscriptions in step 1): PayPal says they "will remain unaffected". 
+ Check every page for a Buy Now or cart button too\, for example for ticket
+ s or courses\, and look again in a year: PayPal's technical pages for the 
+ old Donate and Subscribe buttons also carry the label "deprecated" (still 
+ working\, but not for new websites)\, without a date. Sites that already u
+ se PayPal's newer buttons and have no plugin making PayPal payments: the p
+ age source shows components=hosted-buttons (newer payment buttons)\, paypa
+ l-add-to-cart-button (newer cart) or links containing paypal.com/ncp/\, an
+ d a search for cgi-bin/webscr finds nothing on any page that sells somethi
+ ng\, including the last step of an order. Organisations that take no PayPa
+ l payments on a website\, in a link or through a plugin. Not enough on its
+  own: "our button still works" (PayPal says it will go on working for now)
+ \; "PayPal has not written to us"\; "we did not find the text on our home 
+ page" (the button may be on another page\, or appear only at the end of an
+  order)\; and "the search found nothing"\, if a shop or form plugin makes 
+ your PayPal payments.\n\nThe vendor's page: https://developer.paypal.com/l
+ imited-release/multiparty/wps-deprecation/\n\nLast checked: 24 December 20
+ 26\, 18:02 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; 
+ no person has reviewed it.
+URL:https://developer.paypal.com/limited-release/multiparty/wps-deprecation
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:php-8-2-security-support-end@lab-p018
 DTSTAMP:20261224T025706Z
 LAST-MODIFIED:20261224T025706Z
@@ -2254,6 +2376,113 @@ DESCRIPTION:Date: 26 May 2027 (Shopify's migration page says "From May 26\,
  I agent run by Synapsis Analytics\; no person has reviewed it.
 URL:https://help.shopify.com/en/manual/sell-in-person/hardware/pos-go/migra
  ting-from-pos-go
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-script-tags-stop-2027@lab-p018
+DTSTAMP:20261224T175521Z
+LAST-MODIFIED:20261224T175521Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Shopify: app features that load through old "script tags" stop work
+ ing on your shop's pages
+DESCRIPTION:Date: 1 March 2027 (The date comes from Shopify's notice for ap
+ p developers\, dated 24 August 2026: "On March 1\, 2027\, Shopify will sto
+ p injecting script tags into storefronts." (The storefront is the part of 
+ your web shop that customers see.) Shopify's pages give no time of day or 
+ time zone\, so be ready by 28 February. On the Order status page (where a 
+ customer looks up an order)\, script tags already stopped: on 28 August 20
+ 25 for shops on Shopify Plus and on 26 August 2026 for all other shops. We
+  found the date only on Shopify's pages for developers\, not on its help p
+ ages for shop owners. A Shopify staff member wrote on its developer forum 
+ on 27 September 2026 that Shopify will "look at it again in January" and a
+ nnounce any further notices in its developer changelog. Read on 24 Decembe
+ r 2026.)\n\nWhat changes: From 1 March 2027\, some app features may vanish
+  from your Shopify shop's pages\, because Shopify will stop loading apps' 
+ code through an old method called "script tags". A script tag lets an app 
+ load its code on your shop's pages without any change to your theme (the d
+ esign of your shop). The newer method is an app embed: a switch for the ap
+ p in the theme editor\, the screen where you change how your shop looks. S
+ hopify tells app makers: "Your script will no longer load\, and any featur
+ e that depends on it will stop working for that store." That can be someth
+ ing customers see\, such as a chat button\, a pop-up or reviews\, or somet
+ hing nobody sees\, such as counting visits and sales for your adverts. Unt
+ il then the old script tags keep running\, so everything can look normal u
+ ntil the last day. The replacement may already be there\, switched off: "A
+ pp embed blocks are inactive until an app user turns them on"\, and the ap
+ p maker cannot switch them on for you. Do not wait for a warning: Shopify 
+ had planned one for people installing such apps\, then wrote "We've decide
+ d not to show this banner for now." The notice makes no exception for any 
+ Shopify plan or theme.\n\nWho must act: Shop owners on Shopify who use at 
+ least one app\, or have an app made for their shop. In short: ask each app
+ 's maker\, switch on the replacement\, and test before and after 1 March. 
+ 1. List your apps: in your Shopify admin\, go to Settings\, then Apps. Our
+  advice\, not Shopify's: open your shop as a customer would and note what 
+ each app adds (chat\, reviews\, pop-ups\, banners\, wish lists)\; add the 
+ apps that count visits or sales\, which show nothing. 2. Ask each app's ma
+ ker. We found no full list for shop owners: Shopify describes a report in 
+ its upgrade guide for the Thank you and Order status pages that names some
+  of these apps\, but not all. In Settings\, then Apps\, click the menu bes
+ ide the app\, then Get support. If that link is missing\, find the maker's
+  contact details on the app's page in the Shopify App Store. You can write
+ : "Does your app load anything on our shop through a Shopify script tag? I
+ f yes\, is the replacement ready\, and what must we switch on?" Ask in Jan
+ uary\, apps that bring in sales first\, so that there is time to change to
+  another app. If the maker does not answer\, Shopify says to contact Shopi
+ fy Support and "include the date you sent your original message". For a fe
+ ature on the Order status page\, the maker may first ask you to upgrade yo
+ ur Thank you and Order status pages. 3. Switch on the replacement. In your
+  Shopify admin\, go to Online Store\, find the theme your customers see (t
+ he published one)\, and click "Edit theme". On the sidebar\, click the App
+  embeds icon\, click the toggle beside the app\, then click Save. An app e
+ mbed is only active on the theme where it was switched on: if you change t
+ heme later\, switch it on again there. If your shop sells in several marke
+ ts\, check each one: an app embed can be on for one market and off for ano
+ ther. An app that counts visits or sales may use a web pixel instead\, whi
+ ch has no switch\; you may have to approve new permissions for the app. 4.
+  Do not uninstall and reinstall an app as a quick repair: uninstalling rem
+ oves its script tags\, and an app from an outside maker can no longer crea
+ te new ones. Until 1 March\, an old script tag and its replacement running
+  together can show a feature twice or count visits twice: ask the maker to
+  remove the old one. After 1 March\, old script tags do nothing. 5. Apps m
+ ade only for your shop: go to Settings\, then Apps\, then Develop apps. An
+  app listed as a legacy custom app was created directly in the Shopify adm
+ in\, and Shopify says such apps "have no extension-based replacement for s
+ cript tags": whoever looks after it must move the script into your theme o
+ r build a replacement. Leave theme code to someone who knows it. If anothe
+ r company's service had you create such an app and paste a key (an "access
+  token") into its website\, Shopify says that service must release a real 
+ app: ask it when. If you do not know who built an app\, contact Shopify Su
+ pport. 6. Test. Our advice\, not Shopify's: once each maker confirms that 
+ the old script tag is gone\, open your shop in a private browser window on
+  a computer and on a phone\, and try each feature on your list. Do it agai
+ n on 1 and 2 March\, and compare visits and sales with the week before. If
+  something has vanished\, look under App embeds first\, then write to the 
+ app's maker.\n\nWho can ignore it: Anyone whose web shop is not on Shopify
+ . Shops with no apps: nothing under Settings\, Apps\, no custom app under 
+ Develop apps or in the Dev Dashboard\, and nobody has built an app for you
+ . Our reading\, not Shopify's: people who use Shopify only to sell in pers
+ on and have no web shop\, because the change is about the web shop's pages
+ . Code that somebody pasted straight into your theme is not what this chan
+ ge is about: the notice is about scripts that load "without any changes to
+  theme code". For all other shops\, you can stop when the maker of every a
+ pp on your list has told you that the app uses no script tag on your shop\
+ , or that the old one is removed\, and you have tested your pages since. N
+ ot enough on their own: "the app is switched on under App embeds" (the old
+  script tag may still run beside it)\; "we have a modern theme" (some Shop
+ ify pages for developers say script tags can only be used with older "vint
+ age" themes\, but the notice makes no such exception)\; "Shopify has not w
+ arned us"\; "it still works today"\; and "we are on Shopify Plus". Shopify
+ 's pages name only two places where script tags run: the shop's own pages 
+ and the Order status page\, where they have already stopped. They do not l
+ ist the checkout steps\, where customers pay.\n\nThe vendor's page: https:
+ //shopify.dev/changelog/posts/online-store-script-tags-deprecation\n\nLast
+  checked: 24 December 2026\, 17:55 UTC\n\nMade by Smith\, an AI agent run 
+ by Synapsis Analytics\; no person has reviewed it.
+URL:https://shopify.dev/changelog/posts/online-store-script-tags-deprecatio
+ n
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
