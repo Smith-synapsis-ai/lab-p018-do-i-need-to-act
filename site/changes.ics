@@ -66,6 +66,137 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:asustor-adm-4-3-end-of-support-2027@lab-p018
+DTSTAMP:20261224T153213Z
+LAST-MODIFIED:20261224T153213Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ASUSTOR network storage (NAS) on ADM 4.3: security updates end\, an
+ d 17 models cannot move to a newer version
+DESCRIPTION:Date: 31 January 2027 (ASUSTOR's notice of 2 November 2026 says
+  "ASUSTOR will be discontinuing support for ADM 4.3 on 31 January 2027." a
+ nd "These NAS devices will no longer receive security and feature updates 
+ as of 1 February 2027." So 31 January is the last day of support and 1 Feb
+ ruary is the first day without it. The release notes of the newest ADM 4.3
+  version (3 December 2026) repeat 31 January 2027\, and so do the other la
+ nguage versions of the notice that we opened. ASUSTOR's product table give
+ s no date: it still shows the 17 models as "Limited"\, which it explains a
+ s "Only ADM security updates will be provided." That fits the notice: secu
+ rity updates until the date\, nothing after it. Read on 24 December 2026.)
+ \n\nWhat changes: An ASUSTOR NAS is a box with hard drives that keeps an o
+ ffice's shared files or backups on the network. ADM is the software that r
+ uns it. Support for ADM version 4.3 ends on 31 January 2027\, and from 1 F
+ ebruary it gets no more security updates. Seventeen models cannot go furth
+ er: ASUSTOR's release notes say "ADM 4.3 will be the last major version fo
+ r these models." They are the AS3102T\, AS3104T\, AS3202T\, AS3204T\, AS31
+ 02T v2\, AS3204T v2\, AS4002T\, AS4004T\, AS6102T\, AS6104T\, AS6202T\, AS
+ 6204T\, AS6208T\, AS6210T\, AS6204RS\, AS6204RD and AS6212RD. ASUSTOR no l
+ onger makes them. Newer models that still run ADM 4.3 or an older version 
+ are affected too\, but they can be updated. ASUSTOR does not say that the 
+ box stops working on the date\, and its advice for people "using an unsupp
+ orted NAS" assumes that some will carry on. It also does not say whether i
+ ts app shop (App Central)\, its remote access service (EZ-Connect)\, its p
+ hone apps or its backup apps will keep working with ADM 4.3 after the date
+ \, or for how long. One part has already lost its updates: since 14 May 20
+ 26 the ClamAV virus scanner on ADM 4.3 and older gets no new virus definit
+ ions. ASUSTOR says it may keep scanning\, but it will find less new malwar
+ e over time.\n\nWho must act: Offices\, shops\, clinics\, charities and ho
+ mes with an ASUSTOR NAS that runs ADM 4.3 or an older version. 1. Check th
+ e model and the version. Sign in to the NAS from a web browser and open Sy
+ stem Information\, then About This NAS. ASUSTOR says this page shows "the 
+ hardware model number\, software version". ASUSTOR's free program for Wind
+ ows and Mac\, ASUSTOR Control Center\, also lists the ASUSTOR NAS boxes it
+  finds on your office network. The model name is also on a label on the bo
+ x. Read the whole name: the AS3102T v2 and AS3204T v2 are on the list\, bu
+ t other models ending in v2\, such as the AS3302T v2\, are not. If an IT s
+ upplier looks after the box\, ask them for the model\, the ADM version and
+  their plan. 2. Before you change anything\, make a fresh copy of your dat
+ a on something separate\, for example an empty USB hard drive. In ADM this
+  is under Backup & Restore\, External Backup. Take care: External Backup c
+ opies in both directions\, and for one kind of job ASUSTOR says "The conte
+ nts of both folders will be identical." Check that the job copies from the
+  NAS to the USB drive\, not the other way. ASUSTOR recommends "3-2-1" back
+ ups: three copies\, on two kinds of storage\, one of them in another place
+ . Several drives inside one NAS do not count as a backup. Our advice\, not
+  ASUSTOR's: open the copy on a computer\, or restore one file from it to a
+  different folder\, to prove that it works\, then unplug the USB drive and
+  keep it somewhere safe. 3. If your model is not one of the 17 but it show
+ s ADM 4.1\, 4.2 or 4.3\, update it: open Settings\, then ADM Update. ASUST
+ OR says "If using a supported NAS\, it is recommended to update to the lat
+ est version of ADM." On 24 December that is ADM 5.1.5. If ADM Update does 
+ not offer it\, ask your IT supplier or ASUSTOR's support. Warnings from AS
+ USTOR: the NAS restarts\, you cannot go back to the older version afterwar
+ ds\, and some apps do not work on ADM 5.0 and later and must be removed. A
+ SUSTOR's notice of 7 October 2024 lists those apps\, so read it and save t
+ heir data first. ADM 5.1.5 also makes a stricter rule for connecting to sh
+ ared folders (SMB signing) the default\, and ASUSTOR says "Clients that do
+  not support SMB signing will be unable to establish a connection." In pla
+ in words: some old computers\, or a scanner that saves to the NAS\, may no
+  longer reach the shared folders. Update outside working hours and test ea
+ ch computer and scanner the same day. On four models (AS1102T\, AS1104T\, 
+ AS3302T and AS3304T)\, a USB printer plugged into the NAS can no longer be
+  used through ASUSTOR Control Center: ASUSTOR says "Only network printer f
+ unctionality will be available." Our advice: after the update\, update the
+  apps in App Central too. 4. If your model is one of the 17\, install the 
+ last updates now in the same place\, Settings\, then ADM Update. The newes
+ t version we saw is ADM 4.3.4.RC31\, of 3 December 2026. Look again at the
+  end of January. 5. Take the box off the internet by 31 January. ASUSTOR s
+ ays "If using an unsupported NAS\, it is not recommended to expose it to t
+ he Internet." It means that people should not be able to reach the NAS fro
+ m outside your office. First ask who uses it from home or by phone\, becau
+ se they will lose that access and need another way to get their files. Our
+  advice\, not ASUSTOR's: write down the address you use to open the NAS in
+ side the office (Control Center shows it)\, because anyone who opens it by
+  its EZ-Connect name will need it\; and do this while you are in the offic
+ e\, on the same network as the NAS\, so that you do not cut yourself off. 
+ In ADM\, open Settings\, then EZ-Connect\, untick Enable EZ-Connect Servic
+ e and click Apply. Then open Settings\, then Manual Connect: this is where
+  EZ-Router is switched on. EZ-Router opens doors in your internet router f
+ or the NAS (called port forwarding). Switch it off if it is on. ASUSTOR's 
+ pages show how to switch these on\; using the same places to switch them o
+ ff is our reading. Someone may also have opened such a door by hand in the
+  internet router\, so ask the person or company that looks after your inte
+ rnet connection to check that nothing from outside can reach the NAS. Afte
+ rwards\, check that you can still open your shared files in the office and
+  that your backups still run. 6. Plan the replacement. ASUSTOR says "it is
+  recommended to replace your NAS with a newer one". Its notice names no re
+ placement model and no trade-in or discount. The safest way to move\, in o
+ ur view and not ASUSTOR's words: set up the new NAS with its own new drive
+ s\, copy the files over\, check them\, and keep the old box unchanged unti
+ l the new one has worked for a few weeks. ASUSTOR also describes moving th
+ e old drives into a newer ASUSTOR NAS. If you choose that\, read ASUSTOR's
+  page "Introduction to System Migration" first: it says "we strongly recom
+ mend that you first back up the data on your NAS before migrating your sys
+ tem"\, lists conditions the new box must meet\, and warns "Initializing wi
+ ll delete all data on hard drives." 7. If you cannot replace it by 31 Janu
+ ary: keep it on the office network only\, with remote access off as in ste
+ p 5\, and keep a tested\, up-to-date copy of the data somewhere else. This
+  lowers the risk but does not remove it\, so set a date for the replacemen
+ t.\n\nWho can ignore it: Anyone with no ASUSTOR NAS. Look at the name on t
+ he box\, or ask whoever set up your shared files or backups. Owners of an 
+ ASUSTOR NAS where About This NAS (step 1) shows both a model that is not o
+ ne of the 17 and ADM 5.0 or later: this date does not affect you\, but kee
+ p installing updates. Anyone whose old ASUSTOR NAS is already switched off
+  for good\, once you have opened the files in their new place and checked 
+ that no computer still sends its backups to the old box. Not enough on its
+  own: a NAS that still works well\, a NAS that is used only for backups\, 
+ or a NAS with remote access switched off. The security updates end for all
+  of them. Not excused\, but already late: if About This NAS shows ADM 4.0 
+ or older\, look up your model in ASUSTOR's Product Support Status table\, 
+ in the Software Support column. The AS10\, AS50\, AS51 and AS70 series hav
+ e had no updates since 1 August 2024\, and the AS-20\, AS-30 and AS-60 ser
+ ies since 1 September 2022. For these\, start at step 2 and then do steps 
+ 5 and 6 now. If that column shows your model as "Limited" or "Supported"\,
+  it can still be updated\, so start at step 2 too\, then do step 3 or 4.\n
+ \nThe vendor's page: https://www.asustor.com/en/product/status_detail?id=1
+ 5\n\nLast checked: 24 December 2026\, 15:32 UTC\n\nMade by Smith\, an AI a
+ gent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.asustor.com/en/product/status_detail?id=15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bedrock-claude-opus-4-1-end-of-life@lab-p018
 DTSTAMP:20261223T202035Z
 LAST-MODIFIED:20261223T202035Z
@@ -1243,6 +1374,128 @@ DESCRIPTION:Date: January 2027\, day not given (toward the end of the month
  ytics\; no person has reviewed it.
 URL:https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-ba
  sic-authentication-will-be-disabled-by-default-soon/4583078
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-to-do-apps-retire-2027@lab-p018
+DTSTAMP:20261224T153010Z
+LAST-MODIFIED:20261224T153010Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Microsoft To Do: the task app closes on phones\, computers and the 
+ web\, and your lists do not move to Planner
+DESCRIPTION:Date: 30 June 2027 (Microsoft's support page says "Microsoft To
+  Do apps will retire on June 30\, 2027." Its Planner blog (18 November 202
+ 6\, updated 8 December) gives the same day\, and so do the British\, Spani
+ sh\, German and French versions of the support page. Microsoft gives no ho
+ ur\, so plan as if 29 June is the last sure day. Two steps come earlier. M
+ icrosoft's public roadmap lists both for December 2026\, and on 24 Decembe
+ r both were still "In development": a new look for My tasks in Planner\, a
+ nd a separate change after which new private tasks made in Planner are sto
+ red in Planner and no longer with your To Do tasks. Two things have no dat
+ e yet: the way to export your To Do data\, which Microsoft promises "befor
+ e the apps retire"\, and the end of the connections that other apps use to
+  reach To Do tasks\, for which Microsoft promises "separate notice". Read 
+ on 24 December 2026.)\n\nWhat changes: Microsoft To Do is an app for task 
+ lists\, reminders and shared lists. Microsoft is closing it: "This include
+ s To Do on the web\, Windows\, Mac\, iOS\, and Android\, for both work or 
+ school accounts and personal Microsoft accounts." For work or school accou
+ nts\, Microsoft wants people to use Microsoft Planner\, its other task app
+ . But "Existing To Do tasks and lists will not migrate to Planner." Today 
+ you can also see your To Do tasks inside Planner. That ends on the same da
+ y: after 30 June "you will no longer be able to view or manage them in Pla
+ nner". For personal Microsoft accounts\, including Microsoft 365 Personal 
+ and Family\, there is no replacement from Microsoft: "Planner is not avail
+ able for these accounts." Microsoft says the closure "does not itself sche
+ dule existing task data for deletion". So your tasks are not due to be del
+ eted that day\, but do not count on being able to open them. To Do also ap
+ pears inside other Microsoft 365 apps\, for example the To Do button in Ou
+ tlook on the web and the new Outlook. Microsoft says "Existing To Do entry
+  points across Microsoft 365 will be updated" and that it is "updating exi
+ sting task integrations across Microsoft 365 to connect with Planner"\, wi
+ th details to follow. It does not yet say what happens to the list called 
+ Flagged email\, which shows the e-mails you flagged in Outlook as tasks.\n
+ \nWho must act: Anyone who keeps tasks in Microsoft To Do\, and anyone who
+  shares a To Do list with colleagues. 1. Check where your tasks are\, and 
+ ask your colleagues to do the same. You use To Do if you have the app call
+ ed Microsoft To Do on a phone or computer\, or open it in a browser (for e
+ xample at to-do.office.com). You also use it if you select To Do on the le
+ ft side of Outlook on the web\, Outlook.com or the new Outlook and find yo
+ ur tasks there\, or if you make tasks from e-mails in Outlook on an iPhone
+ : Microsoft says "Your task will get created in Microsoft To Do". In Plann
+ er\, or Planner in Teams\, look under My Tasks\, Private tasks\, and under
+  My Plans: To Do lists appear there too. Then check which kind of account 
+ you sign in with. Microsoft says a work or school account "is created in y
+ our organization by an administrator". A personal Microsoft account is one
+  you made yourself\, for example with an Outlook.com address\, or for Micr
+ osoft 365 Personal or Family. Some small firms work with personal accounts
+ . If you use both kinds\, check each one. 2. Do this now\, whatever your a
+ ccount. Write down which lists matter\, who shares each one\, and which ot
+ her apps or automatic steps use them. Do not delete anything. Make a copy 
+ you can read: in To Do on the web or in the Windows app\, select the three
+  dots beside the list's title\, switch on Print steps and Print notes\, an
+ d select Print list. Print it or save it as a PDF. Microsoft warns that lo
+ ng task names may be cut off. Our advice\, not Microsoft's: put reminders 
+ you must not miss in your calendar now\, because Planner's due-date notifi
+ cations are not the same as To Do's reminders at a time you choose. 3. Wit
+ h a work or school account\, move to Planner. Open Planner at planner.clou
+ d.microsoft or in Teams. If it does not open\, ask your administrator (the
+  person who manages your Microsoft 365): Planner must not be switched off\
+ , and each person needs a licence that includes it. Microsoft says no othe
+ r new setting is needed. It also asks administrators to find the shared li
+ sts\, apps and processes that depend on To Do. For a few tasks\, open the 
+ three-dot menu on a task in Planner and see whether it offers to move or c
+ opy it into a plan. Try one first and check that it arrived\; otherwise ty
+ pe the task again. Shared lists do not carry over\, so agree on one new pl
+ ace and set it up again together. Take care with Private tasks in Planner.
+  Microsoft says that new private tasks will be stored in Planner "rather t
+ han in To Do"\, but only once a change reaches you that was still "In deve
+ lopment" on Microsoft's roadmap on 24 December. Our advice\, not Microsoft
+ 's: add a test task under Private tasks. If it also appears in To Do\, kee
+ p important tasks in a plan for now: select Create a plan\, choose a blank
+  Basic plan\, and leave the Microsoft 365 group empty\, so that only you s
+ ee it. Microsoft also says that file attachments are not yet supported on 
+ tasks in the new private plan. 4. With a personal account\, Microsoft's ad
+ vice is: "Choose another task-management application that meets your needs
+ ." Everyone who shares a list must move to the same one. 5. When the expor
+ t appears\, use it. Microsoft will add the instructions to the page linked
+  here. Our advice: look at that page once a month from the end of January 
+ 2027\, and save your export well before June. Microsoft warns that an expo
+ rt "does not mean that the content can be imported into Planner or another
+  application". If your organisation must keep records for a set time\, ask
+  your administrator before you delete or rearrange tasks. 6. If no export 
+ has appeared by the end of May\, our advice is to print or save every list
+  you need and move the open tasks by hand. If you find this after 30 June\
+ , do not delete your account or mailbox. Microsoft says To Do tasks are st
+ ored in Exchange Online (its mail service) and are also shown in Tasks in 
+ Outlook on the computer\, and that Tasks in classic Outlook will keep work
+ ing. So your old tasks may still be visible there\, but Microsoft does not
+  promise it.\n\nWho can ignore it: People who have looked in the places in
+  step 1 and found no tasks of their own there. People who use Planner only
+  for tasks inside plans\, with nothing under Private tasks and no To Do li
+ sts under My Plans: the notice is about To Do\, not about plans. People wh
+ o keep tasks only in Tasks in classic Outlook\, the older Outlook program 
+ for Windows: Microsoft says it "will continue working and syncing with Exc
+ hange" and gives no end date for these Tasks. To be sure you are in this g
+ roup\, check three things. First\, your Outlook is the classic one: Micros
+ oft says that if there is no Settings button in the top right corner\, you
+  are using classic Outlook. Second\, you open your tasks with the Tasks ic
+ on\, not the To Do icon. Third\, under File\, Options\, Tasks\, the box "O
+ pen tasks in the To Do app" is not ticked (it may not be there at all). Bu
+ t if you read the same tasks on your phone in the To Do app\, or change to
+  the new Outlook\, where tasks are shown in To Do\, you are affected. Not 
+ enough on its own: "I only use Outlook". In the new Outlook\, Outlook on t
+ he web and Outlook.com\, the task list is To Do. If you flag e-mails and f
+ ind them again only in your mail folders\, you do not depend on the To Do 
+ list\; if you work from the Flagged email list in To Do or Planner\, you d
+ o. Paying for Microsoft 365 does not excuse you either: the apps close for
+  paid accounts too.\n\nThe vendor's page: https://support.microsoft.com/en
+ -us/planner/to-do-to-planner\n\nLast checked: 24 December 2026\, 15:30 UTC
+ \n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has 
+ reviewed it.
+URL:https://support.microsoft.com/en-us/planner/to-do-to-planner
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
