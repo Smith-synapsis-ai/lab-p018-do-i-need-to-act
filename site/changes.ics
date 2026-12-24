@@ -644,6 +644,83 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:firefox-115-esr-windows-7-8-macos-10-14-end-2027@lab-p018
+DTSTAMP:20261224T074400Z
+LAST-MODIFIED:20261224T074400Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:March 2027\, day not given: Firefox on Windows 7\, 8 and 8.1 and on
+  macOS 10.12 to 10.14: security updates end
+DESCRIPTION:Date: March 2027\, day not given (Mozilla's support pages for W
+ indows 7\, 8 and 8.1 and for macOS 10.12\, 10.13 and 10.14\, both last upd
+ ated on 11 July 2026\, say "Mozilla will provide security updates for Fire
+ fox 115 ESR until March 2027"\, and that Mozilla will "re-evaluate": the e
+ nd has moved several times (most recently from August 2026)\, so it may mo
+ ve again. One answer further down the Windows page still says August 2026.
+  Mozilla's release calendar lists the last planned Firefox 115 update\, 11
+ 5.53\, on 23 March 2027\, and marks the 115 branch as ended on 6 April 202
+ 7. Read on 24 December 2026.)\n\nWhat changes: Firefox 115 ESR is the last
+  Firefox for Windows 7\, Windows 8 and Windows 8.1\, and for Apple's macOS
+  10.12 Sierra\, 10.13 High Sierra and 10.14 Mojave: Firefox moved those co
+ mputers to it through an update\, if updates were on. Mozilla gives that v
+ ersion security updates "until March 2027". After that\, Mozilla says\, "i
+ f support is not extended\, users should upgrade their operating system to
+  continue receiving Firefox security and feature updates." Mozilla's pages
+  do not say that Firefox stops opening after the date\; it stops getting f
+ ixes\, on a computer whose own system already gets none (Microsoft ended s
+ upport for Windows 8 in January 2016\, Windows 7 in January 2020 and Windo
+ ws 8.1 in January 2023\; Mozilla says "The last security update for macOS 
+ 10.14 was in July 2021"). Changing browser does not get around it on Windo
+ ws: Mozilla's page says "Most browsers\, including Google Chrome and Micro
+ soft Edge\, have already ended support for Windows 7\, 8 and 8.1." Thunder
+ bird\, Mozilla's e-mail program\, stopped earlier: "Thunderbird 115.18.0es
+ r is the final release of Thunderbird 115"\, released on 11 December 2024.
+ \n\nWho must act: Offices\, shops\, schools\, clinics\, charities and home
+ s with an old computer that still goes online in Firefox on Windows 7\, 8 
+ or 8.1\, or on macOS 10.12\, 10.13 or 10.14. Typical cases: the PC kept be
+ side a scanner\, a till\, a lab or medical device\, or at reception becaus
+ e an old program only runs there. 1. Check. On Windows\, press the Windows
+  key and R\, type winver and press Enter: the window shows the Windows ver
+ sion. On a Mac\, open the Apple menu and choose About This Mac. In Firefox
+ \, the About Firefox window shows the version (on Windows: the menu button
+ \, then Help\, then About Firefox\; on a Mac: the Firefox menu\, then Abou
+ t Firefox). On these systems it should be 115.47 or higher (December 2026)
+ \; a lower number means Firefox is not getting its updates: let the About 
+ Firefox window update it\, or ask for help. If Thunderbird runs there too\
+ , it is no longer updated: plan to move e-mail now\, not in March. 2. Plan
+  before March 2027. Mozilla's way out is a newer operating system: Windows
+  10 or later\, or macOS 10.15 or later\, adding that "In some cases\, Micr
+ osoft may require newer hardware" (its Mac page says the same of Apple). B
+ oth minimums are old themselves. Windows 10 reached end of support on 14 O
+ ctober 2025 and now gets security updates only on PCs enrolled in Microsof
+ t's Extended Security Updates: until 12 October 2027 in the programme for 
+ home users\, which Microsoft says "can't be used in commercial scenarios"\
+ , or 10 October 2028 at the latest in the paid programme for organisations
+ . Apple's newest security updates\, of 21 December 2026\, cover macOS 14 S
+ onoma and later. So Windows 11\, the newest macOS the Mac accepts\, or a n
+ ew computer is the lasting step. Before any upgrade\, copy your files and 
+ ask the supplier of any old program or device whether it works on the newe
+ r system. 3. If the old computer must stay because of a program or device\
+ , keep it for that\, stop using it for the web and e-mail\, and ask the su
+ pplier whether it can be taken off the internet. Mozilla also suggests a L
+ inux-based operating system for hardware that cannot run Windows 10\; only
+  try that if someone can set it up and look after it.\n\nWho can ignore it
+ : Computers on Windows 10 or 11\, or on macOS 10.15 or later\, that run a 
+ current Firefox: this date does not touch them. But if About Firefox shows
+  115 on one of these\, do not wait for March 2027: Mozilla's release notes
+  say "Firefox ESR 115 is now supported only on Windows 7-8.1 and macOS 10.
+ 12-10.14"\, so update Firefox now. Old computers that never go online.\n\n
+ The vendor's page: https://support.mozilla.org/en-US/kb/firefox-users-wind
+ ows-7-8-and-81-moving-extended-support\n\nLast checked: 24 December 2026\,
+  07:44 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no p
+ erson has reviewed it.
+URL:https://support.mozilla.org/en-US/kb/firefox-users-windows-7-8-and-81-m
+ oving-extended-support
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:france-copper-network-closure-2027@lab-p018
 DTSTAMP:20261224T051536Z
 LAST-MODIFIED:20261224T051536Z
