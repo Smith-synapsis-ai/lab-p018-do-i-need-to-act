@@ -467,6 +467,21 @@
       "last_read": "2026-12-24T03:49:02Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "verizon-email-to-text-shutdown",
+      "title": "Verizon (USA): e-mails sent to vtext.com and vzwpix.com addresses stop arriving as text messages",
+      "date": "2027-03-31",
+      "date_kind": "exact",
+      "date_note": "Verizon says it has begun shutting the service down and anticipates finishing by 31 March 2027, and that some senders may lose access before that date. Plan as if it could stop working for you any day. Another Verizon help page, its texting FAQs, still explains how to send these e-mails and does not mention the shutdown.",
+      "what_changes": "Today an e-mail sent to a Verizon mobile number at vtext.com (for example 5555555555@vtext.com) arrives on that phone as a text message, and one sent to the number at vzwpix.com arrives as a picture message. Verizon is shutting this down: once it is finished, no one can send texts by e-mail to these addresses. Verizon says the service is intended only for low-volume personal use, not for business or emergency messages, and that some of these messages may already not get through, because of automatic spam filtering or because the person with the phone switched incoming e-mail-to-text off. When a message is not delivered, nothing appears on the phone, and Verizon does not say whether the sender gets an error back, so do not count on one.",
+      "who_must_act": "Anyone, in the US or elsewhere, whose equipment, software or staff send e-mail to an address ending in @vtext.com or @vzwpix.com. Common examples (ours, not Verizon's): alarm and building-monitoring systems, backup, server and battery-backup (UPS) alerts, network storage boxes, temperature or freezer monitors in clinics, pharmacies and kitchens, appointment reminders and staff call-out lists. Search the alert or notification settings of each device and service, shared address books and the sent mail folder for vtext.com, vzwpix.com and vzpix.com (a spelling used on some Verizon pages). Some programs ask only for a phone number and a carrier and build the address themselves, so also look for settings where Verizon is chosen as the carrier. If someone else's system texts you, ask them whether it uses these addresses. Move each alert to something that does not depend on them, for example the device's own app or notifications, plain e-mail, or a text-message service built for businesses: Verizon names its Enterprise Messaging (EMAG) as the replacement, through a Verizon sales representative or the phone number on its Business SMS Solutions page. If a device can only send e-mail, send its alerts to an ordinary mailbox that notifies a phone. Then test each alert. Switching to an AT&T address is no way out: AT&T shut down its own e-mail-to-text on 17 June 2025.",
+      "who_can_ignore": "Offices where no device, program or person sends e-mail to these Verizon addresses. Texting from phone to phone is not affected, and neither are apps and text-message services that do not go through vtext.com or vzwpix.com. What counts is the address, not the brand on the phone bill: if your alerts go to vtext.com or vzwpix.com, this applies to you, even if the phone is with another brand. If they go to a different e-mail-to-text address, ask that phone company whether it still works.",
+      "primary_url": "https://www.verizon.com/support/vtext-vzwpix-shutdown/",
+      "listed_on": "2026-12-24",
+      "last_read": "2026-12-24T04:45:40Z",
+      "status": "upcoming",
+      "history": []
     }
   ]
 }

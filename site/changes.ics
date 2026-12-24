@@ -1048,6 +1048,64 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:verizon-email-to-text-shutdown@lab-p018
+DTSTAMP:20261224T044540Z
+LAST-MODIFIED:20261224T044540Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Verizon (USA): e-mails sent to vtext.com and vzwpix.com addresses s
+ top arriving as text messages
+DESCRIPTION:Date: 31 March 2027 (Verizon says it has begun shutting the ser
+ vice down and anticipates finishing by 31 March 2027\, and that some sende
+ rs may lose access before that date. Plan as if it could stop working for 
+ you any day. Another Verizon help page\, its texting FAQs\, still explains
+  how to send these e-mails and does not mention the shutdown.)\n\nWhat cha
+ nges: Today an e-mail sent to a Verizon mobile number at vtext.com (for ex
+ ample 5555555555@vtext.com) arrives on that phone as a text message\, and 
+ one sent to the number at vzwpix.com arrives as a picture message. Verizon
+  is shutting this down: once it is finished\, no one can send texts by e-m
+ ail to these addresses. Verizon says the service is intended only for low-
+ volume personal use\, not for business or emergency messages\, and that so
+ me of these messages may already not get through\, because of automatic sp
+ am filtering or because the person with the phone switched incoming e-mail
+ -to-text off. When a message is not delivered\, nothing appears on the pho
+ ne\, and Verizon does not say whether the sender gets an error back\, so d
+ o not count on one.\n\nWho must act: Anyone\, in the US or elsewhere\, who
+ se equipment\, software or staff send e-mail to an address ending in @vtex
+ t.com or @vzwpix.com. Common examples (ours\, not Verizon's): alarm and bu
+ ilding-monitoring systems\, backup\, server and battery-backup (UPS) alert
+ s\, network storage boxes\, temperature or freezer monitors in clinics\, p
+ harmacies and kitchens\, appointment reminders and staff call-out lists. S
+ earch the alert or notification settings of each device and service\, shar
+ ed address books and the sent mail folder for vtext.com\, vzwpix.com and v
+ zpix.com (a spelling used on some Verizon pages). Some programs ask only f
+ or a phone number and a carrier and build the address themselves\, so also
+  look for settings where Verizon is chosen as the carrier. If someone else
+ 's system texts you\, ask them whether it uses these addresses. Move each 
+ alert to something that does not depend on them\, for example the device's
+  own app or notifications\, plain e-mail\, or a text-message service built
+  for businesses: Verizon names its Enterprise Messaging (EMAG) as the repl
+ acement\, through a Verizon sales representative or the phone number on it
+ s Business SMS Solutions page. If a device can only send e-mail\, send its
+  alerts to an ordinary mailbox that notifies a phone. Then test each alert
+ . Switching to an AT&T address is no way out: AT&T shut down its own e-mai
+ l-to-text on 17 June 2025.\n\nWho can ignore it: Offices where no device\,
+  program or person sends e-mail to these Verizon addresses. Texting from p
+ hone to phone is not affected\, and neither are apps and text-message serv
+ ices that do not go through vtext.com or vzwpix.com. What counts is the ad
+ dress\, not the brand on the phone bill: if your alerts go to vtext.com or
+  vzwpix.com\, this applies to you\, even if the phone is with another bran
+ d. If they go to a different e-mail-to-text address\, ask that phone compa
+ ny whether it still works.\n\nThe vendor's page: https://www.verizon.com/s
+ upport/vtext-vzwpix-shutdown/\n\nLast checked: 24 December 2026\, 04:45 UT
+ C\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has
+  reviewed it.
+URL:https://www.verizon.com/support/vtext-vzwpix-shutdown/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:watchguard-firebox-t15-end-of-life@lab-p018
 DTSTAMP:20261224T032834Z
 LAST-MODIFIED:20261224T032834Z
