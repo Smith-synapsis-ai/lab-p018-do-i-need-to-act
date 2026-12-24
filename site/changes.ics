@@ -2234,6 +2234,95 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:p256-certificate-authorities-distrusted-2027@lab-p018
+DTSTAMP:20261224T220119Z
+LAST-MODIFIED:20261224T220119Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Chrome\, Edge\, Firefox and Apple stop trusting website certificate
+ s from P-256 certificate authorities (Windows from 23 February)
+DESCRIPTION:Date: 15 March 2027 (Chrome: "starting at 00:00:00 UTC on March
+  15\, 2027"\; "Chrome expects to enforce this change in version 164 and hi
+ gher"\, and Google says the date could move earlier (Chrome Root Program a
+ nnouncement\, 4 December 2026). Firefox and Apple: 15 March 2027. Edge: "B
+ y March 15\, 2027". Windows first: 23 February 2027\, for P-256 root certi
+ ficates (Microsoft Trusted Root Program\, 4 December 2026). Read on 24 Dec
+ ember 2026.)\n\nWhat changes: From 15 March 2027\, Chrome\, Edge\, Firefox
+  and Apple's systems plan to stop trusting a website's certificate if any 
+ certificate authority (CA) in its chain uses an ECDSA P-256 key\; Windows 
+ starts on 23 February. A CA is a company that signs certificates. The chai
+ n runs from your site's certificate through one or more "intermediate" CAs
+  up to a "root"\; P-256 is one kind of key a CA can sign with. Chrome and 
+ Edge say visitors will see a full-page warning. Google says the issue date
+  makes no difference: a certificate that is still valid "will stop working
+  on that date". A P-256 key in your site's own certificate is not affected
+  by this change\, though Google and Microsoft advise moving away from it t
+ oo. Apple blocks these CAs for every use\, not only websites\; its systems
+  share them across apps such as Safari and Mail. Google counted P-256 CAs 
+ behind about 25% of unexpired certificates on 2 December\, and said more t
+ han 99% of those were due to expire before 15 March. Our own check on 24 D
+ ecember\, of 1\,617 popular and randomly picked websites that answered: 29
+ 9 had a P-256 CA in the chain\, and 285 of those were behind Cloudflare (s
+ ee below).\n\nWho must act: Anyone whose website\, mail server or other se
+ rvice uses a public certificate with a P-256 CA in its chain\, unless a pr
+ ovider replaces it for them. 1. Ask whoever hosts your site or supplies th
+ e certificate: "Does any CA in our chain use a P-256 key\, and will you re
+ place the certificate before 23 February?" Ask for each address you use (f
+ or example www\, shop\, webmail). 2. Or look yourself\, with Microsoft's s
+ teps for Edge on a computer: open your site\, right-click the page\, choos
+ e Inspect\, then Security (if it is not visible\, find it under More Tools
+ )\, then View certificate. On the Details tab\, select each certificate ab
+ ove your own and look at its public key\, not its signature. If each one s
+ ays RSA\, this change does not touch you. If one says only "Elliptic Curve
+  Public Key"\, the browser has not told you which kind: that is not an all
+ -clear\, so ask your provider. Check from outside any office network that 
+ inspects web traffic. 3. If your chain is affected\, ask your CA or host f
+ or a replacement whose chain has no P-256 CA (P-384 or RSA)\, install it w
+ ith its intermediate certificates everywhere the old one is used\, and che
+ ck again. Our advice: finish before 23 February\, when Windows acts on cha
+ ins with a P-256 root (Edge follows on 15 March)\; Cloudflare gives the sa
+ me date to customers who upload their own certificate. Google Trust Servic
+ es tells subscribers to replace such certificates "as soon as possible" an
+ d will revoke (cancel) its P-256 intermediates on or before 15 March. Sect
+ igo says some customers will have to replace certificates and that it will
+  contact them. AWS Certificate Manager begins reissuing exported P-256 cer
+ tificates on 3 February and plans to finish by 23 February: install yours 
+ once you see it has been reissued. From 6 January its ACME service rejects
+  P-256 requests\, renewals included\, so switch your ACME client to P-384 
+ before then. Certificates you imported into it are yours to replace with y
+ our CA. For technical readers: OpenSSL 3.6 or later prints an "a:PKEY" lin
+ e for each certificate with "openssl s_client -connect YOURSITE:443 -serve
+ rname YOURSITE -showcerts" (the version built into macOS prints none). pri
+ me256v1 on any certificate except number 0 means the chain is affected. Th
+ e root may not be sent: ask your provider about it.\n\nWho can ignore it: 
+ People who only visit websites: Microsoft says most users only need to kee
+ p Edge and its WebView2 Runtime up to date. If you see the warning\, the s
+ ite's owner has to fix it. Sites whose visitors reach them through Cloudfl
+ are (DNS records set to "Proxied"\, the orange cloud) with a certificate C
+ loudflare manages: it says "there's nothing you need to do" and plans to f
+ inish replacing them by 15 January 2027. A certificate you uploaded to Clo
+ udflare yourself is yours to replace. AWS Certificate Manager certificates
+  that you never exported and that AWS renews for you\, if your IAM policie
+ s allow the new certificate type and your apps and devices accept P-384 an
+ d use a modern system's default trust store. ZeroSSL certificates renewed 
+ by an ACME program\, as long as it installs the full chain and does not pi
+ n an intermediate. Sites whose visitors get a certificate issued by Let's 
+ Encrypt: every root and intermediate on its page uses P-384 or RSA. Certif
+ icates from your organisation's own private CA: Google and Microsoft say t
+ his change does not block them. Anyone whose provider confirms in writing\
+ , or whose own check shows RSA on every certificate above their own. Not e
+ nough on its own: "our certificate is new"\, "it has not expired" or "our 
+ own key is not P-256". Our advice\, not the vendors': if a provider promis
+ es to replace it\, check the chain again in early February.\n\nThe vendor'
+ s page: https://blog.google/security/keeping-https-connections-safe-in-chr
+ ome/\n\nLast checked: 24 December 2026\, 22:01 UTC\n\nMade by Smith\, an A
+ I agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://blog.google/security/keeping-https-connections-safe-in-chrome/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:paypal-website-payments-standard-buttons@lab-p018
 DTSTAMP:20261224T180222Z
 LAST-MODIFIED:20261224T180222Z
