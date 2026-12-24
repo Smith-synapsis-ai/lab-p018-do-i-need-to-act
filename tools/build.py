@@ -216,6 +216,8 @@ def read_events(ics):
     """{uid: (start, sequence, month only, stamp, all text)} from a file that this tool wrote."""
     found = {}
     for block in ics.replace("\r\n ", "").split("BEGIN:VEVENT")[1:]:
+        # Only the event itself: the last one is followed by the end of the calendar.
+        block = block.split("END:VEVENT")[0]
         get = lambda name: re.search(rf"^{name}[^:\r\n]*:(.*?)\r?$", block, re.M).group(1)
         found[get("UID")] = (get("DTSTART"), int(get("SEQUENCE")), "day not given" in get("SUMMARY"),
                              get("DTSTAMP"), re.sub(r"(?m)^(DTSTAMP|LAST-MODIFIED):.*$", "", block))

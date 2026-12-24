@@ -239,6 +239,22 @@ def test_an_unsafe_change_is_refused(tmp_path, change):
         run(data, tmp_path)
 
 
+def test_a_new_entry_after_the_last_event_changes_no_other_event(tmp_path):
+    data = copy.deepcopy(DATA)
+    last = max(e["id"] for e in data["entries"])
+    data["entries"] = [e for e in data["entries"] if e["id"] != last]
+    run(data, tmp_path)
+    run(DATA, tmp_path)
+
+
+def test_a_new_text_in_the_last_event_still_needs_a_new_reading(tmp_path):
+    run(DATA, tmp_path)
+    data = copy.deepcopy(DATA)
+    max(data["entries"], key=lambda e: e["id"])["who_can_ignore"] = "Nobody."
+    with pytest.raises(build.BuildError, match="last_read"):
+        run(data, tmp_path)
+
+
 def test_an_entry_cannot_disappear(tmp_path):
     run(DATA, tmp_path)
     data = copy.deepcopy(DATA)
