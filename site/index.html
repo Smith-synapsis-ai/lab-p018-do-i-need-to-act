@@ -50,6 +50,21 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 </header>
 <main>
 <ol class="list">
+<li id="php-8-2-security-support-end">
+<p class="when">31 December 2026 (the last day of security support; the PHP project&#x27;s rules count to the end of 31 December, 24:00 UTC. Some hosts retire it on their own, earlier dates) <span class="soft">· Ahead</span></p>
+<h2><a href="php-8-2-security-support-end.html">PHP 8.2, which runs WordPress and other websites: security fixes end on 31 December 2026</a></h2>
+<dl>
+<dt>What changes</dt>
+<dd>PHP is the programming language that WordPress and many other websites run on. Each version gets fixes from the PHP project for about four years. For PHP 8.2 that ends on 31 December 2026: after that day the project plans no more fixes for it, not even for security holes, and it says users of an ended version &quot;should upgrade as soon as possible&quot;. PHP 8.2 itself does not switch off on the day, and a site on it can keep working. But your host may act: some hosts move sites to a newer PHP themselves, sometimes before this date, and such a move can break an old plugin or theme; some charge a monthly fee to stay on an old version. PHP 8.1 and older have already ended. The versions that still get security fixes are 8.3 (until 31 December 2027), 8.4 (2028), 8.5 (2029) and 8.6 (2030), each until 31 December.</dd>
+<dt>Who must act</dt>
+<dd>Organisations whose website runs on PHP 8.2 or older, including a site a freelancer built years ago. To check in WordPress: Tools &gt; Site Health &gt; Info &gt; Server, then &quot;PHP version&quot;. Hosting panels can show it too: MultiPHP Manager in cPanel, or next to the PHP icon on the domain&#x27;s card in Plesk. If you cannot see it, ask whoever runs your website or hosting; if nobody has the login any more, start from whoever is paid for the hosting. Look for e-mails from your host about PHP, and check that they reach someone who still works with you. Ask your host which newer versions it offers, whether and when it will move your site itself, and whether it can set the old version back if something breaks: some hosts remove old versions. WordPress.org recommends PHP 8.3 or greater; 8.4 gets fixes for a year longer and is fully supported from WordPress 6.7. Before the move, WordPress.org advises: make a backup, update WordPress, themes and plugins, and check that they work with the newer PHP. Try it on a test copy first if your host offers one. If a technician runs your site from the official PHP 8.2 container image, it needs a newer image: the old one can still be downloaded but should stop getting updates.</dd>
+<dt>Who can ignore it</dt>
+<dd>Organisations whose sites are on PHP 8.3 or newer can ignore this date (8.3 has its own end, on 31 December 2027), as can those whose sites do not use PHP. If you use a website builder where you do not see or choose a PHP version, that choice is the provider&#x27;s; ask them if in doubt. A page-builder plugin inside WordPress does not count: check the PHP version as above. Some servers get PHP 8.2 fixes from another source for longer: Debian 12 has its own PHP 8.2 package and long-term support until 30 June 2028 (not on every processor type), and Red Hat lists its PHP 8.2 for Enterprise Linux 8 and 9 until May 2029. Not every system does this: Amazon Linux 2023 follows the PHP project&#x27;s dates. This counts only if the site uses that system&#x27;s own PHP package and the server installs its updates. The name of the system is not enough, because a hosting company may install PHP from elsewhere: ask &quot;where does our PHP come from, and who fixes it after 31 December?&quot;</dd>
+<dt>The vendor's page</dt>
+<dd><a href="https://www.php.net/supported-versions.php">https://www.php.net/supported-versions.php</a></dd>
+</dl>
+<p class="soft">Last checked 24 December 2026, 02:57 UTC</p>
+</li>
 <li id="sophos-utm-end-of-support">
 <p class="when">31 December 2026 (the last day of support; protection starts to weaken from 1 January 2027, even with a valid licence) <span class="soft">· Ahead</span></p>
 <h2><a href="sophos-utm-end-of-support.html">Sophos UTM and SG Series firewalls: support ends and protection starts to weaken</a></h2>

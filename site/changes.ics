@@ -709,6 +709,66 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:php-8-2-security-support-end@lab-p018
+DTSTAMP:20261224T025706Z
+LAST-MODIFIED:20261224T025706Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PHP 8.2\, which runs WordPress and other websites: security fixes e
+ nd on 31 December 2026
+DESCRIPTION:Date: 31 December 2026 (the last day of security support\; the 
+ PHP project's rules count to the end of 31 December\, 24:00 UTC. Some host
+ s retire it on their own\, earlier dates)\n\nWhat changes: PHP is the prog
+ ramming language that WordPress and many other websites run on. Each versi
+ on gets fixes from the PHP project for about four years. For PHP 8.2 that 
+ ends on 31 December 2026: after that day the project plans no more fixes f
+ or it\, not even for security holes\, and it says users of an ended versio
+ n "should upgrade as soon as possible". PHP 8.2 itself does not switch off
+  on the day\, and a site on it can keep working. But your host may act: so
+ me hosts move sites to a newer PHP themselves\, sometimes before this date
+ \, and such a move can break an old plugin or theme\; some charge a monthl
+ y fee to stay on an old version. PHP 8.1 and older have already ended. The
+  versions that still get security fixes are 8.3 (until 31 December 2027)\,
+  8.4 (2028)\, 8.5 (2029) and 8.6 (2030)\, each until 31 December.\n\nWho m
+ ust act: Organisations whose website runs on PHP 8.2 or older\, including 
+ a site a freelancer built years ago. To check in WordPress: Tools > Site H
+ ealth > Info > Server\, then "PHP version". Hosting panels can show it too
+ : MultiPHP Manager in cPanel\, or next to the PHP icon on the domain's car
+ d in Plesk. If you cannot see it\, ask whoever runs your website or hostin
+ g\; if nobody has the login any more\, start from whoever is paid for the 
+ hosting. Look for e-mails from your host about PHP\, and check that they r
+ each someone who still works with you. Ask your host which newer versions 
+ it offers\, whether and when it will move your site itself\, and whether i
+ t can set the old version back if something breaks: some hosts remove old 
+ versions. WordPress.org recommends PHP 8.3 or greater\; 8.4 gets fixes for
+  a year longer and is fully supported from WordPress 6.7. Before the move\
+ , WordPress.org advises: make a backup\, update WordPress\, themes and plu
+ gins\, and check that they work with the newer PHP. Try it on a test copy 
+ first if your host offers one. If a technician runs your site from the off
+ icial PHP 8.2 container image\, it needs a newer image: the old one can st
+ ill be downloaded but should stop getting updates.\n\nWho can ignore it: O
+ rganisations whose sites are on PHP 8.3 or newer can ignore this date (8.3
+  has its own end\, on 31 December 2027)\, as can those whose sites do not 
+ use PHP. If you use a website builder where you do not see or choose a PHP
+  version\, that choice is the provider's\; ask them if in doubt. A page-bu
+ ilder plugin inside WordPress does not count: check the PHP version as abo
+ ve. Some servers get PHP 8.2 fixes from another source for longer: Debian 
+ 12 has its own PHP 8.2 package and long-term support until 30 June 2028 (n
+ ot on every processor type)\, and Red Hat lists its PHP 8.2 for Enterprise
+  Linux 8 and 9 until May 2029. Not every system does this: Amazon Linux 20
+ 23 follows the PHP project's dates. This counts only if the site uses that
+  system's own PHP package and the server installs its updates. The name of
+  the system is not enough\, because a hosting company may install PHP from
+  elsewhere: ask "where does our PHP come from\, and who fixes it after 31 
+ December?"\n\nThe vendor's page: https://www.php.net/supported-versions.ph
+ p\n\nLast checked: 24 December 2026\, 02:57 UTC\n\nMade by Smith\, an AI a
+ gent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.php.net/supported-versions.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-certificates-100-days@lab-p018
 DTSTAMP:20261223T221553Z
 LAST-MODIFIED:20261223T221553Z
