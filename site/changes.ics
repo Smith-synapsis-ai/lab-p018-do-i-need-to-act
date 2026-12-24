@@ -1637,6 +1637,67 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hong-kong-hkt-3g-shutdown-2027@lab-p018
+DTSTAMP:20261224T212136Z
+LAST-MODIFIED:20261224T212136Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Hong Kong: HKT (csl\, 1O1O) ends 3G\, and some older 4G phones may 
+ be affected too
+DESCRIPTION:Date: 25 February 2027 (HKT says it "will discontinue its 3G se
+ rvices on 25 February 2027"\; the regulator\, OFCA\, says "starting from 2
+ 5 February 2027". No page we read gives an hour\, so treat Wednesday 24 Fe
+ bruary as the last safe day. Read on 24 December 2026.)\n\nWhat changes: H
+ KT\, the company behind csl and 1O1O\, ends its 3G mobile service in Hong 
+ Kong on 25 February 2027\; until then\, it says\, 3G works as usual. This 
+ is not only about old 3G phones. A 4G phone needs a feature called VoLTE t
+ o make calls over 4G\, and csl says your phone must support it and have it
+  switched on for local calls\, including emergency calls\, to work normall
+ y. The regulator (OFCA) says some early 4G phones have only an older versi
+ on of VoLTE and "may not be able to make emergency calls (999 or 112) usin
+ g VoLTE after the cessation of 2G and 3G services". So "my phone is 4G" do
+ es not prove that you are ready.\n\nWho must act: Anyone with a phone or d
+ evice on HKT's network. HKT counts 1O1O\, csl\, Club Sim\, Sun Mobile and 
+ "other mobile virtual network operators" (brands that use its network) in 
+ its customers. Our advice\, not HKT's: a prepaid SIM card sold under anoth
+ er name may also run on csl\; if its top-up instructions mention csl\, thi
+ s is for you. Before 25 February: 1. List every phone you use. 2. csl and 
+ 1O1O: look for each model name in the "Supported VoLTE Handset Model List"
+  on csl's page\, hkcsl.com/en/volte (1O1O has the same list). The list is 
+ dated August 2026 and leaves out some phones\, so a phone that is not on i
+ t may still work: ask. 3. If it is listed\, update its software and check 
+ that VoLTE is on\; csl's page shows where for several makes. 4. If it is n
+ ot listed\, only uses 3G\, or has an old 3G SIM card or plan\, visit a csl
+  or 1O1O store (HKT calls them "AI Store") or call +852 3922 6378. Ask wha
+ t needs changing (software\, SIM card or phone) and if 999 calls will work
+ . Our advice: do not call 999 to test. 5. Club Sim or Sun Mobile: ask your
+  brand if your phone\, plan and SIM card are ready. Club Sim's help page s
+ ays that to use VoLTE\, a customer "is required to buy Voice Call Pack". 6
+ . Ask about HKT's offers to replace phones or devices (the government says
+  HKT makes them\; we found no prices). If you neither replace the phone no
+ r continue\, the government says HKT will end the service with "sufficient
+  advance notification". Our advice\, not HKT's: ask the supplier of other 
+ equipment with a SIM card (perhaps an alarm\, lift phone or card machine) 
+ if it needs 3G.\n\nWho can ignore it: csl and 1O1O customers whose phone i
+ s on the list\, with a 4G or 5G plan and SIM card (not sure? ask)\, softwa
+ re up to date and VoLTE on: the list says voice services\, "including emer
+ gency calls"\, keep working where 2G and 3G are shut down. People with not
+ hing on HKT's network\, counting equipment with a SIM card\; OFCA's page g
+ ives no 3G end date for 3 Hong Kong (Hutchison). But China Mobile Hong Kon
+ g and SmarTone have already ended both 2G and 3G\, so OFCA's 999 warning a
+ pplies there now: if you use an old 4G phone on either\, ask your provider
+  if 999 calls work. Not enough on its own: "4G" on the screen\, or no text
+  message from HKT (it does not say it texted everyone).\n\nThe vendor's pa
+ ge: https://www.hkt.com/en/about-hkt/press-release/hkt-terminate-3g-servic
+ es/\n\nLast checked: 24 December 2026\, 21:21 UTC\n\nMade by Smith\, an AI
+  agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.hkt.com/en/about-hkt/press-release/hkt-terminate-3g-service
+ s/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hubspot-oauth-v1@lab-p018
 DTSTAMP:20261223T181513Z
 LAST-MODIFIED:20261223T181513Z
