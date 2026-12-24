@@ -1236,6 +1236,107 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:veeam-backup-replication-12-end-of-support-2027@lab-p018
+DTSTAMP:20261224T062029Z
+LAST-MODIFIED:20261224T062029Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Veeam Backup & Replication 12 and Veeam Agent for Windows 6: suppor
+ t and security fixes end
+DESCRIPTION:Date: 28 February 2027 (Veeam's lifecycle page gives the month\
+ , February 2027\, and says "The specified month is the last month when the
+  relevant service is offered". Veeam's security article KB4934 (6 October 
+ 2026) gives the day for Veeam Backup & Replication 12: "version 12 will re
+ ach End of Support on 2027-02-28". For the other Veeam products named here
+  we found only the month. Read on 24 December 2026.)\n\nWhat changes: Veea
+ m Backup & Replication version 12\, backup software that many offices and 
+ their IT providers use to back up servers\, virtual machines and PCs\, rea
+ ches "End of Support and Security Fix" in February 2027. Veeam's lifecycle
+  page says that at this stage "this version will no longer be supported by
+  Veeam and does not receive security updates anymore." The same month appl
+ ies to Veeam Agent for Microsoft Windows 6\, Veeam Agent for Linux 6\, Vee
+ am Agent for Mac 2 and Veeam ONE 12. Nothing on Veeam's pages says backups
+  stop on that date: what ends is normal support and fixes for newly found 
+ security weaknesses\, in software that often holds a copy of an office's m
+ ost important data. Version 12 still gets security fixes until then\; the 
+ newest\, build 12.3.2.5029\, came out on 15 December 2026. The replacement
+  is version 13\, which Veeam lists as supported to November 2028\; the new
+ est build Veeam lists on 24 December 2026 is 13.2.0.193. Version 11 and ol
+ der are already past their date (version 11: February 2024).\n\nWho must a
+ ct: Offices\, schools\, clinics and charities whose backups run on Veeam B
+ ackup & Replication 12 (any 12.x build\, the free Community Edition includ
+ ed)\, on Veeam Agent for Microsoft Windows 6 (free or paid)\, or on Veeam 
+ Agent for Linux 6 or Veeam Agent for Mac 2. Veeam's lifecycle table lists 
+ versions\, not editions\, and its support policy says users without a main
+ tenance contract "receive fixes by downloading periodic generally availabl
+ e product releases" (our reading: the free editions are covered by the sam
+ e dates). Often an IT provider runs it: ask them which version you are on 
+ and when they will upgrade. 1. Check: in the Veeam Backup & Replication co
+ nsole\, main menu (≡)\, Help\, About shows the build number\; 12.x means
+  act\, 13.x means you are already on the new version. On a single PC with 
+ Veeam Agent for Windows: double-click the Veeam Agent icon in the system t
+ ray\, open the About tab (6.x means act)\; if a new version is offered\, D
+ ownload and Install appear there. From Agent 6.3.1 or later you can go str
+ aight to 13.2\; from older versions\, first update to the latest 6.3. If t
+ he PC backs up to an office Veeam server\, upgrade the server first (our r
+ eading: Agent 13 lists a version 13.2 backup repository as its Veeam targe
+ t). 2. Plan the route Veeam gives for the server: from 12.3.1 or 12.3.2 yo
+ u can upgrade straight to 13.2\; from 12.0\, 12.1\, 12.2 or 12.3\, first u
+ pgrade to 12.3.2\, then to 13.2. With a paid licence\, the support contrac
+ t must be active as of the date the build you install was built: if it has
+  lapsed\, renew it before upgrading. Paid customers download version 13 fr
+ om Veeam's My Account portal\; Community Edition users download it from Ve
+ eam's free products page and should choose the Windows version\, because V
+ eeam says its Linux-based Software Appliance in the Community Edition "sup
+ ports only data recovery features". 3. Check Windows first: version 13's b
+ ackup server runs on 64-bit Windows Server 2016\, 2019\, 2022 or 2025\, Wi
+ ndows 11 (versions 23H2 to 25H2) or Windows 10 LTSC 2021. Version 12 also 
+ ran on Windows Server 2012 and 2012 R2\, Windows 11 21H2 and 22H2\, ordina
+ ry Windows 10 (versions 1909 to 22H2) and Windows 10 LTSB 1607 and LTSC 18
+ 09\, and a backup server on one of those cannot go to version 13 on that W
+ indows. Veeam's route then: bring the old server to 12.3.1 or later\, stop
+  all running jobs and disable all scheduled jobs\, make a configuration ba
+ ckup with encryption switched on (keep its password: without encryption\, 
+ Veeam says credentials\, encryption keys and certificates are not stored i
+ n it)\, install 13.2 on a supported Windows and restore the configuration 
+ there. That file holds settings and jobs\, not your backups\, and Veeam wa
+ rns that local backup folders may show as empty on the new machine until y
+ ou add them again and remap the jobs. Our advice\, not Veeam's: do not wip
+ e the old server or its disks until the new one shows the old backups and 
+ a test restore has worked\, and if nobody in the office has done this befo
+ re\, ask an IT provider. Veeam Agent for Windows 13 lists 64-bit Windows o
+ nly: Windows 10 22H2\, Windows 10 LTSC 2015 to 2021\, Windows 11 22H2 to 2
+ 6H2 and Windows Server 2012 R2 to 2025\; Windows 7\, 8.1 and Server 2012 a
+ re not on its list. 4. Read Veeam's upgrade checklist before starting\; it
+  is longer than this list. It includes: VMware ESXi and vCenter older than
+  version 7.0 must be upgraded or removed from Veeam\; Microsoft Hyper-V ho
+ sts on Windows Server 2012 or 2012 R2 are not supported by version 13\, an
+ d Veeam's best-practice guide says to move them to Hyper-V 2016 or newer b
+ efore upgrading\; port 443 must be free on the backup server\, or the upgr
+ ade is blocked\; backups in the old per-machine format and old-style backu
+ p copy jobs must be converted first\; Veeam PowerShell scripts started by 
+ Windows Task Scheduler must be changed to call PowerShell 7 (pwsh.exe). If
+  backups go offsite to a service provider through Veeam Cloud Connect\, as
+ k the provider before upgrading: Veeam says a customer cannot be on a newe
+ r version than its provider.\n\nWho can ignore it: Offices already on Veea
+ m Backup & Replication 13 (check Help\, About as above) with every Veeam A
+ gent on version 13\; offices that do not use Veeam at all\; offices that u
+ se only Veeam Backup for Microsoft 365 or Veeam Backup for Salesforce\, wh
+ ich are different products with their own dates on the same lifecycle page
+  (Veeam Backup for Microsoft 365 version 8: May 2027)\; offices whose back
+ up is a service run entirely on a provider's own servers\, with no Veeam s
+ oftware installed on the office's machines (ask the provider). Not enough 
+ on its own: backups that still run every night. Version 12 will probably k
+ eep running after February 2027\, but with no security fixes and no normal
+  support from Veeam.\n\nThe vendor's page: https://www.veeam.com/product-l
+ ifecycle.html\n\nLast checked: 24 December 2026\, 06:20 UTC\n\nMade by Smi
+ th\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.veeam.com/product-lifecycle.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:verizon-email-to-text-shutdown@lab-p018
 DTSTAMP:20261224T044540Z
 LAST-MODIFIED:20261224T044540Z
