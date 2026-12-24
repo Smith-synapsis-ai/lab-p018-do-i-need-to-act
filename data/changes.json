@@ -377,6 +377,51 @@
       "status": "upcoming",
       "history": [],
       "listed_on": "2026-12-24"
+    },
+    {
+      "id": "canada-3g-shutdown",
+      "title": "Canada: Bell and Telus shut down their 3G networks from 1 March 2027",
+      "date": "2027-03-01",
+      "date_kind": "exact",
+      "date_note": "the day Bell and Telus start their national shutdown. In Manitoba, Bell's 3G closed on 31 December 2025 and Telus's on 14 April 2026. In Saskatchewan, Telus gives 1 October 2027, the same day SaskTel closes its own 3G network. Other carriers' dates differ: Freedom Mobile gave earlier dates for some regions in 2026",
+      "what_changes": "Bell and Telus start shutting down their 3G (HSPA) networks across Canada on 1 March 2027. Both say that after that day, devices that are not compatible can no longer make or receive calls, 9-1-1 included, send texts or use data; Bell adds that saved voicemail messages will be lost. This is not only about old 3G phones. Some 4G phones still use 3G for voice calls, because they lack a feature called VoLTE (voice over LTE) or have it switched off, so \"4G\" or \"LTE\" on the screen does not prove that a phone is ready. Koodo, a Telus brand, says such phones keep their data but lose voice calls; Bell's business page warns of losing \"data, text and/or voice\". Telus and Koodo say text telephones (TTY) stop working over mobile connections; they keep working on landlines. Virgin Plus, a Bell brand, gives the same date.",
+      "who_must_act": "Organisations in Canada with phones, tablets or other equipment on Bell, Telus or their brands, such as Virgin Plus and Koodo. Before 1 March, check each device, spares included: dial *#06# to see its IMEI number and enter it in the checker on Bell's or Telus's page. Then update the software, check that VoLTE is on and select LTE or 5G. Replace phones that cannot pass, and SIM cards that only work on 3G. Phones bought outside Canada may fail even if they have VoLTE. Bell also names \"IoT devices\". In our words, that can be any equipment with a SIM card inside, for example some alarm units, medical alert devices, card terminals, GPS trackers or lift phones: ask each supplier if it needs 3G. SaskTel and Lüm Mobile customers: do the same check before 1 October 2027, or before 1 March if the device is used outside Saskatchewan. With another carrier? Ask it now: dates differ. Freedom Mobile, for example, gave 3 November 2026 for Quebec and Ottawa-Gatineau.",
+      "who_can_ignore": "Organisations with nothing on a Canadian mobile network, counting equipment with a SIM card inside. With Bell: devices that pass its check, with software up to date, VoLTE on and LTE or 5G selected; Bell then says no further action is needed. Koodo says the same of phones that support VoLTE and have it on. Rogers customers are not part of this change: The Canadian Press reports that Rogers wound down 3G in 2025. But Rogers closes its 2G network on 30 November 2027, and phones without VoLTE use it for calls, so check those before then. Seeing 4G or LTE on the screen is not enough. Not sure? Ask your carrier.",
+      "primary_url": "https://support.bell.ca/mobility/network_coverage/hspa_network",
+      "last_read": "2026-12-24T02:24:44Z",
+      "status": "upcoming",
+      "history": [],
+      "listed_on": "2026-12-24"
+    },
+    {
+      "id": "entra-sspr-security-questions",
+      "title": "Microsoft 365 and other work accounts (Microsoft Entra ID): security questions stop working for password reset in March 2027",
+      "date": "2027-03",
+      "date_kind": "month",
+      "date_note": "Microsoft gives the month, not a day, so aim to be ready by the end of February; its page does not say whether government clouds follow the same date",
+      "what_changes": "Microsoft is retiring security questions (\"What was the name of your first pet?\") as a way to prove who you are when you reset a forgotten password on a work or school account. After that, people can no longer reset their password with them. Someone without enough other reset methods will have to ask an administrator for a new password. The questions are not used for ordinary sign-in, so people who know their password sign in as before. The \"Reset password\" link that some organisations show on the Windows sign-in screen uses the same reset service. This is separate from the end of Microsoft's text and phone codes, which starts in February 2027 and also affects password reset.",
+      "who_must_act": "Organisations that let people reset their own Microsoft 365 or other Entra password with security questions, for example schools whose pupils have no phone. To check, an administrator opens the Microsoft Entra admin center, then Entra ID > Password reset > Authentication methods, and notes whether one or two methods are required. With a Microsoft Entra ID P1 or P2 licence, Entra ID > Authentication methods > Activity shows who has registered questions; without one, ask people to look at their Security info page. Before March, allow other methods (Entra ID > Authentication methods > Policies) and have each person register enough of them: a code by e-mail to an address they can open without this password, an authenticator app, or a hardware token (in preview). The app and the token count as one method, so if two are required, each person needs another kind as well, such as the e-mail code. From February 2027, an e-mail address or phone number copied from your directory but never registered stops counting. Microsoft says that if you allow the Authenticator app, you must allow at least one other method beside it, or two others if two are required. Do not switch to Microsoft's texts or calls, which are ending too. A passkey does not count as a reset method. For people who can use none of these, such as pupils, plan who will reset passwords for them.",
+      "who_can_ignore": "Organisations where self-service password reset is off for everyone, or where security questions are not ticked as a reset method. If questions are ticked but everyone has enough other methods registered, they can still reset their passwords. When you count, leave out Microsoft's texts and calls and details that were never registered, and count the app and a token as one. Administrator accounts cannot use security questions already, so this change does not affect them, but check the other people in your organisation. Security questions on a local Windows account (one that exists only on that PC) are a different feature, and this notice does not mention them.",
+      "primary_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-security-questions",
+      "last_read": "2026-12-24T02:24:44Z",
+      "status": "upcoming",
+      "history": [],
+      "listed_on": "2026-12-24"
+    },
+    {
+      "id": "amazon-workmail-end",
+      "title": "Amazon WorkMail closes: no access to its e-mail, calendars and contacts after 31 March 2027",
+      "date": "2027-03-31",
+      "date_kind": "exact",
+      "date_note": "the last day; AWS says you can no longer use WorkMail \"after March 31, 2027\" and gives no hour or time zone, so plan to finish earlier",
+      "what_changes": "Amazon WorkMail is a service from Amazon Web Services (AWS) for an organisation's e-mail, calendars and contacts. On 31 March 2026 AWS announced that it will close, and since 30 April 2026 it takes no new customers. Existing customers can go on using it for now, but AWS says: \"After March 31, 2027, you will no longer be able to use Amazon WorkMail.\" We read that as every way in: webmail, Outlook, phones and other mail programs. The administrator's console closes too. The notice does not say what happens to messages sent to you after that day, or when stored mail is deleted. AWS's service terms say that if your use of WorkMail is terminated, \"we may delete your data\" and your users' mailboxes. So copy out what you need before the date.",
+      "who_must_act": "Organisations with any mailboxes on WorkMail, even only a few or used only for calendars, also if a supplier set them up. Two signs: webmail at an address like https://name.awsapps.com/mail, or a mail server name ending in awsapps.com in a mail program's settings. Outlook and phones can set themselves up, so you may never have seen either. Not sure? Ask whoever set up your e-mail. Choose a new provider now: AWS names Kopano Cloud, Zoho Mail and Zoom Mail, and says others are possible. Ask what its move brings across. AWS's own export saves e-mail and calendar items but not contacts or tasks, and needs a WorkMail administrator account and someone who can program: check now that someone can still sign in as administrator. Before the end date, new mail must go to the new provider. This usually means changing your domain's MX record (it decides where new mail is delivered); AWS says such a change can take up to 72 hours. If a mail filter sits in front, ask its supplier what to change. Do not disable old accounts before their mail is saved: AWS deletes the inbox of a user disabled for more than 30 days.",
+      "who_can_ignore": "Organisations with no mailboxes on WorkMail. If you know that all your mailboxes are with Microsoft 365, Google or another mail service, this closure does not touch them. The name of the firm that looks after your e-mail is not enough: ask which service it runs on. Using other Amazon services does not by itself mean you use WorkMail, and this notice is about WorkMail only. If a technician checks the MX record, it is a clue, not proof. AWS's guide shows WorkMail domains pointing to names like inbound-smtp.eu-west-1.amazonaws.com, but Amazon SES, a separate AWS mail service, uses the same names. And if a mail filter sits in front of WorkMail, or only some mailboxes are on it, the record can show another system. If in doubt, ask before you ignore this.",
+      "primary_url": "https://docs.aws.amazon.com/workmail/latest/adminguide/workmail-end-of-support.html",
+      "last_read": "2026-12-24T02:24:44Z",
+      "status": "upcoming",
+      "history": [],
+      "listed_on": "2026-12-24"
     }
   ]
 }
