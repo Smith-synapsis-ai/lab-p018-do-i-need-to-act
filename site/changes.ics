@@ -223,6 +223,88 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:exchange-online-ews-retirement@lab-p018
+DTSTAMP:20261224T012125Z
+LAST-MODIFIED:20261224T012125Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Microsoft 365 mail: Exchange Web Services (EWS)\, used by Mail on t
+ he Mac and some add-ons\, is switched off for good
+DESCRIPTION:Date: 1 April 2027 (the first day EWS is off for good\, so trea
+ t 31 March 2027 as the last day to count on it\; Microsoft is already swit
+ ching it off organisation by organisation\, with a 7-day warning\, and unt
+ il April an administrator can turn it back on\; Microsoft's own timeline p
+ icture shows the permanent block in April and "No more EWS" from May 2027\
+ , so it may not stop everywhere on the same day)\n\nWhat changes: Exchange
+  Web Services (EWS) is an old way for programs to reach mail\, calendars a
+ nd contacts in Exchange Online\, the mail service of Microsoft 365. Since 
+ October 2026 Microsoft has been switching it off\, one organisation at a t
+ ime. If nobody in your organisation has chosen a setting for EWS\, a notic
+ e comes first in the Message Center of the Microsoft 365 admin center: "Ac
+ tion may be required: EWS will be disabled in your tenant in 7 days". An a
+ dministrator can turn EWS back on for a list of allowed apps\, but only fo
+ r now: "Starting with April 1\, 2027\, EWS will be fully and permanently d
+ isabled"\, and Microsoft says there will be no exceptions. A program that 
+ still needs EWS may then keep asking for the password or show an error.\n\
+ nWho must act: Organisations with mail in Microsoft 365 that use any of th
+ ese. Macs with the work account in Apple's Mail\, Calendar\, Contacts\, No
+ tes or Reminders: Apple plans to move these apps off EWS in a future updat
+ e to macOS 27\, but its pages gave no date on 24 December 2026 and name no
+  such update for older macOS versions. Until then an administrator must ke
+ ep EWS on and add Apple Internet Accounts to the allowed list\; have anoth
+ er mail app ready in case the update is late or a Mac cannot run macOS 27.
+  Classic Outlook for Mac: switch to the new Outlook for Mac. Classic Outlo
+ ok for Windows (the desktop program): update Microsoft 365 Apps to build 1
+ 6.0.20430.20092 or later (Office LTSC 2024: 16.0.17932.20976)\; Microsoft'
+ s page lists no build for older Office versions. Excel workbooks that load
+  data through the Exchange Online connector: they will not move to the rep
+ lacement by themselves\; someone must reconnect each one when the new conn
+ ector arrives\, and it needs Microsoft 365 Apps or Office 2024. Calendars 
+ or free/busy times shared with another Microsoft 365 organisation: an admi
+ nistrator has to move the sharing to Microsoft's new method\, and for shar
+ ing both ways both organisations must act. Mailboxes both on your own Exch
+ ange Server and in Microsoft 365 (a hybrid setup): free/busy times and sim
+ ilar features between the two need Exchange Server Subscription Edition (S
+ E) with the May 2026 update or later\, set up to use Microsoft Graph inste
+ ad of EWS\; on Exchange 2016 or 2019 they stop for good in April 2027. Bac
+ kup\, archiving\, customer-database (CRM) or calendar-sync products and Ou
+ tlook add-ins: ask the vendor whether yours still uses EWS and which versi
+ on does not. Programs or scripts your organisation wrote itself that use E
+ WS must be changed. To see what still uses EWS\, an administrator opens th
+ e Microsoft 365 admin center and chooses Reports\, Usage\, Exchange\, EWS 
+ usage. Has something stopped already? Microsoft's page "Exchange Online EW
+ S application stopped working? Do this." shows how to turn EWS back on unt
+ il April\; Microsoft support cannot do it for you. Check the allowed list 
+ too. Where Microsoft switched EWS off\, it filled the list from the last 6
+ 0 days of use\, so a program that runs rarely can be missing. If you turn 
+ EWS on yourself\, you must fill the list: with EWS on and an empty list\, 
+ nearly all EWS traffic is now blocked. Changes to the list take up to 24 h
+ ours. All this describes Microsoft's worldwide service\; for government an
+ d national clouds Microsoft has not yet published a detailed timetable.\n\
+ nWho can ignore it: Organisations whose mail is not in Microsoft 365: Micr
+ osoft says the retirement applies only to Microsoft 365 and Exchange Onlin
+ e. If you run your own Exchange Server and have no mailboxes in Microsoft 
+ 365\, nothing changes for EWS on that server\; but calendars you share wit
+ h an organisation on Microsoft 365 are affected (see above). People who al
+ ready use the new Outlook for Mac: Microsoft says the change will not affe
+ ct them. If EWS is already off in your organisation and nothing has gone w
+ rong\, Microsoft's advice is to leave it off. iPhones and iPads: Apple's g
+ uide says they connect to Exchange in another way (Exchange ActiveSync) an
+ d that it is the Mac that uses EWS\, but the Apple and Microsoft pages rea
+ d for this entry do not say outright that phones are unaffected. An empty 
+ EWS usage report is not proof that nothing uses EWS: it covers 90 days at 
+ most\, and new use can take up to 10 days to appear.\n\nThe vendor's page:
+  https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-you
+ r-time-is-almost-up/4492361\n\nLast checked: 24 December 2026\, 01:21 UTC\
+ n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has r
+ eviewed it.
+URL:https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-y
+ our-time-is-almost-up/4492361
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gemini-api-preview-tts-shutdown@lab-p018
 DTSTAMP:20261223T212150Z
 LAST-MODIFIED:20261223T212150Z
@@ -759,6 +841,72 @@ DESCRIPTION:Date: 12 January 2027 (Microsoft's reminder of October 2026 say
  person has reviewed it.
 URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-server-201
  6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-update-certificate-2027@lab-p018
+DTSTAMP:20261224T012250Z
+LAST-MODIFIED:20261224T012250Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Windows Update: PCs and servers that are behind on updates are cut 
+ off when its certificates expire
+DESCRIPTION:Date: 17 May 2027 (the earlier of Microsoft's two dates: 17 May
+  2027 for Windows Server 2016\, Windows Server 2019 and Windows 10 Enterpr
+ ise LTSC 2019\; 19 June 2027 for the other supported versions that need an
+  update. Microsoft says to install the update before the date\; no hour gi
+ ven)\n\nWhat changes: Windows uses certificates to check that it is talkin
+ g to Microsoft's real Windows Update servers\, and some of them expire on 
+ 17 May and 19 June 2027. The replacements come inside the normal monthly W
+ indows security updates. After the date for its version\, a PC or server w
+ ithout the replacements cannot reach Windows Update and gets no updates of
+  any kind from it. Microsoft says versions of Windows that are out of supp
+ ort will lose Windows Update too. If a supported machine misses the date\,
+  it can still be repaired: the update can be downloaded from the Microsoft
+  Update Catalog website and installed by hand\, or sent out with your usua
+ l management tools. This is not the Secure Boot certificate change of 2026
+ \, which concerns how a PC starts up\; Microsoft says PCs that missed that
+  one still get standard Windows updates.\n\nWho must act: Anyone with a Wi
+ ndows PC or server that is behind on updates: for example one that is rare
+ ly switched on\, or where updates are paused\, turned off or failing. Befo
+ re 17 May 2027\, install the July 2026 security update or any later one on
+  Windows Server 2016\, Windows Server 2019 and Windows 10 Enterprise LTSC 
+ 2019 (version 1809). Before 19 June 2027\, do the same on Windows Server 2
+ 022 and supported Windows 10\; Windows 11 version 24H2 Enterprise or Educa
+ tion and Windows Server 2025 need the September 2025 update or later. To c
+ heck\, run winver. The OS build should be at least 14393.9339 (Server 2016
+ )\, 17763.9020 (Server 2019\, LTSC 2019)\, 20348.5386 (Server 2022)\, 1904
+ 4.7548 or 19045.7548 (Windows 10 version 21H2 or 22H2) or 26100.6584 (24H2
+ \, Server 2025). Out-of-support versions need an upgrade\, whatever their 
+ build number: this includes Windows 11 version 23H2\, and version 24H2 Hom
+ e and Pro\, whose updates ended on 13 October 2026\; Microsoft recommends 
+ moving those to version 25H2 or 26H2. Windows 10 version 22H2 is out of su
+ pport and gets security updates only with Extended Security Updates (ESU).
+  With ESU\, install the July 2026 update or later\; without it\, enrol in 
+ ESU or move to Windows 11. Microsoft's post does not mention ESU\; the Jul
+ y 2026 update was released for PCs that have it. Windows Server 2016 and W
+ indows 10 Enterprise LTSC 2021 also leave normal support on 12 January 202
+ 7\, before their certificate date: plan an upgrade or ESU for them as well
+  (see those entries).\n\nWho can ignore it: PCs on Windows 11 version 25H2
+  or later: Microsoft lists no action for them. PCs and servers on another 
+ supported version that already have the update named above\, or a later on
+ e: Microsoft says they continue without interruption. Having automatic upd
+ ates switched on is not proof\, so check the build number once on each mac
+ hine. Machines that get all their updates from your organisation's own upd
+ ate server (WSUS): Microsoft says this does not apply to them. Some are se
+ t to use both WSUS and Windows Update\; check those. Microsoft's post does
+  not name Intune\, Windows Autopatch or Configuration Manager. PCs managed
+  with Intune download updates directly from Windows Update\, so check thei
+ r builds. Configuration Manager normally uses WSUS\; ask whoever runs it. 
+ Not sure? Ask whoever looks after your computers.\n\nThe vendor's page: ht
+ tps://techcommunity.microsoft.com/blog/windows-itpro-blog/prepare-for-wind
+ ows-update-certificate-rotation-in-2027/4562463\n\nLast checked: 24 Decemb
+ er 2026\, 01:22 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analyti
+ cs\; no person has reviewed it.
+URL:https://techcommunity.microsoft.com/blog/windows-itpro-blog/prepare-for
+ -windows-update-certificate-rotation-in-2027/4562463
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
