@@ -332,6 +332,21 @@
       "last_read": "2026-12-23T23:22:45Z",
       "status": "upcoming",
       "history": []
+    },
+    {
+      "id": "sophos-utm-end-of-support",
+      "title": "Sophos UTM and SG Series firewalls: support ends and protection starts to weaken",
+      "date": "2026-12-31",
+      "date_kind": "exact",
+      "date_note": "the last day of support; protection starts to weaken from 1 January 2027, even with a valid licence",
+      "what_changes": "Sophos UTM, the firewall software of the Sophos SG Series, reached end of life on 30 June 2026, as did every SG Series model. UTM customers with a valid licence stay supported until the licence expires or 31 December 2026, whichever comes first, and Sophos says it can offer no support after that day, whatever the licence says. From 1 January 2027, Sophos says, \"continued operation of Sophos UTM can no longer be guaranteed, and protection will begin to degrade, even with a valid license\": URL categorization is turned off, services that rely on signature updates get no more updates, and online services used by some features are switched off. Sophos's own FAQ said in 2024 that signature updates and URL lookups would stop \"on, or shortly after July 1, 2026\", so check now that yours still arrive.",
+      "who_must_act": "Organisations whose firewall is a Sophos SG Series appliance (SG 105 to SG 650, with or without a w for wireless) or runs Sophos UTM software on other hardware or as a virtual machine, including a firewall that a supplier looks after for them and firewalls at branch offices. Plan the move now: Sophos recommends moving to Sophos Firewall. Its dedicated UTM migration offers have ended, but it says a general refresh offer remains in most regions. Check what works with the firewall too: Sophos's retirement calendar shows older AP access points and RED branch-office boxes past their own end of life, for example AP 15 on 31 December 2023 and RED 15 on 31 August 2023. The MyUTM licensing portal is no longer available: questions about UTM licences go to Sophos Customer Care. If your UTM runs in Amazon's cloud (AWS), ask Sophos which dates apply: in 2024 Sophos left it out of the end-of-life announcement. If a supplier looks after the firewall, ask them which product it is and when they will replace it.",
+      "who_can_ignore": "Organisations with no Sophos SG Series appliance and no Sophos UTM software anywhere, branch offices and firewalls run by a supplier included. Organisations already on Sophos Firewall are not affected by this change, unless it runs on an SG Series appliance: Sophos then applies the end dates of the matching XG model, and all of those passed by 31 March 2025, so plan a replacement. Sophos Firewall also has end dates of its own: all version 20 releases ended on 30 September 2026, and version 21.5 ends on 31 May 2027 at the latest. Sophos's retirement calendar gives the date for each release and appliance.",
+      "primary_url": "https://www.sophos.com/en-us/partner-news/important-lifecycle-updates-for-network-security-products-and-solutions",
+      "last_read": "2026-12-24T00:24:30Z",
+      "status": "upcoming",
+      "history": [],
+      "listed_on": "2026-12-24"
     }
   ]
 }
