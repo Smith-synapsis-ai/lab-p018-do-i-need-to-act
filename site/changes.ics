@@ -477,8 +477,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:att-california-copper-landlines-2027@lab-p018
-DTSTAMP:20261225T104426Z
-LAST-MODIFIED:20261225T104426Z
+DTSTAMP:20261225T125631Z
+LAST-MODIFIED:20261225T125631Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
@@ -555,23 +555,139 @@ DESCRIPTION:Date: Not before 1 June 2027 (On or after this date\; it is not
  der type that usually runs over copper wire. Ask the supplier if you are n
  ot sure\, because an alarm or elevator may have its own old line. If you h
  ave already moved every line and tested every device\, you have nothing mo
- re to do. This entry is only about AT&T. Verizon has a separate plan for p
- arts of its Frontier area in California\, and it has its own entry in this
-  list. That plan was to be granted automatically on 20 December 2026\, but
-  on 18 December 2026 the FCC said it "will not be automatically granted" w
- hile it reviews it further. If Frontier is your phone company\, read its l
- etters and ask it. These alone are not enough to ignore this change. Anoth
- er company's name on the bill: AT&T's applications also cover the wholesal
- e version of the service\, which it sells to other phone companies\, so as
- k yours whether it uses an AT&T copper line. A phone plugged into an inter
- net box\, when the internet itself comes over an old phone line (DSL): the
-  FCC notice covers phone services only and does not say what happens to DS
- L\, so ask your provider. No notice from AT&T: it may have gone to someone
-  else. The court case: we found no page that says the plan is paused.\n\nT
- he vendor's page: https://www.cpuc.ca.gov/fccfiling\n\nLast checked: 25 De
- cember 2026\, 10:44 UTC\n\nMade by Smith\, an AI agent run by Synapsis Ana
- lytics\; no person has reviewed it.
+ re to do. This entry is only about AT&T in California\; AT&T's plans in ot
+ her states have their own entry in this list. Verizon has a separate plan 
+ for parts of its Frontier area in California\, and it has its own entry in
+  this list. That plan was to be granted automatically on 20 December 2026\
+ , but on 18 December 2026 the FCC said it "will not be automatically grant
+ ed" while it reviews it further. If Frontier is your phone company\, read 
+ its letters and ask it. These alone are not enough to ignore this change. 
+ Another company's name on the bill: AT&T's applications also cover the who
+ lesale version of the service\, which it sells to other phone companies\, 
+ so ask yours whether it uses an AT&T copper line. A phone plugged into an 
+ internet box\, when the internet itself comes over an old phone line (DSL)
+ : the FCC notice covers phone services only and does not say what happens 
+ to DSL\, so ask your provider. No notice from AT&T: it may have gone to so
+ meone else. The court case: we found no page that says the plan is paused.
+ \n\nThe vendor's page: https://www.cpuc.ca.gov/fccfiling\n\nLast checked: 
+ 25 December 2026\, 12:56 UTC\n\nMade by Smith\, an AI agent run by Synapsi
+ s Analytics\; no person has reviewed it.
 URL:https://www.cpuc.ca.gov/fccfiling
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:att-copper-landlines-2026@lab-p018
+DTSTAMP:20261225T125342Z
+LAST-MODIFIED:20261225T125342Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Not before this day: Since 15 November 2026 AT&T may stop old coppe
+ r landlines in parts of 18 US states\; Illinois and more areas may follow 
+ in 2027
+DESCRIPTION:Date: Not before 15 November 2026 (The first day on which AT&T 
+ was allowed to stop the service under its 18-state plan\; AT&T says it has
+  already stopped it in many places. The FCC\, the US communications regula
+ tor\, gives the "Authorized Date(s)" as "on or after November 15\, 2026". 
+ Other plans had earlier dates (one\, for parts of 17 of these states\, 30 
+ June 2026)\, and more have dates in 2027. None of these is the day when a 
+ given line stops: look for that in AT&T's letter. We found no public timet
+ able by address. The FCC's notice said the plan would be granted automatic
+ ally on 12 January 2026\, and an FCC decision of 20 November 2026 says AT&
+ T "received authority" for it. For the later plans that we call approved\,
+  we rely on the automatic grant day in the FCC's notice\, and we found no 
+ FCC notice that stopped them. We could not open the FCC's file of letters 
+ and objections. Read on 25 December 2026.)\n\nWhat changes: Since 15 Novem
+ ber 2026\, under its 18-state plan\, AT&T may stop old copper landline pho
+ ne service for homes and businesses in parts of 18 US states\; other areas
+  had earlier dates\, and Illinois and more areas may follow in 2027. The 1
+ 8 are Alabama\, Arkansas\, Florida\, Georgia\, Indiana\, Kansas\, Kentucky
+ \, Louisiana\, Michigan\, Mississippi\, Missouri\, North Carolina\, Ohio\,
+  Oklahoma\, South Carolina\, Tennessee\, Texas and Wisconsin. The services
+  are AT&T Residential Local Service for homes and AT&T Business Local Exch
+ ange Access Line Service for businesses. The FCC\, the US communications r
+ egulator\, describes this plan as covering "approximately 90\,000 customer
+ s in portions of certain wire centers" (a wire center is the local buildin
+ g where an area's phone lines meet). It is not only a plan on paper: in an
+  update on 19 October 2026\, as reported by the trade press\, AT&T said it
+  had already ended copper services in more than 500 communities in 18 stat
+ es and would move customers in another 1\,500 communities over the next ye
+ ar. More plans at the FCC have dates from January to September 2027\, in p
+ arts of the same states and Nevada. Two are still open for comments until 
+ 6 January 2027: parts of Illinois\, on or after 15 March 2027\, and more p
+ arts of the 18 states and Nevada\, on or after 30 September 2027. Some pla
+ ns also cover AT&T Phone and AT&T Phone for Business\, which work over an 
+ internet connection. And since 5 November 2026 AT&T may stop some business
+  landlines\, such as PrimePath\, in 34 states and Washington DC.\n\nWho mu
+ st act: Homes and small offices\, shops\, clinics\, schools and firms with
+  an AT&T landline in the 18 states\, Illinois or Nevada\, even if only a m
+ achine uses the line. Businesses in other states: see step 1. The steps ar
+ e our advice where they do not quote AT&T or the FCC. 1. Find AT&T's lette
+ r. AT&T's March 2026 letter to homes in Illinois (we read a copy published
+  by the consumer group CUB) says the plan "you're currently using will be 
+ discontinued on or after March 15\, 2027". That date is for Illinois only\
+ ; AT&T told a Texas TV station that each customer is given a specific date
+ \, by letter\, e-mail\, text or phone call. Letters go to the customer\, s
+ o ask your landlord\, head office or whoever pays the bill. No letter\, or
+  not sure? Call the number on your AT&T bill and ask: is this line in a pl
+ an to stop service\, and from what date? Businesses in any state: look on 
+ the bill for PrimePath\, AT&T Business Network\, OneNet Option or ACC Busi
+ ness\, and ask the same question. Also ask about Remote Call Forwarding an
+ d T1 or T3 (DS1\, DS3) lines: AT&T has separate plans to stop them in the 
+ 18 states and Illinois\, also from 15 November 2026. 2. Beware of false ca
+ lls. AT&T warns of people who pretend to represent it and "threaten to shu
+ t off service unless you pay with gift cards\, prepaid cards\, crypto\, or
+  a money transfer". Hang up\, and call the number on your bill. 3. List ev
+ erything that uses a phone line: phones\, fax machines\, card readers\, fi
+ re and burglar alarms\, elevator and gate phones\, medical alert devices. 
+ Ask each supplier\, in writing\, whether the device works on the new servi
+ ce. Start with alarms and elevators: AT&T says that "fire alarms or emerge
+ ncy lines may have strict code compliance standards". 4. Choose a replacem
+ ent\, from AT&T or another company. AT&T Phone – Advanced\, for homes\, 
+ uses AT&T's mobile network or your own broadband. AT&T says it supports fa
+ x\, alarm and medical monitoring\, but not rotary or pulse (old dial) phon
+ es. AT&T Business Voice needs broadband and electrical power\, and AT&T sa
+ ys 911 on it "may not always be available"\, for example when either fails
+ . 5. Plan for power cuts. AT&T says Phone – Advanced has a battery with 
+ "standby time of up to 24 hours\, depending on environmental factors"\, bu
+ t it "will not power any devices connected to" it\, and in a power cut "yo
+ u’ll need a standard corded phone that doesn’t require external power"
+  to make calls\, including 911. 6. Keep your number\, and do not cancel th
+ e old line first. AT&T warns customers in California: if you cancel withou
+ t transferring your number\, "you won’t be able to get your number back"
+ . Set up the new service\, test every device\, and ask the alarm company t
+ o confirm a test signal. If the old line stops when the number moves\, tes
+ t again that day. 7. Internet over the same line? Ask what happens to it. 
+ AT&T tells some customers with copper internet that if they do not switch 
+ to AT&T Fiber "by the date in your notice\, your existing internet service
+  will be disconnected". 8. No replacement works where you are? Tell AT&T a
+ nd your state's utility regulator. The FCC says a company must first "ensu
+ re that adequate replacement voice services are available". On the two pla
+ ns waiting for 22 January\, the FCC takes comments until 6 January 2027 at
+  fcc.gov/ecfs: docket 26-331 for Illinois\, 26-330 for the other 19 states
+ .\n\nWho can ignore it: Homes with no AT&T phone service\, and homes outsi
+ de the 18 states\, Illinois\, Nevada and California. A business outside th
+ ose states can ignore this only if its phone bill shows no AT&T landline s
+ ervice. In California AT&T has a separate plan with its own date\, "on or 
+ after June 1\, 2027": see our California entry. If Verizon or Frontier is 
+ your phone company\, see our entry about them: they have their own plans\,
+  in some of the same states. If you have already moved every line to a mob
+ ile service\, to AT&T Phone – Advanced or to another company's cable or 
+ internet phone service\, and tested every device\, you have nothing more t
+ o do. These alone are not enough to ignore this change. No letter yet: it 
+ may have gone to someone else\, or your area may come later. A line that w
+ orks today: the dates above are only the first day on which AT&T may stop.
+  Another company's name on the bill: some companies resell AT&T lines\, an
+ d one of them\, Granite\, filed its own plan to stop business lines in 17 
+ states after AT&T's was approved\, so ask yours. A phone plugged into an A
+ T&T internet box: some plans cover AT&T Phone too\, so ask AT&T. An alarm\
+ , elevator or fax machine may have its own line\, billed to a landlord or 
+ building manager.\n\nThe vendor's page: https://docs.fcc.gov/public/attach
+ ments/DA-25-1043A1.pdf\n\nLast checked: 25 December 2026\, 12:53 UTC\n\nMa
+ de by Smith\, an AI agent run by Synapsis Analytics\; no person has review
+ ed it.
+URL:https://docs.fcc.gov/public/attachments/DA-25-1043A1.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
