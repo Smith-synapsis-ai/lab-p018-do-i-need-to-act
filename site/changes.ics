@@ -2522,6 +2522,104 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:myob-ace-payroll-ends-2027@lab-p018
+DTSTAMP:20261225T012414Z
+LAST-MODIFIED:20261225T012414Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:MYOB ends Ace Payroll in New Zealand: support\, updates\, online ba
+ ckups and payslip delivery stop
+DESCRIPTION:Date: 1 April 2027 (MYOB says: "MYOB Ace Payroll will be decomm
+ issioned on 1 April 2027" (decommissioned means retired). It gives no hour
+ \, and writes both "from" and "after" 1 April\, so our advice is to be rea
+ dy by Wednesday 31 March. One step has already passed: in an announcement 
+ on MYOB's forum in March 2026\, MYOB staff wrote that the March 2026 updat
+ e "will be the final compliance update for this product". Monthly subscrip
+ tions: the "final subscription payment for Ace Payroll will be deducted fr
+ om your account in March 2027 for the period 1 March - 31 March 2027"\; on
+  a 6 or 12 month subscription\, "your charges will be adjusted to exclude 
+ the period from 1 April 2027". We found no other dated step on MYOB's page
+ s. Read on 25 December 2026.)\n\nWhat changes: On 1 April 2027 MYOB retire
+ s Ace Payroll\, a program that New Zealand employers install on a computer
+  to pay their staff. From that day MYOB "will no longer provide features\,
+  patches\, compliance updates or product support" (compliance updates keep
+  the program in line with new rules and rates)\, and "Online backups and e
+ mployee pay slips will no longer be delivered." MYOB staff also wrote in M
+ arch 2026 that the March 2026 update (version 3.54A) "will be the final co
+ mpliance update for this product"\, so do not wait for a new version in Ma
+ rch 2027. MYOB does not say it will switch the program off: "You'll contin
+ ue to be able to access your files as you have been"\, on the computer whe
+ re Ace Payroll is installed. But it also says "there's no guarantee that t
+ he product will be fully functional"\, that if you keep using it "you'll n
+ o longer comply with IR regulations" (IR is Inland Revenue\, New Zealand's
+  tax department)\, and that the end of updates "includes updates for any f
+ uture Windows operating systems".\n\nWho must act: Any employer in New Zea
+ land (a business\, a charity or a household) whose staff are paid with Ace
+  Payroll\, and any bookkeeper who runs it for others. 1. Check which progr
+ am you have. Our advice\, not MYOB's: ask the person who does the pays\, o
+ r your bookkeeper\, "Which payroll program pays our staff\, and on which c
+ omputer?" Ace Payroll's front screen has buttons named "Backup Data Files"
+  and "File Regular Pay". "MYOB Payroll" is a different program\, which alr
+ eady ended on 1 April 2026: if that one is yours\, read MYOB's notice for 
+ it now. 2. Make your own copy now\; do not rely on the online backup. Plug
+  in a memory stick. On the front screen click "Backup Data Files"\, then "
+ Setup"\, click the name of the stick\, then "Go". Then click "Backup Data 
+ Files" and "Go" to make the backup. From then on backups go to that stick\
+ , so plug it in each time (without it you see "Backup Error"). MYOB sugges
+ ts at least two sticks. Do not use "Restore From Backup" to test the copy:
+  MYOB says restoring "will erase any changes you've made since the backup 
+ was made". Our advice\, not MYOB's: back up again after you click "File Re
+ gular Pay" for your last pay\, and lock the sticks away: they hold private
+  staff data. 3. A backup opens only in Ace Payroll\, so also save the old 
+ pay records as PDF files. Click the "Reports" icon\, open a report\, click
+  "Print"\, click the blue text after "Selected Printer" and choose the opt
+ ion that says PDF (its name depends on the computer). Click "Go" twice\, t
+ ype a file name\, choose where to save it\, click "Save"\, then open the f
+ ile to check it. Old payslips can be reprinted with "Past Period" in the "
+ Produce Payslips" window. Official page on records: employment.govt.nz\, "
+ Record-keeping". 4. Choose what will pay your staff from April: MYOB offer
+ s MYOB Business Payroll\, which runs in a web browser\, or choose another 
+ payroll product. Compare with your bookkeeper first: MYOB's comparison cha
+ rt shows that some Ace Payroll functions\, such as time in lieu and the li
+ nk to AccountRight\, are not in it. 5. If you choose MYOB\, use "Book a ca
+ ll back" on its Ace Payroll page (our advice: in January\, not March). You
+  send a backup to MYOB's Migration Consultant\, who moves the data after y
+ our final pay run\; finish that pay with "File Regular Pay" first\, becaus
+ e MYOB says unfinished pays "are not migrated". MYOB says moving the data 
+ is free ("complimentary") and "may take up to two weeks"\; the new plan is
+  paid. 6. Not moved: "Ex/finished employees are not migrated"\, extra pay 
+ codes and deductions must be set up again\, and only 52 weeks of pay histo
+ ry moves\, as a summary. Our advice\, not MYOB's: check each person's leav
+ e and pay rate before the first new pay. 7. Our advice\, not MYOB's: keep 
+ the old computer as it is. To put Ace Payroll on another one\, MYOB's help
+  says you must call MYOB to activate it\, and support ends on 1 April. 8. 
+ Our advice\, not MYOB's: plan as if e-mailed payslips will stop (no MYOB p
+ age we found says whether printing them still works)\, and tell staff how 
+ they will get payslips from April. On reporting pay to Inland Revenue: ird
+ .govt.nz\, "Payday filing".\n\nWho can ignore it: Employers whose bookkeep
+ er or accountant confirms that staff are paid with another program\, and w
+ ho have no old pay records in Ace Payroll. MYOB's notice names only Ace Pa
+ yroll\; if you use another MYOB payroll program\, ask MYOB about that one.
+  Having AccountRight does not settle it: Ace Payroll can be linked to Acco
+ untRight\, and some AccountRight customers had the older MYOB Payroll\, wh
+ ich ended on 1 April 2026. Employers with no staff in New Zealand: the not
+ ice is on MYOB's New Zealand site and speaks of "New Zealand customers". D
+ o not ignore it completely if you have already moved and keep Ace Payroll 
+ only to look up old records: MYOB says you will "still have access to your
+  historical data on the desktop where you have Ace Payroll installed"\, bu
+ t without support or online backups\, so do steps 2\, 3 and 7. Not enough 
+ on its own: Ace Payroll may still open after 1 April\; that does not mean 
+ it is up to date.\n\nThe vendor's page: https://info.myob.com/nz/lp/sme/ac
+ e-payroll-is-coming-to-an-end-overview\n\nLast checked: 25 December 2026\,
+  01:24 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no p
+ erson has reviewed it.
+URL:https://info.myob.com/nz/lp/sme/ace-payroll-is-coming-to-an-end-overvie
+ w
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:openai-fine-tuning@lab-p018
 DTSTAMP:20261223T181524Z
 LAST-MODIFIED:20261223T181524Z
