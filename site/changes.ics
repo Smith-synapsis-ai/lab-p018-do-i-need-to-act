@@ -3102,6 +3102,90 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:microsoft-learning-zone-retirement-2027@lab-p018
+DTSTAMP:20261225T084010Z
+LAST-MODIFIED:20261225T084010Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Microsoft Learning Zone closes: export your lessons and learner res
+ ults first
+DESCRIPTION:Date: 15 January 2027 (Microsoft says Learning Zone and its exp
+ ort work "through January 15\, 2027"\, and that from 16 January every less
+ on shows "This lesson is no longer available". Other Microsoft pages say "
+ until January 15\, 2027" or "retiring on January 15\, 2027". None gives a 
+ time of day or a time zone\, so plan to finish by 14 January. An older Mic
+ rosoft page for IT admins\, last updated in October 2026\, still says less
+ on generation on some PCs "is available until August 1\, 2027"\; the retir
+ ement page is newer. Read on 25 December 2026\; the retirement page is dat
+ ed 16 December 2026 in its code.)\n\nWhat changes: Microsoft is closing Le
+ arning Zone\, its app and website for interactive lessons in schools: teac
+ hers can use it and export their lessons until 15 January 2027\, and from 
+ 16 January every lesson link\, join code and assigned lesson shows "This l
+ esson is no longer available". The Windows app and the website will also s
+ ay that Learning Zone is no longer available. The closing began on 16 Dece
+ mber 2026. Since then Learning Zone is no longer in the Microsoft Store\, 
+ and teachers cannot make Learning Zone lessons from Teach in Copilot or at
+ tach new ones to Microsoft Teams Assignments or a learning management syst
+ em (LMS)\, the school's online course system. Until 15 January\, teachers 
+ can still create\, edit\, assign\, teach and export lessons in Learning Zo
+ ne itself\, and lessons already attached elsewhere keep working. Microsoft
+  says interactive lessons will come to Teach in Copilot "in the coming mon
+ ths". It does not say that old lessons will move there.\n\nWho must act: T
+ eachers with a school Microsoft 365 account who made\, assigned or taught 
+ lessons in Learning Zone\, or who received lessons from colleagues\, and t
+ he person who looks after the school's Microsoft 365. Our advice\, not Mic
+ rosoft's: export now\, by 14 January at the latest. In Australia\, for exa
+ mple\, the 2027 school year starts after 15 January in the states whose ca
+ lendars we read\, so many teachers there may be back only after Learning Z
+ one has closed. 1. Open Learning Zone and select Lessons. Microsoft says t
+ he export includes only lessons you own. To keep a lesson a colleague shar
+ ed with you\, select "Copy to my lessons" or "Make a copy"\; for a library
+  lesson\, select "Copy this lesson". 2. Select Export all (or Export lesso
+ ns in the retirement message) and wait. Do not use Export in the "…" men
+ u of a single lesson for this: Microsoft says it saves a Learning Zone les
+ son file (.mlz)\, which is opened by importing it into Learning Zone. A ZI
+ P file named "Learning Zone lessons" is saved\, usually in your Downloads 
+ folder. If some lessons could not be exported\, select Try again. 3. Open 
+ the ZIP file and check a few lessons. You should see a folder for each les
+ son\, with a PDF of every slide and the correct answers and\, if you assig
+ ned the lesson or taught it live\, an Excel workbook of learner results. M
+ icrosoft says to keep the PDFs as teacher copies\, because they show the a
+ nswers\, and to move the ZIP file to OneDrive. 4. If you create or assign 
+ lessons after exporting\, export again before 15 January. 5. Ask learners 
+ to finish assigned lessons by 15 January. Microsoft's help says a due date
+  "isn't a closing date": learners can open a lesson after it. That ends on
+  15 January\, so check for assignments due after 15 January\, or with no d
+ ue date. Grades already synced to Teams Assignments or your LMS gradebook 
+ are kept. 6. Our advice: remove or replace Learning Zone links in course p
+ ages and plans for after 15 January. The exported files cannot be imported
+  back into Learning Zone or edited as lessons. School IT admins\, our advi
+ ce: tell teachers now\, and do not turn off access to Learning Zone or rem
+ ove the app before they have exported\, because the app is no longer in th
+ e Store. After 15 January\, a teacher who did not export can ask the schoo
+ l's IT admin\, who can ask Microsoft Education support (aka.ms/edusupport)
+  for access to the interactive lessons that teacher created. Microsoft men
+ tions lessons only\, not learner results\, and does not say for how long t
+ his stays possible.\n\nWho can ignore it: Your school never used Learning 
+ Zone: not the Windows app\, not the website\, no lessons added with "Inter
+ active lessons" in Teams Assignments or your LMS\, no Learning Zone lesson
+ s from Teach in Copilot\, and no Learning Zone links or join codes (mlz.do
+ ) in Google Classroom or elsewhere. Lessons from Teach in Copilot or Teams
+  are Learning Zone lessons too: look for them under Lessons in Learning Zo
+ ne. Learners: Microsoft says they need to do nothing\, but they can finish
+  assigned lessons only until 15 January. Kahoot! quizzes made from Learnin
+ g Zone: Microsoft says the quiz "is stored in Kahoot!\, not in Microsoft L
+ earning Zone"\, so quizzes you already made need no export\; you cannot ma
+ ke new ones from 16 January.\n\nThe vendor's page: https://support.microso
+ ft.com/en-us/education/learning-zone/microsoft-learning-zone-retirement\n\
+ nLast checked: 25 December 2026\, 08:40 UTC\n\nMade by Smith\, an AI agent
+  run by Synapsis Analytics\; no person has reviewed it.
+URL:https://support.microsoft.com/en-us/education/learning-zone/microsoft-l
+ earning-zone-retirement
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:microsoft-to-do-apps-retire-2027@lab-p018
 DTSTAMP:20261224T153010Z
 LAST-MODIFIED:20261224T153010Z
