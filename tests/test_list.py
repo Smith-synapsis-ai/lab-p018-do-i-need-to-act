@@ -24,6 +24,19 @@ for e in DATA["entries"]:
     name = dt.date.fromisoformat(e["date"][:7] + "-01").strftime("%B-%Y.html").lower()
     MONTH_PAGES.setdefault(name, set()).add(e["id"])
 ATOM = "{http://www.w3.org/2005/Atom}"
+# The tests that play a later day take it from the data. A fixed day (2 January 2027) would pass only until
+# an entry is listed, or a vendor's page is read, on or after that day.
+NEWEST_DAY = max(day for e in DATA["entries"]
+                 for day in [e["last_read"][:10], e["listed_on"], *(h["seen_on"] for h in e["history"])])
+
+
+def later(days):
+    """The day that comes this many days after everything in the data, as "2027-01-02"."""
+    return (dt.date.fromisoformat(NEWEST_DAY) + dt.timedelta(days=days)).isoformat()
+
+
+NEXT_DAY = later(1)
+NEXT_READ = NEXT_DAY + "T09:00:00Z"
 
 
 def run(data, folder):
@@ -187,9 +200,9 @@ def move(data, number=0, date="2027-04-20", history=True):
     data = copy.deepcopy(data)
     entry = data["entries"][number]
     if history:
-        entry["history"].append({"date": entry["date"], "seen_on": "2027-01-02",
+        entry["history"].append({"date": entry["date"], "seen_on": NEXT_DAY,
                                  "source": entry["primary_url"]})
-    entry.update(date=date, date_kind="exact", status="moved", last_read="2027-01-02T09:00:00Z")
+    entry.update(date=date, date_kind="exact", status="moved", last_read=NEXT_READ)
     entry.pop("date_note", None)
     return data
 
@@ -218,12 +231,12 @@ def test_a_moved_date_without_history_is_refused(tmp_path):
 
 
 def month_becomes_a_day(entry):
-    entry.update(date=entry["date"] + "-01", date_kind="exact", last_read="2027-01-02T09:00:00Z")
+    entry.update(date=entry["date"] + "-01", date_kind="exact", last_read=NEXT_READ)
 
 
 def wrong_old_date(entry):
-    entry["history"].append({"date": "2020-01-01", "seen_on": "2027-01-02", "source": "https://example.com/"})
-    entry.update(date="2027-04-20", date_kind="exact", last_read="2027-01-02T09:00:00Z")
+    entry["history"].append({"date": "2020-01-01", "seen_on": NEXT_DAY, "source": "https://example.com/"})
+    entry.update(date="2027-04-20", date_kind="exact", last_read=NEXT_READ)
 
 
 def text_without_a_new_reading(entry):
@@ -523,7 +536,7 @@ def test_two_builds_give_the_same_feed(tmp_path, files):
 def test_reading_a_page_again_does_not_change_the_feed(tmp_path, files):
     data = copy.deepcopy(DATA)
     for e in data["entries"]:
-        e["last_read"] = "2027-01-02T09:00:00Z"
+        e["last_read"] = NEXT_READ
     assert run(data, tmp_path)["feed.xml"] == files["feed.xml"]
 
 
@@ -533,25 +546,25 @@ def updates(raw):
 
 def withdraw(data):
     data = copy.deepcopy(data)
-    data["entries"][2].update(status="withdrawn", last_read="2027-01-02T09:00:00Z")
+    data["entries"][2].update(status="withdrawn", last_read=NEXT_READ)
     return data
 
 
 def happen(data):
+    """It happens on NEXT_DAY and the page is read one day after that: the feed must give the first of the two."""
     data = copy.deepcopy(data)
-    data["entries"][2].update(status="happened", last_read="2027-01-02T09:00:00Z")
+    data["entries"][2].update(date=NEXT_DAY, date_kind="exact", status="happened", last_read=later(2) + "T09:00:00Z")
     return data
 
 
-@pytest.mark.parametrize("change, day", [(lambda d: move(d, 2), "2027-01-02"), (withdraw, "2027-01-02"),
-                                         (happen, "2027-01-01")])
-def test_news_about_a_change_updates_only_that_entry_of_the_feed(tmp_path, files, change, day):
+@pytest.mark.parametrize("change", [lambda d: move(d, 2), withdraw, happen], ids=["move", "withdraw", "happen"])
+def test_news_about_a_change_updates_only_that_entry_of_the_feed(tmp_path, files, change):
     before, made = updates(files["feed.xml"]), run(change(DATA), tmp_path)["feed.xml"]
     after = updates(made)
     address = build.SITE + IDS[2] + ".html"
-    assert after == before | {address: day + "T00:00:00Z"}
+    assert after == before | {address: NEXT_DAY + "T00:00:00Z"}
     found, feed = feed_of(made)
-    assert feed.findtext(ATOM + "updated") == day + "T00:00:00Z"
+    assert feed.findtext(ATOM + "updated") == NEXT_DAY + "T00:00:00Z"
     assert found[address].findtext(ATOM + "title").startswith("Withdrawn: ") == (change is withdraw)
 
 
