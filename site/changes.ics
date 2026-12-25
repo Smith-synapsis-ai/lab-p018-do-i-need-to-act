@@ -845,6 +845,107 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cisco-anyconnect-4-support-ends-2027@lab-p018
+DTSTAMP:20261225T044249Z
+LAST-MODIFIED:20261225T044249Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cisco ends all support for AnyConnect 4.x\, a VPN app staff use to 
+ reach the office network
+DESCRIPTION:Date: 31 March 2027 (Cisco's end-of-life notice for AnyConnect 
+ 4.x says: "Application software support will not be available for the stat
+ ed software versions beyond March 31\, 2027." So 31 March is the last day 
+ of support. The same notice gives an earlier date\, already past: "Softwar
+ e maintenance for 4.x software releases will end on March 31\, 2024. No pa
+ tches or maintenance releases will be provided for AnyConnect 4.x releases
+  after that date." It adds: "Software maintenance and application software
+  support requires an active term license or active service contract for pe
+ rpetual licenses." It has no table of dates and no separate date for secur
+ ity fixes. Cisco's product page for AnyConnect 4.x shows the "End-of-Sale 
+ Date" 30-MAY-2023 and the "End-of-Support Date" 31-MAR-2027. The notice is
+  marked "Updated: May 30\, 2023". Read on 25 December 2026\, 04:42 UTC.)\n
+ \nWhat changes: Cisco ends its last support for AnyConnect 4.x\, an app th
+ at connects a computer to the office network from outside\, after 31 March
+  2027. This kind of connection is called a VPN: a protected link over the 
+ internet. Repairs stopped earlier: since 31 March 2024\, Cisco provides no
+  more "patches or maintenance releases" for 4.x. After the 2027 date\, Cis
+ co says\, "all support services for the product are unavailable\, and the 
+ product becomes obsolete". Until then\, Cisco gives support only with an a
+ ctive licence or support contract\, and its notes for version 4.10 disagre
+ e with themselves. One part says\, in capitals\, that "without upgrading t
+ o the Cisco Secure Client 5.1.x version\, you cannot get support for the e
+ xisting product". Another says "TAC support" (Cisco's help desk) "is avail
+ able to any customer with an active AnyConnect Version 4.10 term/contract"
+ . Ask your supplier which applies to you. The Cisco pages we read do not s
+ ay that the app stops connecting on 31 March\, so it may go on working and
+  nothing may warn you. But Cisco's list for its newest ASA firewall softwa
+ re (9.22 and 9.23) names only "Cisco Secure Client 5.x". Cisco gives no en
+ d date for downloads of 4.x\, but says it "cannot guarantee" that a versio
+ n will still be available later. The replacement is Cisco's own: "For rele
+ ase 5\, AnyConnect Secure Mobility Client has been renamed to Cisco Secure
+  Client." Cisco says customers with valid term licences (paid for a fixed 
+ time)\, or with permanent licences and an active support contract\, can up
+ grade "at no charge".\n\nWho must act: Anyone whose staff connect to the o
+ ffice with Cisco AnyConnect\, also if somebody else set it up years ago. T
+ hese steps are our advice\; Cisco's words are in quotation marks. 1. Look 
+ at the app's name on every computer used to reach the office from outside\
+ , also staff's own computers at home. On Windows\, open the Start menu and
+  look in the folder "Cisco". On a Mac\, look in Applications\, in the fold
+ er "Cisco". If you see "Cisco AnyConnect Secure Mobility Client"\, you hav
+ e the old app: act. "Cisco Secure Client" is the new name. If you see both
+  names\, the old app may still be installed: ask your IT supplier to check
+  which one the computer uses. 2. The old name is enough to act. A version 
+ number that starts with 4 also means act. We found no Cisco page that show
+ s exactly where the app shows its number\; if you cannot find it\, ask you
+ r IT supplier. 3. In January\, tell whoever looks after the office firewal
+ l (the box that receives these connections)\, often an IT supplier. Ask: D
+ o we have a valid licence or support contract? Does our firewall work with
+  Cisco Secure Client 5? For its ASA firewalls\, Cisco says the new app "is
+  not supported on ASA versions older than 9.14" and\, for those\, "If you 
+ want to continue using remote access VPN\, you will need newer hardware." 
+ With 9.14 or later\, that warning is not about you. Ask before anyone upda
+ tes the firewall's own software: Cisco's list for ASA 9.22 and 9.23 names 
+ only "Cisco Secure Client 5.x". 4. Plan the move before 31 March\, to vers
+ ion 5.1: Cisco says that for anyone on 5.0\, an upgrade "is required for t
+ he benefit of ongoing maintenance". Cisco's "Cisco Secure Client (includin
+ g AnyConnect) Administrator Guide\, Release 5.1"\, chapter "Deploy Cisco S
+ ecure Client"\, has the steps for an IT person\; it says upgrades from Any
+ Connect 4.x "use the same process" as other upgrades. Some Cisco firewalls
+  can update each computer when it connects. On Meraki MX\, Cisco says "Any
+ Connect web deploy is not supported on the MX at this time"\, so the app m
+ ust be installed another way. On Macs\, do not wait: Cisco's notes for 4.1
+ 0 list macOS 11 to 14 only\; macOS 15\, 26 and 27 appear in the notes for 
+ 5.1. 5. Test on one computer first\, from outside the office and outside w
+ orking hours. Do not remove the old app yourself first\, and keep one comp
+ uter that still connects until the new app works. Ask the supplier to chec
+ k "Secure Firewall Posture" (formerly HostScan) on the firewall: Cisco say
+ s the new app "will not establish a VPN connection when used with an incom
+ patible version" of it. On a Mac\, Cisco says "one-time administrator priv
+ ileges are necessary"\, and "The VPN and ZTA modules require user approval
+  before they can function". 6. At the end\, check the name on every comput
+ er again\, also on spare ones.\n\nWho can ignore it: Offices where every c
+ omputer shows only "Cisco Secure Client"\, with a version that starts with
+  5.1: this date is not about it. If it starts with 5.0\, this date is not 
+ about you either\, but Cisco says an upgrade to 5.1 "is required for the b
+ enefit of ongoing maintenance". If you cannot see the number\, ask\; do no
+ t assume. Offices whose staff connect with an app from another company\, o
+ r never connect from outside: check the app names on one computer first\, 
+ do not guess. Households with no work VPN. If the computer belongs to an e
+ mployer or a school\, its IT team does the change: tell them if you see th
+ e old name. Phones and tablets: this entry is about computers. Not a reaso
+ n to ignore it: "it still connects". The date is about support\, not about
+  whether the app runs.\n\nThe vendor's page: https://www.cisco.com/c/en/us
+ /products/collateral/security/anyconnect-secure-mobility-client/anyconnect
+ -secure-mobility-client-v4x-eol.html\n\nLast checked: 25 December 2026\, 0
+ 4:42 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no per
+ son has reviewed it.
+URL:https://www.cisco.com/c/en/us/products/collateral/security/anyconnect-s
+ ecure-mobility-client/anyconnect-secure-mobility-client-v4x-eol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:claude-opus-4-5-retirement@lab-p018
 DTSTAMP:20261223T195127Z
 LAST-MODIFIED:20261223T195127Z
@@ -1835,6 +1936,111 @@ DESCRIPTION:Date: 31 January 2027 (the day Orange\, which runs France's cop
  ith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
 URL:https://www.arcep.fr/la-regulation/grands-dossiers-reseaux-fixes/la-fer
  meture-du-reseau-cuivre/organisation-orange-fermeture-reseau-cuivre.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-3-8-flash-price-2027@lab-p018
+DTSTAMP:20261225T044205Z
+LAST-MODIFIED:20261225T044205Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Google doubles the Gemini API price of its models Gemini 3.8 Flash 
+ and Gemini 3.6 Flash
+DESCRIPTION:Date: 1 January 2027 (Google's page "Gemini Developer API prici
+ ng" gives two prices for each line\, for example "$0.75 through December 3
+ 1\, 2026. $1.50 starting January 1\, 2027." Google's launch post for Gemin
+ i 3.8 Flash (2 September 2026) says: "Introductory price expires on Decemb
+ er 31\, 2026." Neither page gives an hour or a time zone. Our advice\, not
+  Google's: count the whole of 1 January as the new price\, and do not plan
+  on the last hours of 31 December. The pricing page shows no "last updated
+ " date. Google Cloud's price page shows the same change on the same day. R
+ ead on 25 December 2026\, 04:42 UTC.)\n\nWhat changes: From 1 January 2027
+ \, Google charges twice as much for the text that its AI models Gemini 3.8
+  Flash and Gemini 3.6 Flash read and write through the paid Gemini API. Th
+ e Gemini API is the service that lets an app\, a website chatbot or a scri
+ pt send work to Gemini with an API key (a secret code that identifies the 
+ customer). Google counts the work in tokens\, small pieces of text. The no
+ rmal ("Standard") price for 1 million tokens goes from $0.75 to $1.50 for 
+ input (what you send) and from $3.75 to $7.50 for output (what the model w
+ rites\, "including thinking tokens"). Our arithmetic on these prices: 10 m
+ illion input tokens and 2 million output tokens cost $15 until 31 December
+  and $30 from 1 January. The three other service levels (Batch\, Flex and 
+ Priority) double too\, and so does context caching (a lower price for text
+  you send again and again). Google's launch post called the old price an i
+ ntroductory one: "Introductory price expires on December 31\, 2026." Four 
+ special models also double: Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite
+  TTS (text to speech)\, and Gemini Robotics ER 2 Preview and its Streaming
+  version (for robots). The charges for answers grounded with Google Search
+  or Google Maps show no change\, and the free tier (Standard and Priority 
+ only) stays "Free of charge". On Google Cloud (its Agent Platform\, "forme
+ rly known as Vertex AI")\, the price page shows the same change on the sam
+ e day for Gemini 3.8 Flash\, Gemini 3.7 Flash and Gemini 3.6 Flash. There\
+ , today's lower price is given as "50% credits back"\; our reading is that
+  a bill may show it as a credit.\n\nWho must act: Anyone whose app\, websi
+ te chatbot\, script\, plug-in or automation uses one of these models with 
+ their own paid Gemini API key\, and anyone who uses them through Google Cl
+ oud. 1. Look for the model name. Search your code\, settings and environme
+ nt variables (settings stored outside the code) for gemini-3.8-flash and g
+ emini-3.6-flash. An affected line looks like this: "model": "gemini-3.8-fl
+ ash". In no-code tools\, also look for the names "Gemini 3.8 Flash" and "G
+ emini 3.6 Flash". This also finds the two text-to-speech models\; the robo
+ t models are gemini-robotics-er-2-preview and gemini-robotics-er-2-streami
+ ng-preview. 2. Search for older names too. In the Gemini API\, Google says
+  requests to gemini-3.7-flash and gemini-2.5-pro "automatically route" to 
+ gemini-3.8-flash\, and requests to gemini-3.5-flash go to gemini-3.6-flash
+ . The name gemini-flash-latest points to the latest release\; we found no 
+ Google page that says which model that is today. Our advice\, not Google's
+ : treat it as affected until you have checked. 3. Our advice\, not Google'
+ s: if a plug-in or tool runs on your key but shows no model name\, look at
+  its model setting or ask the supplier. 4. Check whether you pay\, and how
+  much you use. In Google AI Studio (Google's website for API keys)\, the "
+ Projects" page shows your tier under "Billing Tier"\; "Set up billing" the
+ re means that no billing account is attached. For your use\, open "Dashboa
+ rd"\, then "Usage". 5. Decide: accept the new price\, or change something.
+  Batch costs half the Standard price\, but an answer can take up to 24 hou
+ rs. Flex also costs half\, but a reply can take 1 to 15 minutes and a requ
+ est can fail at busy times. Neither suits a live chat. Gemini 3.5 Flash-Li
+ te costs $0.30 for input and $2.50 for output\, with no change shown. Gemi
+ ni Helium costs $1.50 and $7.50\, the same as the new price\, but it is a 
+ Gemini 4 model: Google says that from 12 January 2027 "cache writes on all
+  Gemini 4 models cost 1.25x" the input price. Our advice\, not Google's: t
+ est another model on your own examples first\, because answers can differ.
+  6. Watch the limits. Google's own monthly limit for a "Tier 1" billing ac
+ count is $250\; when it is reached\, "service is paused for all projects" 
+ on that account until the next month. The same use now reaches it twice as
+  fast. You can set a lower limit per project on AI Studio's "Spend" page\,
+  under "Monthly spend cap"\, then "Edit spend cap"\; Google calls this "Ex
+ perimental". In Google Cloud Billing\, an "alerts-only" budget only warns 
+ you\; a "spend cap budget" pauses the service. 7. If you pay in advance ("
+ Prepay")\, the same use empties your credit twice as fast. When it hits $0
+ \, all API keys on that billing account stop working. Check your balance a
+ nd the "Monthly Limit" under "Manage auto-reload". 8. On Google Cloud only
+ : its model list gives gemini-3.6-flash and gemini-3.7-flash the retiremen
+ t date "January 28\, 2027"\, with gemini-4-hydrogen as the "Replacement mo
+ del ID". Plan that move now.\n\nWho can ignore it: People who only use the
+  Gemini app\, its website\, or Gemini inside Gmail or Docs\, and never mad
+ e an API key. This price list is for the Gemini API\; Google says: "The Ge
+ mini API is pay-as-you-go\, separate from your Google AI subscription." On
+ e exception to watch: extra "AI credits" bought for the Gemini app are use
+ d up "based on standard API pricing for the specific model"\; we found no 
+ page that says whether this change affects them. People who only use the f
+ ree tier: the page shows "Free of charge" for these models\, with no end d
+ ate\; if you turn on billing later\, the new prices apply. People who only
+  try things out on the Google AI Studio website\, with no paid key linked:
+  Google says this use is free. People whose software uses only other Gemin
+ i models: on 25 December\, the page showed a 1 January change only for the
+  six models named above. If you use a Gemini 4 model\, including Gemini He
+ lium\, look at the separate change for "cache writes" on 12 January 2027. 
+ Our reading\, not Google's: if a supplier's product runs on the supplier's
+  own key\, Google bills the supplier\, not you\; ask whether the supplier'
+ s price changes. Not a reason to ignore it: "we never chose Gemini 3.8 Fla
+ sh". An old model name may now lead there.\n\nThe vendor's page: https://a
+ istudio.google.com/docs/pricing\n\nLast checked: 25 December 2026\, 04:42 
+ UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person h
+ as reviewed it.
+URL:https://aistudio.google.com/docs/pricing
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
