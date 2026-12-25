@@ -1441,6 +1441,118 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cisco-business-145ac-wifi-security-fixes-end-2027@lab-p018
+DTSTAMP:20261225T165320Z
+LAST-MODIFIED:20261225T165320Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Cisco ends security fixes for its Business 145AC Wi-Fi access point
+ s and its 141ACM and 143ACM mesh extenders on 20 May 2027
+DESCRIPTION:Date: 20 May 2027 (The date comes from Cisco's end-of-life noti
+ ce EOL15892 (page "Updated: May 21\, 2026"). For 20 May 2027 its table has
+  the row "End of Vulnerability/Security Support": "The last date that Cisc
+ o Engineering may release a planned maintenance release or scheduled softw
+ are remedy for a security vulnerability issue." So it is the last possible
+  day for a fix\, not the promise of one. Two more rows have the same date:
+  the end of software maintenance and the end of phone support under the wa
+ rranty. The notice's title also names the 142ACM\, but its list of part nu
+ mbers has only the versions for China (part numbers ending in -CN: the CBW
+ 142ACM-H-CN and the starter kit CBW140MXS-H-CN). The 142ACM and the starte
+ r kit sold in other regions are in an older notice from April 2022: their 
+ software maintenance ended on 13 April 2023. For units made for India (par
+ t numbers with "-D"\, for example CBW145AC-D)\, software maintenance ended
+  on 11 April 2024 (for the Indian 142ACM and starter kit\, on 13 April 202
+ 3). Cisco's sale of the units in the new notice ended on 20 May 2026. Not 
+ known: whether Cisco will release another update before 20 May 2027. Read 
+ on 25 December 2026.)\n\nWhat changes: 20 May 2027 is the last day on whic
+ h Cisco may release security fixes for its Business 145AC Wi-Fi access poi
+ nts and its 141ACM and 143ACM mesh extenders. An access point is a box tha
+ t gives a building its Wi-Fi\; a mesh extender is another box that carries
+  the same Wi-Fi to other rooms. After that date\, Cisco says\, it "will no
+  longer develop\, repair\, maintain\, or test the product software". The n
+ otice does not say that the units stop working on that day. The risk is sl
+ ower: a security problem found later may never be repaired. Phone support 
+ under the warranty ends on the same day. After it\, Cisco says\, phone sup
+ port is "available with additional charges or support fees. In some cases\
+ , support may not be available." For customers with a service contract or 
+ a valid warranty\, the "Last Date of Support" is 31 May 2031\, but that ro
+ w does not promise new software. Cisco names no successor: "There is no re
+ placement available" for these products "at this time". The newest softwar
+ e in Cisco's list of release notes for these models is version 10.10.1.0\,
+  from November 2024. We found no Cisco page that announces a newer one\, a
+ nd none that says when the Cisco Business phone app will stop working with
+  these units.\n\nWho must act: Offices\, shops\, clinics\, schools and hom
+ es with these Cisco units\, also if somebody else installed them years ago
+ . Words in quotation marks are Cisco's\; the rest is our advice or our sum
+ mary. 1. Walk through the building and count the Wi-Fi boxes. The 145AC is
+  a small box mounted on a wall. The 141ACM stands on a desk or shelf\, the
+  143ACM hangs on a wall\, and the 142ACM plugs straight into a power socke
+ t. 2. See the models. On a computer connected to this Wi-Fi\, open https:/
+ /ciscobusiness.cisco and sign in as administrator (a browser warning may a
+ ppear first). Open "Wireless Settings"\, then "Access Points"\, and read t
+ he column "AP Model" on every page of the list. On an affected unit it sta
+ rts with CBW145\, CBW141 or CBW143\, and in China also CBW142 (a part numb
+ er ending in -CN\; a label that says the unit was made in China does not m
+ ean this version). If the list is shorter than your count\, find the missi
+ ng boxes. No password? Read the model on each unit's label\, and ask the i
+ nstaller. Do not reset the unit to get in: "you lose all configurations". 
+ 3. Read the version\, then update\, after closing time\, because the Wi-Fi
+  goes off for a while. Open "Management"\, then "Software Update"\; the ve
+ rsion is at the top. If it is 10.6.1.0 or older\, stop here: Cisco says th
+ ese versions will "no longer be able to automatically discover and apply f
+ irmware updates"\, even if the page says "Up-to-date". They need a downloa
+ ded file\, with the mesh extenders updated first: ask your IT supplier. Ot
+ herwise set "Transfer Mode" to Cisco.com\, click "Save"\, then "Check Now"
+ . If the page shows "Up-to-date"\, there is nothing newer. If not\, click 
+ "Update"\, follow the wizard and click "Confirm". "Do not manually power d
+ own or reset" any unit meanwhile. Afterwards sign in again: the version sh
+ ould be 10.10.1.0. Cisco's published security advisory CVE-2023-20268 name
+ s 10.10.1.0 as the first fixed version. 4. Write down what is plugged into
+  the units. The 145AC and 141ACM have several network sockets\, and one of
+  them can also power a device\, such as a desk phone\; the 143ACM has one 
+ extra socket. 5. Plan the replacement before 20 May 2027\, and plan the wh
+ ole set. The mesh extenders need a Cisco 140AC\, 145AC or 240AC as main un
+ it\, so do not expect them to work with another system. If you have a 142A
+ CM whose part number does not end in -CN\, its date has already passed: re
+ place it first. Do not buy more of these units\, also not second-hand. 6. 
+ Before you connect anything new: if somebody offers Cisco's newer 150AX or
+  151AXM\, do not plug it into the same network as the old units. Cisco say
+ s "coexistence on the same LAN is not supported" (LAN means your local net
+ work). A unit there\, old or new\, "may enter a boot loop" (it restarts ag
+ ain and again)\, and in rare cases Cisco speaks of "product failure". Ask 
+ the installer how they will keep old and new apart. 7. Set up and test the
+  new Wi-Fi before you remove the old one: every computer and phone\, print
+ ers\, payment terminals\, cameras\, door and alarm devices\, guest Wi-Fi\,
+  and the devices from step 4. Then\, while the old units still run\, reset
+  them\, so that your Wi-Fi password is not on them when you recycle them: 
+ on version 10.8.1.0 or later\, "Advanced"\, then "Primary AP Tools"\, then
+  "Factory Default All APs". Then disconnect them.\n\nWho can ignore it: Yo
+ u can ignore this if you did steps 1 and 2 and no unit has a model that st
+ arts with CBW145\, CBW141\, CBW142 or CBW143. But look at the other names 
+ in the list. CBW140AC and CBW240AC have their own Cisco notices\, with a l
+ ater last day for security fixes: 19 August 2027. For CBW150AX and CBW151A
+ XM we found no end-of-life notice on Cisco's lists on 25 December 2026. Ot
+ her Cisco Wi-Fi is not in this notice and has its own dates. Do not wait f
+ or May 2027 if you have a 142ACM whose part number does not end in -CN\, u
+ nits bought as the starter kit CBW140MXS outside China\, or a part number 
+ with "-D" (India): Cisco's published end of their software maintenance has
+  already passed. You can also ignore this if your only Wi-Fi comes from yo
+ ur internet provider's box and you found no other Wi-Fi box in the buildin
+ g. These alone are not enough to ignore it: the top of the Cisco settings 
+ page says 140AC or 240AC (a mesh extender in another room can still be a 1
+ 41ACM or 143ACM)\; the update page says "Up-to-date" (after 20 May 2027 th
+ is will only mean that there is nothing newer)\; or you pay for a service 
+ contract.\n\nThe vendor's page: https://www.cisco.com/c/en/us/products/col
+ lateral/wireless/business-100-series-access-points/business-145ac-ap-mesh-
+ extend-eol.html\n\nLast checked: 25 December 2026\, 16:53 UTC\n\nMade by S
+ mith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.cisco.com/c/en/us/products/collateral/wireless/business-100
+ -series-access-points/business-145ac-ap-mesh-extend-eol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:claude-opus-4-5-retirement@lab-p018
 DTSTAMP:20261223T195127Z
 LAST-MODIFIED:20261223T195127Z
@@ -4913,6 +5025,109 @@ DESCRIPTION:Date: 1 March 2027 (The date comes from Shopify's notice for ap
  by Synapsis Analytics\; no person has reviewed it.
 URL:https://shopify.dev/changelog/posts/online-store-script-tags-deprecatio
  n
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sonic-web-hosting-ends-2027@lab-p018
+DTSTAMP:20261225T164704Z
+LAST-MODIFIED:20261225T164704Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Sonic\, the California internet provider\, ends website hosting on 
+ customers' own domains on 15 January 2027
+DESCRIPTION:Date: 15 January 2027 (The date comes from Sonic's status page\
+ , in a notice dated 5 August 2026: "Sonic will be retiring all domain base
+ d web hosting services on January 15\, 2027." We found no other date and n
+ o later change in Sonic's status posts or help centre\, and a copy saved b
+ y the Internet Archive on 7 December 2026 has the same sentence. Sonic giv
+ es no hour\; our advice is to have everything moved by the end of 14 Janua
+ ry\, Pacific Time. The notice says nothing about e-mail\, domain names or 
+ DNS (the settings that tell the internet where your website and e-mail are
+ ). Sonic's help centre says domain registration and DNS continue. We found
+  no Sonic page that we could open that says what happens to e-mail at your
+  domain. Read on 25 December 2026.)\n\nWhat changes: On 15 January 2027 So
+ nic\, an internet provider based in California\, stops hosting websites th
+ at use a customer's own web address (domain)\, such as example.com. Sonic 
+ says: "Sonic will be retiring all domain based web hosting services on Jan
+ uary 15\, 2027." Its advice is to move "quickly rather than running out th
+ e clock and waiting until the last minute"\, and it asks customers who do 
+ not use their hosting to turn it off in Member Tools now. Sonic's help cen
+ tre adds: "Once a hosting service is removed\, it cannot be re-enabled." S
+ onic's internet service is not part of this notice. Domain names and DNS: 
+ the help centre says "Domain registration services and DNS are not legacy 
+ and will continue to be supported." E-mail at your domain: neither page me
+ ntions it\, so ask Sonic in writing. Personal pages at a sonic.net address
+ : the notice covers only "domain based" hosting and does not say what happ
+ ens to them. Not established: what visitors will see from 15 January\, whe
+ ther you can still download your files and databases after that day\, and 
+ whether Sonic refunds anything.\n\nWho must act: Anyone whose website on t
+ heir own domain is stored at Sonic: small firms\, shops\, clubs\, schools\
+ , families\, and the web designers who look after these sites. Words in qu
+ otes are Sonic's. The rest is our advice. 1. Check if you are affected. Lo
+ ok for warning e-mails: Sonic says "All affected customers have been notif
+ ied". Search every mailbox on the Sonic account\, and the spam folder. The
+ n sign in to Sonic's Member Tools and open "Web Sites / Domain Names"\, th
+ en "Hosting". Sonic's help pages call the website services "Value Hosting"
+  and "Basic Hosting". Change nothing yet. If you are not sure\, ask Sonic 
+ support: support@sonic.com or (855) 394-0100. 2. Find out who runs your do
+ main. Type it in at lookup.icann.org. Note the registrar (the company wher
+ e the domain is registered) and the name servers. Name servers ending in a
+ uth-ns.sonic.net mean that Sonic runs your DNS. This does not show where t
+ he website is stored. 3. List everything that uses the domain: website\, e
+ -mail\, contact forms\, booking and payment pages. Ask Sonic in writing wh
+ at happens to your e-mail when the hosting ends. 4. Copy the website now. 
+ Use an FTP program (a program for copying files to and from a web server).
+  Connect to ftp.sonic.net with your Sonic login name and password. Choose 
+ FTP with TLS: Sonic says SFTP is not available\, "but we do support ftp wi
+ th TLS/SSL". Your files are normally in /home/WWW_pages/ then your login n
+ ame\, then your domain name. Copy the whole folder\, hidden files too. If 
+ the site uses scripts\, also copy your public_cgi folder\, if you have one
+ . 5. Copy the database\, if the site has one (WordPress always does). Soni
+ c says phpMyAdmin\, a database tool\, is in Member Tools. Export each data
+ base as SQL. Open the copies to check that they are not empty. 6. Choose a
+  new host and put the site there. Start now: Sonic says its servers run .p
+ hp files with "a fully-patched version of PHP 4" by default\, so an old si
+ te may need repairs before it works elsewhere. Test it under a temporary a
+ ddress: every page\, form\, booking and payment. If the site changed after
+  your first copy\, copy it again. 7. Move the web address. If Sonic runs y
+ our DNS\, first save a copy of all its records. Then change only the websi
+ te's records\, in "host records" in Member Tools\, to the values your new 
+ host gives you. Leave the MX records alone: they control e-mail. If you wa
+ nt to move the name servers instead\, ask the new host for help\, and copy
+  every record\, MX too\, first. 8. Check on a phone that is not on your Wi
+ -Fi: the new site opens\, a test form arrives\, and e-mail works in both d
+ irections. Wait two days and check again. 9. Only then\, and before 15 Jan
+ uary\, end the hosting at Sonic. You cannot undo this: "Once a hosting ser
+ vice is removed\, it cannot be re-enabled." To keep your DNS at Sonic\, us
+ e "Change Hosting Type" and "DNS Only"\, but ask Sonic first what this doe
+ s to your e-mail\, and test website and e-mail again afterwards. Do not ca
+ ncel your whole Sonic account to end the hosting\, and do not let the doma
+ in registration expire. A caution from us: other companies advertise moves
+  for Sonic customers. Do not give a password to someone who contacts you f
+ irst. Call Sonic on a number from its own website.\n\nWho can ignore it: Y
+ ou can ignore this if you have no domain of your own. Sonic internet servi
+ ce alone is not affected by this notice. You can also ignore it if your we
+ bsite is stored at another company: you can sign in there\, see this websi
+ te in that account\, and that company confirms that the live site runs on 
+ its servers. If you use Sonic only for e-mail or DNS on your domain\, or y
+ our site is no longer used\, first open "Hosting" in Member Tools: an old 
+ hosting plan may still be active\, and Sonic asks customers who do not use
+  their hosting to turn it off. Before you do\, ask Sonic what happens to y
+ our e-mail. The notice does not seem to cover personal pages at a sonic.ne
+ t address\, but Sonic has not said what happens to them: save a copy now. 
+ These alone are not enough to ignore it: you saw no warning e-mail (it may
+  have gone to another mailbox or to your web designer)\; you do not see a 
+ hosting charge (in 2008 Sonic offered free web hosting\, with your own dom
+ ain name\, to "every access customer")\; your website still works today\; 
+ your domain is registered at another company (the website can still be sto
+ red at Sonic)\; or a web designer built the site (ask them in writing wher
+ e it is stored).\n\nThe vendor's page: https://sonicstatus.com/2026/08/05/
+ web-hosting-services-retirement/\n\nLast checked: 25 December 2026\, 16:47
+  UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person 
+ has reviewed it.
+URL:https://sonicstatus.com/2026/08/05/web-hosting-services-retirement/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
