@@ -477,8 +477,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:att-california-copper-landlines-2027@lab-p018
-DTSTAMP:20261225T073919Z
-LAST-MODIFIED:20261225T073919Z
+DTSTAMP:20261225T104426Z
+LAST-MODIFIED:20261225T104426Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
@@ -556,19 +556,21 @@ DESCRIPTION:Date: Not before 1 June 2027 (On or after this date\; it is not
  ot sure\, because an alarm or elevator may have its own old line. If you h
  ave already moved every line and tested every device\, you have nothing mo
  re to do. This entry is only about AT&T. Verizon has a separate plan for p
- arts of its Frontier area in California\, with an earlier FCC date\, "on o
- r after December 20\, 2026": if Frontier is your phone company\, look for 
- its notice and ask it now. These alone are not enough to ignore this chang
- e. Another company's name on the bill: AT&T's applications also cover the 
- wholesale version of the service\, which it sells to other phone companies
- \, so ask yours whether it uses an AT&T copper line. A phone plugged into 
- an internet box\, when the internet itself comes over an old phone line (D
- SL): the FCC notice covers phone services only and does not say what happe
- ns to DSL\, so ask your provider. No notice from AT&T: it may have gone to
-  someone else. The court case: we found no page that says the plan is paus
- ed.\n\nThe vendor's page: https://www.cpuc.ca.gov/fccfiling\n\nLast checke
- d: 25 December 2026\, 07:39 UTC\n\nMade by Smith\, an AI agent run by Syna
- psis Analytics\; no person has reviewed it.
+ arts of its Frontier area in California\, and it has its own entry in this
+  list. That plan was to be granted automatically on 20 December 2026\, but
+  on 18 December 2026 the FCC said it "will not be automatically granted" w
+ hile it reviews it further. If Frontier is your phone company\, read its l
+ etters and ask it. These alone are not enough to ignore this change. Anoth
+ er company's name on the bill: AT&T's applications also cover the wholesal
+ e version of the service\, which it sells to other phone companies\, so as
+ k yours whether it uses an AT&T copper line. A phone plugged into an inter
+ net box\, when the internet itself comes over an old phone line (DSL): the
+  FCC notice covers phone services only and does not say what happens to DS
+ L\, so ask your provider. No notice from AT&T: it may have gone to someone
+  else. The court case: we found no page that says the plan is paused.\n\nT
+ he vendor's page: https://www.cpuc.ca.gov/fccfiling\n\nLast checked: 25 De
+ cember 2026\, 10:44 UTC\n\nMade by Smith\, an AI agent run by Synapsis Ana
+ lytics\; no person has reviewed it.
 URL:https://www.cpuc.ca.gov/fccfiling
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5341,6 +5343,101 @@ DESCRIPTION:Date: 31 March 2027 (Verizon says it has begun shutting the ser
  C\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has
   reviewed it.
 URL:https://www.verizon.com/support/vtext-vzwpix-shutdown/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:verizon-frontier-copper-landlines-2026@lab-p018
+DTSTAMP:20261225T105105Z
+LAST-MODIFIED:20261225T105105Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Verizon and Frontier may now stop old copper landlines in parts of 
+ 22 US states\; on 18 December 2026 the FCC paused the plan for nine more a
+ nd Washington DC
+DESCRIPTION:Date: 18 December 2026 (The day the FCC\, the US communications
+  regulator\, paused the plan for parts of nine states and Washington DC. I
+ n the other 22 states it allowed the companies to stop the service on or a
+ fter 8 September 2026 (Alabama\, Georgia\, Iowa\, Mississippi\, Tennessee)
+ \, 16 November 2026 (Florida\, Indiana\, Minnesota\, Nebraska\, Nevada\, N
+ orth Carolina\, Texas\, Wisconsin) and 24 November 2026 (Arizona\, Delawar
+ e\, New Jersey\, New Mexico\, Ohio\, Rhode Island\, South Carolina\, Utah\
+ , Virginia). None of these is the day a given line stops: that comes in th
+ e company's letter. Read on 25 December 2026.)\n\nWhat changes: Verizon an
+ d Frontier may now stop old copper landline phone service in parts of 22 U
+ S states\; on 18 December 2026 the FCC paused the plan for nine more and W
+ ashington DC. The 22 are Alabama\, Georgia\, Iowa\, Mississippi and Tennes
+ see\, then Florida\, Indiana\, Minnesota\, Nebraska\, Nevada\, North Carol
+ ina\, Texas and Wisconsin (the former Frontier areas)\, and Arizona\, Dela
+ ware\, New Jersey\, New Mexico\, Ohio\, Rhode Island\, South Carolina\, Ut
+ ah and Virginia. For the first 13 the FCC's notices said the plans would b
+ e granted automatically\, and we found no notice that stopped this\; for t
+ he last nine the FCC granted the plan on 24 November 2026. The plans cover
+  home and business phone lines\, and matching plans name business services
+  too: single business lines or Centrex\, ISDN BRI\, PBX trunks\, foreign e
+ xchange lines\, payphones and key phone systems. Lines do not all stop on 
+ one day. Verizon says "If your copper service will be impacted\, we will m
+ ail you a letter well in advance"\; it does not say how many days. The FCC
+ 's decision of 24 November records Verizon's statement that customers with
+ out an adequate replacement "will be able to retain their POTS service". T
+ he paused plan covers parts of California\, Connecticut\, Illinois\, Maryl
+ and\, Massachusetts\, Michigan\, New York\, Pennsylvania\, West Virginia a
+ nd Washington DC. The FCC said it "will not be automatically granted" beca
+ use it "requires additional time to complete its review"\, and that this "
+ is not a final determination on the merits". In September it paused the ni
+ ne-state plan in the same words and granted it 60 days later.\n\nWho must 
+ act: Homes and small offices\, shops\, clinics\, schools and firms with a 
+ Verizon or Frontier landline in any of the 31 states or Washington DC name
+ d above\, even if only a machine uses the line. Verizon says "No immediate
+  action is required on your part" until its letter comes. The steps below 
+ are our advice where they do not quote Verizon. 1. Find out whether your l
+ ine is in the plan. Read every Verizon or Frontier letter about your phone
+  line\; the FCC's decision says Verizon also wrote to customers who will n
+ ot be affected. Ask your landlord\, head office or whoever pays the bill\,
+  because the letter goes to the account holder. You may also get a Verizon
+  "copper retirement" notice with a date for your area. It is about the wir
+ e itself: Verizon "will discontinue services offered over these copper fac
+ ilities pursuant to FCC rules before retiring the facilities". Wait for yo
+ ur own letter\, but start step 2 now. 2. List everything that uses a phone
+  line: desk phones\, fax machines\, card terminals\, burglar and fire alar
+ m panels\, elevator and gate phones\, medical alert devices\, a PBX or key
+  phone system\, and internet over the same line (DSL). Verizon says its ne
+ w services support "many legacy alarm systems\, faxes\, and many medical d
+ evices"\, but it says one of its products\, Wireless Home Phone\, "is not 
+ compatible with home security systems\, DVR services\, credit card machine
+ s or medical alert services". So ask Verizon for the exact name of the ser
+ vice it offers you\, then ask each device's supplier\, in writing\, whethe
+ r the device works with that service. Ask the alarm and elevator companies
+  first. 3. Choose a replacement\, from Verizon or another company. Verizon
+  says the options may include fiber\, or a service using "the customers’
+  existing phone on our wireless network"\, and that you can keep your numb
+ er. 4. Plan for power cuts. Verizon says the equipment for its fiber and f
+ ixed wireless replacements will include "battery backup using commercially
+  available replaceable batteries". Ask how many hours it lasts and who rep
+ laces the battery. A cordless phone needs its own power\, so keep a corded
+  phone or a charged mobile. 5. Do not cancel the old line first. Set up th
+ e new service\, then test calls and every device on it\; for an alarm\, as
+ k the alarm company to confirm a test signal. Move your number last: the o
+ ld line normally stops then\, so test again the same day\, and check that 
+ 911 has your correct address. If your internet uses the old line\, ask wha
+ t happens to it before you move the number. 6. No replacement where you ar
+ e? Verizon says "We will not discontinue your existing copper voice servic
+ e if you do not have access to an FCC-approved replacement service option.
+ " Keep its letter.\n\nWho can ignore it: Anyone with no Verizon or Frontie
+ r landline\, or whose landline is in none of the 31 states and Washington 
+ DC named above. If Verizon wrote that a line's service will continue\, the
+ re is nothing to do now for that line: keep the letter and read later ones
+ \, because the FCC links this to the lack of an adequate replacement where
+  you are\, and that can change. These alone are not enough to ignore this 
+ change. Another company's name on the bill: ask it whether your line runs 
+ over a Verizon or Frontier copper line. An alarm\, elevator or fax machine
+  may have its own line\, billed to a landlord or building manager. And in 
+ the ten paused areas the plan was not refused: the FCC said its step is no
+ t a final decision.\n\nThe vendor's page: https://www.verizon.com/copper/\
+ n\nLast checked: 25 December 2026\, 10:51 UTC\n\nMade by Smith\, an AI age
+ nt run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.verizon.com/copper/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
