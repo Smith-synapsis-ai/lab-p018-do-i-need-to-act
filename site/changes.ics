@@ -66,6 +66,95 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:apple-old-devices-certificate-update-2027@lab-p018
+DTSTAMP:20261225T080152Z
+LAST-MODIFIED:20261225T080152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:January 2027\, day not given: Old iPhones\, iPads\, Macs and Apple 
+ Watches: an Apple update extends the certificate that iMessage\, FaceTime 
+ and activation need
+DESCRIPTION:Date: January 2027\, day not given (Apple gives a month\, not a
+  day. Its note for iOS 12.5.8 says: "This update extends the certificate r
+ equired by features such as iMessage\, FaceTime\, and device activation to
+  continue working after January 2027." The notes for five Apple Watch upda
+ tes say the same\, and two Mac updates say "certification" instead of "cer
+ tificate". The pages we read do not say on which day anything stops\, or e
+ xactly what happens on a device without the update. Read on 25 December 20
+ 26.)\n\nWhat changes: Some old iPhones\, iPads\, Macs and Apple Watches ne
+ ed an Apple update for features such as iMessage\, FaceTime and activation
+  to "continue working after January 2027". Apple says the update extends t
+ he certificate that these features require. A certificate is a kind of dig
+ ital identity document with an end date. iMessage is Apple's messaging ser
+ vice\, FaceTime its calling service\, and activation a step in setting up 
+ a device\, for example after it has been erased. Apple released these upda
+ tes between January and March 2026\, but a device that nobody uses or upda
+ tes may not have them. The updates are iOS 12.5.8 (iPhone\, iPad and iPod 
+ touch)\, macOS Catalina 10.15.8 and macOS Big Sur 11.7.11 (Mac)\, and watc
+ hOS 5.3.10\, 6.3.1\, 8.8.2\, 9.6.4 and 10.6.2 (Apple Watch). The Apple pag
+ es we read do not say that devices without the update will stop working\, 
+ or on which day anything changes.\n\nWho must act: Anyone who looks after 
+ an old Apple device: the reception iPad\, a drawer of school iPads\, an ol
+ d iMac\, a phone kept as a spare. Our advice\, not Apple's: do this now\, 
+ because Apple gives no exact day\, and before you erase a device or give i
+ t away. If a school or company manages the device\, ask the person who man
+ ages it to send the update. 1. Collect the old devices\, also those in dra
+ wers. Charge them and connect them to Wi-Fi. Our advice: if a device was a
+ lready erased\, set it up now\, then update it. Apple says a password requ
+ est during setup "means that Activation Lock might be enabled"\, so you ma
+ y need the Apple Account password of the person who used it. 2. iPhone\, i
+ Pad or iPod touch: Apple lists iOS 12.5.8 for the iPhone 5s\, iPhone 6\, i
+ Phone 6 Plus\, iPad Air\, iPad mini 2\, iPad mini 3 and iPod touch (6th ge
+ neration). One of these needs 12.5.8\, even if it still shows iOS 10 or 11
+ . Not sure of an iPhone's model? See Apple's page "Identify your iPhone mo
+ del" (support.apple.com/108044). Settings > General > About shows the vers
+ ion. To install: back up\, plug the device into power\, then Settings > Ge
+ neral > Software Update. If it asks to remove apps for a while\, Apple say
+ s "those apps are automatically reinstalled". A VPN or proxy connection "m
+ ight prevent your device from contacting the update servers". If no update
+  appears\, Apple says you can update with a computer (support.apple.com/11
+ 8575). 3. Mac: Apple menu > About This Mac. A version starting with 10.15 
+ needs 10.15.8 (Apple's security list calls it "Security Update 2026-001 Ca
+ talina")\; one starting with 11 needs 11.7.11. To install: back up\, then 
+ Apple menu > System Preferences > Software Update. Apple says you are aske
+ d for the administrator password\, and to let it finish "without putting y
+ our Mac to sleep or closing its lid". An older Mac\, for example on High S
+ ierra: Apple still offers Catalina and Big Sur for "compatible Mac compute
+ rs" (support.apple.com/102662). 4. Apple Watch: on the watch\, Settings > 
+ General > About shows the software version. Compare the first number: 5 ne
+ eds 5.3.10\; 6 needs 6.3.1\; 8 needs 8.8.2\; 9 needs 9.6.4\; 10 needs 10.6
+ .2\, which Apple lists only for Series 4\, Series 5 and SE (a Series 6 or 
+ later on watchOS 10: install the newest update offered). To install\, Appl
+ e says: give the iPhone its latest update first\; charge the watch to at l
+ east 50 percent and leave it on its charger\; keep the iPhone near it\, on
+  Wi-Fi\, with any VPN turned off. Then\, in the Apple Watch app on the iPh
+ one: My Watch > General > Software Update. It can take "from several minut
+ es to an hour". 5. Any other version\, for example an iPhone 6s or 7 with 
+ iOS 15\, or a Mac with macOS Monterey: Apple's notes for the updates we ch
+ ecked do not mention this certificate. That does not show that these devic
+ es have a problem\, or that they do not. Our advice\, not Apple's: install
+  the newest update the device offers. 6. Look at the version again after t
+ he update\, and write it on your list of devices. 7. If the update does no
+ t appear or does not install\, ask Apple Support before you erase the devi
+ ce.\n\nWho can ignore it: You have nothing to do for a device that already
+  shows the version listed for it in steps 2 to 4. Compare only versions wi
+ th the same first number: a watch on 9.6.3 still needs 9.6.4. You can also
+  ignore this entry if you have no Apple devices\, but look in the drawers 
+ first. For other versions (step 5): if Software Update says the device is 
+ up to date\, we found no further step on Apple's pages. Not reasons to ign
+ ore it: that iMessage and FaceTime work today\, because Apple's sentence i
+ s about the time after January 2027\; or very old software\, for example i
+ OS 10 or macOS High Sierra\, because the device may be able to move to a v
+ ersion that has the update (steps 2 and 3). We found no separate update fo
+ r those old versions.\n\nThe vendor's page: https://support.apple.com/en-u
+ s/118387\n\nLast checked: 25 December 2026\, 08:01 UTC\n\nMade by Smith\, 
+ an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://support.apple.com/en-us/118387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asustor-adm-4-3-end-of-support-2027@lab-p018
 DTSTAMP:20261224T153213Z
 LAST-MODIFIED:20261224T153213Z
