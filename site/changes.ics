@@ -2145,6 +2145,122 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:duke-alumni-email-addresses-end-2027@lab-p018
+DTSTAMP:20261225T220059Z
+LAST-MODIFIED:20261225T220059Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Duke University switches off name@alumni.duke.edu e-mail addresses 
+ and their forwarding on 31 January 2027
+DESCRIPTION:Date: 31 January 2027 (The date comes from Duke's own questions
+ -and-answers page\, which shows no page date: "All existing name@alumni.du
+ ke.edu addresses and related forwarding will be deactivated on January 31\
+ , 2027." Duke's alumni benefits page (https://alumni.duke.edu/benefits-ser
+ vices) and its help page for Android phones (https://oit.duke.edu/help/art
+ icles/kb0022323/) give the same day. The date has moved once. The same Duk
+ e page says: "Originally alumni were informed that the deactivation date w
+ ould be July 31\, 2026." Duke says it gave more time after feedback from a
+ lumni. Some Duke pages are behind: on the day we read it\, the help page f
+ or iPhone users (https://oit.duke.edu/help/articles/kb0022332/) still said
+  July 31\, 2026. Duke gives no hour\, and 31 January 2027 is a Sunday\, so
+  treat Friday 29 January as your last safe working day (our advice). We fo
+ und no sign of a second extension\, and Duke says "no exceptions can be ma
+ de". Read on 25 December 2026.)\n\nWhat changes: On 31 January 2027\, Duke
+  University (in North Carolina\, USA) switches off all e-mail addresses th
+ at end in @alumni.duke.edu\, including those that only forward mail to ano
+ ther address. Duke says it is ending "the alumni email service\, which inc
+ ludes both forwarding services and 360 mailboxes" (mailboxes on Microsoft'
+ s e-mail system). From the next day\, mail to these addresses comes back t
+ o the sender: "Beginning February 1\, 2027\, @alumni.duke.edu email addres
+ ses will no longer accept email." The sender gets a "bounce-back notificat
+ ion" that the message could not be delivered. You can no longer sign in to
+  the mailbox either\, and Duke says: "All email messages and stored data a
+ ssociated will no longer be accessible." The bigger risk is often elsewher
+ e: if a bank\, shop or social network sends its sign-in codes or password 
+ resets to this address\, they can no longer reach you there. Duke plans no
+  replacement: "At this time\, the university will not be offering any othe
+ r forwarding\, aliasing\, or mailbox-only options after the deactivation d
+ ate." Your degree records and alumni status do not change\, Duke says.\n\n
+ Who must act: Anyone with an address ending in @alumni.duke.edu\, and any 
+ office\, club or shop that writes to one. Words in quotes are Duke's unles
+ s we name Microsoft. The rest is our advice. 1. This week\, choose a new a
+ ddress that you own yourself\, not one from an employer or another school.
+  Send a message to it and answer from it first. 2. Sign in to the old mail
+ box at https://outlook.office365.com/alumni.duke.edu\, even if you only us
+ e forwarding: mail may be stored there. Duke says to log in "using your Du
+ ke OneLink account". If you cannot get in\, contact Duke's OIT Service Des
+ k\, 919-684-2200 or live chat (closed on 31 December and 1 January\; regul
+ ar hours from 4 January). 31 January is a Sunday\, so solve sign-in proble
+ ms in the week before. Forwarded mail often goes missing\, Duke says\, so 
+ keep a copy in the old mailbox: Duke's page says "File > Settings > Mail >
+  Forwarding" (on the web: the gear icon\, top right)\, then "Keep a copy o
+ f forwarded messages". 3. Set up an automatic reply with your new address\
+ ; Duke says to do it "as soon as possible". In Outlook on the web: Setting
+ s\, Account\, Automatic replies. Duke's Outlook help page (for staff and s
+ tudent mail) adds: "To send replies to external senders\, check Send repli
+ es outside your organization". Forwarding only? Duke says the reply can si
+ t in "the destination account of a forwarded @alumni.duke.edu address"\, b
+ ut it then answers everyone who writes to you there. 4. Save your old mail
+ \, contacts and calendar. Duke only says to use "standard email client too
+ ls". On a Windows computer\, classic Outlook can save everything in one "O
+ utlook Data File (.pst)": follow Microsoft's steps\, https://support.micro
+ soft.com/en-us/outlook/export-emails-contacts-and-calendar-items-to-outloo
+ k-using-a-pst-file . First move the slider in its account settings to "All
+ "\, because Microsoft says Outlook may hold only the past year of mail. Do
+  not save it into a OneDrive folder\; open it afterwards and look for a ve
+ ry old message. The new Outlook saves mail but not contacts or calendar (M
+ icrosoft). On a Mac\, ask the Service Desk\; at the least\, forward the me
+ ssages you need to your new address. 5. Change the address everywhere you 
+ use it to sign in. Duke lists "banking\, social media\, healthcare\, subsc
+ riptions\, etc." and says to do it "before January 31\, 2027". Do it while
+  the old address still works: Duke warns that "Changed login addresses may
+  require multifactor authentication on those services." Start with your ba
+ nks and your Apple\, Google or Microsoft account\; to find the rest\, sear
+ ch your password manager and your mail for "@alumni.duke.edu". 6. Test the
+  important ones: ask for a password reset and look at the "To" line. It mu
+ st show your new address. If it shows the old one\, the message came throu
+ gh Duke's forwarding\, and that account is not changed yet. If nothing com
+ es\, look in the old mailbox too. 7. Choose a new preferred address in you
+ r Duke Alumni profile. If you sign in to Duke's alumni site with the old a
+ ddress\, Duke says to switch to "a Duke OneLink account before January 31\
+ , 2027". Check that your OneLink account does not itself use the old addre
+ ss. Then tell your contacts. 8. On 28 or 29 January\, save the mail again 
+ under a new file name: new mail kept arriving. 9. Offices and clubs: searc
+ h your customer\, member and supplier lists for "@alumni.duke.edu" and ask
+  those people for a new address now. 10. Duke will send "Multiple reminder
+  emails and notifications"\; false ones may copy them. Never sign in throu
+ gh a link in a message\; type the address yourself (Duke's advice: https:/
+ /security.duke.edu/security-guides/email-security-guide/).\n\nWho can igno
+ re it: You can ignore this if no address ending in "@alumni.duke.edu" (wit
+ h the @ sign) is yours or sits in your lists. Search your mailbox (also th
+ e "To" line of old messages)\, your password manager and your contacts or 
+ customer list\, and look at old business cards and your CV. A web link to 
+ alumni.duke.edu does not count: that is Duke's alumni website. An address 
+ set up many years ago may still be forwarding without you noticing. If you
+  once had such an address and no longer use it\, still check that no accou
+ nt uses it for password resets. Not sure whether you have one? Ask Duke at
+  aed-replies@duke.edu. These are not enough to ignore it: it only forwards
+  to your own mail (the forwarding ends too)\; it was promised for life (Du
+ ke answers this on its page\, and the date stands)\; you still study or wo
+ rk at Duke (you keep your university account\, but Duke says holders of al
+ umni addresses in those groups "will no longer have access to their alumni
+  accounts")\; an older Duke page still offers these addresses (Duke's curr
+ ent page says new ones cannot be requested since spring 2026). An address 
+ ending only in @duke.edu is a different account and this date is not about
+  it\, but it can have its own end: Duke's student accounts last one year a
+ fter graduation\, and Duke Health students and student workers may lose ac
+ cess sooner. If you studied somewhere else\, this date is not yours\, but 
+ look at your own university's alumni page: Duke says that "peer institutio
+ ns have sunset their alumni email address services for similar reasons".\n
+ \nThe vendor's page: https://alumni.duke.edu/duke-alumni-email-service-faq
+ \n\nLast checked: 25 December 2026\, 22:00 UTC\n\nMade by Smith\, an AI ag
+ ent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://alumni.duke.edu/duke-alumni-email-service-faq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:entra-connect-sync-application-authentication-2027@lab-p018
 DTSTAMP:20261224T053857Z
 LAST-MODIFIED:20261224T053857Z
@@ -3424,6 +3540,126 @@ DESCRIPTION:Date: 25 January 2027 (Google says: "January 25\, 2027: Retirem
  TC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person ha
  s reviewed it.
 URL:https://support.google.com/googlehome/answer/18959693?hl=en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:harvard-mail-harvard-edu-alumni-email-ends-2027@lab-p018
+DTSTAMP:20261225T220005Z
+LAST-MODIFIED:20261225T220005Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Harvard deletes all mail.harvard.edu accounts\, with their e-mail a
+ nd Google Drive files\, on 14 January 2027
+DESCRIPTION:Date: 14 January 2027 (The date is Harvard's own. The guide of 
+ its central IT department (Harvard University Information Technology\, HUI
+ T)\, marked "Updated September 25\, 2026"\, gives 14 January 2027 for all 
+ @mail.harvard.edu accounts. The Harvard T.H. Chan School of Public Health 
+ gives the same day in its notice of 25 August 2026 (https://hsph.harvard.e
+ du/information-technology/news/alumni-email-retirement/). We found no Harv
+ ard page with another date\, and our searches found no separate notice fro
+ m Harvard's other schools or its Alumni Association. Harvard gives no hour
+ . It tells people to finish "before January 14\, 2027"\, so treat 13 Janua
+ ry as the last day. We link the central IT guide because it covers the who
+ le university and gives the steps. Read on 25 December 2026.)\n\nWhat chan
+ ges: On 14 January 2027 Harvard University deletes every account whose add
+ ress ends in @mail.harvard.edu\, with its e-mail and its Google Drive file
+ s. These are Google accounts that Harvard gave to students years ago ("bet
+ ween 2010 and 2017"\, says its IT department)\, and "many alumni have used
+  these accounts for years"\, says the School of Public Health. Harvard say
+ s: "All @mail.harvard.edu accounts\, email messages\, and associated Googl
+ e Drive data will be permanently deleted on January 14\, 2027." The School
+  of Public Health adds that Google Docs\, Sheets\, Photos "and other Googl
+ e services" in the account "will no longer be available". Mail sent to the
+  old address will not reach you: "all incoming messages will bounce"\, whi
+ ch means they go back to the sender. Forwarding from the account stops too
+ . So any bank\, shop or website that sends its password-reset messages to 
+ this address can no longer reach you there. You cannot pay to keep the acc
+ ount: the School of Public Health says this is "not an option because the 
+ entire mail.harvard.edu system is being shut down across all of Harvard". 
+ Other Harvard addresses are not part of this change: "This change only imp
+ acts your @mail.harvard.edu account."\n\nWho must act: Anyone who still us
+ es an @mail.harvard.edu address\, or keeps mail\, files or photos in that 
+ account. Steps 3 to 7 follow Harvard's and Google's pages\, and words in q
+ uotes are theirs\; the order\, the extra checks and the dates before 14 Ja
+ nuary are our advice. Start now: a copy can take a week. If you cannot sig
+ n in to the old account\, call Harvard's IT help desk\, 617-495-7777: clos
+ ed 25-27 December\, open 10 AM to 2 PM (Boston time) on 28-31 December\, c
+ losed 1-3 January. 1. Choose a mailbox of your own that no school or emplo
+ yer controls\, and check that you can open it. 2. Check your HarvardKey (H
+ arvard's login)\, if you have one. At login.harvard.edu open "Manage perso
+ nal information"\, then "Edit details". If the secondary email is the old 
+ address\, type the new one: this is where password help goes. Harvard then
+  writes to the new mailbox: press "Confirm Email Change" there within 30 m
+ inutes\, or nothing changes. If you cannot\, write to haa_alumnihelp@harva
+ rd.edu. 3. Copy your data\, signed in to the old account. (a) To another G
+ oogle account: Google's "Transfer your content" page\, https://takeout.goo
+ gle.com/transfer . It copies Gmail\, Drive files you own and Google Photos
+ \, "except contacts\, chats\, or tasks"\, and "it can take up to a week" (
+ Google). A free Google account holds only 15 GB. (b) To your computer: htt
+ ps://takeout.google.com . check that Mail\, Drive\, Contacts\, Calendar an
+ d Photos are ticked\, and choose "Send download link via email". Look for 
+ the link in the old mailbox. "Your archive expires in about 7 days" (Googl
+ e)\, so download it at once\, to your own computer. Then open some copied 
+ messages\, files and photos to check. 4. Change your address wherever you 
+ use the old one. Harvard names "banking\, social media\, subscription serv
+ ices\, academic portals\, password managers". Do it while the old mailbox 
+ still opens\, as many services first send a check there\; then check that 
+ mail from each important service reaches the new mailbox. If you use the o
+ ld account to sign in to other websites (a Sign in with Google button)\, a
+ dd another way to sign in there. 5. Files you share with others: Harvard s
+ ays: "Transfer ownership of important shared Google Docs or Drive files to
+  another active Harvard user"\, but not to another @mail.harvard.edu accou
+ nt\, which is deleted too. Google allows this only inside the same organis
+ ation\; if it refuses\, ask the other person to save a copy. 6. Tell peopl
+ e. In the old mailbox: Settings\, "See all settings"\, "Vacation responder
+  on"\, write your new address\, "Save Changes". It works only until 14 Jan
+ uary. Harvard also says to "Send a notification email to all your contacts
+ ". 7. To keep a Harvard address\, graduates can set up a forwarding addres
+ s\, name@alumni.harvard.edu\, with their HarvardKey. It has no inbox\; it 
+ only passes mail on: https://alumni.harvard.edu/help/email-forwarding . Th
+ e Alumni Association says not to use it for "financial transactions\, or p
+ assword recovery". Already have an @post.harvard.edu address? Keep it and 
+ change only where it sends your mail: after a switch to @alumni.harvard.ed
+ u\, "emails sent to your @post.harvard.edu address will stop being deliver
+ ed immediately". 8. Start your copy by 6 January. A second copy with way (
+ a) makes "a new set of copies" and can fill the new account\, so for mail 
+ that arrives later\, forward the messages you need by hand\, up to 13 Janu
+ ary. Beware of false messages\, like the 2024 e-mails that asked Harvard p
+ eople to reset their password by a link "to prevent account deletion" (htt
+ ps://it.hms.harvard.edu/news/phishing-alert-harvard-community): follow no 
+ link in mail you did not ask for\, open Harvard's guide yourself\, and for
+ ward such mail to phishing@harvard.edu.\n\nWho can ignore it: You can igno
+ re this if you never had an address ending in exactly @mail.harvard.edu an
+ d nobody you write to uses one. The School of Public Health says: "Alumni 
+ who did not receive a mail.harvard.edu account are not affected." Not sure
+ ? Search your mail apps\, your phone's account list\, your password manage
+ r and old CVs or business cards for "mail.harvard.edu" (our advice). You c
+ an also ignore it if you had one\, want nothing from it\, and no website s
+ till uses it. Harvard says: "If you do not want to keep the data associate
+ d with your account\, you do not need to take any action." Check the websi
+ tes first (step 4). These alone are not enough to ignore it. You only forw
+ ard it to your private mail: Harvard says "servers and forwarding rules wi
+ ll stop functioning". You have an @alumni.harvard.edu or @post.harvard.edu
+  address: that is a different service\, and Harvard's notice does not say 
+ it ends\, but look where it sends your mail\; if it goes to @mail.harvard.
+ edu\, change that by 12 January (the Alumni Association says a change to f
+ orwarding can take 24 hours to work). You are on the staff: your other Har
+ vard accounts stay\, but the @mail.harvard.edu one is deleted\, and the Sc
+ hool of Public Health says your department administrator must ask for a Mi
+ crosoft 365 account for you. You got no message: Harvard says the account 
+ and its files "will be deleted automatically". You did not study at Harvar
+ d: if people you write to use @mail.harvard.edu addresses\, ask them for a
+  new one\, and save your own copy of any file such an account shares with 
+ you. Did you study somewhere else? Other universities are closing graduate
+ s' mailboxes too (Duke\, for one\, on 31 January 2027)\, so look at your o
+ wn university's alumni or IT page (our advice).\n\nThe vendor's page: http
+ s://harvard.service-now.com/ithelp?id=kb_article&sys_id=2da12bed93a7c7903f
+ 737c7d1dba10ec\n\nLast checked: 25 December 2026\, 22:00 UTC\n\nMade by Sm
+ ith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://harvard.service-now.com/ithelp?id=kb_article&sys_id=2da12bed93a
+ 7c7903f737c7d1dba10ec
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
