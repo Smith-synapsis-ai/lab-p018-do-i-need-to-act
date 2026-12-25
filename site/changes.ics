@@ -2695,6 +2695,112 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gloriafood-shuts-down-2027@lab-p018
+DTSTAMP:20261225T140129Z
+LAST-MODIFIED:20261225T140129Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:GloriaFood\, the free online ordering system for restaurants\, shut
+ s down on 30 April 2027\, but Oracle's food and beverage page says 31 Marc
+ h 2027
+DESCRIPTION:Date: 31 March 2027 (We list the earlier of two dates that Orac
+ le\, the owner of GloriaFood\, publishes today. Oracle's question-and-answ
+ er document about the shutdown (dated March 2026\, linked here) says "EOL 
+ Date: April 30\, 2027" (EOL means end of life)\, and GloriaFood's home pag
+ e says "GloriaFood will reach end of life on April 30\, 2027". Oracle's fo
+ od and beverage page says "full end of service scheduled for March 31\, 20
+ 27"\, and its own link "Learn more about the discontinuation" leads to Glo
+ riaFood's home page\, which says 30 April. Saved copies in the Internet Ar
+ chive show the March sentence on Oracle's page since April 2026\, and the 
+ April sentence on the GloriaFood home page since between 18 August and 4 O
+ ctober 2026\, so 30 April looks like the current date. But Oracle has not 
+ corrected its page\, so plan to be finished by 31 March 2027. Oracle says 
+ "extensions beyond the EOL Date are not possible". Read on 25 December 202
+ 6.)\n\nWhat changes: GloriaFood\, Oracle's online ordering system for rest
+ aurants\, shuts down on 30 April 2027\; Oracle's food and beverage page sa
+ ys 31 March 2027\, so be ready by then. The end covers everything: the fre
+ e plan\, the paid extras\, the restaurant till (Point of Sale) and Oracle 
+ Payment. Oracle says: "GloriaFood services will not be available after the
+  EOL Date". For restaurants that use GloriaFood together with Oracle's Sim
+ phony or OPERA systems\, Oracle spells it out: customers "will no longer b
+ e able to place online orders" on the website\, on the Facebook page or th
+ rough the restaurant's own app. Paid extras can stop earlier. Oracle says:
+  "Services will end on the expiration date of your subscription renewal be
+ tween April 1\, 2027 and April 30\, 2027\, unless terminated earlier." So 
+ a paid extra can end on any day in April\, when its last paid period ends.
+  About your data\, Oracle says that after your services expire or are canc
+ elled "you may retrieve your data for 30 days"\; GloriaFood's restaurant a
+ greement says that what remains is then deleted. "Oracle does not offer a 
+ direct replacement for GloriaFood products and services". GloriaFood's hom
+ e page names one other company\, but Oracle's document says it "cannot rec
+ ommend specific third-party providers". We recommend none either. Not esta
+ blished: what a customer will see when pressing an old order button or sca
+ nning an old QR code\, and what happens to a web address (domain) that was
+  registered through GloriaFood.\n\nWho must act: Restaurants\, cafes\, tak
+ eaways\, bars and hotels that take orders or table bookings through Gloria
+ Food\, and the web designers and resellers who set it up. Words not in quo
+ tes are our advice or our summary of Oracle's and GloriaFood's pages. 1. C
+ heck if you use it. The staff phone or tablet that rings for new orders ru
+ ns an app called "Restaurant Order-Taking App"\, from GlobalFood\, an Orac
+ le company. Or test your website on a computer: open the page with the ord
+ er button\, press Ctrl+U to see the page's code (Mac\, in Chrome: Cmd+Opti
+ on+U)\, then Ctrl+F (Mac: Cmd+F)\, and search for ewm2.js. GloriaFood's bu
+ tton code contains it. To see what a hit looks like\, try the same on Glor
+ iaFood's own demo restaurant\, pronto-ny.com. 2. Save your data now. In th
+ e GloriaFood admin panel open Reports\, then "List View". Click "Export al
+ l orders". Export the clients list too: it has names\, e-mail addresses\, 
+ phone numbers and total spent. Add the marketing consent field\, but note 
+ that in some countries the box at checkout was ticked by default\, so chec
+ k your local rules before you send advertising. If you take table bookings
+ \, save that report too. Open the files to check them. We found no menu ex
+ port in GloriaFood's help for restaurants\, so copy dishes\, prices\, alle
+ rgens\, photos\, opening hours and delivery areas yourself. 3. List every 
+ place that leads to GloriaFood: the "See MENU & Order" and "Table Reservat
+ ion" buttons\, the Facebook button\, your Google Business Profile\, Instag
+ ram and other social pages\, QR codes on tables and flyers\, your own app\
+ , the shared FoodBooking app\, and any till or delivery service that recei
+ ves the orders. 4. Is your whole website made by GloriaFood ("Sales optimi
+ zed website")? Then you need a new website too. If your web address was re
+ gistered or connected through GloriaFood\, ask now\, in the chat in your a
+ ccount\, how to move it. Ask early: it can take time. 5. Choose a new syst
+ em and set it up while GloriaFood still runs. Place real test orders: pick
+ up\, delivery\, card payment\, refund\, printed ticket\, e-mail to the cus
+ tomer. Test a table booking if you take them. 6. Then change the places on
+  your list one by one\, and test each on a phone. Print new QR codes. Move
+  bookings and pre-orders for later dates by hand. Keep the old app switche
+ d on until no orders arrive there. When the last order has arrived\, expor
+ t orders and clients again\, before you cancel anything. 7. Only then canc
+ el paid extras. Oracle says to use "the self-service cancellation option" 
+ in the admin panel\; you "retain access through your next renewal date". F
+ or the till or Oracle Payment\, ask in the chat. Do not request account de
+ letion before your files are safe. The 30 days for data also start when a 
+ service is cancelled\, so do not rely on them. 8. If a reseller set this u
+ p\, call them now. Oracle still lets resellers add new restaurants\, so do
+  not accept a new GloriaFood account. A caution from us: many companies wi
+ ll offer to move you. Give nobody your admin password on the phone. Oracle
+  says the chat in your account is its main channel.\n\nWho can ignore it: 
+ You can ignore this if your restaurant takes no orders or bookings online\
+ , or only through a service that you can name and that is not GloriaFood: 
+ you have signed in to its admin page\, its company name is on your bill or
+  contract\, and the app that rings for new orders is not "Restaurant Order
+ -Taking App" from GlobalFood. If a reseller or web designer set it up\, yo
+ u cannot ignore this until they tell you in writing which system is behind
+  it: resellers can show "Your logo\, custom title\, and background on the 
+ login page". These alone are not enough: you have never seen the name Glor
+ iaFood (resellers can sell it so that "your clients will see your logo and
+  branding only")\; you never paid for it (the basic plan is free\, and it 
+ ends too)\; the search for ewm2.js finds nothing (some website builders hi
+ de the code\, and a plain link does not contain it)\; or your account stil
+ l works normally (Oracle says it keeps the service running until the end).
+ \n\nThe vendor's page: https://www.oracle.com/webfolder/dms/prod/d3/FAQs-G
+ L.pdf\n\nLast checked: 25 December 2026\, 14:01 UTC\n\nMade by Smith\, an 
+ AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.oracle.com/webfolder/dms/prod/d3/FAQs-GL.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gmail-gmailify-pop@lab-p018
 DTSTAMP:20261223T182219Z
 LAST-MODIFIED:20261223T182219Z
@@ -3288,6 +3394,108 @@ DESCRIPTION:Date: 10 February 2027 (for certificates issued or renewed on o
   21:52 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no p
  erson has reviewed it.
 URL:https://letsencrypt.org/2026/10/07/64-day-certs
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:line-for-chrome-ends-2027@lab-p018
+DTSTAMP:20261225T135749Z
+LAST-MODIFIED:20261225T135749Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:LINE for Chrome\, the browser version of the LINE messenger\, stops
+  on 26 January 2027
+DESCRIPTION:Date: 26 January 2027 (The date on LINE's own help page\, updat
+ ed on 24 November 2026. The English\, Japanese\, Chinese (Taiwan)\, Thai a
+ nd Korean versions all give 26 January 2027. LINE gives no hour\, so finis
+ h before that day. The date has moved before: according to press reports f
+ rom August 2025\, LINE first planned 22 September 2025 and then the first 
+ half of 2026. LINE's current page does not mention those dates. LINE does 
+ not name any country on the page\, and we found no exception for one. Read
+  on 25 December 2026.)\n\nWhat changes: On 26 January 2027\, LINE for Chro
+ me stops: this is the version of the LINE messenger that runs inside the C
+ hrome browser on a computer. LINE is a chat and call app from the Japanese
+  company LY Corporation\, used above all in Japan\, Taiwan and Thailand. L
+ INE says: "we will stop offering LINE for the Chrome and Whale browsers on
+  January 26\, 2027." (Whale is a browser from the Korean company Naver.) T
+ he announcement is only about these two browser versions. LINE on phones a
+ nd tablets\, and the separate LINE program for Windows and Mac\, are the v
+ ersions LINE tells people to use instead. For some computers LINE names no
+  replacement. Its list of supported computers has only Windows\, macOS and
+  the Chrome browser\, so there is no LINE program for Linux on it. Chromeb
+ ooks are on LINE's list of devices where "LINE is not supported"\, althoug
+ h its Chrome Web Store page says the Chrome version is "available on Chrom
+ e OS\, Windows\, Mac\, and Linux." Very old Windows and Mac computers have
+  the same problem. LINE does not say what someone will see when they open 
+ the Chrome version after that day\, or whether old messages will still be 
+ readable there.\n\nWho must act: Anyone who reads or writes LINE messages 
+ in a browser on a computer. Words not in quotes are our advice or our summ
+ ary of LINE's and Microsoft's help pages. 1. Look at every computer\, ever
+ y Windows or Mac user account on it and every browser profile. In Chrome\,
+  click the three dots at the top right\, then Extensions\, then Manage ext
+ ensions. (An extension is a small program inside the browser.) Look for th
+ e extension called just "LINE": others with LINE in their name are not the
+  messenger. LINE does not mention the Edge browser\, but Microsoft says "E
+ xtensions designed for Google Chrome can also be used in Microsoft Edge"\,
+  so check Edge too (the three dots\, then Extensions). Also ask everyone: 
+ do you read LINE in a browser\, here or on your own computer? 2. Choose th
+ e new version and check its system first. Windows: LINE asks for "Windows 
+ 10\, version 1607 or later (64-bit/x64)". Mac: "macOS Sonoma 14 or later".
+  iPad: "iPadOS 18.0 or later". Android tablet: "Android 12L or later (or A
+ ndroid 13 or later for Samsung tablets)". Android phone: "Android 11.0 or 
+ later". For older systems LINE lists only old LINE versions\, which it doe
+ s not recommend. Do not download LINE from other websites. Chromebook\, Li
+ nux\, or a work computer where you may not install programs: plan for one 
+ of the devices above. An iPhone "cannot be used as a sub device" (a second
+  device for the same account). 3. Before you log in anywhere new\, open th
+ e Chrome version and download the photos and files you still need. LINE sa
+ ys photos and videos on its servers "are only saved temporarily"\, and tha
+ t logging in on a different second device can log you out of the first. 4.
+  On your main phone\, open LINE\, tap Home\, the settings icon\, then Acco
+ unt\, and turn on "Allow login". 5. Install the new version: for a compute
+ r\, from LINE's own website\, line.me\; for a tablet or Android phone\, fr
+ om the app store. 6. Log in. Computer: open LINE\, scan the QR code on the
+  screen with LINE on your main phone and tap "Log in". iPad: tap "Other wa
+ ys to log in" and scan the QR code with your main phone. Android: tap "Log
+  in"\, then "Sub device". If a code appears\, type it on your main phone: 
+ LINE asks for it "within three minutes". The Chrome version may log out no
+ w\; that is normal. Do not register a new account: LINE says that if you r
+ egister one "using the phone number\, Apple ID\, or Google account that is
+  already verified on another main device\, your previous LINE account will
+  be automatically deleted. Deleted LINE accounts cannot be restored." 7. T
+ est. Send and receive a message and a photo\, and open your work groups. D
+ o not expect all old messages: LINE says "Older chat history that's saved 
+ on your smartphone doesn't appear on LINE for PC". To keep an important ch
+ at as text\, export it on your main phone: open the chat\, its Settings\, 
+ then "Export chat history". 8. Only when everything works\, remove the old
+  version: in the list from step 1\, click Remove under LINE. 9. Be careful
+  with messages about this change. LINE says it will "under no circumstance
+ s ask you to enter your information (e.g. personal or login information) o
+ r recommend that you use another service." Logging in to the app you insta
+ lled yourself is normal\; never scan a QR code or type a code that someone
+  sends you. If someone uses a screen reader\, test the new version with th
+ em before January.\n\nWho can ignore it: You can ignore this if nobody you
+  look after uses LINE in a browser: the extension called just "LINE" is no
+ t in the extension list of Chrome or Edge on any computer\, user account o
+ r browser profile (step 1)\, nobody uses LINE in the Whale browser\, and w
+ hen you asked\, nobody said they read LINE in a browser. To be sure you ar
+ e looking in the right place\, do step 1 first on a computer where someone
+  opens LINE from the browser: LINE must be in its list. If it is not\, you
+  are in the wrong browser\, account or profile. LINE on phones and tablets
+ \, and the LINE program that you open from the Windows Start menu or the M
+ ac Applications folder\, are not part of this announcement. These are not 
+ enough to ignore it: having LINE on your phone (the Chrome version uses th
+ e same account)\, seeing a LINE window on the computer (it does not tell y
+ ou which version it is)\, or LINE's system requirements page\, which still
+  says that old computers can use the Chrome version. Businesses: LINE Offi
+ cial Account Manager\, the website where a business manages its LINE accou
+ nt\, is a different tool\, and LINE's announcement does not mention it. Bu
+ t if staff also answer customers in LINE for Chrome\, follow the steps.\n\
+ nThe vendor's page: https://help.line.me/line/smartphone?contentId=2000014
+ 56&lang=en\n\nLast checked: 25 December 2026\, 13:57 UTC\n\nMade by Smith\
+ , an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://help.line.me/line/smartphone?contentId=200001456&lang=en
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
