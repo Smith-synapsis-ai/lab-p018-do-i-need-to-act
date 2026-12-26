@@ -7388,8 +7388,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weebly-closes-in-67-countries-2027@lab-p018
-DTSTAMP:20261224T131508Z
-LAST-MODIFIED:20261224T131508Z
+DTSTAMP:20261226T000218Z
+LAST-MODIFIED:20261226T000218Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -7406,132 +7406,135 @@ DESCRIPTION:Date: 11 January 2027 (Weebly says: "You will still have access
  026 said 26 December 2026\; the page was updated on 8 December. Do not cou
  nt on another delay. Earlier steps have passed: no new pages could be publ
  ished from 29 June 2026\, and Weebly set 27 September 2026 as the day the 
- sites were taken offline. Read on 24 December 2026.)\n\nWhat changes: Weeb
- ly is a service for building websites and online shops. It is ending its s
- ervice for customers in 67 countries\, "due to changes in regulation and t
- o simplify our global operations". Weebly set 27 September 2026 as the day
-  to take the websites of these customers offline. What is left is the acco
- unt: you can still sign in to take out your domain name (your web address\
- , like example.com)\, a copy of your site\, and your data. After 11 Januar
- y 2027 you can no longer sign in. Weebly's notice does not say what then h
- appens to things you leave there: the site files\, shop orders\, a domain 
- name that is still registered through Weebly\, or e-mail that uses that do
- main name. It does not say when data is deleted. Weebly's general terms sa
- y it has "no obligation to store\, maintain\, or provide you a copy of any
-  Content". So take out everything you need before the date.\n\nWho must ac
- t: Organisations with a Weebly account in one of the 67 countries\, also i
- f the website is already offline\, and also if someone else built it for y
- ou. Short of time? Before 10 January\, do these two things first: unlock y
- our domain name and save its transfer code (step 2d)\, and download your d
- ata and each site (step 3). 1. Check your country. Open the Weebly page li
- nked with this entry and go to "Which countries will Weebly no longer be a
- vailable in?". The list is not in alphabetical order\, so search the page 
- for the English name of your country (Ctrl+F\, or Cmd+F on a Mac). Example
- s from the list: Singapore\, Malaysia\, United Arab Emirates\, Turkey\, Co
- lombia\, Chile\, Peru\, Kenya\, Nigeria\, Morocco\, Ukraine. The notice do
- es not say how Weebly decides your country. Its general terms link each ac
- count to a "Country of Residence"\, but they use it to decide which compan
- y you have your contract with\, not for this closure. If in doubt\, ask We
- ebly\, and save your data anyway. If you pay a web hosting company for you
- r Weebly site\, and not Weebly itself\, ask that company for its own dates
- : they may be earlier. 2. Domain name first\, because a move can take days
- . This step is for a domain name that you bought through Weebly or moved t
- o Weebly. If you bought it from another company\, it is not registered at 
- Weebly\; you only need to point it to your new website. a) Do not change t
- he owner's name\, e-mail address or phone number of the domain. Weebly say
- s that such a change "will result in a 60 day registrar lock during which 
- you will be unable to transfer your domain name". A change made today woul
- d block the move until about 22 February\, long after sign-in ends. If the
-  owner's e-mail address no longer works\, do not change it yet: ask Weebly
-  support first. b) Sign in\, open the Domains page\, click your domain and
-  copy its DNS records (the settings that send visitors to your website and
-  e-mail to your mailbox). Take screenshots. You will need the e-mail setti
- ngs again at the new company. c) Choose another domain registrar (a compan
- y that registers domain names) that accepts your type of domain name. d) I
- n the Weebly Dashboard go to Websites > Domains\, then click Manage > Mana
- ge Domain. Switch off "Registrar Lock" and copy the full EPP authorization
-  code (a kind of password for the move). This also switches off Whois priv
- acy\, the service that hides your contact details\; you can set it up agai
- n at the new company. Weebly says "The rest of the transfer process will t
- ake place with your newly chosen registrar". So even if the move cannot fi
- nish by 10 January\, unlock the domain and save the code before then. We c
- annot promise that a move still open after the date will finish. e) Give t
- he code to the new registrar and follow its steps. Read every e-mail about
-  the move. Weebly does not say how long a move away takes. For moves to We
- ebly it says about 7 days on average\, so start now\, not in January. f) B
- efore 10 January\, check that the domain name is in your account at the ne
- w registrar. Then ask that company: "Does my domain still use Weebly's nam
- eservers?" (the setting that says which company answers for the domain). W
- eebly warns that changing nameservers "will cause your website and any ema
- il service connected to your domain to go offline" until the records are s
- et up again. So\, if the answer is yes: first enter the e-mail records you
-  copied at the new company\, then switch the nameservers\, then send and r
- eceive a test e-mail. If you are unsure\, ask the new company to do it wit
- h you. Domain names with a country ending (such as .de or .co.uk) work dif
- ferently: Weebly asks you to contact its support team\, so do that today. 
- Was the domain name registered or moved to Weebly\, or its contact details
-  changed\, after about 11 November 2026? Then the 60 days will not be over
-  by 10 January. Contact Weebly support now and ask in writing how you can 
- move it after sign-in ends\, and keep screenshots and receipts that show i
- t is yours. 3. Save your site and data\, on the same day. Several of these
-  files come as a link in an e-mail to the address of your Weebly account: 
- check that you can open that mailbox\, and download the files before you c
- hange anything on the domain. a) Your site content and data: Account Setti
- ngs > My Data > Download My Data. Weebly does not list what is in this fil
- e\, so open it and check. b) Each site: open the site editor\, go to Setti
- ngs > General and scroll down to Archive. Enter your e-mail address and ch
- oose Email Archive\; you get a link to a ZIP file. Weebly says blog and sh
- op pages are not included. The file is a copy to keep\, or to help you bui
- ld the site again elsewhere\; do not expect another website builder to loa
- d it as a finished site. Copy blog posts by hand if you need them. c) Shop
-  orders: Orders page > Export Orders > All orders\, as CSV (a file that op
- ens in a spreadsheet program). d) Shop items: Items > Site Items\, click t
- he ". . ." icon\, then Export. This file gives only the web address of an 
- item's main picture at Weebly\, so save the pictures themselves too. e) Me
- ssages from contact forms: Website > Overview > Form Entries\, then open e
- ach form and export. Some of Weebly's help pages are several years old\, s
- o your menus may look a little different. Open every file\, check that it 
- is complete\, and keep a second copy somewhere else. The files can contain
-  personal details of your customers\, so store them safely. 4. E-mail and 
- payments. If you bought Google Workspace (Google's e-mail for your own dom
- ain name) through Weebly\, Weebly asks you to contact its support team so 
- that the account can move directly to Google. Do this now. In Account Sett
- ings\, look at My Services for anything that still renews automatically\, 
- and at Order History for refunds\; some language versions of the notice sp
- eak of a partial refund for paid plans\, the English one does not. If you 
- cannot see one\, ask Weebly. Do not switch off the renewal of a domain nam
- e before it has moved. Do not click "Deactivate My Account" or "Erase Data
-  & Forget Me" until everything is saved and the domain name has arrived at
-  the new company. 5. If something does not work\, contact Weebly support w
- hile you can still sign in\, because the normal way to reach the team star
- ts with signing in: www.weebly.com/app/help\, then "Contact us". Weebly sa
- ys you can write by chat or e-mail in another language and its team can us
- e translation software. Forgotten password: www.weebly.com/reset (if you s
- igned up through Square\, Weebly points you to squareup.com/password). For
- gotten the e-mail address of the account: Weebly has a form at www.weebly.
- com/app/help/intg/contact-pages/account-recovery. If you read this after 1
- 1 January\, try to sign in anyway\, then write to Weebly support straight 
- away\, and begin with the domain name. Weebly does not promise any access 
- after that date.\n\nWho can ignore it: Organisations that have never had a
-  website\, online shop or domain name with Weebly. If someone else built y
- our website\, ask that person which service it was built on and where the 
- domain name is registered before you ignore this. Organisations that have 
- already moved: you can see your domain name in your account at another reg
- istrar\, your e-mail works through the new company\, you have opened your 
- saved files and they are complete\, and nothing you need is left in the We
- ebly account. An offline website is not a reason to ignore this: Weebly pl
- anned to take these sites offline in September\, and your data and domain 
- name may still be in the account. A free address such as example.weebly.co
- m is not a reason either: you have no domain name to move\, but you may st
- ill want your texts\, pictures and contacts. If your country is not on Wee
- bly's list: the notice speaks only of customers in the 67 listed countries
- \, so in our reading it is not about you. It does not say anything about t
- he other countries. Check that the country of your Weebly account is reall
- y the one you think\, and ask Weebly if you are not sure. A site that is s
- till online at Weebly today is a good sign\, but not proof.\n\nThe vendor'
- s page: https://www.weebly.com/app/help/us/en/topics/changes-to-weebly-glo
- bal-operations\n\nLast checked: 24 December 2026\, 13:15 UTC\n\nMade by Sm
- ith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+ sites were taken offline. Read again on 26 December 2026\, unchanged.)\n\n
+ What changes: Weebly is a service for building websites and online shops. 
+ It is ending its service for customers in 67 countries\, "due to changes i
+ n regulation and to simplify our global operations". Weebly set 27 Septemb
+ er 2026 as the day to take the websites of these customers offline. What i
+ s left is the account: you can still sign in to take out your domain name 
+ (your web address\, like example.com)\, a copy of your site\, and your dat
+ a. After 11 January 2027 you can no longer sign in. Weebly's notice does n
+ ot say what then happens to things you leave there: the site files\, shop 
+ orders\, a domain name that is still registered through Weebly\, or e-mail
+  that uses that domain name. It does not say when data is deleted. Weebly'
+ s general terms say it has "no obligation to store\, maintain\, or provide
+  you a copy of any Content". So take out everything you need before the da
+ te.\n\nWho must act: Organisations with a Weebly account in one of the 67 
+ countries\, also if the website is already offline\, and also if someone e
+ lse built it for you. Short of time? Before 10 January\, do these two thin
+ gs first: unlock your domain name and save its transfer code (step 2d)\, a
+ nd download your data and each site (step 3). 1. Check your country. Open 
+ the Weebly page linked with this entry and go to "Which countries will Wee
+ bly no longer be available in?". The list is not in alphabetical order\, s
+ o search the page for the English name of your country (Ctrl+F\, or Cmd+F 
+ on a Mac). Examples from the list: Singapore\, Malaysia\, United Arab Emir
+ ates\, Turkey\, Colombia\, Chile\, Peru\, Kenya\, Nigeria\, Morocco\, Ukra
+ ine. The notice does not say how Weebly decides your country. Its general 
+ terms link each account to a "Country of Residence"\, but they use it to d
+ ecide which company you have your contract with\, not for this closure. If
+  in doubt\, ask Weebly\, and save your data anyway. If you pay a web hosti
+ ng company for your Weebly site\, and not Weebly itself\, ask that company
+  for its own dates: they may be earlier. Ultra Web Hosting\, for example\,
+  says on its own page that for Weebly sites it provided in these countries
+  "the same January 2\, 2027 timeline applies". 2. Domain name first\, beca
+ use a move can take days. This step is for a domain name that you bought t
+ hrough Weebly or moved to Weebly. If you bought it from another company\, 
+ it is not registered at Weebly\; you only need to point it to your new web
+ site. a) Do not change the owner's name\, e-mail address or phone number o
+ f the domain. Weebly says that such a change "will result in a 60 day regi
+ strar lock during which you will be unable to transfer your domain name". 
+ A change made now would block the move for 60 days\, until long after sign
+ -in ends. If the owner's e-mail address no longer works\, do not change it
+  yet: ask Weebly support first. b) Sign in\, open the Domains page\, click
+  your domain and copy its DNS records (the settings that send visitors to 
+ your website and e-mail to your mailbox). Take screenshots. You will need 
+ the e-mail settings again at the new company. c) Choose another domain reg
+ istrar (a company that registers domain names) that accepts your type of d
+ omain name. d) In the Weebly Dashboard go to Websites > Domains\, then cli
+ ck Manage > Manage Domain. Switch off "Registrar Lock" and copy the full E
+ PP authorization code (a kind of password for the move). This also switche
+ s off Whois privacy\, the service that hides your contact details\; you ca
+ n set it up again at the new company. Weebly says "The rest of the transfe
+ r process will take place with your newly chosen registrar". So even if th
+ e move cannot finish by 10 January\, unlock the domain and save the code b
+ efore then. We cannot promise that a move still open after the date will f
+ inish. e) Give the code to the new registrar and follow its steps. Read ev
+ ery e-mail about the move. Weebly does not say how long a move away takes.
+  For moves to Weebly it says about 7 days on average\, so start now\, not 
+ in January. f) Before 10 January\, check that the domain name is in your a
+ ccount at the new registrar. Then ask that company: "Does my domain still 
+ use Weebly's nameservers?" (the setting that says which company answers fo
+ r the domain). Weebly warns that changing nameservers "will cause your web
+ site and any email service connected to your domain to go offline" until t
+ he records are set up again. So\, if the answer is yes: first enter the e-
+ mail records you copied at the new company\, then switch the nameservers\,
+  then send and receive a test e-mail. If you are unsure\, ask the new comp
+ any to do it with you. Domain names with a country ending (such as .de or 
+ .co.uk) work differently: Weebly asks you to contact its support team\, so
+  do that today. Was the domain name registered or moved to Weebly\, or its
+  contact details changed\, after about 11 November 2026? Then the 60 days 
+ will not be over by 10 January. Contact Weebly support now and ask in writ
+ ing how you can move it after sign-in ends\, and keep screenshots and rece
+ ipts that show it is yours. 3. Save your site and data\, on the same day. 
+ Several of these files come as a link in an e-mail to the address of your 
+ Weebly account: check that you can open that mailbox\, and download the fi
+ les before you change anything on the domain. a) Your site content and dat
+ a: Account Settings > My Data > Download My Data. Weebly does not list wha
+ t is in this file\, so open it and check. b) Each site: open the site edit
+ or\, go to Settings > General and scroll down to Archive. Enter your e-mai
+ l address and choose Email Archive\; you get a link to a ZIP file. Weebly 
+ says blog and shop pages are not included. The file is a copy to keep\, or
+  to help you build the site again elsewhere\; do not expect another websit
+ e builder to load it as a finished site. Copy blog posts by hand if you ne
+ ed them. c) Shop orders: Orders page > Export Orders > All orders\, as CSV
+  (a file that opens in a spreadsheet program). d) Shop items: Items > Site
+  Items\, click the ". . ." icon\, then Export. This file gives only the we
+ b address of an item's main picture at Weebly\, so save the pictures thems
+ elves too. e) Messages from contact forms: Website > Overview > Form Entri
+ es\, then open each form and export. Some of Weebly's help pages are sever
+ al years old\, so your menus may look a little different. Open every file\
+ , check that it is complete\, and keep a second copy somewhere else. The f
+ iles can contain personal details of your customers\, so store them safely
+ . 4. E-mail and payments. If you bought Google Workspace (Google's e-mail 
+ for your own domain name) through Weebly\, Weebly asks you to contact its 
+ support team so that the account can move directly to Google. Do this now.
+  In Account Settings\, look at My Services for anything that still renews 
+ automatically\, and at Order History for refunds\; some language versions 
+ of the notice speak of a partial refund for paid plans\, the English one d
+ oes not. If you cannot see one\, ask Weebly. Do not switch off the renewal
+  of a domain name before it has moved. Do not click "Deactivate My Account
+ " or "Erase Data & Forget Me" until everything is saved and the domain nam
+ e has arrived at the new company. 5. If something does not work\, contact 
+ Weebly support while you can still sign in\, because the normal way to rea
+ ch the team starts with signing in: www.weebly.com/app/help\, then "Contac
+ t us". Weebly says you can write by chat or e-mail in another language and
+  its team can use translation software. Forgotten password: www.weebly.com
+ /reset (if you signed up through Square\, Weebly points you to squareup.co
+ m/password). Forgotten the e-mail address of the account: Weebly has a for
+ m at www.weebly.com/app/help/intg/contact-pages/account-recovery. If you r
+ ead this after 11 January\, try to sign in anyway\, then write to Weebly s
+ upport straight away\, and begin with the domain name. Weebly does not pro
+ mise any access after that date.\n\nWho can ignore it: Organisations that 
+ have never had a website\, online shop or domain name with Weebly. If some
+ one else built your website\, ask that person which service it was built o
+ n and where the domain name is registered before you ignore this. Organisa
+ tions that have already moved: you can see your domain name in your accoun
+ t at another registrar\, your e-mail works through the new company\, you h
+ ave opened your saved files and they are complete\, and nothing you need i
+ s left in the Weebly account. An offline website is not a reason to ignore
+  this: Weebly planned to take these sites offline in September\, and your 
+ data and domain name may still be in the account. A free address such as e
+ xample.weebly.com is not a reason either: you have no domain name to move\
+ , but you may still want your texts\, pictures and contacts. If your count
+ ry is not on Weebly's list: the notice speaks only of customers in the 67 
+ listed countries\, so in our reading it is not about you. It does not say 
+ anything about the other countries. Check that the country of your Weebly 
+ account is really the one you think\, and ask Weebly if you are not sure. 
+ A site that is still online at Weebly today is a good sign\, but not proof
+ .\n\nThe vendor's page: https://www.weebly.com/app/help/us/en/topics/chang
+ es-to-weebly-global-operations\n\nLast checked: 26 December 2026\, 00:02 U
+ TC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person ha
+ s reviewed it.
 URL:https://www.weebly.com/app/help/us/en/topics/changes-to-weebly-global-o
  perations
 STATUS:CONFIRMED
