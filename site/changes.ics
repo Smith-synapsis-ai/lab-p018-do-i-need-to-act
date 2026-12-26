@@ -4284,6 +4284,109 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:linux-mint-21-security-updates-end-2027@lab-p018
+DTSTAMP:20261226T053751Z
+LAST-MODIFIED:20261226T053751Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:April 2027\, day not given: Linux Mint 21\, 21.1\, 21.2 and 21.3: s
+ ecurity updates end
+DESCRIPTION:Date: April 2027\, day not given (Linux Mint's download page li
+ sts 21\, 21.1\, 21.2 and 21.3 as "Long term support release (LTS)\, suppor
+ ted until April 2027." The support table in Mint's user guide gives the sa
+ me month. Neither names a day\, so aim to be ready by the end of March 202
+ 7. We found no extension in Mint's news posts of July to December 2026. Mi
+ nt does not say whether a few updates may still arrive after April: do not
+  count on them. This is earlier than the end of standard support for Ubunt
+ u 22.04\, the system Mint 21 is built on: Canonical says "End of standard 
+ support on 31 May 2027" (https://ubuntu.com/22-04). Do not wait for a mess
+ age from Mint: its table gives April 2025 as the end for version 20\, and 
+ the notice we found on its blog is dated 8 June 2025. Read on 26 December 
+ 2026.)\n\nWhat changes: Linux Mint 21\, 21.1\, 21.2 and 21.3 are supported
+  until April 2027\; after that\, expect no more security updates for them.
+  Linux Mint is a free operating system that many people use instead of Win
+ dows\, often on older PCs. When version 20 reached the same point in 2025\
+ , Mint wrote: "They will continue to work but they will no longer receive 
+ security updates from the repositories." (https://blog.linuxmint.com/?p=48
+ 50\; the repositories are the online sources a PC gets its updates from.) 
+ So the PC will still start and look normal\, which makes this easy to miss
+ . Moving from 21 to 21.3 does not help\, because all four versions end in 
+ the same month. The way on is version 22 or later: Mint supports 22\, 22.1
+ \, 22.2 and 22.3 until April 2029\, and version 27\, released on 18 Decemb
+ er 2026\, until April 2031. (Nothing is missing between 22 and 27: Mint no
+ w numbers its versions after the coming year.) Going from 21.3 to 22 is wh
+ at Mint calls a major upgrade\, and in Mint's instructions a person has to
+  start it.\n\nWho must act: Anyone who looks after a PC with Linux Mint 21
+ : at home\, in an office\, school\, charity or club\, often an older PC th
+ at someone else set up. 1. Check the version. Open the menu\, type termina
+ l and open it. Type cat /etc/linuxmint/info and press Enter. A Mint versio
+ n starting with 21\, or the name Vanessa\, Vera\, Victoria or Virginia\, m
+ eans this is about you. Linux Mint 20 or lower has already lost support: a
+ ct now (LMDE 7 is a different edition\, see below). 2. Copy your personal 
+ files to an external drive and open a few of them there\; Mint's Backup To
+ ol can help. The system snapshots in step 4 are not enough: Mint says "The
+ y do not include or affect your personal data" (https://linuxmint-user-gui
+ de.readthedocs.io/en/latest/mintupdate.html). 3. Put Linux Mint 22.1\, in 
+ the edition you have now (Cinnamon\, MATE or Xfce)\, on a different\, empt
+ y USB stick: making it erases what is on the stick\, so never use the driv
+ e with your copy from step 2 (how: https://linuxmint-installation-guide.re
+ adthedocs.io). Start the PC from it\, without installing\, and check scree
+ n\, sound\, wifi and printer. Keep the stick: you need it if the PC does n
+ ot start after the upgrade. Mint 22 needs 2 GB of memory and 20 GB of disk
+  space (4 GB and 100 GB recommended). The 22.2 and 22.3 sticks have troubl
+ e with "Old NVIDIA cards which use the 470 driver"\; Mint recommends 22.1 
+ for those (https://linuxmint.com/rel_wilma.php). 4. Upgrade (https://linux
+ mint-user-guide.readthedocs.io/en/latest/upgrade.html). There is no direct
+  way from 21\, 21.1 or 21.2 to 22\, and none from 21.3 to 27. a) Open Time
+ shift from the menu and make a system snapshot. b) On 21\, 21.1 or 21.2 on
+ ly: in Update Manager\, click Refresh\, install the updates\, then choose 
+ "Edit->Upgrade to Linux Mint 21.3 Virginia". "If asked whether to keep or 
+ replace configuration files\, choose to replace them." Restart when it has
+  finished (https://blog.linuxmint.com/?p=4629). c) On 21.3: in Update Mana
+ ger\, click Refresh\, install all updates and restart\; Mint says "You wil
+ l be asked to be up to date and to prepare system snapshots." Make a new s
+ napshot\, switch off software sources added from elsewhere (Software Sourc
+ es\; the tool can stop on them)\, plug in a laptop\, and type these lines 
+ in the terminal\, one at a time: apt update\, then apt install mintupgrade
+ \, then sudo mintupgrade. Follow the screen. Mint says: "It can take sever
+ al hours." and "Do not rush\, do not take shortcuts." The tool lists the p
+ rograms it will remove: read that list before you continue. Letters on the
+  screen may become unreadable\; the tool "is not impacted": "Do not interr
+ upt the upgrade. Do not close the terminal attached to it. Ignore the issu
+ e until the upgrade is finished." d) When it has finished\, type apt remov
+ e mintupgrade\, then sudo reboot\, and repeat step 1: it should now show 2
+ 2\, which is enough until April 2029. If the PC no longer starts\, start i
+ t from the USB stick and use Boot Repair\; if that fails\, open Timeshift 
+ there and restore the snapshot (https://linuxmint-user-guide.readthedocs.i
+ o/en/latest/upgrade-to-mint-22.html). 5. Or install a new version from scr
+ atch\, for example 27 (with an old NVIDIA card\, 22.1)\, after trying it a
+ s in step 3. Mint's installation guide warns: "Automated Installation eras
+ es the entire disk"\, and so does any other choice that replaces what is o
+ n the disk. Finish step 2 first\, and list the programs you will need agai
+ n. 6. If this is new to you\, ask someone who has done it\, or Mint's foru
+ m (https://forums.linuxmint.com). If a supplier set up the PC for a till o
+ r a machine\, ask the supplier first.\n\nWho can ignore it: PCs where the 
+ check in step 1 shows Linux Mint 22\, 22.1\, 22.2\, 22.3 or 27: this date 
+ is not about them. LMDE 7\, Mint's separate edition built on Debian: it is
+  still on Mint's list of supported versions\, without an end date (LMDE 6 
+ and older are not on that list). PCs without Linux Mint\; if the check say
+ s that the file does not exist\, it is probably another system. For plain 
+ Ubuntu\, Ubuntu servers and Ubuntu inside Windows\, see our entry "Ubuntu 
+ 22.04 LTS: free standard security updates end". These are not enough to ig
+ nore it: Update Manager still shows updates (it should until support ends\
+ , and a few may still appear afterwards\; that does not mean the PC is sti
+ ll supported)\; you already moved to 21.3 (that is still version 21)\; upd
+ ates install by themselves (in Mint's instructions\, a person starts the m
+ ove to 22)\; the PC is only used for the web (it is still online).\n\nThe 
+ vendor's page: https://linuxmint.com/download_all.php\n\nLast checked: 26 
+ December 2026\, 05:37 UTC\n\nMade by Smith\, an AI agent run by Synapsis A
+ nalytics\; no person has reviewed it.
+URL:https://linuxmint.com/download_all.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mem-notes-app-shuts-down-2027@lab-p018
 DTSTAMP:20261225T171722Z
 LAST-MODIFIED:20261225T171722Z
