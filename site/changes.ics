@@ -1546,6 +1546,140 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cisco-business-140ac-240ac-wifi-security-fixes-end-2027@lab-p018
+DTSTAMP:20261226T064221Z
+LAST-MODIFIED:20261226T064221Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Cisco ends security fixes for its Business 140AC and 240AC Wi-Fi ac
+ cess points on 19 August 2027
+DESCRIPTION:Date: 19 August 2027 (The date comes from two Cisco end-of-life
+  notices\, both "Updated: May 21\, 2026": EOL15890 for the 140AC and EOL15
+ 891 for the 240AC (https://www.cisco.com/c/en/us/products/collateral/wirel
+ ess/business-200-series-access-points/Business-240ac-access-points-eol.htm
+ l). Their tables of dates are the same. For 19 August 2027 both have the r
+ ow "End of Vulnerability/Security Support": "The last date that Cisco Engi
+ neering may release a planned maintenance release or scheduled software re
+ medy for a security vulnerability issue." So it is the last possible day f
+ or a fix\, not the promise of one. The last day to order the units from Ci
+ sco was 19 August 2026. The notices cover the single units and the packs o
+ f 3 and 5\, for all regions in their lists\; the 140AC notice also covers 
+ Cisco's power injectors (small boxes that feed power through the network c
+ able). Three groups are not in these notices and have earlier dates. Units
+  for India (part numbers with "-D"\, such as CBW140AC-D and CBW240AC-D) ar
+ e in a notice from January 2023: their software maintenance ended on 11 Ap
+ ril 2024 (https://www.cisco.com/c/en/us/products/collateral/wireless/busin
+ ess-100-series-access-points/cbw-access-points-mesh-ext-eol.html). The sta
+ rter kit CBW140MXS\, sold outside China\, is in a notice from April 2022: 
+ its software maintenance ended on 13 April 2023 (https://www.cisco.com/c/e
+ n/us/products/collateral/wireless/business-200-series-access-points/cbw142
+ -cbw140mxs-eol.html). The same kit for China (CBW140MXS-H-CN) is in the no
+ tice for the 145AC\, and its last day for security fixes is 20 May 2027 (h
+ ttps://www.cisco.com/c/en/us/products/collateral/wireless/business-100-ser
+ ies-access-points/business-145ac-ap-mesh-extend-eol.html). Not known: whet
+ her Cisco will release another update before 19 August 2027. Read on 26 De
+ cember 2026.)\n\nWhat changes: 19 August 2027 is the last day on which Cis
+ co may release security fixes for its Business 140AC and 240AC Wi-Fi acces
+ s points. An access point is a box\, usually on a ceiling or a wall\, that
+  gives a building its Wi-Fi. After that date\, Cisco says\, it "will no lo
+ nger develop\, repair\, maintain\, or test the product software". The noti
+ ces do not say that the units stop working on that day. The risk is slower
+ : a security problem found later may never be repaired. If your set also h
+ as Cisco's 141ACM or 143ACM mesh extenders (boxes that carry the same Wi-F
+ i to other rooms)\, an earlier date comes first: 20 May 2027. Phone suppor
+ t under the warranty also ends on 19 August 2027. These two notices name n
+ o successor: "There is no replacement available" for these products "at th
+ is time". The newest software in Cisco's lists of release notes for these 
+ models is version 10.10.1.0\, from November 2024. We found no Cisco page t
+ hat announces a newer one\, but we could not open Cisco's download page.\n
+ \nWho must act: Offices\, shops\, clinics\, schools and homes with these C
+ isco units\, also if somebody else installed them years ago. Words in quot
+ ation marks are Cisco's\; the rest is our advice or summary. 1. Count the 
+ Wi-Fi boxes in the building. The 140AC and 240AC are flat\, light-coloured
+  squares with a Cisco logo\, 15 to 18 cm wide. 2. See the models. On a com
+ puter connected to this Wi-Fi\, open https://ciscobusiness.cisco and sign 
+ in (a browser warning may appear first). If the page does not open\, turn 
+ off any VPN or "private DNS". Open "Wireless Settings"\, then "Access Poin
+ ts"\, and read "AP Model" for every unit (https://www.cisco.com/c/en/us/td
+ /docs/wireless/access_point/csbap/CBW_Admin/Admin/en_US/b_Cisco_AP_Admin_G
+ uide/b_Cisco_AP_Admin_Guide_chapter_0100.html). Affected units start with 
+ CBW140 or CBW240. The top of the page names only the main unit. A box miss
+ ing from the list may be off or belong to a second set. No password? Ask t
+ he installer\, or look on the unit or the invoice. Do not reset the unit t
+ o get in: "you lose all configurations" (https://www.cisco.com/c/en/us/sup
+ port/docs/smb/wireless/CB-Wireless-Mesh/2109-tz-troubleshooting-CBW-Mesh-N
+ etwork.html). 3. Update\, after closing time: "you will experience some do
+ wntime of your network". First save a private copy of the settings (our ad
+ vice): "Advanced"\, "Primary AP Tools"\, "Configuration Management"\, "Exp
+ ort Configuration" (https://www.cisco.com/c/en/us/td/docs/wireless/access_
+ point/csbap/CBW_Admin/Admin/en_US/b_Cisco_AP_Admin_Guide/b_Cisco_AP_Admin_
+ Guide_chapter_0110.html). Then open "Management"\, "Software Update"\; the
+  version is at the top. If it is 10.6.1.0 or older\, do not use the automa
+ tic update\, even if the page says "Up-to-date". Cisco says these versions
+  "will no longer be able to automatically discover and apply firmware upda
+ tes" (https://www.cisco.com/c/en/us/support/docs/smb/wireless/CB-Wireless-
+ Mesh/kmgmt3312-Automated-Software-Distribution-for-Cisco-Business-products
+ .html). Ask your IT supplier to update from a file\, and tell them if you 
+ have mesh extenders: Cisco says to update those first. Then go on with ste
+ p 4. On newer versions\, set "Transfer Mode" to "Cisco.com"\, click "Save"
+ \, then "Check Now". "Up-to-date" means there is nothing newer (https://ww
+ w.cisco.com/c/en/us/td/docs/wireless/access_point/csbap/CBW_Admin/Admin/en
+ _US/b_Cisco_AP_Admin_Guide/b_Cisco_AP_Admin_Guide_chapter_0101.html). If n
+ ot\, click "Update"\; in the wizard choose the latest release\, tick "Auto
+  Restart" and click "Confirm". "Do not manually power down or reset" any u
+ nit meanwhile. Afterwards the version should be 10.10.1.0 or higher. Cisco
+ 's instructions: https://www.cisco.com/c/en/us/support/docs/smb/wireless/C
+ B-Wireless-Mesh/2063-Upgrade-software-of-CBW-access-point.html 4. Write do
+ wn what is plugged into each unit (the 240AC has a second network socket) 
+ and how it gets its power. 5. Plan the replacement of the whole set before
+  19 August 2027. If the list also shows CBW141\, CBW142\, CBW143 or CBW145
+ \, you have an earlier date: read our entry "Cisco ends security fixes for
+  its Business 145AC Wi-Fi access points and its 141ACM and 143ACM mesh ext
+ enders on 20 May 2027". Do not buy more of these units\, even second-hand.
+  6. Before you plug other Cisco Wi-Fi into the old units' network\, ask th
+ e installer how to keep them apart. For the newer 150AX and 151AXM\, Cisco
+  says "coexistence on the same LAN is not supported" (LAN means your local
+  network): https://www.cisco.com/c/en/us/support/docs/smb/wireless/CBW-AX/
+ kmgmt3378-get-to-know-150ax-151axm.html The second page linked in step 2 w
+ arns the same about Cisco wireless controllers and "other Cisco wireless a
+ ccess point series". 7. Set up and test the new Wi-Fi before you remove th
+ e old one: computers\, phones\, printers\, payment terminals\, cameras\, a
+ larms\, guest Wi-Fi and the devices from step 4. 8. Only when nothing uses
+  the old Wi-Fi any more\, erase the old units\, so that they do not keep y
+ our Wi-Fi password. Check first that every unit is in the list. On version
+  10.8.1.0 or later: "Advanced"\, "Primary AP Tools"\, "Configuration Manag
+ ement"\, "Factory Default All APs" (https://www.cisco.com/c/en/us/support/
+ docs/smb/wireless/CB-Wireless-Mesh/kmgmt3517-factory-reset-all-devices-cbw
+ .html). Then disconnect them.\n\nWho can ignore it: You can ignore this if
+  none of the Wi-Fi boxes in your building is made by Cisco (look for the l
+ ogo\, and at the label on the back\; look also above ceiling panels). If y
+ ou have Cisco boxes\, you can ignore it only if you did steps 1 and 2\, th
+ e list shows every Cisco box you counted\, and no model starts with CBW140
+  or CBW240. But look at the other names. CBW145\, CBW141\, CBW142 and CBW1
+ 43 have earlier dates: read the entry named in step 5. For CBW150AX and CB
+ W151AXM we found no end-of-life notice on Cisco's lists on 26 December 202
+ 6. Other Cisco Wi-Fi\, such as Meraki or Catalyst\, is not in these notice
+ s and has its own dates. Do not wait for August 2027 if the part number ha
+ s "-D" (India) or if you bought the starter kit CBW140MXS: Cisco's publish
+ ed end of their software maintenance has already passed (for the China kit
+ \, CBW140MXS-H-CN\, the last day for security fixes is 20 May 2027). These
+  alone are not enough to ignore it: the top of the Cisco settings page nam
+ es another model\, such as 145AC (another unit in the set can still be a 1
+ 40AC or 240AC)\; the update page says "Up-to-date" (after 19 August 2027 t
+ his will only mean that there is nothing newer)\; you pay for a service co
+ ntract (Cisco's "Last Date of Support"\, 31 August 2031\, does not promise
+  new software)\; you bought the units recently\; or the Wi-Fi still works 
+ well.\n\nThe vendor's page: https://www.cisco.com/c/en/us/products/collate
+ ral/wireless/business-100-series-access-points/business-140ac-ap-power-inj
+ ectors-eol.html\n\nLast checked: 26 December 2026\, 06:42 UTC\n\nMade by S
+ mith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.cisco.com/c/en/us/products/collateral/wireless/business-100
+ -series-access-points/business-140ac-ap-power-injectors-eol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cisco-business-145ac-wifi-security-fixes-end-2027@lab-p018
 DTSTAMP:20261225T165320Z
 LAST-MODIFIED:20261225T165320Z
