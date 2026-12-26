@@ -6433,6 +6433,119 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sharp-mx-copiers-security-firmware-ends-2027@lab-p018
+DTSTAMP:20261226T091950Z
+LAST-MODIFIED:20261226T091950Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sharp stops security-fix firmware for its MX-C607F\, MX-C557F\, MX-
+ B707F and MX-B557F copiers and three MX printers on 30 January 2027
+DESCRIPTION:Date: 30 January 2027 (The date is in a table on Sharp's global
+  website\, "List of End Date of Countermeasure Firmware Provision". Sharp 
+ uses the words "countermeasure firmware" for updates that fix security pro
+ blems. The column is called "Defined support period"\, and seven models ha
+ ve "2027.01.30": MX-C607F\, MX-C557F\, MX-B707F\, MX-B557F\, MX-C607P\, MX
+ -B707P and MX-B557P. Sharp's UK statements for these seven models\, issued
+  on 22 April 2024\, give the same date (the one for the MX-C607F and MX-C5
+ 57F: https://www.sharp.co.uk/api/pim/assetstorage/item/p78750/2024-04-17-S
+ oC-UK_MX-C607F-MX-C557F.pdf). An Internet Archive copy of the table from t
+ he same day already had it too: https://web.archive.org/web/20240422070836
+ /https://global.sharp/products/copier/policy/vulnerability-en.html 30 Janu
+ ary 2027 is a Saturday\, so the last normal working day is Friday 29 Janua
+ ry. The text above the policy starts with "For customers in the UK\, the E
+ U and Australia"\, and a note says the table "may include the models that 
+ are not available in your region". The Sharp pages for Europe and the Unit
+ ed States that we opened show no date for these models. Elsewhere\, plan f
+ or the same date and ask your dealer. Not known: whether another update wi
+ ll come before that day\, and whether older updates can still be installed
+  after it. Read on 26 December 2026.)\n\nWhat changes: After 30 January 20
+ 27\, Sharp will no longer provide firmware with security fixes for seven o
+ f its MX office machines. Four are copiers that also print\, scan and fax:
+  MX-C607F\, MX-C557F\, MX-B707F and MX-B557F. Three are printers: MX-C607P
+ \, MX-B707P and MX-B557P. Firmware is the software inside the machine. Sha
+ rp calls the date the "End date of provision of countermeasure firmware to
+  customers". Until then\, Sharp says it "may provide customers with update
+ d firmware" against security problems\, so an update is possible\, not pro
+ mised. The page does not say that the machines stop working on that day. T
+ hey will probably go on copying and printing as before\, so you may see no
+  sign of the change. The risk is slower: a security problem found later ma
+ y never be repaired\, in a machine that is on your network and may hold do
+ cuments\, addresses and passwords. The page says nothing about repairs\, s
+ pare parts or toner: ask your dealer about those.\n\nWho must act: Offices
+ \, schools\, clinics and councils with one of these seven machines\, bough
+ t or leased. Words in quotation marks are Sharp's\; the rest is our advice
+ . 1. Look at every Sharp copier and printer in the building\, also in stor
+ erooms and branch offices. On Sharp's photo of the MX-C607F\, the model na
+ me is in small letters under the SHARP logo on the front. If you cannot re
+ ad it\, choose "Settings"\, "Reports"\, "Device"\, "Asset Report" on the m
+ achine's screen. It prints a page with "the printer serial number and mode
+ l name". Write down both. 2. Find the contract. Is the machine leased\, wh
+ en does the lease end\, and who looks after it? Often this is a Sharp deal
+ er or a leasing company. 3. Contact them now\, in writing. Sharp delivers 
+ these updates through the "Customer's service representative" or\, on some
+  machines\, an "Online firmware update function". Ask: Which firmware vers
+ ion do we have\, and which is the newest for our model? Will you install i
+ t before Friday 29 January 2027? Will you check again in the last days of 
+ January? What will you offer us after that date\, and what does it cost? 4
+ . If the machine is leased or has a service contract\, let the dealer do t
+ his. If you look after it yourself\, Sharp's guides describe the update. T
+ ype the machine's IP address (the four numbers on its home screen) into a 
+ web browser on the office network. Click "Settings > Device > Update Firmw
+ are"\, then "Check for updates" and "I agree\, start update". Do it when n
+ obody needs the machine\, and do not switch it off meanwhile. The MX-C607P
+  guide on Sharp's UK site is a 2020 edition without these steps: ask the d
+ ealer. Guides (large downloads): "Operational manuals" on https://www.shar
+ p.co.uk/sharp-mx-c557f\, https://www.sharp.co.uk/sharp-mx-b557f and https:
+ //www.sharp.co.uk/sharp-mx-b557p 5. Plan the replacement. Do not extend a 
+ lease or buy a second-hand machine of these models without asking about th
+ is date. For any new machine\, ask for its date in Sharp's table\, or the 
+ same promise in writing from another maker. 6. If the machine must stay lo
+ nger\, ask your dealer or IT person to do four things. Make sure it cannot
+  be reached from the internet. Set an administrator password\, and give yo
+ u a copy. Switch off functions that nobody uses. Agree the new password wi
+ th the dealer\, and check that nobody needs a function before it is switch
+ ed off\; then test scanning. This lowers the risk\; it does not replace th
+ e missing fixes. 7. Set up and test the new machine first: printing from e
+ very computer\, scanning to e-mail and folders\, fax. Ask the dealer how t
+ o save the address book and any stored documents you still need\, and chec
+ k that the copy opens. 8. Only then erase the old one\, before it is retur
+ ned\, sold or thrown away. Ask the leasing company first how they want it 
+ back. In "Settings > Device > Maintenance > Out of Service Erase"\, Sharp 
+ has two choices: "Sanitize all information on hard disk" (shown only if th
+ ere is a hard disk) and "Sanitize all information on nonvolatile memory"\,
+  which also holds the network settings. Do both\, the hard disk first. If 
+ the machine is going away\, choose "Leave printer offline" when the memory
+  erase asks. It can take "more than an hour"\, and it cannot be undone. If
+  the dealer does it\, ask for written confirmation. Do not remove parts fr
+ om a leased machine.\n\nWho can ignore it: You can ignore this if no copie
+ r or printer in any of your buildings\, storerooms or branch offices has t
+ he name SHARP on the front. Other makers have their own dates. If you have
+  Sharp machines\, you can ignore it only if you have read the full model n
+ ame on every one\, and each name is in Sharp's table (https://cgi.global.s
+ harp/products/copier/policy/vulnerability-en.html) with a later date. Chec
+ k every letter and number\, because the names are similar: for example\, t
+ he MX-C528F and MX-C428F have 27 February 2030\, and the MX-B468F has 29 A
+ pril 2030. If the later date is still in 2027\, as for the MX-B427W and MX
+ -B427PW (30 November 2027)\, do not ignore it: put that date in your calen
+ dar and take the same steps before it. If your model is not in the table a
+ t all\, such as the MX-C507F or MX-B467F\, that does not mean that it stil
+ l gets fixes. Ask your dealer. You are also finished if the machine has al
+ ready been replaced\, erased and taken away. These alone are not enough to
+  ignore it: it still copies well\; you bought or leased it recently (the m
+ odel decides\, not the date of purchase)\; you have a service contract (as
+ k if it includes firmware\, and what happens after 30 January 2027)\; your
+  dealer takes care of everything (ask anyway)\; or the machine finds no ne
+ w update (after that date\, this will only mean that there is nothing newe
+ r).\n\nThe vendor's page: https://cgi.global.sharp/products/copier/policy/
+ vulnerability-en.html\n\nLast checked: 26 December 2026\, 09:19 UTC\n\nMad
+ e by Smith\, an AI agent run by Synapsis Analytics\; no person has reviewe
+ d it.
+URL:https://cgi.global.sharp/products/copier/policy/vulnerability-en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:shopify-pos-go-mobile-mode-ends-2027@lab-p018
 DTSTAMP:20261224T124919Z
 LAST-MODIFIED:20261224T124919Z
@@ -7855,6 +7968,124 @@ DESCRIPTION:Date: 31 January 2027 (the closing date of BT Group's network\,
  big-switch-off\n\nLast checked: 23 December 2026\, 19:26 UTC\n\nMade by Sm
  ith\, an AI agent run by Synapsis Analytics\; no person has reviewed it.
 URL:https://www.openreach.com/big-switch-off
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukg-intouch-9000-time-clocks-end-of-life-2027@lab-p018
+DTSTAMP:20261226T092627Z
+LAST-MODIFIED:20261226T092627Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:UKG (Kronos) InTouch 9000 time clocks reach end of life on 31 Janua
+ ry 2027: no more repairs or support\, and no longer compatible with UKG's 
+ cloud services
+DESCRIPTION:Date: 31 January 2027 (31 January 2027 is UKG's own date\, from
+  its notice to customers: "we are announcing the end of life for all UKG I
+ nTouch 9000 time clocks and options\, effective January 31\, 2027". It is 
+ a Sunday\, so the last ordinary working day before it is Friday 29 January
+ . If staff work weekends\, be ready before Saturday 30 January. The notice
+  is a web copy of an e-mail and shows no date of its own\; its file was la
+ st changed on 8 July 2025. We found no later date or extension\, but we co
+ uld not read everything: UKG's main website refused our reader\, and its l
+ ist of questions and answers about these clocks needs a customer sign-in. 
+ Ask UKG whether anything has changed. Two related dates in the same notice
+  have already passed: "per event depot repair" (we read this as one-off re
+ pairs) ended on 30 June 2025\, and exchange and repair of the clocks' fing
+ er-scan option (Touch ID) on 30 September 2025. Read on 26 December 2026.)
+ \n\nWhat changes: On 31 January 2027 UKG (formerly Kronos) ends all suppor
+ t for its InTouch 9000 staff time clocks\, and says they will then no long
+ er be compatible with its online timekeeping systems. The InTouch 9000 is 
+ a wall-mounted clock on which staff clock in and out\; many people still c
+ all UKG (Ultimate Kronos Group) Kronos. UKG says that after that day "we w
+ ill no longer offer equipment repairs\, replacement services\, firmware up
+ dates\, or technical support for InTouch 9000 clocks". It adds: "Additiona
+ lly\, these clocks will no longer be compatible with UKG cloud solutions"\
+ , and names UKG Ready and UKG Pro Workforce Management. These are the onli
+ ne systems that turn punches (clocking in and out) into timesheets and pay
+ . UKG says all these clocks "must be replaced with UKG InTouch DX™ clock
+ s by January 31\, 2027"\, so that staff can keep entering punches "without
+  interruption". The notice does not say what you will see on the clock\, o
+ r whether punches stop at once on 1 February. An older model shows what ca
+ n happen: UKG ended cloud support for the Kronos 4500 on 31 December 2023\
+ , and a year later\, from 31 December 2024\, wrote that the remaining cloc
+ ks would "go offline with no way to be reconnected" and that punches colle
+ cted on them "will not be transferred to the cloud" (https://preview.web.u
+ kg.com/email/FY25/us/CUSTOMERCOMMS/FY25-Q1-CC-Pro-WFM-4500-Clocks-12-1.htm
+ l). UKG has not said the InTouch 9000 will be handled the same way\, but i
+ t is a good reason not to wait and see. The notice also does not say what 
+ happens if your time-keeping software runs on your own server or comes fro
+ m another company\; repairs and support end there too.\n\nWho must act: Wo
+ rkplaces where staff clock in on an InTouch 9000: schools\, clinics\, care
+  homes\, shops\, restaurants\, councils. The steps are our advice unless w
+ e say UKG says it. 1. Check every clock\, at every site. Look for the make
+ r's label on the case\; do not take the clock off the wall or unplug it to
+  look. On an InTouch 9000 in a seller's photo\, the label sits on the bott
+ om edge and gives the name InTouch 9000 and a part number starting with 86
+ 09000 (https://www.jsmcomputersolutions.com/products/kronos-intouch-9000-8
+ 609000-028-time-clock-terminal-as-is-no-power-supply-parts). Do not judge 
+ by the front: the newer InTouch 9100 looks almost the same. Write down eac
+ h clock's site\, part number and serial number. If a label is missing or u
+ nreadable\, or says only "9000 series"\, ask UKG or your supplier for the 
+ full model name: UKG's exception is for the InTouch 9100 H4. UKG customers
+  can also sign in to the UKG Community and read UKG's FAQ\, which UKG says
+  explains "how to identify your InTouch 9000 and 9100 clocks". 2. Contact 
+ whoever supplied the clocks now: your UKG account manager\, a UKG partner\
+ , or your payroll company. UKG promises "to develop a personalized transit
+ ion plan". Ask in writing: when will new clocks arrive\, and who sets them
+  up? What exactly stops on our InTouch 9000 clocks\, and on what day? Will
+  our badges work? Must staff register their fingers again? Is there a trad
+ e-in or discount? (UKG's notice does not answer these.) 3. UKG names one r
+ eplacement\, the InTouch DX. Before you buy another make\, get written con
+ firmation that it works with your UKG system: in 2025 UKG told UKG Ready c
+ ustomers that their "third-party clocks will be deactivated"\, while "API 
+ integrations will remain supported" (https://preview.web.ukg.com/email/FY2
+ 5/us/CUSTOMERCOMMS/FY-25-EML-CC-UKG-Ready-3P-Hardware-EOL.html). Do not bu
+ y a used InTouch 9000 as a spare. 4. Prepare a second way to clock in befo
+ re 31 January\, in case the new clocks are late. UKG describes punching on
+  a phone: in the UKG Pro app\, by scanning a QR code (UKG Pro Workforce Ma
+ nagement)\, or with Punch in the UKG Ready app (https://library.ukg.com/a/
+ 218113). Ask your administrator to set it up first: UKG says administrator
+ s create the QR codes. Test it with two or three people and check that the
+  punches reach their timesheets. Print paper timesheets as a last resort. 
+ 5. Keep the old clock running until the new one works. Make a test punch o
+ n the new clock only\, and check that it appears in that person's timeshee
+ t at the right time. Do this with every badge type and\, if you use them\,
+  finger scans. Use real punches\, or delete the test punches afterwards\, 
+ so that they do not reach pay. 6. Before you unplug an old clock\, check t
+ hat its last punches are in the timesheets. Do not reset it before that. F
+ or the older 4500 clocks\, UKG warned that punches left on a cut-off clock
+  could not be collected and had to be typed in by hand. 7. Only after the 
+ new clock works and the last punches are safe: if the old clock stored fin
+ ger scans\, ask UKG or your supplier how to erase them before the clock le
+ aves the building\, and what your local privacy law requires. 8. If an InT
+ ouch 9000 is still in use on 1 February\, compare its punches with the tim
+ esheets that same day\, and use the second way if any are missing. A clock
+  that still accepts a punch is no proof that the punch arrived.\n\nWho can
+  ignore it: No site has a wall clock supplied by UKG\, Kronos or your payr
+ oll company: staff clock in only on a phone\, a computer or a tablet. The 
+ name on the front is not enough: ADP\, for one\, has sold Kronos-made InTo
+ uch clocks under its own name. Read the label\, or ask the supplier for th
+ e model\; if it is an InTouch 9000\, ask them what they will do and when. 
+ Or the label on every clock gives a different model: an InTouch DX\, which
+  is the replacement\, or an InTouch 9100 H4. UKG says the change "does not
+  impact InTouch 9100 H4 clocks\, which were sold between June 2016 and Sep
+ tember 2024"\; it has set no end date for them\, promises at least 18 mont
+ hs' notice\, and suggests budgeting to replace them by the end of 2028. (I
+ f you have both models\, UKG encourages moving to the InTouch DX before 31
+  January 2027.) Not a reason to relax: the clock still works today\; your 
+ system is in UKG's cloud (compatibility with that cloud is what ends)\; or
+  you got the clock recently. UKG stopped selling the InTouch 9000 in June 
+ 2016\, but used ones have been sold since\, and a used one has the same en
+ d date. If you run Kronos Workforce Central on your own server\, you are n
+ ot excused either: support for the clock ends the same day.\n\nThe vendor'
+ s page: https://preview.web.ukg.com/email/FY25/us/CUSTOMERCOMMS/MLTY-EML-C
+ C-InTouch-9000-EOL-Communication-202405-4445.html\n\nLast checked: 26 Dece
+ mber 2026\, 09:26 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analy
+ tics\; no person has reviewed it.
+URL:https://preview.web.ukg.com/email/FY25/us/CUSTOMERCOMMS/MLTY-EML-CC-InT
+ ouch-9000-EOL-Communication-202405-4445.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
