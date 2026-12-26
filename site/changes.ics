@@ -6562,6 +6562,130 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:quip-retires-free-access-ends-2027@lab-p018
+DTSTAMP:20261226T180212Z
+LAST-MODIFIED:20261226T180212Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Quip is being retired: free accounts lose access after 31 March 202
+ 7\, paid plans cannot be renewed after 1 March 2027
+DESCRIPTION:Date: 31 March 2027 (31 March 2027 is the last day for people w
+ ho use Quip for free. It comes from Salesforce's help article "Quip Retire
+ ment"\, first published on 3 March 2026 and updated on 29 July 2026: "Your
+  Quip instance remains fully functional until March 31\, 2027. After this 
+ date\, you will no longer be able to access your Quip instance." It gives 
+ no hour and no time zone\, so plan to be finished by 30 March. Paid plans 
+ have no single end day. Salesforce says: "After March 1\, 2027\, paying cu
+ stomers will not be able to renew their Quip subscription." Each paid plan
+  then runs to the end of its own term. The same article describes three st
+ ages after that: 90 days when people can log in but only read\, 30 days wh
+ en nobody can log in\, and then deletion\, which "typically takes around 3
+ 0 days to complete". Its questions section says instead that customers can
+  use Quip until the end of their term\, "after which they will lose access
+ ". Salesforce describes these stages for a subscription that has expired\,
+  not for free accounts. We found no sign that the two March dates have mov
+ ed. The blocked-login stage may have become shorter: a news site\, not Sal
+ esforce\, printed "Blocked Logins (90 Days)" in March 2026 (https://www.sa
+ lesforceben.com/salesforce-announces-end-of-life-for-quip/)\; Salesforce's
+  page now says 30. Do not plan around these stages. Salesforce says it wil
+ l keep updating its article\, so look at it again in early March. Read on 
+ 26 December 2026.)\n\nWhat changes: Quip is being retired: people who use 
+ it for free lose access after 31 March 2027\, and paying customers cannot 
+ renew after 1 March 2027. Quip is an app from Salesforce for shared docume
+ nts\, spreadsheets and team chat\, on the web at quip.com and on iPhone\, 
+ iPad and Mac. Salesforce is retiring all Quip products: Quip Starter\, Qui
+ p Plus\, Quip Advanced and their add-ons. It closed new sign-ups for peopl
+ e who were not already customers on 17 February 2026. Nothing is moved for
+  you. Salesforce says: "Quip content will not be automatically moved on yo
+ ur behalf." If you do not save your documents\, you lose the way to reach 
+ them. Paying customers keep the full product until the end of their curren
+ t term. As replacements\, Salesforce names its own products: Slack\, a wor
+ k chat app that has shared pages called canvases\, and Agentforce Sales\, 
+ its sales software. Not established\, because we found no Salesforce page 
+ that says it: when the documents of free accounts are deleted\, whether a 
+ free user can ask for a copy after 31 March\, and what people will see in 
+ Salesforce records that show a Quip document.\n\nWho must act: Anyone with
+  documents in Quip\, whether alone or in a team. Words in quotation marks 
+ are Salesforce's or Quip's\; the order and the finishing days are our advi
+ ce. 1. Find out whether you pay. Salesforce says some customers "pay for Q
+ uip via invoice"\, others "signed up on quip.com and pay via credit card"\
+ , and "Free users do not pay for Quip. These may be team sites or personal
+  accounts." Ask whoever pays the bills to look for Quip on Salesforce invo
+ ices\, card statements and e-mailed receipts. Not sure? Do not wait for 31
+  March\, because a paid term can end sooner. Save your documents now. You 
+ may have both a work site and an old personal account: search every mailbo
+ x for "quip.com". 2. If you pay\, write down the day your term ends\, whic
+ h may be before March. The same article says paying customers "will lose a
+ ccess" when the term ends\, so treat that day as your last. If you need lo
+ nger\, renew by 1 March. Quip Starter is also sold by the month (https://q
+ uip.com/about/pricing)\; Salesforce does not explain what happens to month
+ ly plans after 1 March. To ask\, Quip support needs a free Trailblazer acc
+ ount\, and an AI assistant answers first (https://help.salesforce.com/s/ar
+ ticleView?id=004461747&type=1). 3. Find everything. Use a web browser on a
+  computer: Quip's Windows and Android apps ended in 2024 (https://quip.com
+ /release-notes/2024-06-06). Go through every folder in the sidebar\, then 
+ use Search to find what you missed: type a word\, or filter by "Created by
+ " with your own name (https://help.salesforce.com/s/articleView?id=xcloud.
+ quip_use_search.htm&type=5). Each person must check their own Private fold
+ er\, which cannot be shared (https://help.salesforce.com/s/articleView?id=
+ xcloud.quip_private_folder.htm&type=5)\, and the Trash: "Content in the tr
+ ash folder is permanently deleted after 30 days." (https://help.salesforce
+ .com/s/articleView?id=xcloud.quip_trash_folder.htm&type=5) 4. Try the quic
+ ker way first\, on one folder. A Quip note from 2021 says to open a folder
+ \, select all the documents and choose Export from the Item menu (https://
+ quip.com/release-notes/2021-01-12). It may no longer work: the retirement 
+ article names only tools for programmers for bulk export\, for Quip Plus a
+ nd Advanced (https://help.salesforce.com/s/articleView?id=005318935&type=1
+ ). 5. Otherwise save each document. Open it\, click Document (or Spreadshe
+ et) at the top left\, point to Export and choose a format: we suggest Word
+  for text and Excel for spreadsheets\, plus a PDF of anything important (h
+ ttps://help.salesforce.com/s/articleView?id=000389292&type=1). The retirem
+ ent article lists this export as "Available to all users". If Export is mi
+ ssing\, ask your Quip admin: admins can switch it off (https://quip.com/re
+ lease-notes/2020-02-11). 6. Save what Export leaves out. It does not inclu
+ de comments\; on Quip Plus or Advanced\, a programmer using the Admin API 
+ can add the comment history to Word and Excel files (https://quip.com/dev/
+ admin/documentation/current). Do not expect older versions in the saved fi
+ le. Salesforce's export page describes no way to save chats\, and does not
+  mention attached files: copy the messages you need\, and download each at
+ tachment. 7. Slack is an option only with both a paid Quip plan and a paid
+  Slack plan. Admins connect the two\; then each document's "owner" convert
+ s it\, and the e-mail address must match in Quip and Slack (https://slack.
+ com/help/articles/52928008747667\, https://help.salesforce.com/s/articleVi
+ ew?id=005387799&type=1). Only about 65% of documents fit\, and "Quip Sprea
+ dsheets cannot be converted to Slack Canvas." Test a few documents early. 
+ 8. If Quip documents appear inside your Salesforce records\, the admin sho
+ uld list and export them\, and check those files first: in Word\, some Sal
+ esforce data leaves "A blank space". 9. Open the saved files\, look at tab
+ les and pictures\, and keep two copies. Then stop writing in Quip\, or exp
+ ort again whatever changed. Free users: be finished by 30 March at the lat
+ est.\n\nWho can ignore it: You can ignore this if nobody in your home or o
+ rganisation has a Quip account. Ask everyone\, and look for these signs: e
+ -mails from quip.com\, saved links that contain quip.com\, a Quip app on a
+ n iPhone\, iPad or Mac\, or Quip on a Salesforce invoice\, card statement 
+ or receipt. If you use Slack but never used Quip\, there is nothing to do:
+  Salesforce's article lists only Quip products\, and canvases made in Slac
+ k are not on the list. If you use Salesforce but nobody has used Quip and 
+ no record shows a Quip document\, there is nothing to do either. You are f
+ inished when every person has exported their own documents\, including the
+  Private folder\, and has opened the saved files. These alone are not enou
+ gh to ignore it. You stopped using Quip years ago: old documents may still
+  be there\, and you may still want them. You pay for Salesforce or Slack: 
+ Quip is a separate product\, and paying for those does not show that your 
+ Quip is paid. Your paid term ends after March: you have more time\, but th
+ e documents still have to be moved. Quip still opens normally: it should\,
+  until the day. You read in Salesforce's article that there is no deadline
+  to export ("At this time\, no."): the same article says free users lose a
+ ccess on 31 March 2027.\n\nThe vendor's page: https://help.salesforce.com/
+ s/articleView?id=005299603&type=1\n\nLast checked: 26 December 2026\, 18:0
+ 2 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person
+  has reviewed it.
+URL:https://help.salesforce.com/s/articleView?id=005299603&type=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rwanda-3g-switch-off-2027@lab-p018
 DTSTAMP:20261225T064145Z
 LAST-MODIFIED:20261225T064145Z
