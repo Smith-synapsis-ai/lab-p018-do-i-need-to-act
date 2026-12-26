@@ -1037,6 +1037,152 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blackboard-original-courses-read-only-2027@lab-p018
+DTSTAMP:20261226T175414Z
+LAST-MODIFIED:20261226T175414Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Blackboard courses still in the Original view become read-only on 1
+  January 2027: no more grading or submissions
+DESCRIPTION:Date: 1 January 2027 (The date comes from Blackboard's own help
+  pages (the site still carries the company's former name\, Anthology). The
+  page for teachers was last changed on 17 December 2026\, the one for admi
+ nistrators on 15 December (https://help.anthology.com/blackboard/administr
+ ator/en/configure-blackboard/original-course-view-end-of-life.html) and th
+ e one for students on 8 December (https://help.anthology.com/blackboard/st
+ udent/en/original-course-view.html). All three give the same day. The last
+  day to make changes is Thursday 31 December 2026. A second step follows: 
+ "The production release on January 7 locks everything that remains\, so no
+  further changes are possible." Blackboard's release notes also give 7 Jan
+ uary (https://help.anthology.com/blackboard/administrator/en/whats-new.htm
+ l). On 1 January 2028\, "remaining Original courses are converted to Ultra
+  automatically". (Ultra is the newer kind of Blackboard course.) We found 
+ no hour and no time zone\, so do not plan to work until midnight. We found
+  no sign that the date has moved: an older copy of the teachers' page alre
+ ady gave 31 December 2026 (https://web.archive.org/web/20260413072940/http
+ s://help.anthology.com/blackboard/instructor/en/original-course-view.html)
+ . These pages do not say whether a Blackboard that a school runs on its ow
+ n servers follows the same dates\; ask your administrator. Read on 26 Dece
+ mber 2026.)\n\nWhat changes: On 1 January 2027 every Blackboard course tha
+ t still uses the old "Original Course View" becomes read-only: people can 
+ look\, but teachers can no longer grade and students can no longer hand in
+  work. (Blackboard is a website where universities\, colleges and training
+  providers run their courses.) Blackboard's help page says: "No one can ad
+ d\, edit\, grade\, or submit anything." The same happens to "organizations
+ "\, the Blackboard spaces used for things like student clubs\, advising or
+  staff training. It cannot be undone: "The Complete status can’t be remo
+ ved\, and new Original courses and organizations can’t be created." ("Co
+ mplete" is Blackboard's word for a finished course.) A few areas can still
+  be changed until a second lock on 7 January\, but Blackboard says "don’
+ t count on them". Original courses also leave the phone app: "After Decemb
+ er 31\, 2026\, Original courses and organizations no longer appear in the 
+ Blackboard LMS App. Users need a web browser to open them." What still wor
+ ks during 2027: opening the course in a browser to see content\, submissio
+ ns\, feedback and grades\, if your school keeps it available\; reports\; s
+ aving a copy\; and copying content into a course in the newer Ultra view. 
+ After 31 December "only administrators can convert Original courses". Cour
+ ses already in Ultra are not changed.\n\nWho must act: Teachers\, students
+ \, administrators and leaders of organizations with an Original course or 
+ organization that is still in use. Words in quotation marks are Blackboard
+ 's\; the order of the steps is our advice. Your help desk may be closed fo
+ r part of this week\, so write to it straight away. MUST BE DONE BY 31 DEC
+ EMBER: grading\, feedback\, handing in work\, changing the course\, and re
+ opening a course that is already marked Complete. CAN WAIT UNTIL 2027\, if
+  your school keeps the course: conversion by an administrator\, copying th
+ e content\, and saving an archive ("Exports and archives stay available th
+ roughout 2027"). HOW TO TELL. Open Blackboard in a browser and look at you
+ r list of courses and your list of organizations. The University of Roches
+ ter wrote in August 2026 that an Original one shows the words "Original Co
+ urse View" there (https://tech.rochester.edu/blackboard-original-deprecati
+ on/). Inside\, staff see a message that starts "This course is using the O
+ riginal Course View" or "This organization is using the Original Organizat
+ ion View". "Students don’t see this message." (https://help.anthology.co
+ m/blackboard/administrator/en/configure-blackboard/original-course-view-en
+ d-of-life.html) TEACHERS. 1. Finish "final grades\, feedback\, grade chang
+ es\, and content edits". Our advice: finish by the 30th. 2. If students st
+ ill have work to finish\, ask your administrator for "bulk copy and conver
+ t" with "Include Activity Data". Most work and grades are copied\, but "So
+ me types of data\, such as unsupported question types\, cannot be preserve
+ d"\, and "enrollments are not preserved" (https://help.anthology.com/black
+ board/administrator/en/courses-and-organizations/convert-courses-to-ultra-
+ --bulk-conversion.html). Ask the administrator to add you and your student
+ s to the new course\, check that earlier work and grades came across\, and
+  from then on have students work only there. Do not convert the course you
+ rself: that "removes student activity data\, such as grades\, submissions\
+ , and feedback". 3. If you only need the course for a new class\, copying 
+ the content is enough. Start from the new Ultra course\, while your school
+  still keeps the old one. "Some content types aren't converted." (https://
+ help.anthology.com/blackboard/instructor/en/course-and-content-management/
+ reuse-content/copy-content-from-other-courses/copy-from-the-original-cours
+ e-view.html) 4. Save a copy\, if your role allows it: Control Panel\, Pack
+ ages and Utilities\, Export/Archive Course. "Archive" includes students' w
+ ork and grades\; "Export" does not. Tick "Include Grade Center History". I
+ f you see File Attachments\, choose the option that includes copies of the
+  files\, never links only: the links later break "and they can't be repair
+ ed" (https://help.anthology.com/blackboard/instructor/en/original-course-v
+ iew/export-and-archive-courses.html). Download the file\, because Blackboa
+ rd deletes it after 30 days\, and keep it as it is: "Don't unzip or extrac
+ t" it\, and "Only administrators can retrieve user data through a restore 
+ process" (https://help.anthology.com/blackboard/administrator/en/courses-a
+ nd-organizations/create-courses/export\,-archive\,-and-restore-courses/arc
+ hive-courses.html). These files hold students' personal data\, so follow y
+ our school's rules. STUDENTS. Hand in everything and ask about any grade b
+ efore 31 December. If you still have work to finish\, ask your teacher now
+  which Ultra course to use. Save your own work while you can still open th
+ e course (https://help.anthology.com/blackboard/student/en/original-course
+ -view.html). ADMINISTRATORS. 1. Find courses already marked Complete that 
+ still need a late grade\, and choose "Unmark as Complete" before 31 Decemb
+ er (https://help.anthology.com/blackboard/administrator/en/courses-and-org
+ anizations/manage-courses.html). 2. Start now: "There's a limit of two (2)
+  conversions that can be processed at a time." Where students are still wo
+ rking\, use Bulk Copy and Convert with "Include Activity Data"\, then add 
+ the people again. Where a course is only taught again in 2027\, a copy of 
+ the content is enough. With plain Bulk Convert\, "Activity data (such as s
+ ubmissions\, discussion responses and replies\, grades\, etc.) is not pres
+ erved." AFTER 1 JANUARY. "Instructors can’t convert courses after Januar
+ y 1"\, but "Administrators can convert completed Original courses with bul
+ k copy and convert or bulk convert." Ask for bulk copy and convert with ac
+ tivity data\, not plain Bulk Convert.\n\nWho can ignore it: You can ignore
+  this if your school or training provider does not use Blackboard. Canvas\
+ , Moodle\, Brightspace and Google Classroom are different products. Your s
+ chool may use its own name for Blackboard (the University of Texas Medical
+  Branch calls it "eClass")\; if you are not sure\, ask. You can also ignor
+ e it if every course and organization you use is already in Ultra. An Ultr
+ a course has a bar of pages such as Content\, Calendar\, Announcements\, D
+ iscussions and Gradebook\, and a section called "Details & Actions" (https
+ ://help.anthology.com/blackboard/instructor/en/getting-started/navigate-in
+ side-a-course.html)\; the University of Texas Medical Branch says the bar 
+ is at the top\, while an Original course has a grey menu on the left (http
+ s://www.utmb.edu/eclass/blackboard). Blackboard says: "Ultra courses aren
+ ’t changed\, including courses converted from Original before December 3
+ 1." (https://help.anthology.com/blackboard/administrator/en/configure-blac
+ kboard/original-course-view-end-of-life.html) If your Original courses are
+  all finished and graded\, Blackboard does not require you to do anything 
+ by 1 January. But ask whether your school will keep them\, and save what y
+ ou need: William & Mary\, a US university\, writes "We will delete all Ori
+ ginal Non-academic courses after the deadline" (https://www.wm.edu/offices
+ /it/services/blackboard/blackboard-ultra/transition/). These reasons alone
+  are not enough to ignore it. Your school moved to Ultra: the University o
+ f Rochester moved its term courses\, but wrote in August 2026 that many ot
+ her course spaces there still used the old view (https://tech.rochester.ed
+ u/blackboard-original-deprecation/)\, so check your list\, including organ
+ izations. Your Blackboard home page looks new: the University of Texas Med
+ ical Branch changed its menu outside courses with "No change to existing c
+ ourse format (Original courses remain)"\, so check each course. You saw no
+  warning: Blackboard does not show the warning to students. You only use t
+ he phone app: Original courses disappear from it after 31 December. You he
+ ard that the date is 7 January: that is only when the last areas are locke
+ d.\n\nThe vendor's page: https://help.anthology.com/blackboard/instructor/
+ en/original-course-view.html\n\nLast checked: 26 December 2026\, 17:54 UTC
+ \n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has 
+ reviewed it.
+URL:https://help.anthology.com/blackboard/instructor/en/original-course-vie
+ w.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:canada-3g-shutdown@lab-p018
 DTSTAMP:20261224T022444Z
 LAST-MODIFIED:20261224T022444Z
