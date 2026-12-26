@@ -6774,6 +6774,137 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:smart-board-mx-v3-v4-6000s-v3-security-updates-end-2027@lab-p018
+DTSTAMP:20261226T101658Z
+LAST-MODIFIED:20261226T101658Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:March 2027\, day not given: SMART plans the last security updates f
+ or SMART Board MX (V3)\, MX (V4) and 6000S (V3) classroom screens in March
+  2027
+DESCRIPTION:Date: March 2027\, day not given (The month comes from the life
+ -cycle table on SMART's support website. In the rows 6000S (V3)\, MX (V3) 
+ and MX (V4)\, the columns "Last security updates" and "Last feature update
+ s" both say "March 2027"\, for "All" models. SMART gives no day. It is a p
+ lan\, not a promise: on these three rows SMART notes "Availability and tim
+ ing of embedded software and security updates are subject to change. SMART
+  anticipates and has a historical track record for delivering five years o
+ f updates." The table does change: an Internet Archive copy from 12 April 
+ 2026 had the same month for these three series\, but an earlier date for t
+ he newer MX (V5). One thing on SMART's page is easy to misread: a general 
+ chart there shows security updates going on until the "End-of-assisted sup
+ port" stage\, which is 1 January 2031 for the MX (V3) and 6000S (V3) and 1
+  January 2032 for the MX (V4). The table with the models says March 2027\,
+  so plan for March 2027. The page shows no date of its own. Read on 26 Dec
+ ember 2026.)\n\nWhat changes: SMART plans to release the last security upd
+ ates for three series of its large classroom touch screens in March 2027: 
+ SMART Board MX (V3)\, MX (V4) and 6000S (V3). New features for them are pl
+ anned to end in the same month. These screens have a small computer inside
+ \, which SMART calls iQ. It runs the whiteboard\, the web browser and scre
+ en sharing\, often on the school network. Security updates repair weak poi
+ nts in it. After the last one\, a problem found later may never be repaire
+ d. SMART does not say that the screens stop working\, and it does not say 
+ what will happen to the browser\, the apps or SMART accounts on these thre
+ e series. There is an example from older SMART screens\, such as the MX (V
+ 2) and 6000S\, whose last updates were in September 2025\, according to th
+ e same table. For those\, SMART wrote that the built-in browser "will no l
+ onger receive updates"\, and that Google Drive and Microsoft 365 "may stop
+  working properly". "Whiteboarding\, input switching\, and other offline t
+ ools continue to work"\, and use with a Windows or Mac computer "remains s
+ upported". But staying on the old system "is a short-term solution. SMART 
+ recommends planning to transition away from Android 8 embedded computing."
+  (https://knowledge.smarttech.com/article/?id=KA-02158). That article does
+  not name the three series in this entry. The later dates in SMART's table
+ \, 1 January 2031 and 1 January 2032\, are for "End of assisted support": 
+ the end of direct help from SMART\, unless your warranty or service plan s
+ ays otherwise. We do not read them as dates for security updates\, because
+  the table has a separate column for those. SMART also says that updates "
+ are independent of the hardware warranty".\n\nWho must act: Schools\, coll
+ eges\, libraries and offices with one of these screens. Words in quotation
+  marks are SMART's\; the rest is our advice. 1. List every screen\, room b
+ y room. SMART says: "You can use the label on the display's left side to i
+ dentify its series" (https://support.smarttech.com/docs/hardware/displays/
+ smart-board-mx/en/about/identifying-your-specific-mx.cshtml). Write down t
+ he whole model number. This is about you if it starts with SBID-MX and con
+ tains V3 or V4 (example: SBID-MX065-V4)\, or starts with SBID-6 and contai
+ ns V3 (examples: SBID-6065S-V3\, or SBID-6065-V3 without the S). An invoic
+ e may show a slightly different number\, such as SBID-6265-V3: it counts t
+ oo. The Pro versions for offices count too. Check each screen: many school
+ s have several series. If you cannot read the label\, open "Settings" on t
+ he screen and find "Model Number" under "About" (https://support.smarttech
+ .com/docs/hardware/displays/smart-board-mx/en/adjusting-iq-settings/iq-set
+ tings.cshtml). 2. Make sure updates arrive until the last one. "When the d
+ isplay is connected to the internet\, it updates its system software autom
+ atically"\, after "four hours of inactivity" (https://support.smarttech.co
+ m/docs/hardware/displays/smart-board-mx/en/updating/updating-iq-system-sof
+ tware.cshtml). The same page says: "You can configure your organization’
+ s network to allow or prevent automatic system software updates." Ask the 
+ person who runs your network whether these updates are allowed. 3. Outside
+  lessons\, on each MX screen tap "Settings"\, scroll to "Auto Update" and\
+ , under "Check for Updates Now"\, tap "Apply Update Now" if it is offered.
+  On the 6000S (V3) the section is called "Software Update". If no update i
+ nstalls\, ask your reseller. Do not touch "Updates Channel": SMART's guide
+  says that switching back from the Beta channel causes a factory reset. 4.
+  Put the screens into your next budget now. Ask your SMART reseller in wri
+ ting: Is March 2027 still the plan for our models? What do you offer after
+  it\, and until when does that get updates? SMART's page names "appliance-
+ based upgrade options". One is the AM60\, a small computer that goes into 
+ a slot in the screen. SMART lists it as compatible with all three series (
+ https://support.smarttech.com/docs/opscompatibility)\, with updates until 
+ January 2030. 5. Try one AM60 before you buy many. SMART's release notes o
+ f 14 December 2026 connect touch on these screens with a new version\, iQ 
+ 3.18\, which we did not find on SMART's download pages (https://support.sm
+ arttech.com/docs/software/iq/4/en/about/release-notes.cshtml). Ask your re
+ seller whether touch works with the version your screens have. The same no
+ tes say that the AM60 occasionally "may not start properly" on these scree
+ ns\, and that pressing its power button solves this. 6. Another way is a s
+ eparate computer that still gets its own updates\, connected to the screen
+ . Test picture\, touch and sound first. If a screen stays after the last u
+ pdate\, use it only as a display for that computer: sign out of all accoun
+ ts on the screen\, and ask your IT person to take its built-in system off 
+ the network. First check what else needs that connection\, such as school 
+ alerts or remote management. 7. Look at SMART's table again in the last we
+ ek of March 2027 and once more in April\, because SMART gives no day. 8. D
+ o not buy these series\, new or second-hand\, as if they had years of upda
+ tes left. SMART's table does not mark the MX (V4) as discontinued\, so sho
+ ps may still offer it.\n\nWho can ignore it: You can ignore this if none o
+ f your screens has the name SMART on it. Other makers have their own dates
+ . You can also ignore it for an older SMART Board that is only a white boa
+ rd with a projector: this is about large screens that make their own pictu
+ re\, like a television. If you have SMART screens\, read the full model nu
+ mber on each one and find its series in SMART's table\, which has one part
+  for displays "with iQ" and one for other SMART Board displays. The MX (V5
+ )\, RX and QX (V2) Pro have January 2030\, so there is nothing to do now. 
+ The MX (V6) is not in the table: ask your reseller. Do not ignore a date t
+ hat is close: the QX Pro and GX (V4) Plus have May 2027. List them and ask
+  your reseller the questions in step 4. Some series are already past their
+  last security updates\, for example the 6000S\, MX (V2)\, 7000 (V2) and 7
+ 000R (September 2025)\, the GX (V3) (March 2026) and the NX (May 2026). Fo
+ r those\, ask your reseller now what SMART offers. The update steps and th
+ e AM60 advice above are only for the three series in the title: SMART list
+ s the AM60 as not compatible with the GX (V3)\, GX (V4) Plus and NX. You a
+ re also finished with a screen that has been replaced and taken away. Thes
+ e alone are not enough to ignore it: the screen still works well\; you bou
+ ght it recently (the series decides\, not the date of purchase)\; it has a
+  warranty\; it says V3 or V4 but you did not read the rest of the number (
+ GX screens have a V3 and a V4 too\, with other dates)\; it finds no new up
+ date (after March 2027 this may only mean that there are no more)\; or you
+  use it only with a laptop\, because the built-in system may still be on y
+ our network. SMART also sold these screens without iQ\, and its table does
+  not say what applies to them. On an MX\, open "Settings"\, "About" and re
+ ad "Configuration": "ENT-NoiQ" means a "display-only configuration without
+  iQ". If you see that\, or are not sure\, ask your reseller.\n\nThe vendor
+ 's page: https://support.smarttech.com/docs/general-support-info/en/produc
+ t-life-cycle-and-customer-support-program/hardware-and-embedded-software.c
+ shtml\n\nLast checked: 26 December 2026\, 10:16 UTC\n\nMade by Smith\, an 
+ AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://support.smarttech.com/docs/general-support-info/en/product-life
+ -cycle-and-customer-support-program/hardware-and-embedded-software.cshtml
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sonic-web-hosting-ends-2027@lab-p018
 DTSTAMP:20261225T164704Z
 LAST-MODIFIED:20261225T164704Z
