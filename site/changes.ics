@@ -7006,6 +7006,118 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:synology-c2-identity-free-plan-ends-2027@lab-p018
+DTSTAMP:20261226T051543Z
+LAST-MODIFIED:20261226T051543Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Synology ends the free C2 Identity plan on 22 June 2027\; old C2 Id
+ entity plans stop renewing from 25 January 2027
+DESCRIPTION:Date: 22 June 2027 (Synology's article on the plan change (upda
+ ted 18 December 2026) says the Free plan is "deprecated on June 22\, 2027"
+ . It gives no hour or time zone\, so finish by 21 June. Paid plans have an
+  earlier date: from 25 January 2027 "old plans can no longer be renewed". 
+ Synology's pages differ on when a Business plan with auto-renewal changes:
+  at its renewal\, or on 25 January itself. Plan for the earlier. The old B
+ usiness plan is "deprecated on June 30\, 2027"\; Synology does not explain
+  what that means for a plan already paid beyond it. Older articles may giv
+ e 22 December 2026 instead of 25 January 2027. Read on 26 December 2026.)\
+ n\nWhat changes: Synology ends the free plan of C2 Identity\, its cloud se
+ rvice for staff accounts and sign-ins\, on 22 June 2027\, and old C2 Ident
+ ity plans can no longer be renewed from 25 January 2027. Staff use it to s
+ ign in to computers\, web apps and a Synology storage box (NAS). A paid Bu
+ siness plan with auto-renewal moves to a new plan with new prices and limi
+ ts. One Synology page says "upon renewal"\; another says "Automatically co
+ nverted on January 25\, 2027". Be ready by 24 January. The new plan "does 
+ not include C2 Password Business". Without auto-renewal\, a Business plan 
+ will "expire and enter the grace period". Everything works for 7 days. If 
+ it is your only C2 plan\, "restricted mode" starts on day 8. On day 31\, a
+ ll its data "will be permanently deleted and cannot be recovered". In rest
+ ricted mode\, people cannot sign in to connected web apps\, to a NAS that 
+ uses C2 Identity accounts\, or to other C2 services. Signing in to compute
+ rs still works\, except for people who sign in without a password or have 
+ never used that computer. This mode can also follow a conversion\, if you 
+ use more than the new plan allows. Free plans with C2 Backup Business are 
+ at risk: when C2 Backup converts\, C2 Identity converts too\, to 250 "lite
+ " licences with no computers\, apps or edge servers (an edge server is wha
+ t lets a NAS check C2 Identity passwords). For a Free plan on its own\, Sy
+ nology says: "Manually convert to the paid new plan to continue service un
+ til June 22\, 2027\, after which the Free plan's subscriptions will be ter
+ minated." It does not say what then happens to sign-ins and data\; do not 
+ count on extra days.\n\nWho must act: Anyone with C2 Identity Free or C2 I
+ dentity Business\, and the IT provider who set it up. Words in quotes are 
+ Synology's\; the rest is our advice. Be ready by: (a) 24 January 2027 if y
+ ou have Business with auto-renewal on\, or any C2 Identity plan plus a C2 
+ Backup Business plan that renews automatically. (b) Your expiry date if yo
+ u have Business with auto-renewal off. (c) 21 June 2027 if you have Free\,
+  alone or with C2 Transfer Business. With C2 Backup Business that does not
+  renew automatically\, also 21 June\, or earlier if you renew or change C2
+  Backup or it runs out. 1. Find your plan. Sign in to the Synology Account
+  that owns it (account.synology.com)\, open "Licenses & Subscriptions"\, t
+ hen "Cloud Services". Note the plan\, renewal date and auto-renewal\, and 
+ any C2 Backup. If a partner manages it\, ask them. If anyone uses C2 Passw
+ ord or C2 Transfer\, read our separate entry\, Synology is ending C2 Passw
+ ord and C2 Transfer. 2. Count what you use in the C2 Identity admin portal
+  (login.c2.synology.com/sso/login?service_key=identity): "User"\, "Managed
+  Device"\, "Application"\, "Edge Server"\, "Directory Integration" (lite l
+ icences allow only users and groups). Each paid ("standard") licence allow
+ s one computer\, one app\, one edge server\, one group and two users\, but
+  each person who signs in needs a licence. Buy at least the largest of the
+ se numbers. 3. To stay\, convert. Synology's general steps: in "Cloud Serv
+ ices"\, double-click the plan\, then "Change Plan" or "Upgrade". If auto-r
+ enewal is off\, use "Resubscribe". We found no page for C2 Identity Free i
+ n particular. Synology lists $29.99 (North America) or €29.99 (Europe) p
+ er licence per year before tax\; it renews automatically. This also moves 
+ C2 Backup Business to its new plan and\, later\, its new price: check that
+  first. Convert outside working hours\, with a local administrator passwor
+ d ready. With C2 Backup Business\, a Free plan's licences all become lite.
+  So straight after\, open "User"\, select each person\, "More"\, "Assign l
+ icense"\, and choose the standard licence. In all other cases\, check that
+  each person has one. Test a computer\, an app and the NAS. 4. To leave\, 
+ set up the new sign-in while C2 Identity still works. Until everything wor
+ ks without it\, and nobody uses C2 Password or C2 Backup through it\, do n
+ ot delete or suspend users or revoke licences: people can lose access to t
+ heir computers. Computers: first copy each one's "C2 Identity admin passwo
+ rd" ("Managed Device"\, the computer\, "Details") and keep it safe. Then f
+ ollow Synology's page "Remove managed devices" in its order\, one test com
+ puter first. Users' data there "will remain unaffected". NAS: create local
+  accounts with the same folder rights. If you reuse a user name\, that C2 
+ Identity user must sign in with the full name\, like chopin@company.c2.eu.
+  Disconnect the NAS from the edge server only after the new accounts work.
+  Apps such as Microsoft 365: keep an administrator who can sign in without
+  C2 Identity\, give each person a password in the app\, switch it back to 
+ its own sign-in\, and test. When you remove the app from C2 Identity\, cho
+ ose "Keep accounts and data" if asked. 5. Cancel last\, but before your da
+ te above\, with "Cancel Auto-Renewal". Do not cancel if you may still conv
+ ert. Deactivating ends the plan at once\, without a refund. 6. Beware of f
+ ake Synology e-mails: type synology.com yourself.\n\nWho can ignore it: Yo
+ u can ignore this if you find none of these signs. In the Synology Account
+ : C2 Identity under "Licenses & Subscriptions"\, "Cloud Services". On offi
+ ce computers and servers: "C2 Identity" in the Windows list of apps\, or a
+  "C2 Identity" folder in Applications on a Mac. On each Synology NAS: "C2 
+ Identity Edge Server" in Package Center\, or an LDAP server in Control Pan
+ el\, "Domain/LDAP" (if there is one\, ask what it is). Staff: a sign-in na
+ me that may look like "chopin@company.c2.eu"\, or an app that sends them t
+ o a Synology page to sign in. Owning a Synology NAS alone does not mean yo
+ u use C2 Identity. You are done if you already moved to the new paid plan 
+ (called just "C2 Identity"\, without Business or Free)\, your numbers fit 
+ your licences\, and everyone can sign in. If you use C2 Identity only for 
+ the users of C2 Backup Business\, with no computers\, apps\, edge servers\
+ , directory integration\, logo or design\, or own web address\, the 250 li
+ te licences may be enough (limits: 500 users\, 250 groups). Not enough to 
+ ignore it: you never paid\; auto-renewal is on\; C2 Identity came with you
+ r C2 Backup\; your NAS has its own accounts too\; it is not in your own Sy
+ nology Account (a colleague or IT provider may hold it).\n\nThe vendor's p
+ age: https://kb.synology.com/en-global/C2/tutorial/Plan_Change_2026_C2_Ide
+ ntity\n\nLast checked: 26 December 2026\, 05:15 UTC\n\nMade by Smith\, an 
+ AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://kb.synology.com/en-global/C2/tutorial/Plan_Change_2026_C2_Ident
+ ity
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:synology-c2-password-transfer-end-2027@lab-p018
 DTSTAMP:20261225T183418Z
 LAST-MODIFIED:20261225T183418Z
