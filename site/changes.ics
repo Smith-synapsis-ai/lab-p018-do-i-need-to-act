@@ -6507,6 +6507,127 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pipedrive-older-mailchimp-integrations-stop-2027@lab-p018
+DTSTAMP:20261226T204111Z
+LAST-MODIFIED:20261226T204111Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Pipedrive: the two older Mailchimp integrations stop working on 1 M
+ arch 2027: each person who set up a sync must move it to the new one
+DESCRIPTION:Date: 1 March 2027 (1 March 2027 is a Monday. The date comes fr
+ om Pipedrive's help article about the move\, which shows "Last updated: No
+ vember 5\, 2026": "Both older integrations will stop working on 1 March 20
+ 27". The article's 23 other language pages repeat the same English sentenc
+ e. Outfunnel\, the company Pipedrive bought in 2026 and whose technology r
+ uns the new integration\, gives it too\, on a help page dated 10 November 
+ 2026 (https://support.outfunnel.com/en/articles/5216792-how-to-set-up-a-2-
+ way-sync-between-pipedrive-and-mailchimp). Pipedrive's app store is less e
+ xact. Its page for "Mailchimp sync" says "This Mailchimp app will be sunse
+ t in early spring 2027" (https://www.pipedrive.com/en/marketplace/app/mail
+ chimp-sync/cbe491e2dd4f6f3d). Its page for the one-way "Mailchimp" app say
+ s "This Mailchimp sync is sunset. Please use the new sync"\, with no date 
+ (https://www.pipedrive.com/en/marketplace/app/mailchimp/f82d857cc4883307).
+  No page gives a time of day or a time zone\, so we suggest being finished
+  by Friday 26 February. We found no other date and no sign that the date h
+ as moved\, but the Internet Archive had no older copy of the article to co
+ mpare. Read on 26 December 2026.)\n\nWhat changes: Pipedrive's two older M
+ ailchimp integrations stop working on 1 March 2027\, and Pipedrive tells u
+ sers to move to its new one before then. Pipedrive is a program for managi
+ ng sales contacts and deals. Mailchimp sends newsletters and other marketi
+ ng e-mail. An integration is the link that copies contacts from one to the
+  other by itself. Pipedrive's words: "To keep your Pipedrive and Mailchimp
+  data in sync\, migrate to the new Mailchimp integration before that date.
+ " The new integration is "powered by Outfunnel". The older ones are alread
+ y closed to new installs. Pipedrive describes no automatic move: each pers
+ on who built a sync must confirm it\, then check and switch on the new syn
+ cs. Not established\, because we found no page that says it: whether Piped
+ rive will show a warning when the old syncs stop\, what happens to the old
+  settings afterwards\, whether you can still move them after 1 March\, whe
+ ther paused old syncs can be switched on again after you confirm the move\
+ , and whether the older app's button for sending a list to Mailchimp by ha
+ nd also goes. No page we read says that contacts already in Mailchimp or P
+ ipedrive will be deleted.\n\nWho must act: Anyone whose Pipedrive sends co
+ ntacts to Mailchimp\, or receives them\, through one of the two older apps
+ . Words in quotation marks are Pipedrive's\, from its article about the mo
+ ve unless a link follows\; the order and the checks are our advice. 1. Fin
+ d the old syncs. In Pipedrive\, open Tools and apps and look for "Mailchim
+ p" and "Mailchimp sync". The first copies one way\, from Pipedrive to Mail
+ chimp\, and has a "+ Syncbot" button and a list of syncbots (https://suppo
+ rt.pipedrive.com/en/article/pipedrive-integration-mailchimp). The second h
+ as a "+ Flow" button and a list of flows (https://support.pipedrive.com/en
+ /article/pipedrive-integration-mailchimp-sync). The name "Mailchimp" alone
+  proves nothing: the new integration uses it too\, and opens "Outfunnel by
+  Pipedrive" in a new tab. Write down each sync: its filter\, its Mailchimp
+  audience and its tags. 2. Ask every colleague to look too. "Migration is 
+ per user\, not per company." "If two colleagues each built syncs\, both ne
+ ed to migrate." A global admin can open Tools and apps > Installed apps\, 
+ the app\, then "Manage users" to see who has it (https://support.pipedrive
+ .com/en/article/adding-apps-to-other-users). If the person who built a syn
+ c has left\, ask Pipedrive support what to do. 3. Share the filters. The f
+ ilters your syncs use must be "shared\, not private". Click the pencil ico
+ n next to the filter name and set the visibility to "Shared" (https://supp
+ ort.pipedrive.com/en/article/how-can-i-set-default-columns-for-all-my-user
+ s-in-the-list-view). Not allowed to share it\, or to set up the new sync? 
+ Ask your Pipedrive admin. 4. Protect people you unsubscribed or archived b
+ y hand in Mailchimp. When a new sync first runs\, "Manually unsubscribed a
+ nd archived contacts are resubscribed during the initial sync. To avoid th
+ is\, remove them from the source segment." It can also happen later: "If a
+  contact is unsubscribed manually but still matches a Pipedrive filter use
+ d in a contact sync\, they are resubscribed in Mailchimp." "Bounced and op
+ ted-out contacts are not resubscribed." (https://support.pipedrive.com/en/
+ article/outfunnel-sync-pipedrive-mailchimp) First export the audience from
+  Mailchimp as a record (Owners and Admins only: https://mailchimp.com/help
+ /view-export-contacts/). Then keep those people out of the filter for good
+ \, for example with a label in Pipedrive\; check first who else uses the f
+ ilter. 5. Move\, when you have time to finish in one sitting: on confirmin
+ g\, "your old syncs are paused"\, and the new ones do not run until you ac
+ tivate them. Go to "Settings > Tools & apps > Mailchimp". A new tab opens\
+ , with a prompt to migrate. Connect Mailchimp and confirm. No prompt? The 
+ move is being offered gradually: "If you don't see it yet and want to migr
+ ate now\, use the in-app support chat." Ask early. 6. Compare each new syn
+ c with your notes before you activate it. Three kinds look different: a sy
+ nc started by a deal stage becomes a new filter plus a sync\; one started 
+ by a new subscriber becomes "An engagement sync"\; one that used several f
+ ilters becomes several syncs. If you have several syncs\, activate the sma
+ llest one first\, do step 7\, then activate the others. 7. Test. Add a con
+ tact with an e-mail address of yours that is not yet in that Mailchimp aud
+ ience and that fits the filter. It should appear on the new sync's status 
+ page and in the right Mailchimp audience\; allow a few hours. Do not remov
+ e the old app before this works. 8. Costs. The new integration is included
+  from the Growth plan up. On Lite\, if you already use an older one\, "you
+  keep access to Mailchimp syncing after you migrate". There is a cap of 25
+ \,000 active contacts a month\, and "From Q1 2027\, we may ask you to upgr
+ ade your plan or buy an add-on to keep syncing." (https://support.pipedriv
+ e.com/en/article/outfunnel-sync-limits)\n\nWho can ignore it: You can igno
+ re this if nobody in your organisation signs in to Pipedrive\; Mailchimp o
+ n its own is not affected by this notice. If you do use Pipedrive\, you ca
+ n ignore it when every user has looked under Tools and apps\, including th
+ e installed apps\, and nobody has a list of syncbots (a page with a "+ Syn
+ cbot" button) or flows (a page with a "+ Flow" button). The name "Mailchim
+ p" alone proves nothing: the new integration uses it too. If you have one 
+ of them but no longer want contacts to be copied\, there is nothing to mov
+ e\; ask your colleagues first. You are finished when each person's syncs a
+ re listed and active in the new window\, called "Outfunnel by Pipedrive"\,
+  its status page shows recent contacts\, and no syncbot or flow is still a
+ ctive in the older apps. If your contacts travel through another service\,
+  such as Zapier\, this notice does not name it: it covers only Pipedrive's
+  two older Mailchimp apps. These alone are not enough to ignore it. You ne
+ ver set it up: a colleague may have\, and each sync belongs to the person 
+ who made it. You see no message about moving: Pipedrive is showing it grad
+ ually. New contacts still arrive in Mailchimp: they should\, until the day
+ . A colleague has already moved: that moved only their own syncs. You can 
+ still reconnect the old app: Pipedrive allows that\, but it stops on the s
+ ame day.\n\nThe vendor's page: https://support.pipedrive.com/en/article/ou
+ tfunnel-old-mailchimp-migration\n\nLast checked: 26 December 2026\, 20:41 
+ UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person h
+ as reviewed it.
+URL:https://support.pipedrive.com/en/article/outfunnel-old-mailchimp-migrat
+ ion
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:productcart-shop-software-ends-2027@lab-p018
 DTSTAMP:20261225T235342Z
 LAST-MODIFIED:20261225T235342Z
