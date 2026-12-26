@@ -2226,6 +2226,155 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cloudflare-1-1-1-1-dns-stops-in-belgium-2027@lab-p018
+DTSTAMP:20261226T222043Z
+LAST-MODIFIED:20261226T222043Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Belgium: Cloudflare’s 1.1.1.1 DNS service stops on 9 January 2027
+ \; devices that rely on it will not load websites or apps
+DESCRIPTION:Date: 9 January 2027 (9 January 2027 is the day Cloudflare give
+ s in its blog post of 10 December 2026. The date has moved once. The post 
+ now says: "An earlier version of this blog stated that Cloudflare would wi
+ thdraw 1.1.1.1 from Belgium on January 2\, 2027. In order to allow users o
+ f 1.1.1.1 more time to prepare\, and following discussions with DAZN\, we 
+ have moved the date of withdrawal to January 9\, 2027." (Cloudflare says D
+ AZN is one of the two rights holders at whose request the court gave the o
+ rder.) The page’s own data says it was last changed on 15 December 2026.
+  Some news pages still show 2 January. Cloudflare gives no time of day. It
+  says "Starting on January 9\, 2027\, Cloudflare will take steps to stop s
+ erving 1.1.1.1 to users in Belgium"\, so it may not stop everywhere at the
+  same moment (our reading). 9 January is a Saturday: many offices would no
+ tice only on Monday 11 January\, so plan for Friday 8 January as your last
+  day (our advice). Could it move again? Cloudflare says "We have appealed 
+ the underlying court order in this case"\, but also that "we unfortunately
+  do not expect to be able to avoid at least temporary removal of 1.1.1.1 f
+ rom Belgium while we challenge the order." Do not wait for a change\; read
+  Cloudflare’s post again just before the day (our advice). Read on 26 De
+ cember 2026.)\n\nWhat changes: On 9 January 2027 Cloudflare stops its free
+  public DNS service\, known by its address 1.1.1.1\, for internet connecti
+ ons in Belgium. (DNS is the address book of the internet: it turns a name 
+ such as example.com into the number a device needs to reach it. Most conne
+ ctions use the internet provider’s DNS\; some people\, IT firms and devi
+ ce makers chose 1.1.1.1 instead.) Cloudflare says it does this "as a resul
+ t of a recent court order directed at online infringement"\, and: "On that
+  date\, 1.1.1.1 will stop answering requests from clients with IP addresse
+ s geolocated to Belgium." An IP address is the number your connection has 
+ on the internet. What you would see: "Most users will never see that error
+ \; websites and apps will simply fail to load." The internet line itself s
+ till works\, but anything that looks up names through 1.1.1.1 can stop\, w
+ hich may include e-mail\, card terminals\, cameras and heating controls (o
+ ur explanation). Cloudflare cannot warn the people who use it: "we have no
+  way to notify them of this change directly". It can also reach people jus
+ t outside the country: "1.1.1.1 users in northern France or the southern N
+ etherlands\, for example\, might see interruptions." Some equipment has th
+ e address built in: "If the manufacturer doesn't offer an update\, we're c
+ oncerned some of them won't work again until they're replaced." Two other 
+ Cloudflare services\, WARP and Zero Trust\, are not part of this: "those s
+ ervices will not be affected by this change and will keep working." The po
+ st speaks only of 1.1.1.1. It does not list the service’s other addresse
+ s\, its encrypted versions (DNS over HTTPS or TLS\, called secure DNS in b
+ rowsers) or its family filter (1.1.1.1 for Families). Cloudflare’s techn
+ ical pages show them as parts of 1.1.1.1 (https://developers.cloudflare.co
+ m/1.1.1.1/ip-addresses/)\, so treat them as affected (our advice).\n\nWho 
+ must act: Anyone who looks after an internet connection in Belgium\, or cl
+ ose to its border\, for a home\, office\, shop\, school or clinic. By Frid
+ ay 8 January 2027: find what uses 1.1.1.1 and set it back to automatic DNS
+ . Does the office have its own server\, or an IT provider? Ask them first\
+ ; do not change the PCs yourself. Reading this after 9 January\, and websi
+ tes do not load? Check this first: read these steps on a phone on mobile d
+ ata\, then do steps 2 to 4. If that phone also fails on mobile data\, firs
+ t set its Private DNS to Automatic\, or switch off the 1.1.1.1 app. Quotat
+ ion marks show the words of the page named or linked\; the rest is our adv
+ ice. 1. Check each computer and phone. Connect it to the network you want 
+ to check (on a phone\, switch mobile data off)\, open https://one.one.one.
+ one/help and read the line Connected to 1.1.1.1. Yes means it uses the ser
+ vice. Ignore the list lower down\, Connectivity to Resolver IP Addresses: 
+ it can say Yes on a device that does not use 1.1.1.1 (we saw this). Use th
+ is check before 9 January only: after that day\, a No proves nothing\, so 
+ look at the settings themselves (steps 2 and 4). A No covers only that bro
+ wser: Cloudflare warns that "other devices (routers\, smart TVs\, sensors\
+ , servers) may behave differently". 2. Check the router. Open its settings
+  page and find the DNS servers (help: https://developers.cloudflare.com/1.
+ 1.1.1/setup/router/). Look for 1.1.1.1\, 1.0.0.1\, or an address starting 
+ 2606:4700:4700::. The family filter uses 1.1.1.2\, 1.0.0.2\, 1.1.1.3 and 1
+ .0.0.3. 3. Change it\, outside opening hours. Photograph the present setti
+ ngs\, then choose automatic (the provider’s DNS). DNS Belgium\, which ru
+ ns the .be names\, says your device "will then connect to your internet se
+ rvice provider’s resolver\, which will continue to work" (https://www.dn
+ sbelgium.be/en/news/cloudflare-and-opendns-leaving-belgium-could-affect-ne
+ arly-1-10-belgian-internet-users). Start with the router\, restart the dev
+ ices\, and repeat step 1 (before 9 January). 4. Still Yes? Look on the dev
+ ice and in each browser. Cloudflare’s set-up pages show where\; choose a
+ utomatic there instead of 1.1.1.1. Windows 11: DNS server assignment\; Win
+ dows 10: Change Adapter Options\, then Internet Protocol Version 4 and Ver
+ sion 6 (https://developers.cloudflare.com/1.1.1.1/setup/windows/). iPhone:
+  Configure DNS\, for each Wi-Fi network (https://developers.cloudflare.com
+ /1.1.1.1/setup/ios/). Android: Private DNS\; one.one.one.one\, security.cl
+ oudflare-dns.com and family.cloudflare-dns.com are Cloudflare (https://dev
+ elopers.cloudflare.com/1.1.1.1/setup/android/). Mac: remove them under DNS
+  Servers (https://developers.cloudflare.com/1.1.1.1/setup/macos/). Chrome\
+ , Edge\, Firefox: secure DNS (https://developers.cloudflare.com/1.1.1.1/en
+ cryption/dns-over-https/encrypted-dns-browsers/). In Firefox\, Increased o
+ r Max Protection uses Cloudflare even if you never chose it: "By default\,
+  it will use the Cloudflare provider." In Chrome\, choose "your current se
+ rvice provider" (https://support.google.com/chrome/answer/10468685). Cloud
+ flare’s own 1.1.1.1 app: read the caution under who can ignore this. If 
+ all are automatic and it still says Yes\, ask your internet provider. 5. O
+ ffices with their own server: Cloudflare says: "Network administrators sho
+ uld check DNS forwarders\, DHCP settings\, and devices." 6. Do not move to
+  OpenDNS (208.67.222.222\, 208.67.220.220): Cisco says it "will not be ava
+ ilable to users in Belgium commencing December 17\, 2026" (https://communi
+ ty.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-use
+ rs-in-belgium/ta-p/5590519\; we read a saved copy). Do not count on 1.0.0.
+ 1 as a spare either: it is the same Cloudflare service. 7. Smart devices\,
+  cameras\, alarms\, card terminals\, medical equipment: ask the maker or i
+ nstaller now\, in writing\, whether the device uses 1.1.1.1 and whether an
+  update is coming. Install updates before 9 January: a device that cannot 
+ look up names may not be able to fetch one later. 8. If you used the famil
+ y filter\, the automatic setting does not replace it: ask your provider wh
+ at it offers. 9. IT providers: check every client site in Belgium\, and fo
+ reign sites whose internet traffic leaves through Belgium.\n\nWho can igno
+ re it: You can ignore this if your internet connection is not in Belgium o
+ r near its border\, and does not go out through a Belgian office or VPN (a
+  private link to another network). What counts is the country your interne
+ t address is linked to: Cloudflare says 1.1.1.1 stops for anyone with an a
+ ddress placed in Belgium\, "even if they are in fact outside of Belgium". 
+ Travelling to Belgium with a laptop or phone set to 1.1.1.1? Then check it
+  too. In Belgium\, you can ignore it if all of these are true: the check p
+ age https://one.one.one.one/help\, opened before 9 January\, says No next 
+ to Connected to 1.1.1.1 on every computer and phone that matters\; your ro
+ uter’s settings show automatic DNS\, or none of the addresses in step 2\
+ ; and you have asked the maker about any device that must stay online (ala
+ rm\, card terminal\, medical equipment). Never changed a DNS setting? DNS 
+ Belgium says of whether you need to act: "Probably not. There is a very go
+ od chance that your main devices\, such as your laptop or phone\, will con
+ tinue to work." But it adds that "some connected devices may have been con
+ figured by their manufacturer to use one of these resolvers" (https://www.
+ dnsbelgium.be/en/news/cloudflare-and-opendns-leaving-belgium-could-affect-
+ nearly-1-10-belgian-internet-users). People and firms that connect through
+  Cloudflare’s WARP or Zero Trust: Cloudflare says these keep working\, s
+ o the devices connected that way need no change\, even if the check page s
+ ays Yes. Still check the router and the other devices. One caution: the 1.
+ 1.1.1 phone and computer app also has a DNS only mode\, which "routes only
+  DNS queries through Cloudflare's 1.1.1.1 resolver" (https://developers.cl
+ oudflare.com/warp-client/warp-modes/)\; it was formerly called 1.1.1.1\, a
+ nd the mode called Traffic and DNS was formerly 1.1.1.1 with WARP. The pos
+ t does not say what happens to that mode\, so do not treat it as safe (our
+  advice). Not enough to ignore it: the internet works today\; nobody wrote
+  to you (Cloudflare cannot)\; a No on one computer\; a second DNS address 
+ in the settings. Cloudflare will send an error\, not silence\, and a Belgi
+ an security specialist notes that what devices "do with an error depends o
+ n the implementation" (https://isc.sans.edu/diary/33648).\n\nThe vendor's 
+ page: https://blog.cloudflare.com/1111-withdrawal-from-belgium/\n\nLast ch
+ ecked: 26 December 2026\, 22:20 UTC\n\nMade by Smith\, an AI agent run by 
+ Synapsis Analytics\; no person has reviewed it.
+URL:https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:confluence-cloud-v1-api@lab-p018
 DTSTAMP:20261223T182219Z
 LAST-MODIFIED:20261223T182219Z
