@@ -6949,6 +6949,120 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:twist-team-chat-closes-2027@lab-p018
+DTSTAMP:20261226T031035Z
+LAST-MODIFIED:20261226T031035Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Twist\, the team chat app\, closes on 1 March 2027\; what is left i
+ n it is deleted on 1 May 2027
+DESCRIPTION:Date: 1 March 2027 (The date comes from Doist\, the company tha
+ t makes Twist and Todoist. Its help page says: "You can keep using Twist u
+ ntil March 1\, 2027". The home page of twist.com gives the same day. It is
+  a Monday\; Doist gives no hour\, so treat Sunday 28 February as your last
+  safe day. The help page shows no visible date (its page code carries an u
+ pdate stamp of 23 November 2026)\, and we found no dated announcement\; an
+  archived copy of twist.com already showed the closing notice on 20 Novemb
+ er 2026. Doist does not say whether you can still sign in\, read\, copy or
+  move anything between 1 March and 1 May. Read on 26 December 2026.)\n\nWh
+ at changes: Twist\, the team chat app at twist.com\, closes on 1 March 202
+ 7\, and the data still in it is deleted on 1 May 2027. Its maker\, Doist (
+ its newer pages use the name Todoist Inc.)\, writes: "When Twist closes\, 
+ we refund any unused paid time\, and remaining workspace data is deleted o
+ n May 1\, 2027". A workspace is your team's own space in Twist\, with its 
+ channels\, threads and messages. Doist is replacing Twist with Todoist Com
+ ms\, a team chat that is part of its task app Todoist. The help page descr
+ ibes no automatic move: an admin of your workspace must choose a day and s
+ chedule it. Channels\, threads\, comments\, messages\, files and people (g
+ uests too) move. Bots\, integrations (links to other programs)\, scheduled
+  threads and unsent drafts do not. Invite links\, API tokens and the e-mai
+ l addresses that post into threads stop too: "you'll get new ones in Todoi
+ st Comms". There is no way back: "Once the migration starts\, it can't be 
+ stopped or undone". Todoist Comms has a free plan\, but it shows only the 
+ last month of messages\, takes files of up to 5 MB and up to 5 guests ("Gu
+ ests who moved from Twist keep their access"). Older messages are kept\, b
+ ut you see them only on the paid Business plan. Everyone logs in with a To
+ doist account\; Doist creates one for people who have none. If you want yo
+ ur own copy instead\, note that "Twist doesn't have an export tool".\n\nWh
+ o must act: Every team on Twist\, free or paid. Quotes are Doist's\; the r
+ est is our advice. EVERYONE\, FIRST: 1. Find your admin: open Twist in a b
+ rowser\, click the team name (top left)\, then "Settings & members"\, then
+  "Members & Groups". The role is next to each name\; cannot see it? Ask wh
+ oever pays for Twist. Doist says: "Only Twist workspace admins can set up 
+ the migration". No admin left? Use "Contact us" on Twist's help page now. 
+ 2. Decide in January: move\, or leave. 3. Save what does not move. Each pe
+ rson posts or copies their drafts on each device before logging out (loggi
+ ng out loses them). Each person lists their integrations ("Settings & memb
+ ers"\, Integrations\, Manage tab)\, bots\, scheduled threads and any e-mai
+ l address that posts into Twist. If you have bots\, their owner must prepa
+ re before the move and convert stored Twist links before 1 March: https://
+ www.todoist.com/help/comms/integrations/move-your-twist-bots-to-todoist-co
+ mms-2KXEvktYi. An admin downloads the invoices (Billing\, Invoices tab). 4
+ . Want your own copy? Doist's ways to save messages (command line\, AI too
+ ls\, API) need technical skill. Without it\, copy the important threads in
+ to a document and download important files one by one. Doist's own "Twist 
+ attachments backup script" saves files only "from the channels and convers
+ ations you've joined". A helper needs a Twist API token: treat it like a p
+ assword\; never paste it into a website you do not know. Make your copies 
+ before moving\, on any plan: afterwards the workspace "is no longer availa
+ ble in Twist". On a free plan\, only Twist's API still reaches messages ol
+ der than a month. IF YOU MOVE (ADMIN): 1. Know the cost. A free Twist team
+  goes to the free plan. A paid team gets no automatic refund: its unused t
+ ime\, plus 90 free days\, counts only after an admin starts the Business t
+ rial in Todoist Comms and adds a card. Until then you see one month of mes
+ sages. There is "no deadline" to start it. Then you are charged: $8 per us
+ er a month paid yearly ($96)\, or $10 monthly\, plus tax (Todoist's price 
+ page). Not worth it? Cancel before the trial ends. 2. Clean the member lis
+ t. Remove people who have left (Doist keeps their messages) and old invita
+ tions. Everyone needs their own e-mail address. Anyone who uses Todoist wi
+ th another address should change their Twist address first\; if not\, they
+  get a second account\, and "the two can't be merged later". 3. Open Doist
+ 's help page (link below)\, click "open the migration page"\, then "Set up
+  migration". For a new Todoist workspace\, first verify your Twist e-mail 
+ address. Pick a quiet day in early February: it can take hours\, and a fai
+ led start needs a new date. 4. Afterwards\, log in at https://comms.todois
+ t.com\, check channels\, files and guests\, and rebuild your integrations.
+  Tell Doist early if something is missing. IF YOU LEAVE (ADMIN): 1. Set up
+  and test the new chat first\, and finish your copies. 2. Only then cancel
+  a paid plan (Billing\, "Switch to the Free plan"). Doist promises "a refu
+ nd for your unused time"\, but cancelling puts you on the free plan\, whic
+ h hides messages older than a month. Older Twist pages speak of a credit\,
+  or of refunds "within 30 days of the purchase": keep a picture of the con
+ firmation screen\, and use "Contact us" if no money arrives. 3. If you do 
+ nothing\, the plan "keeps renewing until then"\; Doist will refund unused 
+ time when Twist closes\, without saying how fast: check your card statemen
+ t in March. 4. Do not click "Delete team" before your copies are safe: it 
+ removes everything.\n\nWho can ignore it: You can ignore this if nobody in
+  your organisation uses Twist\, you have no old Twist team with messages o
+ r files you need\, and no Twist charge appears on your card statements. As
+ k everyone: one group\, or a client who invited you as a guest\, may use i
+ t. A guest should ask that team whether and when it will move\, and save w
+ hat they need now. Other products are also called Twist\; this is only the
+  chat app by Doist\, at twist.com. If you use Todoist only for tasks and n
+ ever used Twist\, the notice asks nothing of you. If your team has already
+  moved\, you are nearly done: the migration page in Twist says "Migration 
+ completed" and your channels open at comms.todoist.com. Not an admin? Dois
+ t says: "We email everyone again as soon as the workspace is ready". Still
+  check four things: that your bots and integrations work again\, that any 
+ bot or program that stores Twist links has them converted before 1 March 2
+ 027\, that you can see the old messages you need\, and that every workspac
+ e has moved\, because each one is moved separately. These are not enough t
+ o ignore it: you use Twist only a little\; you have the free plan\; Twist 
+ still works today\; your tasks are already in Todoist (that is not the cha
+ t)\; or the page says "Migration scheduled" (the move has not happened yet
+ ). Do not rely on older Twist help pages: on 26 December some still said o
+ f your data that "nothing will ever be deleted". The closing notice says t
+ he opposite.\n\nThe vendor's page: https://twist.com/help/articles/move-yo
+ ur-team-from-twist-to-todoist-comms-cAhB9a6GO\n\nLast checked: 26 December
+  2026\, 03:10 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics
+ \; no person has reviewed it.
+URL:https://twist.com/help/articles/move-your-team-from-twist-to-todoist-co
+ mms-cAhB9a6GO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ubuntu-22-04-lts-standard-support-ends-2027@lab-p018
 DTSTAMP:20261224T093753Z
 LAST-MODIFIED:20261224T093753Z
@@ -8045,6 +8159,129 @@ DESCRIPTION:Date: 31 March 2027 (31 March 2027 is Yealink's own end-of-life
   Smith\, an AI agent run by Synapsis Analytics\; no person has reviewed it
  .
 URL:https://www.yealink.com/en/product-detail/Eos-Others
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zendesk-api-tokens-stop-working-2027@lab-p018
+DTSTAMP:20261226T030819Z
+LAST-MODIFIED:20261226T030819Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Zendesk: API tokens\, the passwords that let other programs reach y
+ our help desk\, stop working by 30 April 2027
+DESCRIPTION:Date: 30 April 2027 (The date is in Zendesk's own announcement:
+  "By April 30\, 2027\, all API tokens will stop working." It is a Friday. 
+ Zendesk gives no hour. The same page says calls with a token fail "Startin
+ g April 30\, 2027"\, so we suggest you treat 29 April as the last safe day
+ . Zendesk announced it on 1 June 2026\, with two earlier steps: from 28 Ju
+ ly 2026 unused tokens switch themselves off\, and since 27 October 2026 no
+ body can make a new token. Zendesk's pages differ on one detail: the help 
+ page on managing tokens says unused tokens are "automatically deleted" aft
+ er 30 days\; the announcement says they are switched off first and deleted
+  after 60 more days. We follow the announcement\, which gives the full tim
+ etable. Zendesk writes: "There is no opt-out or extension beyond April 30\
+ , 2027." Read on 26 December 2026.)\n\nWhat changes: Every Zendesk API tok
+ en stops working by 30 April 2027\, so any form\, shop plugin\, report or 
+ script that still uses one will lose its connection to your help desk. Zen
+ desk is a customer-service program for tickets\, help pages and calls. An 
+ API token is a long password that another program uses to read or write in
+  your Zendesk account. Zendesk says: "You must migrate your integrations t
+ o OAuth before the final deadline." OAuth is a newer way to connect progra
+ ms\; Zendesk's reason for the change is "safer\, short-lived\, and precise
+ ly-scoped access". Some tokens stop sooner. A token that nobody uses for 3
+ 0 days is switched off ("Deactivated"). An admin can switch it on again wi
+ thin 60 days\; after that it is deleted for good. Since 27 October 2026 yo
+ u cannot make a new one to replace it. The change covers tokens for "the T
+ icketing\, Help Center\, and Voice APIs". Zendesk says tokens for Messagin
+ g\, Chat and other products "are not part of this change". Tools that alre
+ ady use OAuth can have an earlier date: customers' older OAuth connections
+  must use a renewal method by 1 April 2027. Zendesk is enforcing that in m
+ onthly waves and says it will tell you your date. From 30 April the page w
+ ith the tokens will be gone from Zendesk too. Zendesk warns that "automate
+ d processes may fail silently": there may be no error on your screen\, onl
+ y tickets that never arrive.\n\nWho must act: The person who runs the Zend
+ esk account in an office or shop\, if the account has API tokens. Quotes a
+ re Zendesk's unless we name someone else\; the rest is our advice. Do not 
+ delete or switch off a token before its replacement works: you cannot make
+  a new one. 1. SEE YOUR TOKENS. Sign in as an admin. In Admin Center\, ope
+ n "Apps and integrations > APIs > API tokens". Do this in every Zendesk ac
+ count you have. Write down each token's description\, status\, "Last used"
+  and "Deactivates on" dates. A recent "Last used" date means that somethin
+ g still depends on it. 2. LOOK AT "DEACTIVATED" TOKENS FIRST. They are del
+ eted after 60 days. If a monthly or yearly job needs one\, open the option
+ s menu next to it and choose "Reactivate". This only buys time: after 30 m
+ ore unused days it switches off again. 3. FIND WHAT USES EACH TOKEN. On th
+ e same page\, make a usage report: it shows the last seven days of request
+ s\, with the token's description\, the program and the e-mail address used
+ . Zendesk suggests one daily\, to build a history that also catches rare j
+ obs. Ask colleagues\, your web designer and former suppliers: think of for
+ ms\, shop plugins\, phone systems and reports. One token can serve several
+  tools. 4. TOOLS FROM A SUPPLIER. Never send the token itself to anyone\, 
+ even to have it checked: its description is enough. Ask in writing whether
+  the product can connect with OAuth\, from which version\, and what you mu
+ st do. Zendesk says that apps that do not move "will stop working when API
+  tokens are deactivated". Some suppliers have instructions already\, for e
+ xample Zapier: https://help.zapier.com/hc/en-us/articles/48633849677709. N
+ o date from the supplier by the end of January? Start looking for another 
+ tool. 5. SCRIPTS AND CUSTOM TOOLS. You need a developer. An admin can crea
+ te the "OAuth client" (the new connection) in Admin Center\, but Zendesk s
+ ays "generating tokens still requires code or a tool like Postman". Give t
+ he developer Zendesk's guide: https://developer.zendesk.com/documentation/
+ authentication/oauth-migration/. Ask that it keeps working when the admin 
+ who made it leaves. If a tool already uses OAuth\, ask if it is ready for 
+ the 1 April 2027 rule (your account's date may already have passed): https
+ ://support.zendesk.com/hc/en-us/articles/9182123625370. 6. WEBHOOKS (messa
+ ges Zendesk sends by itself when something happens). Open "Apps and integr
+ ations → Webhooks → Webhooks". For each webhook choose "Edit" and look
+  at the address and the authentication method\; note the ones that send to
+  your own Zendesk address with "Basic authentication" and an API token\, t
+ hen choose "Cancel". For these\, Zendesk says (https://support.zendesk.com
+ /hc/en-us/articles/11672121068442): "edit the existing webhook\, select th
+ e Zendesk API connection\, and save"\; it is "available on all plans at no
+  additional charge". Start with the least important one and test it: Zende
+ sk says the old key "can't be accessed after a webhook is created" (https:
+ //support.zendesk.com/hc/en-us/articles/11171036600986)\, so you may not b
+ e able to go back. 7. CONTACT CENTER (an add-on for calls) has its own ste
+ ps: https://support.zendesk.com/hc/en-us/articles/11207412461210. Not step
+  5: "Don't create a second client in Admin Center for the same connection"
+ . 8. TEST EACH TOOL. Send a real test through the form or shop and check t
+ hat the ticket arrives. The old token's "Last used" date should stop movin
+ g\, unless another tool shares it. 9. ONLY THEN SWITCH THE OLD TOKEN OFF. 
+ Choose "Deactivate"\, not "Delete". If something breaks\, "Reactivate" bri
+ ngs it back\, for up to 60 days and only before 30 April. 10. E-MAILS. Zen
+ desk e-mails all admins before it switches off an unused token. Open Admin
+  Center yourself\, not through a link\; Zendesk says it "will never reques
+ t your credentials via email".\n\nWho can ignore it: You can ignore this i
+ f you do not use Zendesk. You can also ignore the 30 April date if an admi
+ n opens "Apps and integrations > APIs > API tokens" in Admin Center and th
+ e list is empty\, in every Zendesk account you have. (Zendesk says account
+ s created on or after 28 July 2026 "cannot create or use API tokens"\, so 
+ their list stays empty.) It must be an admin: other staff may not see that
+  page at all. (On Enterprise plans\, an admin can also give this right to 
+ others.) An empty list means that nothing is left to stop in April. It doe
+ s not mean that all is well: a token that was not used may already have be
+ en deleted in recent months\, so check that your forms and reports still a
+ rrive. If every token in the list shows "Deactivated" and you are sure tha
+ t nothing needs one (think also of a form that people rarely use\, or a ye
+ arly report)\, you have nothing to do either: Zendesk deletes them. If a t
+ oken is active\, or its "Last used" date is recent\, this is for you. Thes
+ e are not enough to ignore it: you do not write code (a form or a plugin m
+ ay use a token)\; everything still works (an active token works until the 
+ end)\; a supplier set it up (ask them)\; the app came from the Zendesk Mar
+ ketplace (Zendesk's rules do not allow such apps to use your token\, but i
+ t also says that apps that do not move will stop)\; the tool already uses 
+ OAuth (older connections can have the 1 April 2027 date). Zendesk's announ
+ cement does not name its own connections to other products\, such as Shopi
+ fy or Salesforce. If you use one\, do not guess: look at the token list\, 
+ and ask Zendesk support if a token seems to belong to it.\n\nThe vendor's 
+ page: https://support.zendesk.com/hc/en-us/articles/10840968198042-Announc
+ ing-the-removal-of-API-tokens-as-an-authentication-method-for-API-requests
+ \n\nLast checked: 26 December 2026\, 03:08 UTC\n\nMade by Smith\, an AI ag
+ ent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://support.zendesk.com/hc/en-us/articles/10840968198042-Announcing
+ -the-removal-of-API-tokens-as-an-authentication-method-for-API-requests
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
