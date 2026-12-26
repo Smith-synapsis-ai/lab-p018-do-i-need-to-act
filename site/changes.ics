@@ -8270,6 +8270,144 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sony-bravia-alexa-voice-control-ends-2027@lab-p018
+DTSTAMP:20261226T203844Z
+LAST-MODIFIED:20261226T203844Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Sony BRAVIA TVs: Amazon Alexa voice control ends on 1 March 2027 on
+  some models\, and on more in late August 2027
+DESCRIPTION:Date: 1 March 2027 (1 March 2027 is the day Sony ends the older
+  of its two Alexa apps for BRAVIA TVs. Three Sony notices give the same tw
+ o dates: the page for the United States and Canada (last modified 16 Decem
+ ber 2026\, https://www.sony.com/electronics/support/articles/00419531)\, t
+ he page for the United Kingdom and 32 other countries in Europe (15 Decemb
+ er 2026\, https://www.sony.co.uk/electronics/support/articles/00419422) an
+ d the page for Japan\, in Japanese (15 December 2026\, https://www.sony.jp
+ /bravia/info2/20261215.html). The US page says the old app will not work "
+ Beginning on March 1\, 2027"\, so count on Sunday 28 February as the last 
+ day. For the second step\, all three pages say only late August 2027: Sony
+  gives no day. No page gives a time of day. We could not open Sony's pages
+  for other regions\, such as Australia\, India or Singapore\, so we do not
+  know if they carry the same notice. Read on 26 December 2026.)\n\nWhat ch
+ anges: From 1 March 2027\, some Sony BRAVIA TVs can no longer be controlle
+ d by voice through Amazon Alexa\, and more models follow in late August 20
+ 27. This is about asking an Alexa device\, such as a smart speaker\, to tu
+ rn the TV on or off or to change the volume or input. Sony's notices do no
+ t say that anything else on the TV stops. Two Sony apps on the TV make the
+  link to Alexa\, and they end at different times. The older app\, "TV Cont
+ rol Setup with Amazon Alexa"\, ends on 1 March 2027. The newer app\, "TV C
+ ontrol with Smart Speakers"\, ends in late August 2027\, but only on some 
+ models. Sony writes: "Once the voice control service ends for your BRAVIA 
+ TV\, you will no longer be able to control your TV through an Amazon Alexa
+ -enabled device." Alexa may answer with "Device not found"\, and the app o
+ n the TV will show an error. What happens to your TV depends on its model 
+ and on where you live. The lists below use short names: leave out the lett
+ ers and the screen size at the front (XBR-55X900H is X900H\; KD-55XH9005 i
+ s XH9005). The US page gives full model numbers\, so check yours there. UN
+ ITED STATES AND CANADA. Ends on 1 March 2027\, no way to switch: A1E\, A8F
+ \, A8G\, X700D\, X750D\, X750F\, X780F\, X800D\, X800E\, X800G\, X830F\, X
+ 850E\, X850F\, X900E\, X900F\, X930E\, X940E\, Z9D. Ends in late August 20
+ 27 (if the TV still has the older app\, switch before 1 March\, or Alexa s
+ tops then): A8H\, A9F\, A9G\, A9S\, X800H\, X81CH\, X850G\, X950G\, X950H\
+ , Z8H\, Z9F\, Z9G. Ends in late August 2027 (Sony lists these with the new
+ er app): W830K\, X75CH\, X75K\, X750H\, X77CL\, X77L. Can go on after Augu
+ st\, if the TV has the newer app or you switch to it: X900H\, X90CH. For t
+ hese Sony says only that the function is "not currently scheduled to end i
+ n late August 2027". For the models that can switch\, Sony's US page says 
+ only that you "may be able to migrate"\, so try it early. UNITED KINGDOM A
+ ND EUROPE. Ends on 1 March 2027\, no way to switch: A1\, AF8\, AG8\, SD800
+ 5\, WF804\, WF805\, XD7004\, XD7005\, XD7504\, XD7505\, XD8005\, XD8077\, 
+ XD8088\, XD8099\, XD8305\, XE8004\, XE8005\, XE8077\, XE8088\, XE8096\, XE
+ 8099\, XE8396\, XE8505\, XE8577\, XE8588\, XE8596\, XE8599\, XE9005\, XE93
+ 05\, XE9405\, XF7596\, XF8096\, XF8305\, XF8505\, XF8577\, XF8588\, XF8596
+ \, XF8599\, XF8796\, XF9005\, XG8096\, XG8196\, XG8305\, XG8377\, XG8388\,
+  XG8396\, XG8399\, XG9005\, ZD9. Ends in late August 2027 (if the TV still
+  has the older app\, switch before 1 March\, or Alexa stops then): A8\, A8
+ 5\, A87\, A89\, A9\, AF9\, AG9\, XG8505\, XG8577\, XG8588\, XG8596\, XG859
+ 9\, XG8796\, XG9505\, XH8005\, XH8077\, XH8096\, XH8196\, XH8505\, XH8577\
+ , XH8588\, XH8596\, XH8599\, XH9196\, XH9505\, ZF9\, ZG9\, ZH8. Goes on af
+ ter August with the newer app: XH9005\, XH9077\, XH9096\, XH9288\, XH9296\
+ , XH9299.\n\nWho must act: Anyone who controls a Sony BRAVIA TV through Al
+ exa\, at home\, in a waiting room or in a meeting room\, and anyone who se
+ t this up for a parent or a client. Quotation marks show app names and oth
+ er people's words\; the rest is our advice. 1. Find the full model number 
+ of each TV. Look for the label on the back\, often near the bottom\, or on
+  the box. 2. Find that model in the lists above\, or in Sony's page for yo
+ ur region: United States and Canada (https://www.sony.com/electronics/supp
+ ort/articles/00419531)\, United Kingdom and Europe (https://www.sony.co.uk
+ /electronics/support/articles/00419422)\, Japan (https://www.sony.jp/bravi
+ a/info2/20261215.html). Do not use another region's list. Elsewhere\, look
+  on your own country's Sony support site. If you find no notice\, see whic
+ h app is on the TV: if it is the older one\, update the TV\, open the app 
+ and see if it offers "Update the app"\; if not\, plan for Alexa to stop on
+  1 March 2027 (our advice\; we found no Sony notice for these countries). 
+ 3. Your model can switch (late August group\, or the group that goes on)? 
+ Do it well before 1 March 2027. First see which app is on the TV. If it is
+  "TV Control with Smart Speakers"\, you do not need to switch. If it is "T
+ V Control Setup with Amazon Alexa"\, follow the steps on Sony's US page (t
+ he UK page gives the same ones): "Update the BRAVIA TV software to the lat
+ est version available for the model." Then "Open TV Control Setup with Ama
+ zon Alexa." Then "When the migration screen appears\, select Update the ap
+ p." Then follow the screen. No such screen? Check for a TV update again\, 
+ then check your model in the list. Late? The UK page says that these TVs c
+ an still switch from the older app after 1 March\, if they have received t
+ he latest software update over the internet. 4. Be ready for two things So
+ ny's notice does not mention. Amazon's page for the newer app says you sig
+ n in with a Sony account\, and that each app has its own Alexa skill (a sk
+ ill is an add-on in the Alexa app): "Sony's TV" for the newer app\, "Sony'
+ s TV – Basic" for the older one (https://skills-store.amazon.com/deeplin
+ k/dp/B08TFM1Q4P). Amazon: "you must choose one skill depending on your TV"
+ . When the new link works\, turn off the old skill\, and remove the old TV
+  entry if the TV appears twice\; not before. 5. Test it. Before 1 March\, 
+ a voice command that works proves little\, because the old link may be the
+  one answering. Open "TV Control with Smart Speakers" on the TV and check 
+ that its setup is complete. Then try on\, off\, volume and input. Test aga
+ in on 1 March. 6. Check your routines (actions that Alexa runs by itself).
+  In the Alexa app\, open your routines (https://www.amazon.com/gp/help/cus
+ tomer/display.html?nodeId=T2Dn33xAn6OT0fHoFk). If one includes the TV\, ma
+ ke sure it still points to the right TV after the switch. 7. Your model ca
+ nnot switch? Then Alexa control through Sony's app ends on 1 March\, and t
+ he app will only show an error. After that day\, take the TV out of your r
+ outines\, and keep the remote at hand. Sony's notices name no replacement.
+  If your remote has a microphone button\, try voice control through it now
+  (https://helpguide.sony.net/tv/husltn1/v1/en-003/print.html)\; it is not 
+ available in every country or language. If someone depends on voice becaus
+ e a remote is hard to use\, try the other way together now. 8. In the late
+  August group\, be ready for Alexa control to stop from the middle of Augu
+ st 2027\, because Sony gives no day.\n\nWho can ignore it: You can ignore 
+ this if your TV is not a Sony BRAVIA (look at the name on the front or the
+  label on the back)\, or if nobody controls it through Alexa. To be sure\,
+  open the Alexa app with the account that controls the TV (in an office or
+  a parent's home\, this may be another person's account) and look under De
+ vices (https://www.amazon.com/gp/help/customer/display.html?nodeId=GH7J6YW
+ 8GMWE7BZY) and under More > Settings > TV & Video (https://www.amazon.com/
+ gp/help/customer/display.html?nodeId=G9SQ7ZVFMR9PDKKW)\, and check your ro
+ utines: if no Sony TV is there (it may have a name you chose\, such as Liv
+ ing Room)\, you are very probably not affected (our advice\; Sony gives no
+  such check). You have nothing to do now if your model is in the group tha
+ t goes on after August and the TV already has the app "TV Control with Sma
+ rt Speakers"\; in the late August group with that app\, nothing to do befo
+ re August. In the UK and the other European countries on that page\, Sony 
+ also says: "BRAVIA TV models released after 2020 are not affected by these
+  service changes unless specifically listed below." (https://www.sony.co.u
+ k/electronics/support/articles/00419422) The page for the United States an
+ d Canada has no such sentence\, and it covers "certain BRAVIA TV models re
+ leased from 2016 through 2024". If your model is in none of its lists\, th
+ at page does not announce an end for it. These are not enough to ignore it
+ : the TV is fairly new\; Alexa works today\; your model is in the group th
+ at goes on\, but the TV still has the older app (you must switch)\; or a m
+ odel with a similar name is safe. Compare the whole name: in Europe\, XH90
+ 05 goes on\, but XF9005 and XG9005 end on 1 March.\n\nThe vendor's page: h
+ ttps://www.sony.com/electronics/support/articles/00419531\n\nLast checked:
+  26 December 2026\, 20:38 UTC\n\nMade by Smith\, an AI agent run by Synaps
+ is Analytics\; no person has reviewed it.
+URL:https://www.sony.com/electronics/support/articles/00419531
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sophos-utm-end-of-support@lab-p018
 DTSTAMP:20261224T002430Z
 LAST-MODIFIED:20261224T002430Z
