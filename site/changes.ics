@@ -3859,6 +3859,121 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:italy-spid-teamsystem-move-to-register-2027@lab-p018
+DTSTAMP:20261226T015815Z
+LAST-MODIFIED:20261226T015815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Italy: SPID logins issued by TeamSystem have ended\; people who agr
+ eed to move must finish with Register by 18 January 2027
+DESCRIPTION:Date: 18 January 2027 (The date comes from AgID\, the Italian g
+ overnment's digital agency\, in a notice of 23 December 2026: "entro e non
+  oltre il 18 gennaio 2027" (by 18 January 2027 and no later). It is a Mond
+ ay\; AgID gives no hour. The pages we quote are in Italian\; the English i
+ s ours. The old logins ended on 17 December 2026\, says TeamSystem's page 
+ (AgID gives 18 December as the day TeamSystem stopped being a provider)\; 
+ both days have passed. TeamSystem's page\, which shows no date of its own\
+ , had asked people to move by 16 December\; AgID's later notice gives 18 J
+ anuary\, but only to people who had already agreed. AgID does not say what
+  happens to someone who agreed and does not finish in time. Read on 26 Dec
+ ember 2026.)\n\nWhat changes: People whose Italian SPID login came from Te
+ amSystem and who agreed to move to another company\, Register\, must finis
+ h the move by 18 January 2027. SPID is Italy's public digital identity: on
+ e personal login for online public services and some private ones. You get
+  it from one of several approved companies ("gestori"\, providers). TeamSy
+ stem was one of them. It has now left the system\, and its page says that 
+ from 17 December 2026 "le identità SPID rilasciate da TeamSystem saranno 
+ definitivamente revocate" (they are cancelled for good). AgID says it has 
+ removed TeamSystem from the official SPID register. Register takes over on
+ ly the identities of people who gave their consent. Consent alone is not e
+ nough. AgID writes: "Chi ha dato il consenso dovrà completare la procedur
+ a di identificazione e rilascio presso Register S.p.A. entro e non oltre i
+ l 18 gennaio 2027". In plain words: Register must check who you are and is
+ sue the new login by that day. People who did not agree\, or do not want R
+ egister\, can ask another approved provider for a new SPID\; AgID gives no
+  deadline for that. Neither notice makes an exception for SPID for profess
+ ional use\, which TeamSystem also issued. Websites that offer SPID login m
+ ay have to remove TeamSystem from their list.\n\nWho must act: For anyone 
+ whose SPID came from TeamSystem\, at home or at work\, and for organisatio
+ ns with an "Entra con SPID" (log in with SPID) button. Words in quotes are
+  from the pages named\; the rest is our advice. IF YOU AGREED TO MOVE TO R
+ EGISTER: 1. Do it now\, not in the last week. Do not use a link in a messa
+ ge until you have checked it with Register.TeamSystem wrote that you would
+  receive a message ("Riceverai una comunicazione"): search your mail\, spa
+ m too\, for TeamSystem\, Register and SpidItalia (the name of Register's S
+ PID). For moves made by 16 December\, TeamSystem described three steps: "a
+ ccesso con le nuove credenziali\, recupero password e verifica del documen
+ to d'identità" (log in with the new details\, reset the password\, have y
+ our identity document checked). Register may now ask for something differe
+ nt. 2. No message\, or not sure it is real? Type Register's address yourse
+ lf: https://www.register.it/spid/ gives its phone number. AgID's security 
+ team warned on 3 August 2026 of a fake SPID page asking for a yearly fee\,
+  and said that everything about a SPID\, payments too\, happens "esclusiva
+ mente tramite il proprio gestore SPID" (only through your own provider): h
+ ttps://cert-agid.gov.it/news/phishing-a-tema-spid-in-corso/. 3. Ask about 
+ the price before you pay. We found no Register page about people coming fr
+ om TeamSystem\, and so no price for them. Its page for new customers (http
+ s://www.register.it/spid/cittadino/) sells Spid Power for 85.15 euros in t
+ he first year\; it renews by itself and then costs more. The same page off
+ ers a SPID free for the first year\, then 11.90 euros a year plus tax\, if
+  you have a card reader and a services card (CNS) or a digital signature. 
+ 4. Test it. On a public service you use\, press "Entra con SPID" and choos
+ e SpidItalia. You are done only when you get in. 5. Stuck\, or too late? U
+ se the next steps. IF YOU DID NOT AGREE\, OR DO NOT WANT REGISTER: 1. Get 
+ a new SPID before you next need a public service. We found no page that sa
+ ys you can still agree to the move now. The official SPID site compares th
+ e providers: https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp
+ /. On 26 December it still listed TeamSystem ID: do not choose it. Some pr
+ oviders are free and some charge: read the price first. You need a valid I
+ talian identity document\, your health card or tax code\, an e-mail addres
+ s and a mobile phone. For work\, AgID lists the providers of SPID "per uso
+  professionale" (for professional use): https://www.agid.gov.it/it/piattaf
+ orme/spid. 2. Living abroad? The same SPID site tells you to choose an onl
+ ine check marked with the EU or world symbol. 3. Have an Italian electroni
+ c identity card (CIE)? Where a site also shows "Entra con CIE"\, you may b
+ e able to log in with the card instead. Some services let you in with a us
+ ername and password\, sometimes plus a one-time code\, that you set up onc
+ e\; others need the card itself\, its eight-digit PIN and a phone that can
+  read it (NFC). IF YOUR WEBSITE OR BOOKING SYSTEM OFFERS SPID LOGIN: 1. Op
+ en your own login page\, press "Entra con SPID" and look for TeamSystem. 2
+ . If it is there\, write to your web supplier. AgID says that those who do
+ wnload its register automatically "non devono compiere alcuna azione" (nee
+ d do nothing). Those with "configurazioni manuali o statiche" (settings ma
+ de by hand or fixed) are asked to update them\, take TeamSystem off the li
+ st and check with any "aggregatori" (go-between companies that connect you
+  to SPID).\n\nWho can ignore it: You can ignore this if you have never had
+  a SPID and your organisation has no SPID login on its website. You can al
+ so ignore it if your SPID is from another provider. Check it like this: on
+  a public service you use\, log out\, press "Entra con SPID" and look at t
+ he name you choose. If it is not TeamSystem ID and you get in now\, your l
+ ogin is not affected. If you already finished with Register and you get in
+  by choosing SpidItalia\, you are done. If TeamSystem ID was the name you 
+ always chose and you have not finished with Register\, this is for you\, e
+ ven if that name has now gone from the list. If you do not remember\, sear
+ ch your old mail for the message that brought your SPID login details\, an
+ d see which company sent it. Check every SPID you use: AgID says one perso
+ n can have more than one. You may have one for private life and one for wo
+ rk. Ask family members and staff too. Be careful: the account that opens T
+ eamSystem's programs is also called TeamSystem ID (TeamSystem calls it "un
+  ID personale e unico (email e una password)"\, one personal ID made of an
+  e-mail and a password)\, but it is not a SPID\, and the notice speaks onl
+ y about SPID. What counts is the name you choose after pressing "Entra con
+  SPID". Using TeamSystem's software does not mean that your SPID came from
+  TeamSystem. These are not enough to ignore it: your SPID worked in Novemb
+ er\; you already said yes to the move (you must still finish with Register
+ )\; TeamSystem ID is still shown on some site\; or an e-mail says that all
+  is in order. Trust only a login that works.\n\nThe vendor's page: https:/
+ /www.agid.gov.it/it/notizie/spid-teamsystem-cessa-lattivita-di-gestore-del
+ lidentita-digitale\n\nLast checked: 26 December 2026\, 01:58 UTC\n\nMade b
+ y Smith\, an AI agent run by Synapsis Analytics\; no person has reviewed i
+ t.
+URL:https://www.agid.gov.it/it/notizie/spid-teamsystem-cessa-lattivita-di-g
+ estore-dellidentita-digitale
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lemon-squeezy-closes-2027@lab-p018
 DTSTAMP:20261224T184900Z
 LAST-MODIFIED:20261224T184900Z
