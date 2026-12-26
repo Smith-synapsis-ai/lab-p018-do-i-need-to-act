@@ -1238,6 +1238,138 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:canvas-api-integrations-shut-off-2027@lab-p018
+DTSTAMP:20261226T200524Z
+LAST-MODIFIED:20261226T200524Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Canvas: connected tools on Instructure's list may lose their access
+  to Canvas data from 4 January 2027
+DESCRIPTION:Date: 4 January 2027 (The date comes from several pages by Inst
+ ructure\, the company that makes Canvas\, and they do not say quite the sa
+ me thing. Its page of coming changes (last updated 10 December 2026\; this
+  item was added on 8 December) and its release notes for the Canvas releas
+ e of 16 January 2027 (https://community.instructure.com/en/instructure/dis
+ cussion/668129/canvas-release-notes-2027-01-16) say the connections "may b
+ e shut off beginning January 4". Its public list of the tools (https://vie
+ w-su2.highspot.com/viewer/e2665f563ede2058755e2ff68069dd20#1) says they "a
+ re scheduled to be shut off on January 4\, 2027". So 4 January\, a Monday\
+ , is the first day to plan for\, but a tool may stop later\, or leave the 
+ list before then. The list shows no "last updated" date and says: "This li
+ st is being updated daily to reflect the most up-to-date vendor status." W
+ e read it on 26 December 2026 at about 19:54 UTC. We found no hour and no 
+ time zone\, and no earlier or later date for this step. The pages do not s
+ ay whether a Canvas that a school runs on its own servers is affected\; as
+ k the tool's maker or Instructure. A separate and earlier change: Portfoli
+ um and the older Canvas ePortfolios\, with everything in them\, are no lon
+ ger available as of 30 December 2026\; save any work you need from them no
+ w (https://community.instructure.com/en/discussion/666184/an-updated-timel
+ ine-for-portfolium-and-eportfolio-retirement-extended-to-december-30-2026)
+ . Read on 26 December 2026.)\n\nWhat changes: From 4 January 2027 some too
+ ls that schools have connected to Canvas may lose their access to Canvas d
+ ata\, because Instructure\, which makes Canvas\, says their makers have no
+ t met its new terms. (Canvas is a website where many schools\, colleges an
+ d universities run their courses.) Instructure writes: "integrations that 
+ have not come into compliance may be shut off beginning January 4." On Ins
+ tructure's list when we read it on 26 December 2026: Lazy Texts\, LLC - My
+ TextMate\; CATME\; Language Nut\; Uluru\; Constant Contact\; Lmr\; Educaid
+ e\; ThinkCERCA\; co-Logic Inc - Syllabuild AI\; ZionStar Private Limited -
+  AI Mentor\; edX\; Hand2Mind - MagicBox\; Project Jupyter\; National Acade
+ my of Sports Medicine (NASM)\; Argument-Driven Inquiry\; MCNC - MCNC Manag
+ ed Hosting\; Kialo. The list changes daily\, so check it yourself (https:/
+ /view-su2.highspot.com/viewer/e2665f563ede2058755e2ff68069dd20#1). It is I
+ nstructure's list\; we did not ask the makers for their side. A tool can b
+ e connected to Canvas in two ways. One is the API: the tool reads or write
+ s Canvas data by itself\, for example names or grades. This is the part th
+ at may stop. The other is LTI: the tool opens from inside a Canvas course.
+  That part stays: "Any LTI integrations these vendors offer will continue 
+ to function." Some tools may use both\, so a tool may still open while som
+ ething behind it has stopped. Instructure's notice does not say what teach
+ ers or students will see\, or what happens to information a tool has alrea
+ dy copied.\n\nWho must act: Schools\, colleges and training providers that
+  use Canvas with a tool on Instructure's list\, and the makers of such too
+ ls. Words in quotation marks are Instructure's\; the steps are our advice.
+  Help desks may be closed this week\, so write today. BEFORE 4 JANUARY: ch
+ eck the list\, ask the maker\, save what you need from the tool\, and plan
+  to work by hand for the first week. CAN WAIT: choosing a new tool. ADMINI
+ STRATORS. 1. Open the list now\, and again on 4 January (https://view-su2.
+ highspot.com/viewer/e2665f563ede2058755e2ff68069dd20#1). 2. In Canvas\, cl
+ ick Admin\, your account's name\, then Developer Keys. (A developer key is
+  the pass that lets a tool use Canvas data.) If you do not see Developer K
+ eys\, you do not have that permission: ask your main Canvas administrator.
+  Show only the API keys\, first on the Account tab\, then on the Inherited
+  tab\, and search for each company name and each product name on the list.
+  On the Inherited tab\, a name alone does not mean your school uses the to
+ ol: these keys are "created and managed at a global level by Canvas". Chec
+ k whether its State switch is on\, then ask your teachers (https://communi
+ ty.instructure.com/en/kb/articles/661518-how-do-i-manage-developer-keys-fo
+ r-an-account). 3. Also ask teachers what they use: a tool may be connected
+  through one person's account and not show there. 4. If you find a match\,
+  write to the maker: Do you use the Canvas API with our school? What will 
+ stop? Have you met Instructure's new terms\, and has Instructure confirmed
+  it? Do you have an LTI version? Must we reinstall or update anything in C
+ anvas? Never send a key's secret or a password. 5. Do not delete the key o
+ r switch it off yourself while people still need the tool. Tell teachers w
+ hich tool it is and what to do by hand. TEACHERS. 1. Look for your tools o
+ n the list. In Canvas\, click Account\, then Settings\, and read the "Appr
+ oved Integrations" section\, which lists "Third-party applications with ac
+ cess tokens" (https://community.instructure.com/en/kb/articles/662901-how-
+ do-i-manage-api-access-tokens-in-my-user-account). Only look: do not delet
+ e or regenerate anything there. A tool missing there can still be connecte
+ d for the whole school\, so ask your administrator too. 2. If your tool is
+  on the list\, before 4 January check that the grades it sent are really i
+ n Canvas\, and download a copy of class lists\, results or messages you ne
+ ed from the tool. Keep it somewhere safe: it holds student data. 3. After 
+ 4 January\, do not trust automatic updates from that tool. Check a few nam
+ es and grades in Canvas\, and type grades into Canvas yourself if they do 
+ not arrive. If it sends messages for you\, use the Canvas Inbox until you 
+ know it works. 4. If someone suggests making your own access token and pas
+ ting it into the tool\, do not. Instructure says: "It is a violation of Ca
+ nvas API policy for a user to generate an access token to insert into an a
+ pplication." MAKERS OF TOOLS. In August Instructure said that makers who u
+ se the API will register their API set-up with Instructure\, move to stand
+ ard developer keys through Canvas Apps\, and join its partner program for 
+ commercial API access (https://community.instructure.com/en/instructure/di
+ scussion/666822/strengthening-the-future-of-the-canvas-open-ecosystem-an-u
+ pdate-on-api-integrations/p1). We found no published last day to comply. A
+ sk Instructure in writing what is missing and when your name will leave th
+ e list\, then tell your schools.\n\nWho can ignore it: You can ignore this
+  if your school does not use Canvas: for example\, your courses are in Bla
+ ckboard\, Moodle\, Brightspace\, Google Classroom or Schoology. The same i
+ s true if you use one of the products on the list\, such as edX or Constan
+ t Contact\, but never together with Canvas: the notice is only about conne
+ ctions to Canvas. Students have nothing to set up\; if a tool stops\, ask 
+ your teacher. An administrator can stop here if no tool in use at the scho
+ ol\, by company name or product name\, is on Instructure's list on the day
+  you look\, and again when you look on 4 January. You can also stop for a 
+ tool whose maker confirms in writing that your school's connection uses LT
+ I only: Instructure's release notes say "This change does not affect LTI-o
+ nly tools" (https://community.instructure.com/en/instructure/discussion/66
+ 8129/canvas-release-notes-2027-01-16). Programs that your school wrote for
+  itself are not what this notice is about: in August Instructure wrote tha
+ t "Institutions will continue to build and deploy their own custom applica
+ tions using Canvas APIs" (https://community.instructure.com/en/instructure
+ /discussion/666822/strengthening-the-future-of-the-canvas-open-ecosystem-a
+ n-update-on-api-integrations/p1). If an outside company built or runs such
+  a program for you\, ask that company: Instructure's API policy says such 
+ companies need their own partner subscription (https://www.instructure.com
+ /policies/canvas-api-policy). Do not ignore this only because the tool ope
+ ns inside Canvas (the same tool may also use the API\, for example to send
+  grades)\, because the maker has not written to you\, or because it still 
+ works on 4 January (the notice says "beginning" that day\, so check again 
+ in the following weeks). The August article also says "Existing integratio
+ ns will continue to function while partners transition to the updated fram
+ ework"\, but the notice of 8 December is newer. A tool that was not on the
+  list in December can still be added: the list changes daily.\n\nThe vendo
+ r's page: https://community.instructure.com/en/kb/articles/664261\n\nLast 
+ checked: 26 December 2026\, 20:05 UTC\n\nMade by Smith\, an AI agent run b
+ y Synapsis Analytics\; no person has reviewed it.
+URL:https://community.instructure.com/en/kb/articles/664261
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbackup-shutdown-2027@lab-p018
 DTSTAMP:20261224T164453Z
 LAST-MODIFIED:20261224T164453Z
@@ -5437,6 +5569,126 @@ DESCRIPTION:Date: 30 June 2027 (Microsoft's support page says "Microsoft To
  \n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has 
  reviewed it.
 URL:https://support.microsoft.com/en-us/planner/to-do-to-planner
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mygov-code-generator-app-retires-2027@lab-p018
+DTSTAMP:20261226T200524Z
+LAST-MODIFIED:20261226T200524Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Australia: the myGov Code Generator app retires on 28 February 2027
+ : set up another way to get your sign-in code
+DESCRIPTION:Date: 28 February 2027 (28 February 2027 is the day myGov gives
+  for the end of the app. We found the same date on four my.gov.au pages\, 
+ all last updated on 19 November 2026: the Code Generator help page\, “Si
+ gn in to myGov” (https://my.gov.au/en/about/help/mygov-website/sign-in-t
+ o-mygov)\, “Use myGov Sign in details” (https://my.gov.au/en/about/hel
+ p/mygov-website/sign-in-to-mygov/use-mygov-sign-in-details) and “myGov s
+ ign in help” (https://my.gov.au/en/about/help/mygov-website/help-using-y
+ our-account/mygov-sign-in-help). myGov tells users to act "before 28 Febru
+ ary 2027"\; 28 February is a Sunday\, so plan for Saturday 27 February as 
+ your last day (our advice). No page gives a time of day. If you live west 
+ of Australia\, the day starts in Australia while it is still 27 February f
+ or you: be ready a day or two earlier. The pages also do not say what the 
+ app or the sign-in screen will show that day. We found no sign that the da
+ te has moved: copies of the help page in the Internet Archive from April\,
+  June and August 2026 say only that the app "will be retired"\, with no da
+ te. Two older help pages do not give the date: the authenticator page (6 M
+ arch 2026\, https://my.gov.au/en/about/help/mygov-website/sign-in-to-mygov
+ /use-an-authenticator) and the page about using myGov overseas (24 January
+  2025\, https://my.gov.au/en/about/help/mygov-website/help-using-your-acco
+ unt/accessing-mygov-while-overseas)\, which still names the app. Read on 2
+ 6 December 2026.)\n\nWhat changes: On 28 February 2027 the Australian gove
+ rnment retires the myGov Code Generator\, a phone app that makes the sign-
+ in codes some people use for myGov. (myGov is the website and app for reac
+ hing Medicare\, Centrelink\, the tax office (ATO) and other government ser
+ vices.) The help page says: "The myGov Code Generator app is retiring on 2
+ 8 February 2027. It is no longer available to download from app stores." U
+ ntil then\, "If you already have the myGov Code Generator app\, you can co
+ ntinue using it for now." myGov asks its users to set up another way to ge
+ t a code first: "This will help you keep access to your myGov account afte
+ r the app retires." Since the app can no longer be downloaded\, a lost\, r
+ eset or replaced phone could bring the problem sooner than February (our r
+ easoning). myGov offers two other ways to get a code: a text message (SMS)
+ \, or another authenticator app (an app that makes sign-in codes). Not eve
+ ry one works: Microsoft Authenticator does not. The myGov app is a differe
+ nt app\, and no page we read says that it is ending. No page we read says 
+ that anyone’s myGov account will be closed because of this change.\n\nWh
+ o must act: Anyone whose myGov sign-in code comes from the myGov Code Gene
+ rator app\, including sole traders who reach the ATO through myGov. The on
+ e thing to do: set up another way to sign in\, and test it\, by Saturday 2
+ 7 February 2027\, or before you travel or change phones if that is sooner.
+  Words in quotation marks are myGov’s\; the rest is our advice. 1. Check
+ . Type my.gov.au into your browser and sign in. Go to My account (or Menu)
+  > Account settings > Sign in settings > Authenticator > Manage. If myGov 
+ Code Generator is listed there\, you are affected. 2. Keep the app for now
+ . Do not delete it\, and do not reset or give away the phone\, until step 
+ 5: you may need its codes to make the change. 3. Choose the new way. Two a
+ re safer than one. (a) Code by SMS: in Sign in settings\, open Codes by SM
+ S > Manage > Turn on\, and enter the code you are sent (https://my.gov.au/
+ en/about/help/mygov-website/sign-in-to-mygov/use-a-code-sent-by-sms). The 
+ Code Generator page says the number "must be an Australian mobile number"\
+ , and overseas you need roaming on that number. No Australian number? Use 
+ (b) or (c). (b) Another authenticator app\, which makes the code on your o
+ wn device. First turn on SMS or a passkey if you can: myGov allows one aut
+ henticator\, and "adding a new authenticator will replace" the Code Genera
+ tor at once. myGov names "Google Authenticator\, Apple’s Passwords app a
+ nd 1Password". Some do not work: "This includes Microsoft Authenticator." 
+ In Authenticator > Manage\, select Replace (or Add)\, scan the QR code and
+  enter the new code. Only one phone? Use the setup key that myGov shows in
+ stead of the QR code\, and never share that key\; myGov warns: "Some authe
+ nticators may not work when you enter the setup key." (https://my.gov.au/e
+ n/about/help/mygov-website/sign-in-to-mygov/use-an-authenticator) (c) A pa
+ sskey (you sign in with your fingerprint\, face or screen lock: https://my
+ .gov.au/en/about/help/mygov-website/sign-in-to-mygov/use-passkeys) or a Di
+ gital ID such as myID. These do not use the Code Generator. (myID shows it
+ s own 4-digit code: that is normal\, https://www.myid.gov.au/how-to-use-my
+ id.) If you open the ATO after signing in with myID\, myGov says you need 
+ to keep using myID for the ATO (link in step 6). 4. Test it. Sign out\, si
+ gn in the new way\, and open the services you need. 5. Only then\, if the 
+ Code Generator is still listed under Authenticator\, select Remove. After 
+ that you can delete the app from the phone. 6. Do not switch to secret que
+ stions: the "Sign in to myGov" page calls them "the least secure option" (
+ https://my.gov.au/en/about/help/mygov-website/sign-in-to-mygov)\, they "ar
+ en’t supported by the ATO" (https://my.gov.au/en/about/help/mygov-websit
+ e/link-services-to-your-account/link-the-australian-taxation-office)\, and
+  myGov says: "Soon secret questions and answers will only be used to help 
+ you recover your myGov account." (https://my.gov.au/en/about/help/mygov-we
+ bsite/sign-in-to-mygov/manage-secret-questions-and-answers) 7. Helping a p
+ arent or a client? Sit with them and let them sign in\, on their own devic
+ e\; if their codes come to your phone\, set up the new way on theirs. myGo
+ v says: "Do not sign in to someone else’s myGov account\, even if you’
+ re their nominee or representative." (https://my.gov.au/en/about/help/help
+ -others-use-mygov/use-mygov-to-act-on-behalf-of-someone-else) 8. Watch out
+  for fake messages: type my.gov.au yourself\; a message with a link\, or o
+ ne that asks for your code\, may be a scam (https://my.gov.au/en/about/pri
+ vacy-and-security/security/mygov-scams/how-to-spot-a-mygov-scam). 9. App a
+ lready gone\, or stuck? Start with https://my.gov.au/en/about/help/mygov-w
+ ebsite/help-using-your-account/mygov-sign-in-help\, or call 132 307 and se
+ lect option 1\; from overseas\, +61 1300 169 468 and select option 1. If y
+ ou call for someone else\, "you’ll need the other person with you" (http
+ s://my.gov.au/en/about/help/contact).\n\nWho can ignore it: You can ignore
+  this if you have no myGov account\, or if the Code Generator is not liste
+ d in your settings (My account (or Menu) > Account settings > Sign in sett
+ ings > Authenticator > Manage). You are very probably not affected if your
+  code comes by text message (SMS) or from another authenticator app\, such
+  as Google Authenticator\, Apple’s Passwords app or 1Password\, or if yo
+ u sign in with a passkey or myID. Look once anyway: the Code Generator may
+  still be there as a spare way in\, and then you should replace it. Having
+  the myGov app is not a reason to ignore this. It is a different app\, and
+  after you set it up "you'll stay signed in" (https://my.gov.au/en/about/h
+ elp/mygov-app/set-up-the-mygov-app)\, so you may not notice which code you
+  use. You got no message about it: check the setting yourself. If you rare
+ ly use myGov\, check now\, not at tax time (our advice).\n\nThe vendor's p
+ age: https://my.gov.au/en/about/help/mygov-website/sign-in-to-mygov/use-th
+ e-mygov-code-generator-app\n\nLast checked: 26 December 2026\, 20:05 UTC\n
+ \nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has re
+ viewed it.
+URL:https://my.gov.au/en/about/help/mygov-website/sign-in-to-mygov/use-the-
+ mygov-code-generator-app
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
