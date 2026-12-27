@@ -7980,6 +7980,136 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sage-businessvision-retires-2026@lab-p018
+DTSTAMP:20261227T001812Z
+LAST-MODIFIED:20261227T001812Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Sage BusinessVision\, an accounting and payroll program for small b
+ usinesses\, retires on 31 December 2026: it still opens\, but gets no more
+  payroll updates\, fixes or support (Canada)
+DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the 
+ retirement day on every Sage page we read: the customer FAQ (created on 26
+  January 2026\, last modified on 20 August 2026) and the announcements of 
+ 6 March\, 16 June\, 20 August\, 16 September\, 14 October and 24 November 
+ 2026. We found no other date and no separate date for payroll or accountin
+ g. Sage gives no time of day or time zone for the retirement\; the FAQ's s
+ upport hours end at 6 pm Eastern time. Two points can confuse. First\, the
+  October reminder says you can continue using the program "until December 
+ 31\, 2026" (https://communityhub.sage.com/ca/sage_businessvision/f/announc
+ ements/274944/sage-businessvision-retirement-reminder)\; the FAQ is cleare
+ r: "You can continue using Sage BV after December 31\, 2026\, but Sage wil
+ l no longer provide support\, software updates\, and payroll updates." Sec
+ ond\, Sage calls two updates final: July 2026 (payroll tax) and 24 Novembe
+ r 2026 (2026 year-end slips)\; the FAQ lists both. No Sage page we read sa
+ ys that the program will check a licence or lock itself after the day\, or
+  how long the downloads will stay online. The FAQ is on Sage's Canadian si
+ te and speaks of "all editions". Read on 27 December 2026.)\n\nWhat change
+ s: On 31 December 2026 Sage retires all editions of Sage BusinessVision (B
+ V)\, an accounting and payroll program used by small businesses in Canada\
+ , and stops its updates and support. The program does not switch off. Sage
+ 's FAQ says: "Your Sage BV software will continue to run on supported oper
+ ating systems"\, and "You retain access to your Sage BV data." What stops 
+ is the help and the updates. After that day Sage will no longer provide "S
+ oftware updates"\, "Fixes"\, "Security patches" or "Technical support"\, a
+ nd "there will be no further payroll calculations\, compliance\, or softwa
+ re updates." Payroll is the urgent part. The last update\, version 7.93.12
+  for BusinessVision 2023\, "includes T4 and T5018 year-end reporting for 2
+ 026" (https://communityhub.sage.com/ca/sage_businessvision/f/announcements
+ /276784/sage-businessvision-final-year-end-payroll-update-available-now). 
+ (T4 is the yearly pay slip for employees\; T5018 is the slip for payments 
+ to construction subcontractors.) No Sage page we read says it contains pay
+ roll rates for 2027. Nothing moves by itself. Sage suggests Sage 50 for mo
+ st small businesses and Sage 300 for larger ones\, but "Technical Support 
+ doesn’t perform migrations"\, and past transactions cannot be taken out 
+ with the program's own export: "Transaction and history aren’t available
+  for export." Until 31 December\, Sage's support for BusinessVision is by 
+ chat only.\n\nWho must act: Any business that still opens Sage BusinessVis
+ ion\, and any outside bookkeeper who runs it for clients. Words in quotati
+ on marks are Sage's\; the order and the other advice are ours. BEFORE THE 
+ END OF 31 DECEMBER: steps 1 to 3. BEFORE YOUR FIRST PAYROLL OF 2027: step 
+ 4. CAN WAIT: moving the rest of your accounting. Reading this after 31 Dec
+ ember? Sage support has ended. Do the other steps\, and where a step says 
+ to ask Sage\, ask a Sage partner\; Sage says its BusinessVision forum "wil
+ l remain available for questions and knowledge sharing". 1. Back up. The p
+ rogram "doesn't have a built-in backup utility". Open the program\, highli
+ ght the company in the Company Selection window and write down the path in
+  "Working Directory". Then close the program on every computer and copy th
+ at whole folder to an external drive\, with the date in its name\, plus an
+ y custom forms and reports (steps: https://ca-kb.sage.com/portal/app/portl
+ ets/results/viewsolution.jsp?solutionid=222924450019572). Do this for ever
+ y company. The copy holds staff data\, so lock it away. Copy again after y
+ our last 2026 entry. 2. If you use payroll\, get the final update (7.93.12
+ ) from your Sage partner or the link in Sage's notice (https://communityhu
+ b.sage.com/ca/sage_businessvision/f/announcements/276784/sage-businessvisi
+ on-final-year-end-payroll-update-available-now). That link opened a Sage c
+ ustomer sign-in page when we tried it on 27 December: have your Sage accou
+ nt ready\, or ask your partner for the file. The notice says "You don't ne
+ ed a password to install the update." It is for BusinessVision 2023. On an
+  older version the upgrade converts your data ("A conversion is required a
+ fter the update": https://ca-kb.sage.com/portal/app/portlets/results/views
+ olution.jsp?solutionid=231425080700006)\, so back up first and get a partn
+ er's help. Follow the readme file in the download. Keep the installer\, yo
+ ur serial number and your activation code. 3. Ask Sage your last questions
+ : chat at sage.com/resources\, "9am to 6pm ET\, Monday through Friday\, ex
+ cluding holidays"\, for customers with a support plan. Sage's holiday noti
+ ce closes support only on 25 December and 1 January (https://communityhub.
+ sage.com/ca/sage_businessvision/f/announcements/278118/holiday-closure-not
+ ice): that leaves Monday 28 to Thursday 31 December. 4. Decide who runs yo
+ ur first payroll of 2027. Plan not to calculate it in BusinessVision: Sage
+  called its July 2026 update the "final payroll tax update"\, and its Nove
+ mber notice mentions only 2026 year-end slips. If you think your version h
+ as 2027 rates\, ask Sage by chat before the 31st. Ask your accountant\, bo
+ okkeeper or a payroll company to run it if your new program is not ready. 
+ 5. Do not uninstall BusinessVision or throw away its computer. You still n
+ eed it for 2026 slips: Sage's T4 steps say "Sign in using a date in the ne
+ w year. For example: 01/01/2027." Finish all 2026 paycheques and back up b
+ efore the payroll year-end step (T4 steps: https://ca-kb.sage.com/portal/a
+ pp/portlets/results/viewsolution.jsp?solutionid=222924150017038). Save the
+  slips as files or on paper: the program "only prints T4s for the last cal
+ endar year" (https://communityhub.sage.com/ca/sage_businessvision/f/genera
+ l-discussion/272593/printing-previous-t4s). Keep the backup you make after
+  your last 2026 entry: older slips can only be printed from "a restored co
+ py of your data from that year". 6. Print or save as PDF what you may need
+  later: trial balance\, balance sheet\, detailed transactions\, unpaid cus
+ tomer and supplier invoices\, payroll records. Export your lists (customer
+ s\, vendors\, employees\, inventory) with File\, Export\, Standard (https:
+ //ca-kb.sage.com/portal/app/portlets/results/viewsolution.jsp?solutionid=2
+ 22924450019712). 7. Choose the new program with your accountant. It does n
+ ot have to be from Sage. Ask what happens to your history. Keep the old pr
+ ogram until the new one works. Outside bookkeepers: ask every client which
+  program and version they run\, and who does their January payroll.\n\nWho
+  can ignore it: You can ignore this if no computer in your business has a 
+ program called Sage BusinessVision (or "BV"). To check\, look in the Windo
+ ws Start menu\, look for a folder called BusinessVision on drive C and on 
+ the office server\, and ask whoever does your books or payroll. You can al
+ so ignore it if you use another Sage program\, such as Sage 50 or Sage 300
+ : "This retirement applies only to Sage BusinessVision and doesn’t affec
+ t other Sage products" (https://communityhub.sage.com/ca/sage_businessvisi
+ on/f/announcements/274944/sage-businessvision-retirement-reminder). If you
+  have already moved\, you are done only when your 2026 slips are made\, yo
+ ur first 2027 payroll runs in the new program\, and you have a backup and 
+ printed reports from the old one. Employees\, customers and suppliers of a
+  business that uses BusinessVision have nothing to do. These reasons alone
+  are not enough to ignore it. It still opens: Sage says it will\, but with
+ out updates or support. You have a paid plan: Sage says it has adjusted th
+ e billing to end with the retirement. You do not use its payroll: you have
+  more time\, but security patches\, fixes and support stop too\, and Sage 
+ says "Compatibility and security risks will increase over time." You have 
+ an older version: Sage already ended support for BusinessVision 2018 and 2
+ 019 on 31 March 2024 (https://communityhub.sage.com/ca/sage_businessvision
+ /f/announcements/197511/alert-sage-businessvision-2018-and-2019-support-en
+ ding).\n\nThe vendor's page: https://ca-kb.sage.com/portal/app/portlets/re
+ sults/viewsolution.jsp?solutionid=260126210415817\n\nLast checked: 27 Dece
+ mber 2026\, 00:18 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analy
+ tics\; no person has reviewed it.
+URL:https://ca-kb.sage.com/portal/app/portlets/results/viewsolution.jsp?sol
+ utionid=260126210415817
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:salesforce-for-outlook-retires-2027@lab-p018
 DTSTAMP:20261226T113915Z
 LAST-MODIFIED:20261226T113915Z
