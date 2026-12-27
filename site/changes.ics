@@ -10506,6 +10506,140 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sharepoint-onedrive-pre-authenticated-file-links-end-2027@lab-p018
+DTSTAMP:20261227T160145Z
+LAST-MODIFIED:20261227T160145Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:SharePoint and OneDrive for work or school: from 1 April 2027\, bac
+ kup\, sync and file programs that are not updated can stop working (exampl
+ es: rclone\; files in Teams on phones)
+DESCRIPTION:Date: 1 April 2027 (The date is in Microsoft's developer blog o
+ f 8 October 2026: "On April 1\, 2027\, SharePoint Online and OneDrive will
+  begin removing pre-authenticated URLs". It is a start\, and Microsoft giv
+ es no hour or time zone. Its notice to administrators (number MC1492958\, 
+ 9 October 2026) says the change is "Beginning in early April 2027 and expe
+ cted to complete in late April 2027"\, so your organisation may be reached
+  on 1 April or some weeks later. Microsoft does not say who comes first. O
+ ne part starts earlier: for Teams on phones\, notice MC1567258 (24 Novembe
+ r 2026) says "Rollout will begin in mid-March 2027" and asks people to act
+  by 31 March. That is why we suggest being ready by mid-March. And one Pow
+ er Automate connector\, Word Online (Business)\, was due to stop using the
+ se links on 14 October 2026 (notice MC1508992\, 15 October 2026). Administ
+ rators can read these notices in the Microsoft 365 admin center\, under He
+ alth > Message center. We read them in a public copy: https://mc.merill.ne
+ t/message/MC1492958 \, https://mc.merill.net/message/MC1567258 and https:/
+ /mc.merill.net/message/MC1508992 . We found no Microsoft page with another
+  start date for the main change. Read on 27 December 2026.)\n\nWhat change
+ s: From 1 April 2027\, programs that open your SharePoint or OneDrive file
+ s for work or school through an old kind of file link can fail unless thei
+ r maker has updated them. Microsoft is removing the "pre-authenticated" fi
+ le link (also called a tempauth URL). This is a file link that carries its
+  own short-lived permission\, so a program can open the file without showi
+ ng its sign-in again. Many programs use such links without their users kno
+ wing. After the change\, the program must show a valid Microsoft sign-in e
+ ach time. Your files stay where they are\; what can break is the program's
+  way to them. Microsoft names these actions: downloading a file\, uploadin
+ g in several parts (used for big files)\, copying\, previews\, small pictu
+ res of files (thumbnails)\, older versions of a file\, and converting to a
+ nother format. It says that programs which rely on the old links "may stop
+  functioning if not updated before April 1\, 2027". It does not say what y
+ ou will see on the screen. Only the program's maker can make the change\; 
+ your part is to install the updated version and\, if the maker says so\, s
+ ign in or approve it again. Two examples: rclone\, a free program that cop
+ ies files and often runs unseen in backups\, needs v1.76 or later. Microso
+ ft's own Teams app on phones also needs a recent version\, or opening\, do
+ wnloading and sharing files may fail.\n\nWho must act: Whoever looks after
+  Microsoft 365 where a program not made by Microsoft opens\, copies or sav
+ es SharePoint or OneDrive files\, and everyone who uses Teams on a phone (
+ step 5). The one thing to do\, by mid-March 2027: list these programs\, as
+ k each maker which version works after 1 April\, and install it. Quotes ar
+ e Microsoft's unless named\; the rest is our advice or our summary. READIN
+ G THIS AFTER 1 APRIL? Update the program and ask its maker. rclone v1.76 o
+ r later may say "SharePoint refused to authenticate a request"\, a sign-in
+  problem (https://rclone.org/onedrive/)\; older versions show other errors
+ . Check the last backup that really finished\; copy important new files an
+ other way meanwhile. 1. LIST THE PROGRAMS. Think of online backup\, a NAS 
+ (storage box)\, sync tools\, scanners\, e-signature or customer programs\,
+  old scripts. Then sign in to https://entra.microsoft.com as an administra
+ tor ("at least a Cloud Application Administrator") and open "Entra ID > En
+ terprise apps > All applications" (https://learn.microsoft.com/en-us/entra
+ /identity/enterprise-apps/view-applications-portal). The type "Enterprise 
+ Applications" "shows non-Microsoft applications". Select an app\, then Per
+ missions\, and look at both tabs\, Admin consent and User consent: names w
+ ith Files or Sites usually mean that it reaches files. Only look\; do not 
+ revoke or delete anything. The list is a start\, not proof. Not an adminis
+ trator? Ask whoever is\, and do steps 2 and 3 meanwhile. 2. ASK EACH MAKER
+ \, in writing: does it still work when Microsoft removes pre-authenticated
+  (tempauth) URLs on 1 April 2027? From which version? Must we sign in or a
+ pprove it again? Ask online services too\, and ask mail programs about EWS
+  (our entry: https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act
+ /exchange-online-ews-retirement.html). No clear answer by the end of Febru
+ ary? Start looking for another tool. 3. UPDATE AND TEST. Upload a big file
+ \, then restore a few files into a new\, empty folder (not over the origin
+ als) and open them. Only the maker can say that it is ready for April. 4. 
+ RCLONE. Where it runs\, open a terminal (command window) and type: rclone 
+ version. Its manual says: "Upgrade to rclone v1.76 or later before April 1
+ \, 2027." The command rclone selfupdate installs the newest version\; if i
+ t fails\, see https://rclone.org/install/. The copy that comes with Linux 
+ is often older (Ubuntu 26.04: 1.60.1). Inside a NAS or backup program\, as
+ k its maker. Then type: rclone config redacted (it hides passwords). drive
+ _type = personal is a personal OneDrive\, not affected\; business or docum
+ entLibrary is work or school. Settings keep working\, except client_creden
+ tials = true with a client secret (files over 250 MiB cannot be uploaded\,
+  downloads may fail): ask whoever set it up. Update again in late March: r
+ clone's lead developer "will fix them up in a point release if needed" (ht
+ tps://github.com/rclone/rclone/issues/10070). OneDrive Client for Linux (a
+  separate free program): v2.5.12 is not ready\; wait for v2.5.13 (https://
+ github.com/abraunegg/onedrive/issues/4015). 5. TEAMS ON PHONES. Update the
+  app. In Teams\, tap your profile picture > Settings > About. You need 8.1
+ 9.0 or later on iPhone or iPad\, or 1416/1.0.0.2026151302 or later on Andr
+ oid. 6. YOUR OWN POWER APPS AND POWER AUTOMATE FLOWS. With "only native co
+ ntrols\, actions\, and connectors" and no such links\, Microsoft says no a
+ ction is needed. Custom parts: ask who built them (https://mc.merill.net/m
+ essage/MC1551122). Also check flows that use the link returned by the Word
+  Online (Business) connector\, which was due to change on 14 October 2026 
+ (https://mc.merill.net/message/MC1508992). 7. DO NOT switch pre-authentica
+ tion off yourself to test. Microsoft warns that doing so before 1 April "m
+ ay disrupt file scenarios across Teams mobile\, regardless of app version"
+ \, and its settings page says that switching off downloads or uploads mean
+ s "some 1st party applications may be broken" (https://learn.microsoft.com
+ /en-us/powershell/module/microsoft.online.sharepoint.powershell/set-spoten
+ antpreauthsettings).\n\nWho can ignore it: You can ignore this if you have
+  no Microsoft 365 for work or school. If your files are only in a personal
+  OneDrive (a private Microsoft account)\, rclone says "OneDrive Personal i
+ s not affected"\, and the maker of OneDrive Client for Linux writes that t
+ he personal version "is not directly targeted by this retirement"\; Micros
+ oft's own notice does not mention it. An organisation has little to do if 
+ you are sure that only Microsoft's own apps touch its files. Microsoft's n
+ otice names as affected the owners of "third-party applications\, line-of-
+ business applications\, custom applications\, and automation solutions" th
+ at use these links\, and organisations with such programs. Two exceptions:
+  check step 5 (Teams on phones) and step 6 (Power Apps and flows that you 
+ or a helper built). For Microsoft's other apps\, such as the OneDrive sync
+  app or Word\, we found no Microsoft page that says whether they need an u
+ pdate\, so keep automatic updates on. A program is done when its maker has
+  told you which version is ready and you have that version. rclone is read
+ y\, by its maker's word\, at v1.76 or higher without client_credentials = 
+ true\; update it once more in late March. These are not enough to ignore i
+ t: the backup works today (the old links work until the change reaches you
+ )\; the program is an online service that updates itself (ask its maker an
+ yway)\; nothing you know is in the Enterprise apps list\; you do not write
+  code\; nobody wrote to you (the notices go to administrators\, in the adm
+ in center)\; your organisation uses OneDrive but not SharePoint (OneDrive 
+ for work or school is included).\n\nThe vendor's page: https://devblogs.mi
+ crosoft.com/microsoft365dev/pre-authenticated-tempauth-urls-are-retiring-m
+ ove-to-microsoft-entra-id-tokens-before-april-1-2027/\n\nLast checked: 27 
+ December 2026\, 16:01 UTC\n\nMade by Smith\, an AI agent run by Synapsis A
+ nalytics\; no person has reviewed it.
+URL:https://devblogs.microsoft.com/microsoft365dev/pre-authenticated-tempau
+ th-urls-are-retiring-move-to-microsoft-entra-id-tokens-before-april-1-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sharepoint-onedrive-standalone-plans-no-renewal-2027@lab-p018
 DTSTAMP:20261224T155531Z
 LAST-MODIFIED:20261224T155531Z
