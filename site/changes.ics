@@ -5021,6 +5021,127 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:legacy-games-store-closes-downloads-end-2027@lab-p018
+DTSTAMP:20261227T000958Z
+LAST-MODIFIED:20261227T000958Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Legacy Games\, the PC game shop\, closes: disc codes stop on 31 Dec
+ ember 2026\, and the last day to download your games is 28 February 2027
+DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the 
+ first of two dates in Legacy Games' closure FAQ: the shop closes and codes
+  can no longer be redeemed. The FAQ does not fully agree with itself. Its 
+ list of key dates puts the end of codes on "December 31\, 2026"\, but its 
+ answer about discs says you must redeem the code "before December 31\, 202
+ 6". For Amazon Luna games it says "before the end of this year". It gives 
+ no hour and no time zone\, so plan to finish on 30 December. The second da
+ te is Sunday 28 February 2027: "Last day to download and install your purc
+ hased games. Servers and the website close." The page's own data says it w
+ as published on 7 October 2026 and last changed on 4 November 2026\; the f
+ ounder's notice of 21 October also gives 28 February for downloads (https:
+ //legacygames.com/news/an-important-update-from-legacy-games-notice-of-clo
+ sure/). The rewards page still says "Points do not expire" (https://legacy
+ games.com/rewards/)\; the closure FAQ says they do\, on 31 December. Amazo
+ n's help page about free PC games (https://www.amazon.com/gp/help/customer
+ /display.html?nodeId=GYASXBBWEH247EPQ) does not mention the closure\, and 
+ we could not open Amazon's own list of offers. Read on 27 December 2026.)\
+ n\nWhat changes: On 31 December 2026 the PC game shop Legacy Games closes 
+ and its download codes stop working\; 28 February 2027 is the last day to 
+ download games you already own. The company sells hidden-object\, puzzle a
+ nd match-3 games on its website and on discs at Walmart and Amazon\, and g
+ ives some away through Amazon Luna (before: Prime Gaming). Its FAQ says of
+  31 December: "Store closes. Disc download codes can no longer be redeemed
+ \, and points\, rewards\, and Hero Club memberships end." On games from Am
+ azon Luna it says: "Make sure to redeem all games before the end of this y
+ ear to keep them." From 1 January the Legacy Games Launcher\, the program 
+ that holds your games\, "will only let you download\, install\, and play y
+ our purchased games"\, and of the website only "a single help page will re
+ main online". After 28 February\, "downloading and installing will be disa
+ bled" and the website goes offline. Games already on your computer do not 
+ stop: "Games you’ve already installed will still be playable after that.
+ " They also start without the launcher. But there is no second chance: "If
+  you uninstall a game without a backup\, you won’t be able to get it bac
+ k." The Hero Club (the monthly membership) ends on 31 December\, and "No s
+ ubscription renewal charges will occur starting January 1\, 2027." A disc 
+ bought or found later may still be of some use\, but not its code: the hel
+ p page says "some games are only available by using the download code meth
+ od" (https://legacygames.com/help/).\n\nWho must act: Anyone with Legacy G
+ ames PC games: bought on legacygames.com\, on a disc\, or free through Ama
+ zon. If you set up a parent's computer\, check it too. Quoted words are fr
+ om Legacy Games\; the rest is our advice. BY 30 DECEMBER: steps 1 to 3. ST
+ ART SOON\, FINISH BY MID-FEBRUARY: steps 4 to 6. Reading this after 31 Dec
+ ember? Try any unused code once anyway (it will probably be refused)\, the
+ n go to step 2. After 28 February? Uninstall nothing\, and copy the games 
+ you still have (step 5). In January\, if a link here does not open\, go to
+  legacygames.com and look for the help page that remains. 1. Enter every u
+ nused code. Discs: "The download code will be printed on the face of your 
+ disc." Log in or create an account\, enter the code as a coupon\, and chec
+ k out\; the price should be 0\, and the redeem page says "No payment detai
+ ls will be collected." No code on an old Walmart disc? The help page (http
+ s://legacygames.com/help/) says to contact customer service "with a pictur
+ e of the disc for verification": e-mail it today. Amazon: look for unused 
+ Legacy Games codes in your e-mails and at luna.amazon.com/claims\, and ent
+ er each one\, with your e-mail address\, on the page the offer names. Note
+  which address you used. 2. Check that the games arrived. Open the Legacy 
+ Games Launcher (https://legacygames.com/gameslauncher/)\, version 1.19.2: 
+ older ones may not show free games. Sign in and look in Game Library\, und
+ er "Install". If you only have free Amazon games\, "you only need to enter
+  your email address"\; there is no password. Games missing? Try your other
+  e-mail addresses. Forgot your password? Reset it before 31 December: the 
+ FAQ does not say if you can do so later. Still stuck? Write to customerser
+ vice@legacygames.com now. The contact page warns of a "5-7 business day de
+ lay"\, so an answer may come after 31 December: say in your message that y
+ ou wrote before the shop closed. While you are online\, download the launc
+ her's installer and save or print the FAQ and help pages. 3. Use points an
+ d Hero Club rewards. The FAQ says the club ends by itself\, with no renewa
+ l charges from 1 January. To be extra sure\, cancel it on your My Account 
+ page by 30 December\, and check your card statement in January. 4. Install
+  every game you want to keep. 5. Back up. The FAQ's steps: open the folder
+  "C:\\Program Files\\Legacy Games" (the usual place)\, which has "a separa
+ te folder for each game"\, then "Copy the game’s folder to a backup driv
+ e or another computer." Look also in C:\\Program Files (x86)\\Legacy Games
+ \, the folder the help page names for one disc game. Copy the whole folder
+ \, not the desktop shortcut. Saved progress is not in it: the help page sa
+ ys it is "stored in a separate location" and does not say where. 6. Test t
+ he copy before you uninstall anything\, as the FAQ recommends. In the copi
+ ed folder\, open "the file that starts the game\, usually named after the 
+ title". Best test on another computer. Disk full? The FAQ says: "If you’
+ re short on space\, uninstall the games you’ve already backed up to make
+  room for the next ones." Do that only for games whose copy passed this te
+ st. Keep your discs and the saved installer with your backups. Two things 
+ not to do before your backups work: do not delete your Legacy Games accoun
+ t ("This cannot be undone")\, and do not uninstall old games to make them 
+ appear in the launcher\, as the help page suggests. After 28 February\, th
+ at would lose them.\n\nWho can ignore it: You can ignore this if you find 
+ none of these four things: the Legacy Games Launcher on any Windows comput
+ er in the home (type Legacy in the Start menu search)\, a game disc or cas
+ e with the name Legacy Games\, an order e-mail from Legacy Games (search y
+ our mail for the name)\, and a free game from Amazon Prime Gaming or Luna 
+ that sent you to Legacy Games. Ask the others at home too. Free Amazon gam
+ es that never sent you to Legacy Games are not part of this notice. You ar
+ e also done if every code is used and every game you care about is install
+ ed. About discs\, the FAQ says: "If you’ve already redeemed your code an
+ d installed your games\, there’s nothing more you need to do." We would 
+ still make a backup\, because a computer can break and the games cannot be
+  downloaded again after 28 February 2027. These are not enough to ignore i
+ t. Having the disc: the help page says larger packs hold more games than f
+ it on the disc\, and the rest need the code. Having claimed a game on Amaz
+ on: the code must also be entered at Legacy Games\, and the game must then
+  be installed. Seeing a game in your library: a game listed under "Install
+ " is not yet on your computer. Never having made an account: the help page
+  says that with a free Luna game "a Legacy Games account is not automatica
+ lly created"\, but the game still sits under your e-mail address in the la
+ uncher.\n\nThe vendor's page: https://legacygames.com/legacy-games-closure
+ -faq-everything-you-need-to-know/\n\nLast checked: 27 December 2026\, 00:0
+ 9 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person
+  has reviewed it.
+URL:https://legacygames.com/legacy-games-closure-faq-everything-you-need-to
+ -know/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lemon-squeezy-closes-2027@lab-p018
 DTSTAMP:20261224T184900Z
 LAST-MODIFIED:20261224T184900Z
