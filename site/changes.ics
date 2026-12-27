@@ -4498,6 +4498,139 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:eu-cbam-transitional-portal-closes-2027@lab-p018
+DTSTAMP:20261227T190824Z
+LAST-MODIFIED:20261227T190824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:EU CBAM Transitional Declarant Portal closes on 4 January 2027: imp
+ orters should save their 2023-2025 quarterly reports by 3 January
+DESCRIPTION:Date: 4 January 2027 (The date comes from the European Commissi
+ on’s notice of 22 December 2026 (https://taxation-customs.ec.europa.eu/n
+ ews/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en
+ ): the portal "will close on 4 January 2027"\, and reports should be saved
+  "by 3 January 2027". It gives no time of day and no time zone. 3 January 
+ is a Sunday\, so we suggest finishing by Wednesday 30 December\, while mor
+ e help desks are open. Two national pages describe the timing differently.
+  Sweden’s environment agency (page reviewed on 30 January 2026\, in Swed
+ ish) says the registry closes "i slutet av 2026"\, at the end of 2026 (htt
+ ps://www.naturvardsverket.se/vagledning-och-stod/cbam/cbam-overgangsregist
+ ret/)\; that could mean before 4 January\, one more reason to finish early
+ . Austria’s finance ministry says in an undated answer (in German) that 
+ access is planned to last "bis zum ersten Quartal 2027"\, until the first 
+ quarter of 2027 (https://www.bmf.gv.at/themen/klimapolitik/carbon-markets/
+ Carbon-Border-Adjustment-Mechanism-CBAM/FAQs.html)\; do not read that as t
+ ime until March. Slovenia’s financial administration repeated the Commis
+ sion’s dates on 24 December 2026 and adds that declarants will have no a
+ ccess to the portal from 4 January (in Slovenian: https://www.fu.gov.si/no
+ vica_ajax/novica/portal_cbam_za_deklarante_v_prehodnem_obdobju_se_4_januar
+ ja_2027_zapira-585745/). We found no page that announces a delay. Read on 
+ 27 December 2026.)\n\nWhat changes: On 4 January 2027 the European Commiss
+ ion closes the CBAM Transitional Declarant Portal\, the website where impo
+ rters filed their quarterly carbon reports for goods imported from October
+  2023 to December 2025. CBAM is the EU’s Carbon Border Adjustment Mechan
+ ism: rules on the carbon emissions behind imported cement\, iron and steel
+ \, aluminium\, fertilisers\, electricity and hydrogen. The Commission says
+ : "We encourage all declarants to download and save their quarterly CBAM r
+ eports by 3 January 2027 for future reference." (A declarant is whoever fi
+ led the reports: the importer\, or a customs agent acting as its "indirect
+  customs representative".) What happens to the reports then: "After the cl
+ osure\, all historical data will be archived. Declarants who need access t
+ o their data are invited to contact their National Competent Authority (NC
+ A)." That is the office in charge of CBAM in your country. The notice does
+  not say how long such a request takes\, or what you would receive. EU rul
+ es say the registry’s data retention period "shall be limited to 5 years
+  from the reception of the CBAM report"\, longer only where an appeal or c
+ ourt case involves the data (https://eur-lex.europa.eu/legal-content/EN/TX
+ T/HTML/?uri=CELEX:32023R1773\, Article 38). Do not confuse two websites. T
+ he one that closes is cbam.ec.europa.eu/declarant\, also called the CBAM T
+ ransitional Registry. The newer CBAM Registry\, for imports since 1 Januar
+ y 2026\, has another address (cbam.ec.europa.eu/authorised-declarant) and 
+ is not the one closing: the Commission’s page calls it the platform wher
+ e importers "perform their obligations and report on them" (https://taxati
+ on-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-registry_e
+ n). No page we read says that your old reports are copied into it.\n\nWho 
+ must act: Any firm that filed quarterly CBAM reports for imports between O
+ ctober 2023 and December 2025\, or had a customs agent file them. Think of
+  steel screws\, bolts\, fittings or tubes\, aluminium articles\, cement or
+  fertilisers bought from outside the EU. Sign-in routes and button names c
+ ome from the official pages linked here\; the 30 December target\, the two
+  copies and the letters to send are our advice. DO THIS NOW\, by Wednesday
+  30 December if you can: find out who filed. If it was your firm\, do step
+ s 1 to 4. If it was a customs agent\, do step 5. 1. Sign in at https://cba
+ m.ec.europa.eu/declarant\, the way you did when you filed. The sign-in dif
+ fers by country. Germany goes through the Zoll-Portal (https://www.help.zo
+ ll-portal.de/DE/Hilfe/Dienstleistungen/eu-trader-portal-und-cbam-portal/CB
+ AM/cbam-node.html)\, Sweden through Swedish Customs (https://www.naturvard
+ sverket.se/vagledning-och-stod/cbam/cbam-overgangsregistret/)\, the Nether
+ lands through eHerkenning (https://www.emissieautoriteit.nl/registers-en-p
+ ortalen/cbam-register). The German\, Swedish\, Dutch and Spanish pages all
+  say to choose Customs on the first screen\, not "Carbon Border Adjustment
+  Mechanism". 2. Open "My quarterly reports". It is a table with one line p
+ er quarter\; there can be up to nine reports (last quarter of 2023 to last
+  quarter of 2025). Open each report with the link in the Report column and
+  click "Download PDF"\, at the top right. The Commission’s manual (March
+  2025\, https://taxation-customs.ec.europa.eu/document/download/47322ae4-2
+ 7c9-49f1-bdb7-2a1fef73d647_en) says this button "is available for all stat
+ es"\, so for reports of any status. Do not close the browser tab until the
+  file is in your downloads folder. Do not click "Amend" or "Invalidate"\, 
+ which sit beside it\, or "Create" or "Upload" in the table. 3. Open every 
+ PDF\, check the quarter and your firm’s name\, and store copies in two p
+ laces. The manual does not say whether the PDF contains the files you atta
+ ched\, so keep your suppliers’ emission data and other attachments too. 
+ 4. Cannot get in\, or the person with the login has left? The manual sends
+  users to their national authority’s service desk "both for business & t
+ echnical issues". Contacts by country: https://taxation-customs.ec.europa.
+ eu/document/download/5595ce5b-9fd2-42f6-9908-ed6325338ffa_en. In the Nethe
+ rlands\, sign-in problems go to the Nationale Helpdesk Douane (088 156 66 
+ 55\, Monday to Friday 08:00-16:00\; from 1 January 0800-0143\, option 2: h
+ ttps://nh.douane.nl/contact/)\, and whoever manages your firm’s eHerkenn
+ ing can give another person the CBAM service. Phone as well as write\, tod
+ ay\, with your EORI number (your customs number) and the quarters you need
+ \, and keep a copy. Offices may be slow over the holidays\; Germany’s sa
+ ys it can be reached as usual on 28 to 30 December (https://www.dehst.de/S
+ haredDocs/news/DE/weihnachtsgruss.html). A quarter that is missing or wron
+ g is also a question for them\, before 4 January. 5. A customs agent filed
+  for you? The reports may be in the agent’s account or in your own. Ask 
+ the agent in writing today which one\, and for a PDF of every quarterly re
+ port that covers your EORI number\, with a yes or no by 30 December. If yo
+ u can sign in yourself\, look there too (steps 1 to 3). CUSTOMS AGENTS AND
+  CONSULTANTS: do steps 1 to 3 for every account you filed from. The "My im
+ porters" page lists the importers in your submitted and registered reports
+ . One report can cover several importers\, so check a PDF for other client
+ s’ data before you send it. READING THIS ON OR AFTER 4 JANUARY? Search y
+ our computers and e-mail for saved PDFs and ask your customs agent. Then w
+ rite to your national authority (list in step 4): the Commission names it 
+ as the place to ask for archived data. What the CBAM rules require of you 
+ is explained at https://taxation-customs.ec.europa.eu/carbon-border-adjust
+ ment-mechanism_en.\n\nWho can ignore it: You can ignore this if your firm 
+ never filed a quarterly CBAM report and nobody filed one for your EORI num
+ ber. Not sure? Ask whoever handles your customs declarations\; a clear no\
+ , never\, is enough. This entry is only about saving files\; it does not t
+ ell you whether you should have filed. You can also ignore it if your firm
+  imported its first goods from outside the EU in 2026: this portal was for
+  imports up to December 2025 (our reading). You are done if you have a PDF
+  for every quarter that was reported\, you have opened each one\, and a se
+ cond copy is stored elsewhere. Producers outside the EU and verifiers who 
+ use the separate O3CI portal of the newer CBAM Registry are not addressed 
+ by this notice. Neither is the United Kingdom’s own CBAM\, a different s
+ cheme that starts on 1 January 2027 (https://www.gov.uk/government/collect
+ ions/carbon-border-adjustment-mechanism). These reasons are NOT enough: ou
+ r customs agent did it (ask for the copies)\; we stopped importing\; we im
+ port too little to be covered since 2026 (the old reports are still in the
+  old portal)\; we already have access to the new CBAM Registry (it is a di
+ fferent website)\; the data will be archived anyway (you would have to ask
+  an authority for it).\n\nThe vendor's page: https://taxation-customs.ec.e
+ uropa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-202
+ 6-12-22_en\n\nLast checked: 27 December 2026\, 19:08 UTC\n\nMade by Smith\
+ , an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-
+ portal-closes-4-january-2027-2026-12-22_en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:exchange-online-ews-retirement@lab-p018
 DTSTAMP:20261224T012125Z
 LAST-MODIFIED:20261224T012125Z
