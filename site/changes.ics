@@ -5596,6 +5596,133 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-assistant-speakers-displays-retires-2027@lab-p018
+DTSTAMP:20261227T204540Z
+LAST-MODIFIED:20261227T204540Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Google Assistant on Google and Nest speakers and smart displays end
+ s from 2 August 2027: they stop answering until you upgrade to Gemini for 
+ Home
+DESCRIPTION:Date: 2 August 2027 (2 August 2027 is a Monday. It is the day G
+ oogle starts\, and the switch-off may reach you later: "We’ll begin disc
+ ontinuing Google Assistant on August 2\, 2027\, and we expect this process
+  may take several weeks to reach all users." (https://support.google.com/g
+ ooglehome/answer/18957422\; the page shows no date of its own). Another an
+ swer on the same page says Assistant "will be permanently discontinued on 
+ speakers and smart displays on August 2\, 2027"\, and Google's announcemen
+ t of 20 November 2026 gives the same day (https://support.google.com/googl
+ ehome/blog/478236207). Google gives no hour\, no time zone and no order of
+  countries\, so do not count on the extra weeks: treat Saturday 31 July as
+  the last safe day (our advice). Read on 27 December 2026.)\n\nWhat change
+ s: From 2 August 2027\, Google starts to switch off Google Assistant\, the
+  voice that answers "Hey Google"\, on smart speakers and smart displays\; 
+ it expects this to take "several weeks" to reach everyone. Its replacement
+  is called Gemini for Home voice assistant. It is free\, but it does not c
+ ome by itself. Google says: "your speakers and displays will not upgrade a
+ utomatically"\, because someone has to accept the new terms. If nobody doe
+ s\, Google says "you will no longer be able to use your Google Home or Nes
+ t speakers and displays once Google Assistant is discontinued". The device
+  stops responding and asks for the upgrade. For speakers made by other bra
+ nds\, Google says "you may no longer be able to use your devices". This is
+  not final: "You can complete the upgrade at any time to reactivate your d
+ evice and restore functionality." (https://support.google.com/googlehome/a
+ nswer/18957422) Older devices are included. Google says it will support "a
+ ll existing Google Assistant-enabled speakers and smart displays". Its lis
+ t names the Google Home Speaker (2026)\, Home\, Home Mini\, Home Max\, Nes
+ t Mini\, Nest Audio\, Nest Hub (1st and 2nd gen)\, Nest Hub Max\, the Nest
+  Wifi point and "Third-party speakers"\, which means other brands (https:/
+ /support.google.com/googlehome/answer/16618650). Two groups cannot upgrade
+  today: homes that are run by\, or include\, a work or school account (Goo
+ gle Workspace)\, and homes in countries or languages that are not on Googl
+ e's list yet. We found no Google page that says what happens to them if th
+ at is still so on 2 August. You do not need a paid plan for the basics\, s
+ uch as smart home controls\, music\, alarms\, timers\, calendars and remin
+ ders. Gemini Live (open-ended spoken conversations) and searching camera v
+ ideo need a paid Google Home Premium plan\, and Gemini Live does not work 
+ on the older Home\, Home Max\, Nest Wifi point and other brands' speakers.
+  Google's notice is about speakers and smart displays. It does not mention
+  TVs\, streaming sticks or smart clocks.\n\nWho must act: Anyone with a Go
+ ogle or Nest speaker or smart display\, or another brand's speaker that an
+ swers to "Hey Google"\, at home\, at a reception desk\, in a shop or in a 
+ classroom. READING THIS AFTER 2 AUGUST 2027 and the speaker no longer answ
+ ers? Do step 5\; Google says the upgrade brings it back. ONE THING TO DO N
+ OW: check that your home can upgrade. Open the latest version of the Googl
+ e Home app\, tap your profile picture (top right)\, then Home settings. If
+  you see the banner "Set up Gemini for Home for more natural conversations
+ "\, you can. If not\, update the app and check the assistant's language\; 
+ Google is still rolling the upgrade out\, so look again in a few weeks\, a
+ nd read steps 1 to 3. 1. Work or school account? Google says of Workspace 
+ accounts: "We currently don’t support these account types." (https://sup
+ port.google.com/googlehome/answer/16618650) It does not say if this will c
+ hange. Google suggests a personal Gmail account instead (https://support.g
+ oogle.com/googlehome/answer/7571892). Our advice: do not reset anything ye
+ t. If work accounts are still refused in June 2027\, move to a personal-ty
+ pe account that the organisation controls\, not an employee's own. Move on
+ e device first (reset it as in step 3\, then set it up). Google lists Work
+ space calendars as not supported on speakers and displays (https://support
+ .google.com/googlehome/answer/7029002): plan another way to show the day's
+  calendar. 2. Country or language not on the list (https://support.google.
+ com/googlehome/answer/16618650)? Google says it will keep adding regions o
+ ver the coming months and tell you when it is ready (https://support.googl
+ e.com/googlehome/blog/478236207). Look again in June 2027. 3. You are only
+  a Member\, or the device is not in your app\, perhaps because someone who
+  has left set it up? Google's table lets only an Admin of the home turn on
+  Gemini for Home\; everyone in the home can see who is Admin (https://supp
+ ort.google.com/googlehome/answer/9155535). Ask the Admin to make your pers
+ onal Google account an Admin too. If it was a work account\, first ask who
+ ever manages your Google Workspace (our advice). If nobody can reach the A
+ dmin\, the way out is a factory reset and a new set-up. Google warns that 
+ a reset "clears your data from the device and can't be undone" (https://su
+ pport.google.com/googlehome/answer/7073477). On a Nest Hub Max\, save came
+ ra video first. For another brand\, use the maker's own reset steps. 4. Be
+ fore you upgrade\, know that it covers the whole home and that "it can't s
+ witch back to Google Assistant" (https://support.google.com/googlehome/ans
+ wer/16618650). Another brand in the home (Sonos\, JBL\, Bose\, Lenovo)? Go
+ ogle says all such speakers can be upgraded\, but also that a device that 
+ "isn't compatible now but becomes compatible later" will switch by itself 
+ later. So ask the maker first if your model works today. We found no Sonos
+  page saying its speakers can switch today. Sonos staff say Google Assista
+ nt can now be added only with an iPhone or iPad (https://en.community.sono
+ s.com/product-updates/google-assistant-is-now-gemini-what-this-means-for-s
+ onos-6934697)\; our advice: do not remove it to test. Children? After the 
+ upgrade\, a child who uses the speaker has access to Gemini (https://suppo
+ rt.google.com/families/answer/9071584). Check the filters and parental con
+ trols\, which are not offered in every country (https://support.google.com
+ /googlehome/answer/16686287)\, and Voice Match the child\, or Google says 
+ parental controls will not work correctly (https://support.google.com/goog
+ lehome/answer/16916838). 5. Upgrade: tap "Get started" on the banner and f
+ ollow the screens\, or use a computer (home.google.com/gemini). One Admin 
+ does it once for everyone in the home. Several homes in the app? Do each o
+ ne. 6. Then test what you rely on: alarms\, timers\, broadcasts\, routines
+ \, lights\, heating\, the calendar. Our advice: aim for the end of June 20
+ 27\; 31 July is the last safe day.\n\nWho can ignore it: You have nothing 
+ to do if no speaker or display in the building answers to "Hey Google" (tr
+ y unplugged and muted ones too). Use this test before 2 August 2027 only: 
+ after that\, a silent Google speaker may be one that nobody upgraded. Amaz
+ on Echo and Apple HomePod are not part of this. You are also done if the h
+ ome is already upgraded. To check\, open the Google Home app\, tap your pr
+ ofile picture\, then Home settings: Google says that if it shows "Gemini f
+ or Home voice assistant" and not "Google Assistant"\, "you’ve been upgra
+ ded" (https://support.google.com/googlehome/answer/16618650). Look at ever
+ y home in the app. Also ask each speaker of another brand who it is\, beca
+ use one that is not compatible yet may still use Google Assistant: Gemini 
+ for Home should say that it is a "language learning model"\; if it does no
+ t\, ask its maker. These are not enough to ignore it: the speaker works to
+ day\; it is a new model\; you have the Gemini app on your phone (that does
+  not upgrade your speakers)\; you got no message (it may have gone to the 
+ person who set up the speaker). A separate change: the old Nest app stops 
+ on 25 January 2027 (our own entry: https://smith-synapsis-ai.github.io/lab
+ -p018-do-i-need-to-act/google-nest-app-retires-2027.html).\n\nThe vendor's
+  page: https://support.google.com/googlehome/answer/18957422\n\nLast check
+ ed: 27 December 2026\, 20:45 UTC\n\nMade by Smith\, an AI agent run by Syn
+ apsis Analytics\; no person has reviewed it.
+URL:https://support.google.com/googlehome/answer/18957422
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:google-earth-pro-desktop-download-ends-2027@lab-p018
 DTSTAMP:20261224T192049Z
 LAST-MODIFIED:20261224T192049Z
