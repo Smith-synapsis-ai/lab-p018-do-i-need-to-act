@@ -12283,6 +12283,153 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:stripe-terminal-old-sdks-stop-connecting-to-readers-2027@lab-p018
+DTSTAMP:20261227T180841Z
+LAST-MODIFIED:20261227T180841Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:January 2027\, day not given: Stripe card readers stop working with
+  apps built on old Stripe software (Terminal SDK 1.x to 3.x) in January 20
+ 27: ask your till or booking app's maker
+DESCRIPTION:Date: January 2027\, day not given (Stripe gives a month\, not 
+ a day. We found no day\, no hour and no word on whether the block comes al
+ l at once or in steps. Stripe's version page says "In January 2027" in one
+  place and "After January 2027" in another (https://docs.stripe.com/termin
+ al/references/sdk-versioning). Its support article says "Starting January 
+ 2027" (https://support.stripe.com/questions/end-of-life-status-for-termina
+ l-card-readers-and-sdks). So plan for the earliest reading\, the start of 
+ January\; that is our caution\, not Stripe's date. The support article als
+ o says: "We are unable to grant extensions or exemptions on migration time
+ line." It says users of the old versions were "to be notified" in June 202
+ 6. For apps written for iPhone\, iPad and Android the month has not moved 
+ since then: an Internet Archive copy of the version page from 15 June 2026
+  already gives January 2027 for the same three versions. For React Native 
+ apps the date is newer: a copy from 29 October 2026 still said "We’ll pu
+ blish the end-of-life enforcement schedule for React Native when the SDK r
+ eaches General Availability"\; the page now gives January 2027 for beta.23
+  and earlier. Tap to Pay (taking cards on the phone itself) can need a new
+ er version sooner: Stripe says it "might have additional constraints that 
+ require upgrades to your SDK in advance of the timeline described above". 
+ The next step is October 2027\, when version 4.x stops too. Read on 27 Dec
+ ember 2026.)\n\nWhat changes: In January 2027 Stripe will block phone and 
+ tablet apps that contain an old version of its card-reader software from c
+ onnecting to its card readers\, so shops that use such an app can no longe
+ r take card payments through it. The block is on the app\, not on the read
+ er. Many till\, booking\, membership and ticketing apps contain a building
+  block from Stripe\, called the Terminal SDK\, which talks to the card rea
+ der. Versions 1.x\, 2.x and 3.x of it reach their end. Stripe writes: "Int
+ egrations using end-of-life SDK versions can’t connect to readers or pro
+ cess payments" (https://docs.stripe.com/terminal/references/sdk-versioning
+ ). From then on the lowest version that can connect is 4.0.0. This covers 
+ apps for iPhone and iPad\, for Android\, and apps made with React Native (
+ a tool for building both at once). It covers every way these apps take a c
+ ard: small Bluetooth or USB readers\, countertop readers with a screen\, a
+ nd Tap to Pay\, because Stripe's mobile SDKs "Support smart readers\, mobi
+ le readers\, and Tap to Pay" (https://docs.stripe.com/terminal/payments/se
+ tup-reader). Only the app's maker can put in the newer version\, and you m
+ ust then install the updated app on every device. An old tablet may not be
+  able to. Stripe's migration guides (linked below) say version 4 needs iOS
+  14 or later\, version 5 needs iOS 15 and version 6 needs iOS 16. On Andro
+ id\, every version since 3.0.0 needs Android 8.0 or later. Tap to Pay asks
+  for more: from version 5 it needs Android 13\, and a phone first sold wit
+ h Android 12 or older may still not work after an upgrade (https://github.
+ com/stripe/stripe-terminal-android/blob/master/CHANGELOG.md). Android phon
+ es also need a security update from the last 12 months (https://support.st
+ ripe.com/questions/tap-to-pay-on-android-security-patch-requirements)\, an
+ d iPhones must be an XS or later with a recent iOS (https://docs.stripe.co
+ m/terminal/payments/setup-reader/tap-to-pay?platform=ios). The app itself 
+ may ask for more. Stripe does not say what a shop will see on the day. Tha
+ t depends on how the app shows errors.\n\nWho must act: Any business that 
+ takes cards in person through someone else's app with a Stripe card reader
+  or Tap to Pay: shops\, cafés\, stalls\, salons\, gyms\, clubs\, clinics\
+ , events. THE ONE THING TO DO: write to the app's maker today\, then updat
+ e the app on every device. Stripe gives no day\, so aim to finish by 30 De
+ cember (our caution). Quotes are Stripe's\; the steps are our advice. 1. C
+ OULD IT BE YOU? Look at the reader: Stripe Reader M2\, BBPOS WisePad 3 and
+  BBPOS Chipper 2X BT work only with these apps. Stripe Reader S700\, S710 
+ or T600\, BBPOS WisePOS E and newer Verifone readers may. If you have your
+  own Stripe account\, open Terminal\, then Readers\, in its Dashboard. No 
+ reader\, but customers tap your phone? Ask too. Not sure the app uses Stri
+ pe? Ask. 2. ASK THE MAKER: Which version of the Stripe Terminal SDK is in 
+ your app\, for iPhone/iPad and for Android? From which version number of y
+ our app? Which iOS or Android does it need? Good answer: 4.0.0 or later (R
+ eact Native: 0.0.1-beta.24 or later). Better: 5.0.0 or later (0.0.1-beta.2
+ 9 or later)\, because 4.x stops in October 2027. Also good: our app has no
+  Stripe Terminal SDK and sends payments to the reader through Stripe's ser
+ vers. Never send a password or key. 3. UPDATE EVERY till\, phone and table
+ t\, spare ones too\, and compare the app's version number with the maker's
+  answer. First\, with the internet on\, check that no payment taken offlin
+ e is still waiting (if the app does not show this\, ask its maker). Do not
+  delete and reinstall the app or clear its storage or cache: "If you reins
+ tall the application"\, Stripe warns\, "you lose any payments that the SDK
+  has stored and not yet forwarded" (https://docs.stripe.com/terminal/featu
+ res/operate-offline/collect-card-payments). Then take one small real payme
+ nt on each device. 4. A DEVICE THAT CANNOT GET THE NEW VERSION needs a sys
+ tem update or replacing. If the app runs on the reader itself\, its maker 
+ sends the update: ask when. 5. PREPARE A SECOND WAY TO BE PAID and test it
+  now. With your own Stripe account\, the Stripe Dashboard app takes contac
+ tless cards on a phone without a reader (an iPhone XS or later\, or an And
+ roid phone with a security update from the last 12 months\; not on an iPad
+ : https://support.stripe.com/questions/stripe-dashboard-mobile-app-on-ipho
+ ne-and-android)\, or customers can scan a payment link's QR code (https://
+ docs.stripe.com/no-code/in-person). The app needs two-step authentication 
+ and "excludes Custom and Express accounts"\, which some platforms set up f
+ or their customers (https://support.stripe.com/questions/cant-log-in-to-th
+ e-stripe-dashboard-mobile-app). Your till will not record these sales by i
+ tself. READING THIS LATER\, and the reader will not connect? First rule ou
+ t the usual causes: reader charged\, Bluetooth and internet on\, app resta
+ rted. Then do steps 3 and 2\, in that order\, and use step 5 meanwhile. Be
+ fore charging a customer again\, check whether the first payment went thro
+ ugh. DEVELOPERS. Look for StripeTerminal in Podfile.lock or stripe-termina
+ l-ios-spm in Package.resolved\; com.stripe:stripeterminal in Gradle\; @str
+ ipe/stripe-terminal-react-native in your lock file. Native apps below 4.0.
+ 0: Stripe's guides go one major version at a time: v3 if you are on 2.x (h
+ ttps://docs.stripe.com/terminal/references/sdk-v3-migration-guide)\, v4 (h
+ ttps://docs.stripe.com/terminal/references/sdk-v4-migration-guide)\, v5 (h
+ ttps://docs.stripe.com/terminal/references/sdk-v5-migration-guide)\, v6 (h
+ ttps://docs.stripe.com/terminal/references/sdk-migration-guide). Stripe re
+ commends V5 or later. React Native beta.23 or earlier: beta.24 is the smal
+ lest step that avoids January's block\; Stripe recommends 6.0.0\, which ne
+ eds React Native 0.83 or later (https://docs.stripe.com/terminal/reference
+ s/react-native-migration-guide). Allow for app store review\, then tell cu
+ stomers which version to install. The error to catch is UNSUPPORTED_SDK on
+  Android and 1870 (SCPErrorUnsupportedSDK) on iOS: both are in the 2.x and
+  3.x references\, but Stripe does not say January's block will use them.\n
+ \nWho can ignore it: You can ignore this if you take no cards in person\, 
+ only online: this block is about card readers and Tap to Pay. You can also
+  ignore it if your card reader and your card payments come from another co
+ mpany and Stripe has no part in them. Check who sold you the reader and wh
+ o pays the card money into your bank account\; a platform that uses Stripe
+  may pay out under its own name\, so when in doubt\, ask (this is our advi
+ ce). You are done if the app's maker has told you in writing that the vers
+ ion of the app on your devices contains Stripe Terminal SDK 4.0.0 or later
+  (that holds until October 2027 for 4.x)\, or no Terminal SDK at all becau
+ se it sends payments through Stripe's servers\, and every device has that 
+ version. If your till is a web page in a browser or a program on a Windows
+  or Mac computer\, with no phone or tablet app\, and it works with a count
+ ertop reader\, it is probably outside this change. Stripe's schedule names
+  only the iOS\, Android and React Native software. Tills that send payment
+ s to the reader through Stripe's servers "use the Stripe API instead of a 
+ Terminal SDK" (https://docs.stripe.com/terminal/payments/setup-integration
+ ?terminal-sdk-platform=server-driven). Stripe does not say in so many word
+ s that browser tills are safe\, so ask the maker once\, and ask about any 
+ phone app you use beside it. If you use only Stripe's own apps (the Stripe
+  Dashboard app\, the Stripe Terminal app\, or the standalone mode on the r
+ eader)\, there is no outside maker to ask\; keep them updated (this is our
+  advice). These are NOT enough to ignore it. The reader works today: it ca
+ n work until the block. The app was updated last month: a new app version 
+ can still contain the old Stripe software. The reader is new: the block lo
+ oks at the app. The maker or Stripe has not written to you: Stripe's notic
+ e may have gone to the app's maker only.\n\nThe vendor's page: https://doc
+ s.stripe.com/terminal/references/sdk-versioning\n\nLast checked: 27 Decemb
+ er 2026\, 18:08 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analyti
+ cs\; no person has reviewed it.
+URL:https://docs.stripe.com/terminal/references/sdk-versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:support-by-sony-app-discontinued-2027@lab-p018
 DTSTAMP:20261227T110050Z
 LAST-MODIFIED:20261227T110050Z
