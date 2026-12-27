@@ -15209,6 +15209,141 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:windows-third-party-printer-drivers-end-of-servicing-2027@lab-p018
+DTSTAMP:20261227T210307Z
+LAST-MODIFIED:20261227T210307Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Microsoft plans to end all but security updates for printer makers'
+  Windows drivers on 1 July 2027\; the drivers you have can still be instal
+ led
+DESCRIPTION:Date: 1 July 2027 (Microsoft's plan for printer drivers gives "
+ July 1\, 2027" for this step. It gives no time of day and no time zone. Th
+ e page shows "Last updated on" 2025-05-09\; its German\, Spanish\, French 
+ and Japanese versions give the same day. The timeline was adjusted once th
+ at we can see\, in May 2025\, and this step did not move then: a copy in t
+ he Internet Archive from April 2025 already shows 07/01/2027. What moved w
+ as the first step (no new printer drivers on Windows Update)\, from 1 July
+  2025 to 15 January 2026. The first version of the plan\, from September 2
+ 023\, gave only the year 2027. Older copies also said "Dates are subject t
+ o change"\; the current page no longer has that line\, but the date could 
+ still move. We found no Microsoft page with another date. Windows protecte
+ d print mode (step 6) is a separate matter: Microsoft says it will be on b
+ y default "at a future date" and gives no year (https://learn.microsoft.co
+ m/en-us/windows/modern-print/windows-protected-print-mode/windows-protecte
+ d-mode-faq)\, while the printer maker Lexmark writes that it is "disabled 
+ by default until 2027" (https://support.lexmark.com/en_us/drivers-download
+ s/microsoft-windows-protected-print-mode.html). Read on 27 December 2026.)
+ \n\nWhat changes: From 1 July 2027\, Microsoft plans to allow only securit
+ y-related updates to printer makers' own drivers on Windows 11\, Windows S
+ erver 2025 and later versions. A driver is the software that lets Windows 
+ use a printer\; Microsoft calls the makers' ones "third-party" drivers. It
+ s plan says: "Except for security-related fixes\, third-party printer driv
+ er updates will no longer be allowed." This is not a day when printers sto
+ p. The same page says that "Existing printer drivers can be installed on W
+ indows PCs\, even after the end of servicing"\, from Windows Update or wit
+ h the maker's own installation package\, and that "There are no plans to d
+ isable print features specifically related to the legacy printer driver pl
+ atform." What you may lose is slower to notice: as we read it\, a driver f
+ ault that has nothing to do with security may stay unrepaired after that d
+ ay. Microsoft also says Windows "will continue to allow vendor-supplied pr
+ inter drivers to be installed via separate installation packages"\, but do
+ es not say whether makers can still offer newer versions that way. Two ear
+ lier steps are easier to notice. First\, the plan stopped new printer driv
+ ers on Windows Update from 15 January 2026\, with exceptions case by case.
+  Second\, since summer 2026 Windows 11 prefers its own built-in driver whe
+ n you add a printer that supports it. Microsoft's notes for the June 2026 
+ update say: "New printer installations use Internet Printing Protocol (IPP
+ ) by default when supported" (https://support.microsoft.com/kb/5095093). T
+ hat change reached PCs in stages\, and Microsoft says the setting for it w
+ orks "without affecting existing devices". The built-in driver\, named Mic
+ rosoft IPP Class Driver\, may offer less. The printer maker Brother says t
+ hat drivers of this kind "offer only basic functionality" (https://downloa
+ d.brother.com/welcome/doc101882/psa_eng_ug_0.pdf)\, so choices such as two
+ -sided printing may be missing. To add such features back\, a maker can of
+ fer a Print Support App\, a small program from the Microsoft Store\; Micro
+ soft says Windows fetches it by itself for supported printers (https://tec
+ hcommunity.microsoft.com/blog/windows-itpro-blog/building-a-modern-secure-
+ and-seamless-print-experience-for-windows/4499051).\n\nWho must act: Most 
+ people with a working printer need to do nothing. Act if you use Windows 1
+ 1 and one of these is true: you set up new PCs and count on Windows to fin
+ d the printer driver\; you need more than plain printing (stapling\, bookl
+ ets\, PIN printing\, department codes\, scanning\, labels\, receipts\, lar
+ ge plans)\; your printer is not Mopria certified (step 5)\; or a Windows S
+ erver 2025 shares your printers. The steps are our advice\; words in quota
+ tion marks come from the pages named. The one thing to do before 1 July 20
+ 27: save the maker's full driver package for every printer (step 2). If yo
+ u read this later\, still do it: Microsoft says existing drivers can be in
+ stalled after that day. If an IT person looks after your PCs\, send them t
+ his page and change nothing yourself. 1. List each printer: maker\, exact 
+ model\, and the features you use. 2. On the maker's own website\, open Sup
+ port or Drivers\, enter the model\, choose Windows 11 and download the ful
+ l package. Keep it in a shared folder that is backed up. Look for a newer 
+ version in June 2027. On some PCs with an Arm processor (for example Copil
+ ot+ PCs) these installers do not work\; Microsoft says to use "Add device"
+  in Settings instead (https://support.microsoft.com/en-us/windows/hardware
+ /printer/download-and-install-the-latest-printer-drivers). 3. See which dr
+ iver each PC uses: Settings > Bluetooth & devices > Printers & scanners > 
+ your printer > Printer properties > Advanced tab > "Driver" (steps from Br
+ other's guide: https://download.brother.com/welcome/doc101882/psa_eng_ug_0
+ .pdf). "Microsoft IPP Class Driver" is the built-in one. Another name usua
+ lly means the maker's driver. 4. Test the built-in driver on a new or spar
+ e PC. Do not remove a printer that works to try this: when you add it agai
+ n\, Windows may choose the other driver. Add the printer\, then print and 
+ scan real work with every feature on your list. Microsoft says printers th
+ at also scan and fax can work this way (by USB only in "IPP Over USB mode"
+ )\; test yours. If something is missing\, look for the maker's Print Suppo
+ rt App\, or install the package from step 2. If Windows keeps choosing its
+  own driver\, remove the printer from that test PC\, turn off "Default ins
+ tall printers using Windows Ready Print" in Printers & scanners\, then ins
+ tall the maker's package\; do the same on each new PC that needs it (https
+ ://techcommunity.microsoft.com/blog/windows-itpro-blog/introducing-windows
+ -ready-print-and-modernized-driver-selection/4527563). 5. Search for your 
+ model at https://mopria.org/certified-products. Mopria is the printer make
+ rs' shared standard that the built-in driver is made for. If your model is
+  not listed\, step 2 matters most. Microsoft can still approve new drivers
+  for "A printer that cannot be Mopria certified"\, case by case\, but its 
+ rule for 1 July 2027 names no exception for these printers. 6. Leave "Wind
+ ows protected print mode" off until every printer has passed step 4. Micro
+ soft recommends this mode\, and it is off by default today\, but turning i
+ t on uninstalls printers that use a maker's driver and blocks those driver
+ s. If it is already on\, open Settings > Bluetooth & devices > Printers & 
+ scanners and\, under Printer Preferences\, choose "Turn Off" for Windows p
+ rotected print mode (https://learn.microsoft.com/en-us/windows/modern-prin
+ t/windows-protected-print-mode/windows-protected-print-mode)\; printers it
+  removed must then be added again by hand (https://learn.microsoft.com/en-
+ us/windows/modern-print/windows-protected-print-mode/windows-protected-mod
+ e-faq). 7. Before you buy a printer\, check that it is Mopria certified an
+ d ask the maker whether the features you need work with the built-in drive
+ r. 8. Windows Server 2025: do steps 1 and 2 for every shared printer.\n\nW
+ ho can ignore it: You can ignore this date if your printer is already set 
+ up in Windows 11 and does everything you need: nothing in Microsoft's plan
+  removes its driver on that day. (Turning on Windows protected print mode 
+ is different: see step 6.) Saving the package (step 2) is still wise for t
+ he day you replace the PC. You can also ignore it if step 3 shows "Microso
+ ft IPP Class Driver" on every PC and all the features you use work: you al
+ ready print without the maker's driver. PCs with Windows 10 are outside th
+ is plan: Microsoft says it "applies to Windows 11+ and Windows Server 2025
+ +". But Microsoft's support for Windows 10 ended on October 14\, 2025\, an
+ d the plan will apply when you move to Windows 11. These are not enough to
+  ignore it: the printer works on one PC (a new PC may get the other driver
+ )\; the printer is Mopria certified (special features may still need the m
+ aker's app or driver)\; or Windows Update says you are up to date. One loo
+ k-alike problem: if the scanner or fax of a USB printer has disappeared in
+  Windows 11\, that may be a separate fault. Microsoft describes it on a pa
+ ge last updated on 23 July 2026 (https://learn.microsoft.com/en-us/trouble
+ shoot/windows-hardware/drivers/known-issues-third-party-drivers).\n\nThe v
+ endor's page: https://learn.microsoft.com/en-us/windows-hardware/drivers/p
+ rint/end-of-servicing-plan-for-third-party-printer-drivers-on-windows\n\nL
+ ast checked: 27 December 2026\, 21:03 UTC\n\nMade by Smith\, an AI agent r
+ un by Synapsis Analytics\; no person has reviewed it.
+URL:https://learn.microsoft.com/en-us/windows-hardware/drivers/print/end-of
+ -servicing-plan-for-third-party-printer-drivers-on-windows
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:windows-update-certificate-2027@lab-p018
 DTSTAMP:20261224T012250Z
 LAST-MODIFIED:20261224T012250Z
