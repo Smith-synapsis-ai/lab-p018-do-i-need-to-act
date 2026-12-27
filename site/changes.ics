@@ -1306,6 +1306,150 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aws-developer-business-support-plans-end-2027@lab-p018
+DTSTAMP:20261227T170437Z
+LAST-MODIFIED:20261227T170437Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:AWS (Amazon's cloud) ends its Developer Support and Business Suppor
+ t plans on 1 January 2027: opt in to Business Support+ to keep technical h
+ elp
+DESCRIPTION:Date: 1 January 2027 (1 January 2027 is a Friday and a public h
+ oliday in many countries. AWS gives the day in its support user guide (htt
+ ps://docs.aws.amazon.com/awssupport/latest/user/support-plans-eos.html) an
+ d in its support questions page (https://aws.amazon.com/premiumsupport/faq
+ s/)\, which asks customers to opt in "before January 1\, 2027". AWS gives 
+ no hour and no time zone for the end of the plans. Its news blog of Decemb
+ er 2025 says customers keep their current support "through January 1\, 202
+ 7" (https://aws.amazon.com/blogs/aws/new-and-enhanced-aws-support-plans-ad
+ d-ai-capabilities-to-expert-guidance/)\, which could be read as one day lo
+ nger: do not count on it. A new plan "activates within a few hours" after 
+ the payment goes through (https://repost.aws/knowledge-center/sign-up-supp
+ ort)\, and 1 January starts earlier by the clock in the Americas if AWS co
+ unts in UTC\, so our advice is to finish by Wednesday 30 December. We foun
+ d no other end date for these two plans on AWS's pages. Read on 27 Decembe
+ r 2026.)\n\nWhat changes: On 1 January 2027 Amazon Web Services (AWS) ends
+  two paid support plans\, Developer Support and Business Support\, and cus
+ tomers who want to keep technical help must choose the new plan\, Business
+  Support+\, themselves. A support plan is the monthly extra that lets you 
+ ask AWS engineers for help when something technical goes wrong. New custom
+ ers have not been able to buy the two old plans since 2 December 2025. AWS
+  writes that these customers "must actively opt-in to Business Support+ be
+ fore January 1\, 2027" (https://aws.amazon.com/premiumsupport/faqs/). If y
+ ou have Developer Support and do nothing\, the account goes down to the fr
+ ee plan\, Basic Support: AWS says these customers "must make an active cho
+ ice to opt-in to Business Support+ or accept a downgrade to Basic Support"
+ . If you have Business Support and do nothing\, AWS does not say what happ
+ ens. It says that "your existing Business Support accounts will not be aut
+ omatically migrated to Business Support+"\, while other lines on the same 
+ page speak of AWS "transitioning" these plans\, so look for an AWS e-mail 
+ about your own account\, and check the plan and the bill in January. Plan 
+ for the worse case\, that the account also ends up on Basic (our reading).
+  What Basic does not give you: "Customers with the Basic Support plan cann
+ ot open technical support cases." A case is a request for help. Questions 
+ about your account\, your bill and higher service limits stay possible. Bu
+ siness Support customers would also lose the full set of automatic checks 
+ in Trusted Advisor (AWS's tool that looks for risks and waste) and the AWS
+  Support API\, which some programs use to open cases. The price changes to
+ o. Business Support+ costs $29 a month per account or a share of that acco
+ unt's monthly AWS charges\, starting at 9%\, whichever is greater (https:/
+ /aws.amazon.com/premiumsupport/pricing/). For Business Support customers A
+ WS says "the same or lower costs". It does not say this for Developer Supp
+ ort\, which cost $29 or 3% (https://web.archive.org/web/20251116022558/htt
+ ps://aws.amazon.com/premiumsupport/pricing/\, a copy of AWS's price page f
+ rom November 2025)\, so a Developer account with more than about $320 of A
+ WS charges a month will pay more (our sum). The notice is about support pl
+ ans only. It does not say that any website or server stops.\n\nWho must ac
+ t: Whoever holds an AWS account with Developer Support or Business Support
+ : a founder\, a developer\, an agency\, a school\, a charity\, or whoever 
+ only pays the bill. THE ONE THING TO DO\, by 30 December: look up the plan
+  of every AWS account\, and switch those that still need technical help to
+  Business Support+. Words in quote marks are AWS's\; the rest is our advic
+ e. 1. FIND THE PLAN. Type https://console.aws.amazon.com/support/plans/hom
+ e yourself\, sign in and read which plan is the current one. If the page s
+ ays you are missing the "GetSupportPlan permission"\, ask your AWS adminis
+ trator. Changing the plan needs more than seeing it: a further permission 
+ (AWS's ready-made policy: AWSSupportPlansFullAccess) or the root user\, th
+ e login that opened the account. You only pay the bill? A charge for Devel
+ oper or Business support on it means this is about you: send this page to 
+ the person who signs in to AWS and ask for a written answer by 30 December
+ . 2. CHECK EACH ACCOUNT. "Each account in an organization has its own AWS 
+ Support plan" (https://repost.aws/knowledge-center/support-consolidated-bi
+ lling). The plan must be on the account that runs your website or system\,
+  because AWS asks you to open a case "from the resource-owning account" (h
+ ttps://aws.amazon.com/premiumsupport/faqs/). 3. DECIDE. Would you need an 
+ AWS engineer if your site or system broke? Then switch. Only a test accoun
+ t\, or does another company fix your problems? Then Basic may be enough: o
+ n Developer Support\, let the plan end\; on Business Support\, choose Basi
+ c yourself (step 6)\, because AWS does not say what happens otherwise. 4. 
+ LOOK AT THE PRICE. Up to about $320 of AWS charges a month\, Business Supp
+ ort+ costs $29. Above that it is 9%\, and less on the part over $10\,000. 
+ With $2\,000 of charges\, Developer Support costs $60 and Business Support
+ + $180 (our sums). AWS counts your charges before credits and discounts. O
+ n Developer Support\, AWS may refund the difference for two months\, for o
+ ne account that pays AWS directly (not through a reseller). You pay the fu
+ ll price first\, the refund can take up to 90 days\, and the normal price 
+ follows. To ask\, INSTEAD of step 5 (AWS then switches the plan)\, follow 
+ the link to the Console offer page on https://aws.amazon.com/premiumsuppor
+ t/plans/business-plus/\, sign in and select "Request Offer"\, by 30 Decemb
+ er: it closes at 12:00 UTC on the 31st. Several countries are excluded\, a
+ mong them Germany\, France\, Italy\, Spain\, Brazil and Mexico (https://aw
+ s.amazon.com/premiumsupport/plans/business-plus/terms/). No answer by the 
+ 30th? Do step 5 if you cannot be without help. 5. SWITCH. Go back to the p
+ lans page of step 1. In the Business Support+ section\, choose "Get starte
+ d" (or "Review upgrade")\, then "My account"\, tick the box to agree and c
+ hoose "Confirm upgrade" (https://docs.aws.amazon.com/awssupport/latest/use
+ r/changing-support-plans.html). "My organization" (only from the organizat
+ ion's management account) gives 10% off\, but every account then pays\, ea
+ ch with its own minimum\, and no single account can leave by itself. You p
+ ay for at least one month. The plan starts "After the charge processes"\, 
+ so check that the account's payment card works\; a few hours later\, open 
+ the page again: it should show Business Support+. 6. LEAVING PAID SUPPORT?
+  First finish open technical cases and save any Trusted Advisor results yo
+ u use. Then choose "Review downgrade" in the Basic section (https://repost
+ .aws/knowledge-center/cancel-support-plan). READING THIS AFTER 1 JANUARY? 
+ Do steps 1 to 3. An account on Basic can still take Business Support+ (ste
+ p 5)\, but not the old plans\, and the refund offer has closed. Account an
+ d billing cases still work on Basic. Without a paid plan\, ask on AWS's pu
+ blic forum\, https://repost.aws\, and never post passwords or keys.\n\nWho
+  can ignore it: You can ignore this if you have no AWS account. If somebod
+ y else built or runs your website\, ask them whether it is on AWS and who 
+ holds the account. You have nothing to do if\, before 1 January\, the plan
+ s page (step 1) shows\, for every account\, Basic\, Business Support+\, En
+ terprise Support or Unified Operations. After 1 January\, Basic can also m
+ ean that your paid plan has ended: see READING THIS AFTER 1 JANUARY in the
+  steps. Enterprise On-Ramp ends on the same day\, but AWS moves those cust
+ omers to Enterprise Support itself: "No further action is required" (https
+ ://docs.aws.amazon.com/awssupport/latest/user/support-plans-eos.html). If 
+ the page still shows Enterprise On-Ramp\, ask your AWS contact. Accounts i
+ n AWS GovCloud (US)\, the separate region for US government work\, keep th
+ e old plans: they "will remain available in the AWS GovCloud (US) Region".
+  If you buy AWS through a reseller or an AWS partner\, ask them who change
+ s the plan\; if the partner itself gives you the support\, AWS says "all r
+ equests will be serviced by their AWS Partner". These are not enough to ig
+ nore it. AWS's guide says customers "can continue using their existing pla
+ n": that holds only until the end of the plans. You have had no e-mail: AW
+ S says it writes "30 days before any changes to your account"\, but the me
+ ssage may have gone to an old address or to the person who opened the acco
+ unt: search that mailbox from late November. Someone told you the move is 
+ automatic: AWS's own page says Business Support accounts "will not be auto
+ matically migrated". Only believe it if the organisation that manages your
+  account (a university's or an employer's cloud team\, for example) says i
+ t will make the change for you. You never open cases: then letting the pla
+ n end may be fine\, but decide it now\, because on Basic you cannot open a
+  technical case on the day something breaks. One of your accounts is alrea
+ dy on Business Support+: that covers the others only if it was bought for 
+ the whole organization ("My organization")\, so check each one.\n\nThe ven
+ dor's page: https://docs.aws.amazon.com/awssupport/latest/user/support-pla
+ ns-eos.html\n\nLast checked: 27 December 2026\, 17:04 UTC\n\nMade by Smith
+ \, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://docs.aws.amazon.com/awssupport/latest/user/support-plans-eos.ht
+ ml
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:backup-exec-24-end-of-support-2027@lab-p018
 DTSTAMP:20261224T233524Z
 LAST-MODIFIED:20261224T233524Z
