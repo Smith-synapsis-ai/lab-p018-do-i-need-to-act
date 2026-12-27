@@ -199,6 +199,128 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:affixa-gmail-windows-mail-program-ends-2027@lab-p018
+DTSTAMP:20261227T054125Z
+LAST-MODIFIED:20261227T054125Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Affixa\, which lets Windows programs send files through Gmail and o
+ ther web mail\, stops on 31 January 2027
+DESCRIPTION:Date: 31 January 2027 (The date comes from Affixa's own help pa
+ ge ("Last updated on February 17\, 2026"): "On 31 January 2027\, all servi
+ ces will cease." Affixa's home page\, its product pages and its sign-in pa
+ ge give the same date\, and we found no other date from Affixa. It gives n
+ o hour for the stop. 31 January 2027 is a Sunday\, so our advice is to fin
+ ish by Friday 29 January. Some subscriptions end earlier. If the renewal d
+ ate is on or after 1 November 2026\, Affixa does not renew a subscription 
+ for fewer than 50 users\; if it is on or after 1 January 2027\, it renews 
+ none at all\; the subscription then ends on that renewal date\, or on 31 J
+ anuary 2027 if that comes first. Affixa says "all expiry dates are based o
+ n the UTC time zone"\, so in the Americas the day ends some hours before y
+ our own midnight. One day after the stop\, on 1 February 2027\, Affixa del
+ etes the data on its servers and withdraws its Chrome and Firefox extensio
+ ns. Read on 27 December 2026.)\n\nWhat changes: On 31 January 2027 Affixa 
+ stops: this Windows program lets the e-mail buttons in other programs\, an
+ d Send To > Mail Recipient in Windows\, create messages in Gmail\, Google 
+ Workspace\, Office 365\, Outlook Web App or Zimbra. Its maker\, Notably Go
+ od Ltd\, says: "On 31 January 2027\, all services will cease." There are t
+ wo editions\, and they end differently. Affixa Enterprise ("colourful star
+ -like icon") stops when your subscription ends\, which can be before 31 Ja
+ nuary: "you will find that Affixa will stop creating emails and will state
+  that your subscription has expired." If the subscription ran to 31 Januar
+ y\, it may instead say that it cannot contact Affixa's servers or is offli
+ ne. Affixa Desktop ("green\, circular icon") goes back to its free version
+  when a subscription ends\, with one mail account and no e-mail signatures
+ . The free version "will continue to work at the free tier until 31 Januar
+ y 2027\, but you should expect it to cease working at that date." On 1 Feb
+ ruary 2027\, "All data held on our servers (including user account data) w
+ ill be deleted"\, and the link with Google Workspace is removed. Affixa pu
+ ts messages into your own mail account\, so we expect messages already the
+ re to stay\; Affixa's page does not discuss this. It also does not mention
+  its Drop Service\, online storage for paid users' large files\, sent as l
+ inks (https://www.affixa.com/desktop/features/). Our advice is to expect t
+ hose links to stop.\n\nWho must act: Anyone whose Windows programs send e-
+ mail through Affixa: offices\, charities\, schools and homes. Words in quo
+ tation marks are Affixa's unless another page is named\; the order and the
+  other advice are ours. FIRST: have another way to send\, tested on every 
+ computer\, by Friday 29 January\, or before your renewal date if you use A
+ ffixa Enterprise\, or Affixa Desktop with more than one mail account. If s
+ omeone else manages your computers\, send them this page today. 1. Find Af
+ fixa. On each Windows computer and server\, look for "Affixa" in the Start
+  menu\, and for its icon near the clock. 2. Find your renewal date. Deskto
+ p: "go to the Options screen and go to the final tab". Enterprise: "log in
+ to the Portal as an Administrator and look at your home screen". Or find y
+ our last purchase or renewal e-mail. If you pay\, also write down your sub
+ scription code. 3. List what uses it: accounts or invoice programs\, Word\
+ , Excel\, scanner software\, Send To > Mail Recipient. Note any program th
+ at sends without showing you the message: go-mapi only makes drafts\, so a
+ sk that program's maker how to send without Affixa. 4. Choose a replacemen
+ t. Affixa's page (https://help.affixa.com/article/100-sunsetting-and-retir
+ ement-of-affixa) gives these options\; we recommend none of them. (a) Work
+  without it (our example: save the file and attach it in your web mail). (
+ b) go-mapi (https://github.com/marcfargas/go-mapi)\, a free program by ano
+ ther maker. It needs "A Gmail or Google Workspace account" (so it is not f
+ or Office 365 or Zimbra)\, Windows 10 or 11 and administrator permission. 
+ It makes drafts\; "nothing is sent automatically". At first each message w
+ aits in the go-mapi window until you click "Create draft"\; you then send 
+ it from Gmail. (c) A mail program on the computer that supports "Simple MA
+ PI"\, the Windows method these buttons use. Affixa names Thunderbird. Do n
+ ot count on the new Outlook for Windows: Microsoft's table (page updated 1
+ 4 October 2026) lists MAPI as not supported there\, but available in class
+ ic Outlook (https://support.microsoft.com/en-us/outlook/getstarted/feature
+ -comparison-between-new-outlook-and-classic-outlook). (d) Affixa sells pro
+ grammers a component to build your own link\, until 31 January 2027. 5. Tr
+ y it on one computer: set it up\, follow its own instructions to make it t
+ he default mail program\, restart your other programs\, and send yourself 
+ a file from each one. It counts only if the new program itself opens or sh
+ ows the message\, not Affixa. Do step 6 the same day. 6. Then uninstall Af
+ fixa there: Settings > Apps > Installed apps. Do not leave it: the Enterpr
+ ise edition sets itself as the default again when you sign in to Windows (
+ https://help.affixa.com/article/25-stopping-affixa-from-appearing-at-windo
+ ws-logon). Restart and test again (if nothing opens\, make the new program
+  the default again)\, then do the other computers. 7. If you sent large fi
+ les as links\, search your sent mail for "drop.affixa.com". Before 31 Janu
+ ary\, download what is still needed and send it another way. 8. Paid beyon
+ d 31 January 2027? Affixa offers a refund for the time from 1 February. As
+ k now\, through the chat button at the bottom right of its page. It asks f
+ or your subscription code\, latest invoice number and bank details. Open t
+ hat page yourself\; never give bank details to someone who contacts you. R
+ EADING THIS AFTER THE STOP? Attach files in your web mail today\, then do 
+ steps 3 to 6\, and step 8 if you paid for longer. If your subscription end
+ ed before 31 January\, Affixa lets organisations use the free Desktop vers
+ ion (https://www.affixa.com/desktop/download/)\, but says it "will be unsu
+ pported by us and may cease to work at any time": use it only while you ch
+ ange (our advice).\n\nWho can ignore it: You can ignore this if no Windows
+  computer or server you use has Affixa. Look for "Affixa" in the Start men
+ u and in Settings > Apps > Installed apps\, and ask whoever manages your c
+ omputers. Affixa is a Windows program: phones\, tablets and Macs are not a
+ ffected. You can also ignore it if you write all your e-mail in the browse
+ r and never send from another program. If Affixa is still installed\, remo
+ ve it\; if you paid for it beyond 31 January 2027\, see step 8 about the r
+ efund. If your programs' e-mail buttons open Outlook\, Thunderbird or anot
+ her mail program on the computer\, they are probably not using Affixa\, bu
+ t check the list of apps too: Affixa can also pass messages to a mail prog
+ ram on the computer. You are done when Affixa is removed from every comput
+ er and\, after a restart\, each program can still send you a test file\, a
+ nd steps 7 and 8 are done if they apply to you. Gmail\, Google Workspace\,
+  Office 365 and Zimbra themselves do not stop because of this. These alone
+  are not enough to ignore it. You see no icon near the clock: the Enterpri
+ se edition only opens briefly when you sign in to Windows. You use the fre
+ e version: it stops too. You have paid for longer: the service still stops
+  on 31 January 2027 at the latest. You do not know the name: a sign is tha
+ t an e-mail button or Send To > Mail Recipient opens a message in your web
+  mail with the file already attached (another program can do this too\, so
+  check the list of apps). A card payment to "Notably Good Ltd" is also a s
+ ign (https://help.affixa.com/article/74-who-is-notably-good-ltd).\n\nThe v
+ endor's page: https://help.affixa.com/article/100-sunsetting-and-retiremen
+ t-of-affixa\n\nLast checked: 27 December 2026\, 05:41 UTC\n\nMade by Smith
+ \, an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://help.affixa.com/article/100-sunsetting-and-retirement-of-affixa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amazon-workmail-end@lab-p018
 DTSTAMP:20261224T022444Z
 LAST-MODIFIED:20261224T022444Z
