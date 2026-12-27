@@ -12151,4 +12151,102 @@ URL:https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB00611
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:zwilling-app-fresh-and-save-discontinued-2026@lab-p018
+DTSTAMP:20261227T022030Z
+LAST-MODIFIED:20261227T022030Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:The ZWILLING app for Fresh & Save vacuum boxes ends on 31 December 
+ 2026\; the boxes and the pump keep working
+DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the 
+ end date on every ZWILLING page we read\, but they do not agree on whether
+  the app still works on that day. The FAQ on ZWILLING's US site says you c
+ an use it "until December 31\, 2026" and that it stops "From January 2027"
+ \; it also says to save your information "before December 31\, 2026". The 
+ app's page on Google Play\, updated on 22 December\, says it "will be reti
+ red on 31 December 2026. From that day it shows a farewell message." (http
+ s://play.google.com/store/apps/details?id=com.zwilling.rapier). A notice o
+ n ZWILLING's Japanese site\, in Japanese\, also says the app cannot be use
+ d from 31 December (https://www.zwilling.com/jp/customer-service/informati
+ on/information-app-discontinuation-notice-2026.html). The FAQs on ZWILLING
+ 's Dutch and Swedish sites\, by contrast\, say you can use it up to and in
+ cluding 31 December. So plan to finish on 30 December (our advice). No pag
+ e gives an hour or a time zone. We read the same FAQ on ZWILLING's sites f
+ or 14 other countries or languages: all give 31 December 2026. The US FAQ 
+ shows no publication date. Read on 27 December 2026.)\n\nWhat changes: On 
+ 31 December 2026 ZWILLING ends the ZWILLING app\, which keeps track of the
+  food in Fresh & Save vacuum boxes and bags\; the products themselves keep
+  working. ZWILLING's FAQ says: "From January 2027\, the app will no longer
+  be available\, and app-based features and services will be deactivated." 
+ It will not work offline\, even if it stays on your phone\, and you will n
+ ot be able to download it again. What goes\, in the FAQ's words: "storage 
+ tracking\, saved data\, expiry notifications\, shopping lists\, app-based 
+ product registration\, connected services\, recipes and content articles w
+ ithin the app". The FAQ says recipes can still be viewed in the Inspiratio
+ n area of zwilling.com. Scanning the QR or NFC code on a box will no longe
+ r open the app. What stays: "Your Fresh & Save products will continue to w
+ ork as normal." Your ZWILLING account "will still be available for login a
+ nd shopping on zwilling.com"\, and the FAQ says customer service and warra
+ nties "remain unchanged". ZWILLING says there is "currently no substitute 
+ solution" for tracking what is in the boxes. The FAQ suggests screenshots 
+ or notes and does not mention an export\, but ZWILLING added one to the iP
+ hone app on 22 December. Its App Store page says: "Open the You tab and ta
+ p Export F&S data to get a JSON file with all your data and a CSV file wit
+ h your items" (https://apps.apple.com/us/app/zwilling-app/id1583180442). T
+ he Google Play page does not mention the export. We have not tested the ex
+ port. The FAQ does not say whether ZWILLING deletes the data stored in the
+  app\, or when.\n\nWho must act: Anyone who uses the ZWILLING app to remem
+ ber what is in their vacuum boxes and bags and when it expires\, or who ke
+ eps a shopping list or recipes in it. Quoted words are from ZWILLING\; the
+  rest is mostly our advice. BY 30 DECEMBER: steps 1 and 2. CAN WAIT: steps
+  3 to 5. Reading this on 31 December? Open the app now\, before you update
+  it\, and do step 1. Update it for step 2 only after that. If you see only
+  a farewell message\, go to step 3. Reading this later? The FAQ says you c
+ an no longer see your saved boxes. Start with step 3. 1. Take screenshots 
+ first. ZWILLING recommends "writing down or taking a screenshot of the con
+ tents of your boxes and their estimated expiration dates". Scroll to the e
+ nd of the list. Do the same for the shopping list\, for any products you r
+ egistered in the app and for recipes you cannot find on zwilling.com. If y
+ ou took photos of your food in the app\, take screenshots of those too: ZW
+ ILLING's UK privacy policy says "The photos are only stored locally on you
+ r mobile phone." (https://www.zwilling.com/uk/customer-service/privacy-sec
+ urity/privacy-policy.html) 2. Then try the export. On an iPhone\, update t
+ he app in the App Store to version 1.5.23 or later (https://apps.apple.com
+ /us/app/zwilling-app/id1583180442). Open the "You" tab and tap "Export F&S
+  data". You should get two files. E-mail both to yourself\, open the CSV f
+ ile in a spreadsheet program and compare it with your screenshots. The App
+  Store text does not say if the shopping list or recipes are included\, so
+  keep those screenshots. On Android\, update the app and look in the same 
+ place\; you may not find the export. Then your screenshots are your copy. 
+ If something fails\, do not delete the app and install it again. Write to 
+ app-support@zwilling.com\, the address on ZWILLING's app page (https://www
+ .zwilling.com/uk/zwilling-app.html)\, but do not wait for the answer. 3. W
+ rite the contents and the date on each box or bag\, on tape or a label. No
+  copy? Open each box and bag and label what you can identify. The app will
+  send no more reminders\, so put important dates in your calendar. 4. Keep
+  your receipts. For product support\, the FAQ says to "keep your proof of 
+ purchase and any product identifiers in a safe place". It does not say wha
+ t happens to products you already registered in the app. 5. Delete the app
+  only when you have checked your copies\, or when you are sure you need no
+ thing more from it. Does someone else in your home use it? Tell them today
+ .\n\nWho can ignore it: You can ignore this if nobody in your home or kitc
+ hen has the ZWILLING app on a phone or tablet. Your Fresh & Save boxes\, b
+ ags and pump do not need it: the FAQ says "All functions that do not rely 
+ on the app remain fully intact." You can also ignore it if you only have a
+ n account to shop on zwilling.com\; that account stays. If you have the ap
+ p but nothing in it that you want to keep (no food list\, shopping list\, 
+ photos or registered products)\, you have nothing to save\; you can delete
+  it. These are not enough to ignore it. You have not opened it for months:
+  it may still hold the list of what is in your freezer. The app is install
+ ed on your phone: the FAQ says the features stop "regardless of whether th
+ e app remains installed".\n\nThe vendor's page: https://www.zwilling.com/u
+ s/magazine/faqs-app-exit.html\n\nLast checked: 27 December 2026\, 02:20 UT
+ C\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has
+  reviewed it.
+URL:https://www.zwilling.com/us/magazine/faqs-app-exit.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
