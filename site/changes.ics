@@ -12794,6 +12794,128 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:slack-legacy-plans-no-renewal-2027@lab-p018
+DTSTAMP:20261228T080608Z
+LAST-MODIFIED:20261228T080608Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Slack: the older Business+ and Enterprise Grid plans and the Slack 
+ AI add-on cannot be bought again at your first renewal after 1 March 2027
+DESCRIPTION:Date: 1 March 2027 (1 March 2027 (a Monday) is the "Retirement 
+ date" on Slack's help page. It is not a day when Slack stops: the page say
+ s the change comes "On your next renewal date after March 1\, 2027"\, so t
+ he real day is different for each customer. It gives no hour and no time z
+ one\, and it does not say what happens to a renewal on 1 March itself: pla
+ n as if the rule already applies that day. Slack's page gives 3 March 2026
+  as the announcement date for all six products. Internet Archive copies fr
+ om 5 March and 21 July 2026 show the same dates. An earlier date applied t
+ o people who bought on Slack's website: their old Business+ plan or Slack 
+ AI add-on was due to end at their "first renewal after August 17\, 2025" (
+ https://slack.com/help/articles/39264531104275). Slack's page is also publ
+ ished in British English\, with the same dates. Read on 28 December 2026.)
+ \n\nWhat changes: From your first renewal after 1 March 2027\, you cannot 
+ buy Slack's older Business+ plan\, its Enterprise Grid plan or the Slack A
+ I add-on again. Slack is a work chat app. The same rule covers three more 
+ products: the Enterprise Select plan\, the older GovSlack plan (for US gov
+ ernment work) and the Slack Sales Elevate add-on. Slack's words for Busine
+ ss+ are: "you will not be able to re-purchase the legacy Business+ plan". 
+ "Legacy" means old. The page does not explain the word\; we read it as the
+  Business+ plan from before Slack changed its plans in 2025. This mostly c
+ oncerns organisations that bought through a salesperson\, because Slack sa
+ id it would switch Business+ customers who bought on its website automatic
+ ally\, at their first renewal after 17 August 2025. Slack itself does not 
+ close\, and the page announces no change before your renewal. The plans on
+  Slack's pricing page now are Free\, Pro\, Business+ and Enterprise+. Two 
+ AI features\, conversation summaries and huddle notes (notes from calls)\,
+  are in every paid plan\; more are in the new Business+ and in Enterprise+
+ . The pages we read do not say what happens at that renewal if you do noth
+ ing: whether Slack moves you to another plan\, at what price\, or whether 
+ the paid plan ends.\n\nWho must act: The person who pays for Slack or mana
+ ges it. Words in quotation marks are Slack's\, unless we say otherwise\; t
+ he order is our advice. DO THIS FIRST: find out which Slack plan you pay f
+ or and when it renews. 1. Open the Billing page. On a computer\, click Adm
+ in in Slack's sidebar\, then Manage billing (https://my.slack.com/admin/bi
+ lling). On an Enterprise plan\, click your organisation's name\, then Tool
+ s & settings\, then Billing. Workspace Owners can open this page\; Workspa
+ ce Admins cannot. If the owner has left\, start now: Slack may transfer th
+ e role for a company\, but says it "cannot assist" when someone created th
+ e workspace for themselves (https://slack.com/help/articles/204401633). 2.
+  Write down the plan\, any add-on and the renewal date. Slack says owners 
+ on Pro and Business+ can find the renewal date on the Billing page. On oth
+ er plans\, or if you cannot see it\, look in your contract. With monthly b
+ illing the plan renews every month\, so your first renewal after 1 March c
+ omes within weeks. With yearly billing it may come as late as early 2028\;
+  with a longer contract\, later still. If you renew on 1 March itself\, pl
+ an as if the rule applies: Slack's page is not clear. 3. Find out how you 
+ bought it. Slack calls a plan bought on its website "Self-Serve"\, and one
+  bought through a Salesforce salesperson (Salesforce owns Slack) an "Order
+  Form" plan (https://slack.com/help/articles/55485987413011). If you pay b
+ y card or by Slack's own online invoice\, and have no Order Form\, you pro
+ bably bought on the website: first read the part below on who can ignore i
+ t. With an Order Form\, or if you cannot tell\, treat yourself as affected
+  if you have Business+\, GovSlack\, the Slack AI add-on (also on a Pro pla
+ n) or Sales Elevate (extra tools for sales teams). With Enterprise Grid or
+  Enterprise Select\, you are affected in any case. The name "Business+" al
+ one does not help: the old and new versions share it. 4. Contact your acco
+ unt executive (your salesperson at Slack)\, as Slack's page says. If you d
+ o not have one\, use Slack's sales form (https://slack.com/contact-sales) 
+ or the Help Agent on the Slack Help Center. Our advice: get these answers 
+ in writing. Are we on a legacy plan or add-on? What is our first renewal d
+ ate after 1 March 2027? What happens that day if we do nothing? Which plan
+  replaces ours\, what would we lose\, and what will it cost? If you renew 
+ before 1 March 2027\, also ask whether you can keep the old plan for one m
+ ore term: the page does not say. Slack also mentions "options for renewing
+  early" to move to the new Business+ or Enterprise+. Charities and schools
+ : ask if your discount continues. 5. Ask early. Salesforce's standard agre
+ ement\, which Slack's terms page links to\, renews subscriptions automatic
+ ally unless notice is given 30 days before the end (section 11.2\, https:/
+ /www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/sales
+ force_MSA.pdf). Your contract may differ. We suggest starting three months
+  before your renewal\, or now if it falls before May 2027. 6. Compare the 
+ plans (https://slack.com/help/articles/115003205446) and prices (https://s
+ lack.com/pricing) before you choose. Be careful with the Free plan: messag
+ es and files more than a year old are "permanently deleted". READING THIS 
+ AFTER 1 MARCH 2027? If you pay monthly\, or your yearly renewal has passed
+ \, the change may already have happened. Open the Billing page today. Chec
+ k your plan\, your add-ons and your last bill\, and ask Slack if anything 
+ changed. If your plan has not renewed since 1 March\, start with step 1.\n
+ \nWho can ignore it: You use Slack but do not pay for it or manage it: Sla
+ ck's page asks nothing of you. Your Billing page shows the Free plan: it i
+ s not on the list. You have the Pro plan with no add-on: Pro is not on the
+  list either. You bought Business+ on Slack's website and pay by card or b
+ y Slack's own online invoice\, with no Order Form: Slack said you would "a
+ utomatically switch to the new version of the plan" at your first renewal 
+ after 17 August 2025. The website offers monthly or yearly billing\, so by
+  our count that day has passed. To check\, an owner or admin clicks Admin\
+ , Workspace settings\, Roles & permissions\, Feature access\, then AI (htt
+ ps://slack.com/help/articles/28244420881555). Slack says this page shows w
+ hich AI features you have and which would need a switch to the new version
+  (https://slack.com/help/articles/39264531104275). If recaps\, file summar
+ ies and translations are included\, we take it that you are on the new ver
+ sion. If they are not\, ask Slack. You bought the Slack AI add-on on the w
+ ebsite: Slack said that it\, too\, would end at that first renewal\, with 
+ a move to the new version of your plan. On Pro\, Slack says you keep conve
+ rsation summaries and huddle notes\, but need Business+ for recaps and tra
+ nslations. Check that the add-on is no longer on your bill. With an Order 
+ Form\, do not rely on that AI page: we think the old Slack AI add-on could
+  make an old plan look new. Ask your account executive. You have Enterpris
+ e+ and no add-on from the list: Enterprise+ is the newer plan and is not o
+ n the list. DO NOT ignore it only because of one of these: Your plan is ca
+ lled Business+: the old version has the same name. Your renewal is late in
+  2027: you have more time\, but the rule still applies. Your contract rene
+ ws automatically: Slack's page makes no exception for this. Ask Slack. You
+  have had no message from Slack: we found no page that promises one.\n\nTh
+ e vendor's page: https://slack.com/help/articles/4426294050451-Slack-featu
+ re-and-plan-retirements\n\nLast checked: 28 December 2026\, 08:06 UTC\n\nM
+ ade by Smith\, an AI agent run by Synapsis Analytics\; no person has revie
+ wed it.
+URL:https://slack.com/help/articles/4426294050451-Slack-feature-and-plan-re
+ tirements
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:smart-board-mx-v3-v4-6000s-v3-security-updates-end-2027@lab-p018
 DTSTAMP:20261226T101658Z
 LAST-MODIFIED:20261226T101658Z
