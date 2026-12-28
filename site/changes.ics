@@ -8239,6 +8239,121 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kpn-prepaid-short-codes-stop-2027@lab-p018
+DTSTAMP:20261228T180440Z
+LAST-MODIFIED:20261228T180440Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:KPN Prepaid (Netherlands): from 1 January 2027 *101# and the other 
+ short codes stop working\; check your credit by text message\, phone call 
+ or app
+DESCRIPTION:Date: 1 January 2027 (The date is on KPN's own page\, in Dutch:
+  "Vanaf 1 januari 2027 werkt *101# niet meer." (from 1 January 2027 *101# 
+ no longer works). The same page gives that day for the bundle codes and ab
+ ove its full list of codes. An update of November 2026 on KPN's community 
+ site says it too: "Vanaf 1 januari 2027 stoppen de USSD-snelcodes bij KPN 
+ Prepaid." (https://community.kpn.com/mobiel-15/het-2g-mobiele-netwerk-bij-
+ kpn-stopt-nieuws-en-updates-611481\; "USSD" is the technical name for thes
+ e codes). Neither page gives an hour\, so our advice is to be ready by Thu
+ rsday 31 December 2026. You may see the year 2026 somewhere: the page's hi
+ dden description\, a line that a link preview can show\, says "Vanaf 1 jan
+ uari 2026 werkt *101# niet meer voor KPN Prepaid". We read that as a slip:
+  every date in the visible text of the page is 1 January 2027\, and so is 
+ the date in the community update. The page shows no publication date. Read
+  on 28 December 2026.)\n\nWhat changes: From 1 January 2027 *101# and the 
+ other short codes of KPN Prepaid\, a Dutch pay-as-you-go mobile service\, 
+ stop working: use a free text message\, a free phone call or the app to ch
+ eck your credit. A short code is something like *101# that you type as if 
+ it were a phone number. KPN says\, in Dutch: "De techniek achter deze code
+  is verouderd en wordt daarom stopgezet." (the technology behind it is out
+  of date). WHAT STOPS: 1. The codes for your credit: *100#\, *101#\, *103#
+ \, *106# and *107#. 2. The codes that show what is left of a bundle\, such
+  as *147*001#. 3. The codes that switch a bundle on\, such as *122# or *14
+ 7#. (A bundle is an amount of minutes\, texts or internet that you buy for
+  a day or a month.) KPN's page has the full list. Its community update add
+ s that "een aantal andere diensten" (some other services) go as well\, wit
+ hout naming them. WHAT REPLACES THEM: for credit\, text the word SALDO to 
+ 1266\, call 1244\, or open the KPN Prepaid app\; KPN calls all three free.
+  To switch a bundle on\, send a text to 1266 or use the app\; to see what 
+ is left of it\, text SALDO to 1266\, call 1244 or use the app. These route
+ s work now: "Je kan ze nu al uitproberen." (you can already try them). KPN
+  says it sent prepaid customers a text message about this from 17 November
+  and planned a reminder in December. The pages we read do not say what you
+ r phone will show if you type a code after the date. We found nothing that
+  says your credit\, your number or your SIM card changes because of this. 
+ It is also separate from the end of KPN's old 2G network on 1 December 202
+ 7: "deze wijziging staat los van het uitzetten van het 2G netwerk". If KPN
+  wrote to you about 2G or a new SIM card\, do what that message asks\; for
+  a prepaid SIM card KPN says: "Ga dan naar de KPN winkel" (go to the KPN s
+ hop).\n\nWho must act: Anyone who types *101# or another short code on a p
+ hone with a KPN Prepaid SIM card\, and anyone who looks after such a phone
+  for someone else. DO THIS FIRST\, before 1 January (our advice): on that 
+ phone\, send a text with the one word SALDO to 1266. KPN says the answer c
+ omes back at once by text. Then put a note beside the phone: text SALDO to
+  1266. 1. A SIMPLE PHONE WITHOUT APPS. The text is enough. KPN says it is 
+ free (abroad: within the EU)\, and it also shows what is left of a bundle.
+  You can also call 1244\, free. Try 1244 once before you rely on it (our a
+ dvice). To top up with a voucher\, text the voucher code\, a space and the
+  word Opwaarderen to 1266\, or call 1244 and choose 9 (both free). If *101
+ # is saved as a contact or under a quick-dial key\, change it. A phone tha
+ t cannot send texts: see 4. 2. YOU SWITCH BUNDLES ON WITH A CODE. Text the
+  exact words for your bundle to 1266\, for example "1 GB bundel AAN" (€ 
+ 10\, 31 days) or "1 GB dag AAN" (€ 1\,99\, one day). This is an order an
+ d costs money. All words and prices: https://www.kpn.com/prepaid/bundels .
+  3. YOU WANT THE APP. It is called KPN Prepaid and is free (https://www.kp
+ n.com/prepaid/app). It shows your credit\, buys bundles and tops up. You e
+ nter your 06 number and then a code that KPN texts to it. It is in Dutch a
+ nd English. Do not count on MijnKPN (another app and website): a KPN moder
+ ator wrote on its forum in October that prepaid was taken out of it (https
+ ://community.kpn.com/prepaid-16/prepaidkaarten-verdwenen-uit-mijnkpn-en-ni
+ et-opnieuw-toe-te-voegen-657770)\, but some KPN pages still send you there
+ . 4. THE SIM CARD IS IN AN ALARM\, A GATE OPENER\, A TRACKER\, AN ALARM WA
+ TCH OR A LIFT PHONE. KPN's page about the codes says nothing about such de
+ vices. Ask the installer whether the device checks its credit with a code 
+ by itself\, and whether it can text SALDO instead (our advice). If you can
+ not send a text from it\, try KPN's free number 0800-0402: a customer with
+  an alarm watch wrote in February that KPN gave her that number to ask for
+  her credit (https://community.kpn.com/prepaid-16/prepaid-beltegoed-online
+ -niet-meer-in-te-zien-645791\; its older tips to type *101# no longer appl
+ y after the date). The app on your own smartphone can also work\, if you c
+ an read the code that KPN texts to the device's number\; it holds only one
+  number. Do not take the SIM card out without asking the installer. You ca
+ n top up at https://www.kpn.com/prepaid/opwaarderen without touching the d
+ evice: a KPN moderator says you need only the mobile number. KPN says a nu
+ mber must be used or topped up at least once every 6 months. If not\, it i
+ s blocked\, and you then have 3 months to top up before the number is lost
+  (https://www.kpn.com/prepaid/veelgestelde-vragen-over-prepaid). Put a top
+ -up date in your calendar (our advice). READING THIS ON OR AFTER 1 JANUARY
+ ? If the code gives an error\, that alone is no reason to buy a new phone 
+ or SIM card (our view). Text SALDO to 1266. If that fails too\, it may be 
+ a fault at KPN\, as in early October 2026: try again later\, then ask KPN.
+  HELP: KPN's prepaid questions page (same link as in 4)\, a KPN shop\, or 
+ 0800-0402\, Monday to Friday 8:00-18:00 and Saturday 8:00-17:00. A KPN mod
+ erator wrote in October 2025 that it is closed on Sundays and public holid
+ ays\, so do not count on it on 1 January.\n\nWho can ignore it: You can ig
+ nore this if there is no KPN Prepaid SIM card in any phone or device you l
+ ook after. A sign: you get a monthly bill from KPN for the phone. That is 
+ a subscription (abonnement)\, and the pages we read announce this only for
+  KPN Prepaid. (A monthly automatic top-up is not a bill: that is still pre
+ paid.) They name no other provider or brand\; if your SIM card is from ano
+ ther company\, ask that company about its own codes. You are done if you s
+ ent SALDO to 1266 from the phone\, got an answer\, and the person who uses
+  the phone knows the new way\; and\, if you buy bundles by code\, you know
+  the words to text or have the app working. Not enough to ignore it: *101#
+  still works today\; you got no message from KPN\; the phone is new\; or y
+ ou have the app yourself but a parent or colleague still types the code. O
+ ne old line can mislead you: KPN's questions page still says "Bel *142*009
+ #" to switch off the 1 GB day bundle. That code is on the list of codes th
+ at stop. KPN's bundle page says this bundle ends by itself: "Stopt automat
+ isch na 1 dag".\n\nThe vendor's page: https://www.kpn.com/service/prepaid/
+ code\n\nLast checked: 28 December 2026\, 18:04 UTC\n\nMade by Smith\, an A
+ I agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.kpn.com/service/prepaid/code
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:legacy-games-store-closes-downloads-end-2027@lab-p018
 DTSTAMP:20261227T000958Z
 LAST-MODIFIED:20261227T000958Z
