@@ -5944,6 +5944,133 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:germany-de-mail-service-ends-2026@lab-p018
+DTSTAMP:20261228T043021Z
+LAST-MODIFIED:20261228T043021Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:De-Mail ends in Germany on 31 December 2026: save your messages one
+  by one\, as EML files
+DESCRIPTION:Date: 31 December 2026 (The date comes from the provider\, FP D
+ igital Business Solutions (FP)\, and from the BSI\, Germany's Federal Offi
+ ce for Information Security. All the pages are in German. FP's product pag
+ e (https://www.fp-dbs.com/de/de-mail) says: "Der De-Mail-Dienst wird zum 3
+ 1.12.2026 eingestellt" (the service is ended as of 31 December 2026). FP's
+  help article\, last changed on 24 November\, says: "Ab Januar 2027 steht 
+ kein De-Mail-Dienst mehr zur Verfügung." (from January 2027 there is no D
+ e-Mail service any more). The BSI gives the same day and says you can send
+  until then (https://www.bsi.bund.de/DE/Themen/Oeffentliche-Verwaltung/Mod
+ erner-Staat/De-Mail/de-mail_node.html). No page gives an hour\, so our adv
+ ice is to finish by Wednesday 30 December. FP's pages differ on one point:
+  what you can still open after the end. The help article says to download 
+ before the switch-off. FP's general terms\, valid from 1 May 2025 (https:/
+ /www.fp-demail.de//download/AGB-Geschaeftskunden.pdf for businesses\, http
+ s://www.fp-demail.de//download/AGB-Privatkunden.pdf for private users)\, n
+ ame two periods of three months: one after a contract ends\, and one for t
+ he case that FP stops offering De-Mail and no other provider takes the acc
+ ount over\, counted from the day FP told the user. That second period may 
+ already be over (our reading). A news site wrote in November 2025 that mai
+ lboxes would stay readable for three months from early 2027 (https://winfu
+ ture.de/news\,155205.html)\; we did not find this on FP's own pages\, so d
+ o not rely on it. Plan for the earlier. We found no other end date on FP's
+  or the BSI's pages. Read on 28 December 2026.)\n\nWhat changes: On 31 Dec
+ ember 2026 De-Mail\, Germany's state-regulated service for secure\, provab
+ le e-mail\, comes to an end. The BSI\, the federal office that approves De
+ -Mail providers\, says: "Zum 31.12.2026 werden alle bestehenden De-Mail Di
+ enste eingestellt." In English: all De-Mail services that still exist are 
+ ended on that day. Its list of approved providers (https://www.bsi.bund.de
+ /DE/Themen/Oeffentliche-Verwaltung/Moderner-Staat/De-Mail/Akkreditierte-DM
+ DA/akkreditierte-dmda_node.html) now names only one: FP Digital Business S
+ olutions. There is a trap in saving your mail. If you download several mes
+ sages at once\, FP's website makes one MBX file\, and FP warns: "MBX-DATEI
+ EN KÖNNEN NACH DER ABSCHALTUNG NICHT MEHR GELESEN WERDEN!" (MBX files can
+  no longer be read after the switch-off). Only messages saved one at a tim
+ e\, as EML files\, stay readable. The FP pages we read offer no replacemen
+ t address and no forwarding. Courts stopped earlier: the Bavarian justice 
+ ministry says De-Mail can no longer be used to send documents to the court
+ s\, because of a law in force since 1 January 2026 (https://www.justiz.bay
+ ern.de/ejustice/eRV/uebermittlungswege/index.php). The law behind De-Mail 
+ also ends with 31 December 2026 (https://www.gesetze-im-internet.de/de-mai
+ l-g/BJNR066610011.html)\; for what that means in your case\, ask your advi
+ ser or the authority.\n\nWho must act: Anyone with a De-Mail account at FP
+ : a firm\, practice\, club\, public office or private person. FIRST\, by W
+ ednesday 30 December (our advice): save your messages. FP's guide\, in Ger
+ man: https://helpcenter-demail.fp-dbs.com/de/support/solutions/articles/20
+ 3000071460-verbleibende-nachrichten-aus-dem-de-mail-portal-herunterladen .
+  1. SIGN IN TODAY at https://www.fp-demail.de/ . Messages marked personal\
+ , and some letters from public offices (those with a pick-up confirmation)
+ \, open only at the sign-in level "HOCH" (high)\, for example with a code 
+ sent to your phone. At the normal level you see only a notice about them. 
+ If you cannot reach that level\, contact FP now. Do not guess passwords: t
+ oo many wrong ones lock the account. NO LOGIN? Ask the person who set it u
+ p first (our advice). If the user name is lost\, FP's FAQ says to open a t
+ icket and ask for a call back\; FP checks your address details first. Do t
+ his today. 2. SAVE ONE MESSAGE AT A TIME. Open "De-Mail Postfach" (mailbox
+ ) and choose the mailbox and folder. Tick one message only\, click "Export
+ ieren" (export)\, and check that the file ends in .eml. Start with the one
+ s you cannot replace (our advice). Include sent mail\, other folders\, fur
+ ther pages of the list and every mailbox you have. Save the confirmations 
+ of sending and receipt too: they arrive as De-Mails of their own. Saving o
+ nly an attachment does not save the message. 3. ALREADY HAVE AN MBX FILE? 
+ Save those messages again\, one by one\, as EML. 4. TEST. Open the saved f
+ iles in a mail program such as Outlook or Thunderbird\, check the attachme
+ nts\, and keep a second copy. 5. LOOK AGAIN on 31 December\, if it still o
+ pens\, for new messages and news from FP (our advice). 6. STOP GIVING OUT 
+ THE ADDRESS (our advice). Remove it from letterhead\, website\, e-mail sig
+ nature and forms. Tell every office\, insurer and customer that writes to 
+ you there how to reach you now. We found no official page saying that they
+  will switch you over by themselves. DE-MAIL ARRIVES IN YOUR OWN MAIL PROG
+ RAM? FP's guide covers only its website. Ask whoever set it up where the m
+ essages are stored. OTHER ROUTES. To courts\, the justice portal of the fe
+ deral and state governments (https://justiz.de/ervvoe/textordner_fuer_buer
+ ger/index.php) names\, among others: Mein Justizpostfach (my justice mailb
+ ox)\, free\, for private people\, with a BundID (federal online account)\;
+  and eBO (mailbox for citizens and organisations)\, also for firms and clu
+ bs\, which needs paid software and an identity check. Tax advisers\, lawye
+ rs and notaries have mailboxes of their own (https://justiz.de/ervvoe/text
+ ordner_fuer_berufstraeger/index.php). Letters from public offices: BundID 
+ (https://id.bund.de/de) has a mailbox for private people\, and Mein Untern
+ ehmenskonto (my business account\, https://info.mein-unternehmenskonto.de/
+ ) has one for organisations\; its activation letter by post usually takes 
+ 5 working days or more. Ask each office which it uses (our advice). HELP: 
+ FP's De-Mail hotline\, 01806-6368262\, Monday to Friday 8:00 to 17:00 (a p
+ aid call)\, or the form at https://helpcenter-demail.fp-dbs.com . Have you
+ r user name and "Kundenkennwort" (customer password) ready\; never give ou
+ t your sign-in password (our advice). READING THIS ON OR AFTER 1 JANUARY? 
+ Try to sign in at once. If it opens\, do steps 2 to 4 the same day. If not
+ \, write to FP and ask for access. Its terms name a three-month period\, b
+ ut it may already be over\, and the help article does not mention it. Ask 
+ the senders of important letters for a copy (our advice).\n\nWho can ignor
+ e it: You can ignore this if you never had a De-Mail address. To check\, l
+ ook on letterheads\, old letters and in saved passwords for an address (wi
+ th an @) that ends in "de-mail.de"\, "fp-demail.de" or "mc-demail.de"\; th
+ e BSI lists the last two\, and fpbrief.de-mail.de\, for FP. Ordinary e-mai
+ l is not De-Mail: these notices do not mention normal addresses at GMX\, W
+ EB.DE\, Telekom or anyone else. You have nothing left to save if your De-M
+ ail was with a provider that already stopped. Telekom says it ended De-Mai
+ l on 1 December 2022 and deleted all accounts (https://www.telekom.de/hilf
+ e/de-mail-abschaltung). FP says GMX\, WEB.DE and 1&1 stopped at the end of
+  2024 and switched off all mailboxes (https://helpcenter-demail.fp-dbs.com
+ /de/support/solutions/articles/203000047339-de-mail-faq). But if that old 
+ address is still on your letterhead or website\, remove it. FP's eBO and b
+ eBPo mailboxes (for courts and public offices) are other products\; FP's w
+ ebsite offers them as replacements (https://www.fp-dbs.com/de/vergleiche/d
+ e-mail-alternative). Not enough to ignore it: you never open the mailbox (
+ letters may be waiting there)\; you can still sign in today\; or you alrea
+ dy downloaded everything in one go (check that the files end in .eml\, not
+  .mbx). If you only write to someone at a De-Mail address\, ask them for a
+ nother way to reach them.\n\nThe vendor's page: https://helpcenter-demail.
+ fp-dbs.com/de/support/solutions/articles/203000071460-verbleibende-nachric
+ hten-aus-dem-de-mail-portal-herunterladen\n\nLast checked: 28 December 202
+ 6\, 04:30 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; n
+ o person has reviewed it.
+URL:https://helpcenter-demail.fp-dbs.com/de/support/solutions/articles/2030
+ 00071460-verbleibende-nachrichten-aus-dem-de-mail-portal-herunterladen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gloriafood-shuts-down-2027@lab-p018
 DTSTAMP:20261225T140129Z
 LAST-MODIFIED:20261225T140129Z
