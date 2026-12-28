@@ -442,6 +442,118 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amazon-ads-old-sponsored-ads-reports-shut-down-2027@lab-p018
+DTSTAMP:20261228T170408Z
+LAST-MODIFIED:20261228T170408Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Amazon Ads: the old Sponsored ads and Amazon DSP report pages close
+  on 31 January 2027\, and the reports still on them are deleted
+DESCRIPTION:Date: 31 January 2027 (Amazon's migration page (updated 22 Dece
+ mber 2026) says the old reports "are shutting down on January 31\, 2027" (
+ https://advertising.amazon.com/help/GK3JZZE5QLTF8U8A). A second help page\
+ , updated the same day\, says "by January 31\, 2027" (https://advertising.
+ amazon.com/help/GMH8A8AJSH4ATV6T). Neither gives an hour or a time zone\, 
+ and 31 January is a Sunday\, so finish some days before. Amazon adds: "The
+ se dates are subject to change." An older date is still online: Amazon's l
+ aunch post of 8 June 2026 says the old reports end "by December 31\, 2026"
+  (https://advertising.amazon.com/resources/whats-new/streamline-campaign-a
+ nalysis-with-unified-reporting). The second help page gave that date too\,
+  in an Internet Archive copy of 24 November 2026\, so we read 31 January a
+ s the newer plan. Because one Amazon page still names 31 December\, we sug
+ gest saving your files before that day. An earlier step comes on 18 Januar
+ y 2027\, when the old pages become read-only (migration page). Read on 28 
+ December 2026.)\n\nWhat changes: On 31 January 2027 Amazon Ads closes its 
+ two old report pages\, Sponsored ads reports and Amazon DSP reports\, and 
+ deletes the saved reports\, schedules and history still on them. Save your
+ s first. Amazon's words: "After this date\, all saved reports\, scheduled 
+ reports\, and historical data still on these pages will be permanently del
+ eted." Two earlier days matter. 31 December 2026: Amazon's June launch pos
+ t still gives this as the closing date\, so save your files before it if y
+ ou can (our advice). 18 January 2027: "net new report creation and editing
+  will be disabled" on the old pages\; existing reports "will continue to d
+ eliver until shutdown". The replacement is called unified reporting. It is
+  already open\, under Reporting in the left menu of the advertising consol
+ e\, and it can also send reports by e-mail on a schedule. It has its own p
+ ast figures: "up to 24 months of daily or weekly data and up to 6 years of
+  monthly or yearly data"\, less for some columns (https://advertising.amaz
+ on.com/help/GMH8A8AJSH4ATV6T). So the closure does not wipe out all your p
+ ast figures. What you can lose is the old report files\, the schedules\, a
+ nd details the new page does not offer. Amazon DSP\, the service for displ
+ ay\, video and audio ads\, now also appears as DVA+ on Amazon's pages.\n\n
+ Who must act: Anyone who uses the old report pages\, or gets reports by e-
+ mail that were set up there: sellers\, vendors\, authors\, agencies. (If y
+ ou only receive the e-mails\, ask the sender.) In the console they are und
+ er Measurement and reporting > Sponsored Ads reports\, or > Amazon DSP rep
+ orts. DO THIS FIRST\, before 31 December if you can (our advice): download
+  the old reports you need\, and write down every scheduled report and who 
+ receives it. Click paths below are Amazon's\; the order and the checks are
+  our advice. 1. SAVE. For old files\, Amazon says "click History in the Ac
+ tions drop-down menu"\, then download. (Amazon describes this after the mo
+ ve in step 3. If you do not see History\, do step 3 first\, then come back
+ .) Moving a report does not save its old files: download them too (our rea
+ ding). Open each file and keep a second copy\, above all of files your acc
+ ountant uses. Save the file\, not just the e-mail: it may hold only a link
+  that stops working. Save first what the new page may not give you: daily 
+ or weekly campaign figures older than 24 months (the old campaign report g
+ oes back 5 years: https://advertising.amazon.com/help/G4KJE82E7LDKAHZX)\; 
+ Sponsored Products budget reports\; targeting and search term reports for 
+ older Sponsored Brands campaigns without ad groups\; files by advertised p
+ roduct from before 13 February 2025\, where the new page starts. 2. LIST e
+ ach saved or scheduled report: name\, columns\, how often\, recipients. 3.
+  MOVE them\, if you can before 18 January (our advice\; Amazon's limit is 
+ 31 January). With Amazon's tool: open the old page\, click "Start migratio
+ n" in the blue banner\, then "Confirm". It moves all your saved or schedul
+ ed reports\, but only active ones from the last 24 months\; some columns a
+ re dropped and some report types are not moved. Look at the "Migration sta
+ tus" column (https://advertising.amazon.com/help/GK3JZZE5QLTF8U8A). By han
+ d: Reporting > "Create report"\, or a template (https://advertising.amazon
+ .com/help/GK3FG568T93VE2VL). 4. CHECK DELIVERY. In each new report\, look 
+ at the "Send to" box\, the frequency and the "End date"\, when it stops. A
+ mazon does not say whether the tool keeps your recipients. It does say any
+ one can view the e-mailed link\, even without an Amazon account\, so enter
+  only people who should see the figures. 5. COMPARE one full week in both 
+ reports. Some differences are expected: names changed\, and some totals ca
+ n be higher than before. ACOS is gone\; Amazon says to use ROAS (sales ÷ 
+ ad spend). 6. TELL the people who receive the reports what changes\, and a
+ sk them to confirm the first new one arrived. AGENCIES: repeat this for ev
+ ery client account. REPORTING TOOLS connected through Amazon's API (the li
+ nk between programs) have a later date: Amazon says its older reporting AP
+ Is (v3 and Sponsored Ads v2) keep working through 30 June 2027 and then "w
+ ill stop delivering data" (https://advertising.amazon.com/API/docs/en-us/r
+ elease-notes/deprecations). Ask the tool's maker whether it already uses t
+ he new one\, reporting API v1. READING THIS AFTER 18 JANUARY? Download at 
+ once\, then try "Start migration" (Amazon does not say whether it still wo
+ rks then) or build the reports on the new page. AFTER 31 JANUARY? Look for
+  saved files in your downloads and e-mail (links in old e-mails may no lon
+ ger work)\, and ask the recipients. Then rebuild what you can on the new p
+ age\; a report by day covers at most 120 days\, so make several (https://a
+ dvertising.amazon.com/help/G8A5Z6UD9ME5W3GZ). We found no way to restore d
+ eleted reports. HELP: "Contact Us" on Amazon's help pages.\n\nWho can igno
+ re it: You can ignore this if you do not advertise on Amazon. You can also
+  ignore it if you only look at your figures on the Campaigns page\, and no
+ body downloads or receives reports from your account (our reading: the not
+ ice is about the two report pages). You are done if every report you need 
+ is listed on the new Reporting page\, its next e-mail has reached the righ
+ t people\, and you have saved the old files you want to keep. Authors: the
+  KDP Reports page at kdpreports.amazon.com\, with your royalties and order
+ s\, is a different page (https://kdp.amazon.com/en_US/help/topic/GVTTXHKHV
+ PAPBEDQ)\, and this notice does not mention it. If you also run ads for yo
+ ur books\, check the ad reports. These reasons are NOT enough: the weekly 
+ e-mail still arrives (old schedules keep sending until the closure)\; you 
+ see a Reporting page in the console (your old schedules may still sit on t
+ he old page)\; an agency or a freelancer does it (ask them\, in writing\, 
+ whether your reports are moved and your old files saved)\; you use a repor
+ ting tool (you may still have old reports in the console).\n\nThe vendor's
+  page: https://advertising.amazon.com/help/GK3JZZE5QLTF8U8A\n\nLast checke
+ d: 28 December 2026\, 17:04 UTC\n\nMade by Smith\, an AI agent run by Syna
+ psis Analytics\; no person has reviewed it.
+URL:https://advertising.amazon.com/help/GK3JZZE5QLTF8U8A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amazon-workmail-end@lab-p018
 DTSTAMP:20261224T022444Z
 LAST-MODIFIED:20261224T022444Z
