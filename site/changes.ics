@@ -1989,6 +1989,119 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bisecthosting-web-hosting-ends-2026@lab-p018
+DTSTAMP:20261228T124710Z
+LAST-MODIFIED:20261228T124710Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:BisectHosting\, a game server company\, ends its web hosting on 31 
+ December 2026: save your website's files and databases before then
+DESCRIPTION:Date: 31 December 2026 (The date comes from BisectHosting's own
+  post of 24 November 2026: "All Web Hosting services will end automaticall
+ y on that date." The post gives no hour and no time zone\, so our advice i
+ s to finish your copy by 29 December. Deletion has no exact day: files "wi
+ ll be deleted shortly afterward". One answer in the post says you cannot o
+ pen cPanel "after December 31\, 2026"\; other lines say to finish "before 
+ December 31\, 2026". Plan for the earlier. Refund: customers who have paid
+  beyond the date "will receive an automatic prorated refund to their origi
+ nal payment method"\; the post does not say when the money arrives. We fou
+ nd no earlier announcement: an Internet Archive copy of the web hosting sa
+ les page from 7 September 2026 (web.archive.org/web/20260907184616/https:/
+ /www.bisecthosting.com/web-hosting) does not mention an end. That address 
+ now opens the home page\, and the shop's Web Hosting section is empty. Rea
+ d on 28 December 2026.)\n\nWhat changes: On 31 December 2026 BisectHosting
+ \, a company that specializes in game servers (Minecraft and others)\, end
+ s its Web Hosting\, the service that keeps customers' websites online. The
+  company says: "All Web Hosting services will end automatically on that da
+ te." From then on you cannot open cPanel\, the control panel where you man
+ age the site\, and the files on its web hosting servers "will be deleted s
+ hortly afterward". BisectHosting says it will take a backup of its own fir
+ st and may be able to help with file recovery later\, but "recovery is not
+  guaranteed". BisectHosting says it will refund paid time after the date a
+ utomatically\, to the original payment method\, and that its support team 
+ will contact you if it cannot process a refund. E-mail: the post does not 
+ mention it. The old sales page (Internet Archive copy\, 7 September 2026) 
+ said cPanel controls "all aspects of your site\, from databases to full fi
+ le access and emails"\, so if your e-mail addresses were made in cPanel\, 
+ expect them to stop too (our reading). Game servers: the post names only W
+ eb Hosting\, and says the company wants to focus on "the best possible gam
+ e server experience". It gives no end date for game servers\, VPS (a rente
+ d virtual server) or domain names. But a game server can depend on web hos
+ ting for its website\, its forum or its map downloads.\n\nWho must act: An
+ yone with a website\, forum or shop on BisectHosting Web Hosting\, and any
+ one whose site was put there by a friend or volunteer. READING THIS AFTER 
+ 31 DECEMBER? Go to the end. Words in quotes come from BisectHosting's post
+ \, unless we name another page\; the rest is our advice. MUST be done by 2
+ 9 December at the latest (the post gives no hour)\, best today: steps 1 to
+  3. CAN WAIT if you run out of time: the new host. But the website\, and e
+ -mail if it is in cPanel\, stay off until you finish. 1. Get in. Sign in t
+ o BisectHosting's Billing panel ("Billing" in the website's top menu) and 
+ look under Services and Invoices for Web Hosting. In the same menu\, "Web 
+ Panel" opens the cPanel sign-in\, which can need a different user name and
+  password. Password lost\, but you can read the login e-mail? Use "Forgot 
+ Password?" on the Billing page. Still no way in? Open a ticket today (see 
+ Help). If the login e-mail address is itself on this hosting\, change it t
+ o another address now: the terms say that if you lose access to it\, "we m
+ ay not be able to recover your account\, data or server content". 2. Copy 
+ everything. In cPanel open Files\, then Backup Wizard (manual: docs.cpanel
+ .net/cpanel/files/backup-wizard/). Click Back Up\, then Full Backup. Choos
+ e Home Directory\, then Generate Backup. This only makes the file\, on the
+  server that is closing. Click Go Back. When the file is ready\, click its
+  name to download it to your computer. No such button\, or it fails? Downl
+ oad the partial backups: Home Directory\, every database\, and e-mail forw
+ arders and filters. Open the copies and check they are not empty. Keep a s
+ econd copy\, and keep both private: they can contain passwords and custome
+ r data. 3. Write down your domain's settings. In cPanel open Zone Editor a
+ nd copy or photograph every record\, including MX (e-mail). If your domain
+ 's records are kept in this cPanel\, they end with it\, and e-mail at anot
+ her company or your game server's address can stop too. Not sure where the
+ y are kept? Ask support. 4. Choose a new host. Easiest is one that also us
+ es cPanel and will restore your full backup: ask before you pay (cPanel's 
+ manual says only the hosting company can restore that file automatically).
+  BisectHosting also suggests its own VPS\; its terms (bisecthosting.com/to
+ s) call VPS "unmanaged"\, so it suits people who can run a server. 5. When
+  the new site works\, point your domain (web address) to the new host and 
+ enter the records from step 3 again. Domain bought from BisectHosting: Bil
+ ling panel\, Domains\, My Domains\, your domain\, Manage\, Nameservers\, "
+ Use custom nameservers". Bought elsewhere: change it there. Create your e-
+ mail addresses at the new provider. Keep paying for the domain. 6. You do 
+ not need to cancel: the service ends by itself. If you cancel yourself\, t
+ he terms say "Cancellations do not trigger automatic refunds". A renewal d
+ ue before 31 December can be paid "as usual"\; time after that date is ref
+ unded. Help: open a ticket at help.bisecthosting.com. The terms say suppor
+ t is "available 24/7\, year-round"\, but they give no technical help by ph
+ one. READING THIS AFTER 31 DECEMBER? Open a ticket the same day and ask if
+  your files can be recovered. BisectHosting says its team "may be able to 
+ assist"\, without a promise. Your domain name is a separate service: keep 
+ paying for it. With your own copy\, continue with step 4. No refund yet? A
+ sk in the same ticket.\n\nWho can ignore it: You can ignore this if you ha
+ ve never had a website\, forum or e-mail address with BisectHosting and no
+ body set one up there for you. If you pay another company for your website
+  and see the live site in your account there\, it is not affected. Game se
+ rver customers can ignore it if all three are true: there is no Web Hostin
+ g under Services in the Billing panel\; nobody else in your group pays for
+  one\; and your server does not use one. Two places to look. First\, map d
+ ownloads: BisectHosting's guides for Garry's Mod and Counter-Strike: Sourc
+ e show how to put these files (FastDL) in cPanel (help.bisecthosting.com/h
+ c/en-us/articles/40033523469595 and /41024368340123)\; look at the address
+  after sv_downloadurl in server.cfg. Second\, the server's own web address
+ : a guide also shows how to set this up in cPanel's Zone Editor (/47666140
+ 573979). If you did either in BisectHosting's cPanel\, move it\, or ask su
+ pport before 31 December. The post does not mention these cases. These alo
+ ne are not enough to ignore it: the site still works today\; you saw no me
+ ssage about it (the post does not say whether customers were e-mailed)\; y
+ our domain is registered at another company\; you have paid until 2027 (th
+ e service still ends\, and the rest is refunded)\; or BisectHosting takes 
+ its own backup.\n\nThe vendor's page: https://www.bisecthosting.com/blog/w
+ eb-hosting-services-ending\n\nLast checked: 28 December 2026\, 12:47 UTC\n
+ \nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has re
+ viewed it.
+URL:https://www.bisecthosting.com/blog/web-hosting-services-ending
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bitdefender-windows-7-8-1-support-ends-2027@lab-p018
 DTSTAMP:20261225T022830Z
 LAST-MODIFIED:20261225T022830Z
