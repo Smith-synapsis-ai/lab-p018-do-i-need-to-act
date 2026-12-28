@@ -643,6 +643,153 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:anwb-parkeren-onderweg-app-reactivate-2026@lab-p018
+DTSTAMP:20261228T111705Z
+LAST-MODIFIED:20261228T111705Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANWB Parkeren (Netherlands): your current account stops working in 
+ the Onderweg app after 31 December 2026\; re-activate it\, or move busines
+ s parking to the Yellowbrick app
+DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the 
+ last day the current accounts work in the Onderweg app. ANWB's page\, in D
+ utch\, includes that day: "Je kunt ANWB Parkeren via Yellowbrick gewoon to
+ t en met 31 december 2026 blijven gebruiken." (you can go on using it up t
+ o and including 31 December). Yellowbrick gives the same day (https://yell
+ owbrick.nl/customer-service/faq/de-anwb-onderweg-app/blijft-de-anwb-app-we
+ rken-moet-ik-deze-vervangen-door-de-yellowbrick-app/). No page gives an ho
+ ur. Other dates. 1 January 2027: ANWB goes on with what it calls its "eige
+ n parkeerdienst" (its own parking service\; one Yellowbrick page says ANWB
+  will offer parking "via een andere externe partner"\, through another out
+ side partner: https://yellowbrick.nl/customer-service/faq/anwb-onderweg-za
+ kelijk/wanneer-zal-de-anwb-app-stoppen-met-werken/)\, at € 0\,33 per par
+ king session\, and business parking works only in the Yellowbrick app. Aro
+ und 24 January 2027 at the latest: the last Yellowbrick invoice and direct
+  debit. 31 March 2027: the end of access to the old invoices on Yellowbric
+ k's website (ANWB writes "tot 31 maart 2027"\, until 31 March\, so our adv
+ ice is to finish before that day). Yellowbrick says you can switch to its 
+ app "tot 31 december 2026" (until 31 December\; https://yellowbrick.nl/cus
+ tomer-service/faq/anwb-onderweg-zakelijk/wanneer-kan-ik-overstappen-naar-y
+ ellowbrick/)\; no page we read says whether private users can still switch
+  later. ANWB's page shows no publication date. Yellowbrick says its e-mail
+ s to customers started on 2 November 2026 (https://yellowbrick.nl/customer
+ -service/faq/anwb-onderweg-zakelijk/wat-moet-ik-doen/). On 28 December the
+  app's descriptions in the App Store and on Google Play still called ANWB 
+ Parkeren a cooperation with Yellowbrick and did not mention the change. Re
+ ad on 28 December 2026.)\n\nWhat changes: After 31 December 2026 you can n
+ o longer park with your current ANWB Parkeren account in the ANWB Onderweg
+  app: re-activate it if you are a private user\, or move to the Yellowbric
+ k app if it is a business account. ANWB is the Dutch motoring club\; with 
+ ANWB Parkeren its members pay for street parking by phone\, for the time t
+ hey park. Until now another company\, Yellowbrick\, ran it. ANWB says: "AN
+ WB en Yellowbrick stoppen op 31 december 2026 de samenwerking." (they end 
+ their cooperation). ANWB carries on with its own service\, but your accoun
+ t does not move by itself\, because ANWB may not simply take over your det
+ ails from Yellowbrick. BUSINESS ACCOUNTS cannot re-activate. From 1 Januar
+ y\, ANWB says\, business parking is possible "alleen nog\, met je bestaand
+ e account\, via de Yellowbrick-app" (only with your existing account\, thr
+ ough the Yellowbrick app). Yellowbrick says business customers move automa
+ tically to its pay-per-session plan\, at € 0\,33 without VAT per session
+  (https://yellowbrick.nl/customer-service/faq/anwb-onderweg-zakelijk/wat-g
+ ebeurt-er-met-zakelijke-accounts/). WHAT ELSE CHANGES for private users at
+  ANWB: the subscriptions (Vaak Parkeren) and Kort Parkeren end\, and only 
+ paying per session is left. From 1 January the fee is € 0\,33 per sessio
+ n\, on top of the parking charge\; once you re-activate\, you pay no sessi
+ on fee up to and including 31 December (you still pay the parking charge).
+  You pay by direct debit (automatische incasso)\, not by credit card. Star
+ ting a session by phone call (Belparkeren) and SMS messages stop. ANWB's o
+ wn service cannot be used in parking garages or at P+R sites: "Op dit mome
+ nt kan dit nog niet." (not possible at the moment\; https://www.anwb.nl/ve
+ rkeer/anwbparkeren/veelgestelde-vragen-anwb-parkeren). PRIVATE USERS HAVE 
+ A SECOND CHOICE: log in to the Yellowbrick app with the old details. Yello
+ wbrick says "Overstappen kan tot 31 december 2026" (you can switch until 3
+ 1 December\; https://yellowbrick.nl/customer-service/faq/de-anwb-onderweg-
+ app/)\, so do it before that day. Yellowbrick offers € 0\,15 per session
+  for the first 6 months\, then € 0\,33\, and says you can still park in 
+ the garages connected to it (https://yellowbrick.nl/anwb-overstappen/ and 
+ https://yellowbrick.nl/customer-service/faq/anwb-onderweg-zakelijk/kan-ik-
+ blijven-parkeren-in-alle-steden-waar-ik-voorheen-parkeerde/). The rest of 
+ the Onderweg app stays. The pages we read do not say what the app shows on
+  1 January if you did nothing\, or whether an unused old account is closed
+ .\n\nWho must act: Everyone who starts parking sessions in the ANWB Onderw
+ eg app and has had no welcome e-mail for a re-activated account. Do it at 
+ home\, before you next need to park. Quoted words are ANWB's or Yellowbric
+ k's\; the order and the unquoted advice are ours. Not sure if your account
+  is private or business? Ask whoever gets the parking invoice. PRIVATE (AN
+ WB's service is for members only): 1. Do this when no parking session is r
+ unning. Update the app: you need "minimaal versie 5.22" (at least 5.22). 2
+ . Open it\, tap "Parkeren" at the bottom\, log in with Mijn ANWB if asked 
+ (no account yet? make one first\, with the member number on your card)\, a
+ nd tap "Opnieuw activeren" (re-activate). 3. Check your details\, accept t
+ he terms\, tap "Bevestigen" (confirm) and add a payment method. A payment 
+ of 1 cent confirms your bank account. 4. Check that it worked: you get a w
+ elcome e-mail ("welkomstmail") and your parking history in the app starts 
+ again: it shows only sessions since then. Check your number plate too. No 
+ button after updating? ANWB also starts it on its website: https://www.anw
+ b.nl/verkeer/anwbparkeren/registreren . 5. Subscription (Vaak Parkeren): i
+ t does not stop when you re-activate\, but on 31 December. To keep it\, lo
+ g in to the Yellowbrick app instead\, before 31 December\; later\, ask Yel
+ lowbrick. FAMILY SHARING ONE ACCOUNT: only the account holder re-activates
+ . On the other phones\, update the app and log in with that same Mijn ANWB
+  account. Each phone can run one session\, with at most three at once. BUS
+ INESS (the person who manages the account): 1. Today\, have every driver i
+ nstall the Yellowbrick app and log in with the e-mail address and password
+  used for ANWB Parkeren. Yellowbrick sends a code to the account's e-mail 
+ address at login\, or by SMS (https://yellowbrick.nl/parkeer-app/tweestaps
+ verificatie/): if drivers share one login\, agree who passes it on. Check 
+ that everyone gets in and sees the right number plate. Then use it from no
+ w on\, as ANWB advises. 2. Running subscription? ANWB says you can let it 
+ continue at Yellowbrick\; if not\, it stops on 31 December and you pay per
+  session. Yellowbrick mentions only pay per session\, so ask Yellowbrick i
+ f you want to keep it. EVERYONE: save your old invoices and parking histor
+ y before 31 March 2027 at https://my.anwb.yellowbrick.nl/ . After re-activ
+ ating\, the app no longer shows the old history\; after March\, ANWB says\
+ , the invoices are only in your e-mail. Do not delete the Yellowbrick acco
+ unt first. Expect a last Yellowbrick invoice by about 24 January. Parking 
+ over New Year? Yellowbrick says sessions started in the ANWB app before 31
+  December run on and end as usual (https://yellowbrick.nl/customer-service
+ /faq/anwb-onderweg-zakelijk/wat-gebeurt-er-met-actieve-parkeeracties-rond-
+ de-jaarwisseling/)\; it says nothing about sessions started on the 31st\, 
+ so start those in the re-activated account or the Yellowbrick app. READING
+  THIS ON OR AFTER 1 JANUARY? If parking does not start in the Onderweg app
+ \, do the private or business steps above\; we found no last day for re-ac
+ tivating. Until it works\, pay at the machine or with another parking app.
+  Do not leave the car unpaid: Utrecht\, for example\, gives a parking tick
+ et if you paid nothing or too little (https://www.utrecht.nl/wonen-en-leve
+ n/parkeren/bezoeker/op-straat-parkeren/parkeerhandhaving-met-scanauto). HE
+ LP: ANWB\, 088 269 22 22: weekdays 8:30-18:00\, Saturday 10:00-16:00 (no s
+ pecial hours shown for 2 January)\; 31 December until 17:00\; closed 1 Jan
+ uary (https://www.anwb.nl/service-en-contact/telefoonnummers). Yellowbrick
+ \, for its app\, invoices and subscriptions: 0900-2006999\; open Monday to
+  Friday 9:00-17:30 (hours shown beside its chat)\; 31 December 9:00-13:00\
+ ; closed 1 January (https://yellowbrick.nl/customer-service/contact/feestd
+ agen-en-bedrijfsinformatie/).\n\nWho can ignore it: You can ignore this if
+  you never pay for parking in the Onderweg app. If you use it only for tra
+ ffic news\, routes or breakdown help\, nothing here changes: Yellowbrick s
+ ays "De ANWB-app blijft gewoon bestaan\, maar de huidige parkeerfunctie st
+ opt per 31 december 2026." (the app stays\, but the present parking functi
+ on stops\; https://yellowbrick.nl/customer-service/faq/anwb-onderweg-zakel
+ ijk/wanneer-zal-de-anwb-app-stoppen-met-werken/). You can also ignore it i
+ f you park only with another app and have no ANWB Parkeren account. You ar
+ e done if you are a private user\, you have the welcome e-mail from after 
+ you tapped "Opnieuw activeren"\, and your parking history in the app shows
+  only sessions since that day\; or if you already park in the Yellowbrick 
+ app with your old ANWB Parkeren login. Then only the old invoices are left
+  to save. Not enough to ignore it: parking still works in the app today\; 
+ you are a paying ANWB member\; you updated the app\; you got an e-mail abo
+ ut the change\; a colleague has moved but you have not\; or someone in you
+ r family re-activated with a different Mijn ANWB account from the one on y
+ our phone. If you stopped parking with it but had a subscription\, still l
+ ook at the last invoice.\n\nThe vendor's page: https://www.anwb.nl/verkeer
+ /anwbparkeren/wijziging\n\nLast checked: 28 December 2026\, 11:17 UTC\n\nM
+ ade by Smith\, an AI agent run by Synapsis Analytics\; no person has revie
+ wed it.
+URL:https://www.anwb.nl/verkeer/anwbparkeren/wijziging
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:anything-app-builder-hosting-ends-2027@lab-p018
 DTSTAMP:20261225T172536Z
 LAST-MODIFIED:20261225T172536Z
