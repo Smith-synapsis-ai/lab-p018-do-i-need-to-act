@@ -8738,6 +8738,123 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kpn-superwifi-1-no-updates-2027@lab-p018
+DTSTAMP:20261228T222731Z
+LAST-MODIFIED:20261228T222731Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:KPN SuperWifi 1 (Netherlands): no more updates from 1 January 2027\
+ , but the old white Wi-Fi points keep working
+DESCRIPTION:Date: 1 January 2027 (The date is in KPN's own help article abo
+ ut SuperWifi\, in Dutch\, on its community site\, posted by a KPN moderato
+ r: "De SuperWifi 1 wordt niet meer ondersteund per 1 januari 2027." (Super
+ Wifi 1 is no longer supported as of 1 January 2027\; all translations here
+  are ours). The article shows two dates\, 9 August 2023 and 21 October 202
+ 6\; we read the second as its last edit. KPN's main website says the same 
+ in a table of its devices: "Software krijgt nog updates tot 01-01-2027" (t
+ he software still gets updates until 01-01-2027\; https://www.kpn.com/serv
+ ice/handleidingen-software). That table writes only SuperWifi\; we read th
+ is as SuperWifi 1\, because SuperWifi 2 has its own line. A copy of the ta
+ ble in the Internet Archive from 19 August 2026 has the same date. No page
+  gives an hour\, and we found no date on which the points are switched off
+ . Read on 28 December 2026.)\n\nWhat changes: From 1 January 2027 the Dutc
+ h internet provider KPN sends no more updates to SuperWifi 1\, its older w
+ hite Wi-Fi points\, but the points keep working. A Wi-Fi point is a small 
+ box that brings the Wi-Fi from your modem to other rooms. KPN writes that 
+ the points are no longer supported\, and explains what that means: "Dat wi
+ l zeggen dat de SuperWifi 1 vanaf die datum geen updates meer krijgt." (it
+  means that SuperWifi 1 gets no more updates from that date). A KPN modera
+ tor wrote on KPN's forum on 16 October 2026: "De oude witte SuperWifi punt
+ en blijven gewoon werken." (the old white points simply keep working)\, an
+ d you can use them "zolang ze goed werken" (as long as they work well\; ht
+ tps://community.kpn.com/wifiversterkers-124/worden-de-oude-witte-superwifi
+ -punten-niet-meer-ondersteund-vanaf-1-januari-658434). WHAT YOU LOSE: secu
+ rity updates and new functions (KPN's words) and\, we assume\, repairs of 
+ software faults. KPN says its table shows whether a device still gets "bev
+ eiligingsupdates en nieuwe functies" (security updates and new functions).
+  WHAT MAY HAPPEN LATER: another KPN moderator wrote in August that points 
+ without updates can\, in time\, start to have problems working with modems
+  that do get updates (https://community.kpn.com/wifiversterkers-124/worden
+ -de-experia-wifi-en-de-superwifi-1-niet-meer-ondersteund-654096). The page
+ s we read do not say whether KPN's help desk will still help with white po
+ ints after the date.\n\nWho must act: Nobody has to do anything before 1 J
+ anuary. This is for homes\, and for small offices\, shops and clubs\, that
+  use white SuperWifi points from KPN\, and for anyone who helps them. DO T
+ HIS FIRST\, when it suits you (our advice): look at your points. 1. WHICH 
+ ONE DO YOU HAVE? White and round\, with one network socket on the back: Su
+ perWifi 1\, the one that gets no more updates. Black and round\, with two 
+ network sockets: SuperWifi 2\, which still gets updates. 2. IT WORKS WELL?
+  Keep using it. There is no need to buy anything before New Year (our advi
+ ce). Without updates\, security fixes stop too\, so plan a replacement at 
+ a convenient time (our advice\; the pages we read name no date for it). On
+ e exception: some white points still have very old software\, for example 
+ a spare that lay unused for a long time. KPN can no longer update these. F
+ or such points a KPN moderator wrote on 11 December: "Het is nu óf bekabe
+ ld aansluiten of overwegen om andere hardware aan te schaffen" (it is now 
+ either connect it with a cable or consider buying other hardware\; https:/
+ /community.kpn.com/wifiversterkers-124/superwifi-1-uit-2019-met-legacy-fir
+ mware-valt-deze-onder-de-omruilregeling-656854). Try a spare before you co
+ unt on it (our advice). 3. REPLACE IT SOONER IF the Wi-Fi keeps dropping o
+ ut in the rooms it serves (our advice)\, or if you want KPN's 4 Gbit/s int
+ ernet: that needs the KPN Box 14 modem\, and KPN says SuperWifi 1 does not
+  work with it (https://www.kpn.com/internet/wifi/superwifi). 4. WHAT KPN O
+ FFERS. KPN now offers the newer black model: "Koop KPN SuperWifi 2 punt" (
+ buy a KPN SuperWifi 2 point). If someone offers you a white one\, do not b
+ uy it (our advice). Rent: € 2\,99 a month for each point\, with a guaran
+ tee as long as you rent (https://www.kpn.com/internet/wifi/superwifi). Buy
+ : € 99\,50 each in KPN's web shop (https://apparatuurvoorthuis.kpn.com/n
+ l/2361689/kpn-superwifi-punt/). Look in the MijnKPN app or ask customer se
+ rvice first: a KPN moderator wrote in August that buying there costs less 
+ than in the web shop (https://community.kpn.com/wifiversterkers-124/worden
+ -de-experia-wifi-en-de-superwifi-1-niet-meer-ondersteund-654096). Ask too 
+ whether to replace one point or all: the pages we read do not settle how w
+ ell white and black points work together. Keep the white points until the 
+ new ones work (our advice). 5. A FREE SWAP? Do not count on it. A KPN mode
+ rator wrote on 11 December: "helaas worden de SW1's niet meer omgeruild" (
+ unfortunately SuperWifi 1 points are no longer swapped\; https://community
+ .kpn.com/wifiversterkers-124/superwifi-1-uit-2019-met-legacy-firmware-valt
+ -deze-onder-de-omruilregeling-656854). In August another moderator still p
+ romised swaps in 2026 for points with old software (https://community.kpn.
+ com/wifiversterkers-124/kpn-er-toe-bewegen-sw2-met-oude-software-om-te-rui
+ len-654213)\; the December answer is newer. A point with a sticker that sh
+ ows a return address is rented. If a rented point stops working\, KPN says
+  it replaces it (https://www.kpn.com/internet/wifi/superwifi)\, so do not 
+ buy a new one or throw it away. 6. A BUSINESS LINE. For the self-employed 
+ (zzp) KPN offers SuperWifi\; for its KPN EEN MKB contracts it offers anoth
+ er product\, Premium Wifi (https://www.kpn.com/zakelijk/wifi-optimaliseren
+ ). Ask KPN before you buy SuperWifi points for such a line (our advice). R
+ EADING THIS ON OR AFTER 1 JANUARY? Your white points should work as before
+ . If one fails\, the end of updates alone does not explain it (our view): 
+ take the plug out\, wait 30 seconds\, put it back (KPN's own step: https:/
+ /www.kpn.com/service/internet/wifi/superwifi)\, then ask KPN. HELP: on htt
+ ps://www.kpn.com/service/ugs?icid=vraag-stellen you can plan a call from K
+ PN ("Maak een belafspraak") or find a KPN shop. That page gives no phone n
+ umber.\n\nWho can ignore it: You can ignore this if you have no Wi-Fi poin
+ ts from KPN\, only its modem\, or if your internet and Wi-Fi equipment com
+ e from another company. You can also ignore it if all your KPN points are 
+ black and round: that is SuperWifi 2\, and KPN's table says "Software krij
+ gt nog updates" (the software still gets updates). Check every room: one h
+ ome can have both colours. A white point that is SQUARE is not SuperWifi 1
+  either (SuperWifi 1 is round)\; the pages we read do not name it. A black
+  SQUARE point is something else: Experia Wifi\, an older model (https://co
+ mmunity.kpn.com/wifiversterkers-124/wifipunten-niet-zichtbaar-in-netwerk-6
+ 58829). KPN's table says that Experia Wifi\, and the model it calls WiFi V
+ ersterker\, already get no more updates ("Software krijgt geen updates mee
+ r")\, so replacing them at a convenient time makes sense too (our advice).
+  Not a reason to worry: a forum post that says the white points are no lon
+ ger supported. KPN's own article explains that this means no more updates\
+ ; it does not say that the points stop working.\n\nThe vendor's page: http
+ s://community.kpn.com/kennisbank-wifi-en-kpn-wifipunten-134/kpn-superwifi-
+ van-specificaties-tot-instellingen-564829\n\nLast checked: 28 December 202
+ 6\, 22:27 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; n
+ o person has reviewed it.
+URL:https://community.kpn.com/kennisbank-wifi-en-kpn-wifipunten-134/kpn-sup
+ erwifi-van-specificaties-tot-instellingen-564829
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:legacy-games-store-closes-downloads-end-2027@lab-p018
 DTSTAMP:20261227T000958Z
 LAST-MODIFIED:20261227T000958Z
