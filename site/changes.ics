@@ -7314,6 +7314,135 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-merchant-center-images-500-pixels-2027@lab-p018
+DTSTAMP:20261228T180924Z
+LAST-MODIFIED:20261228T180924Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Google Shopping: from 31 January 2027 product pictures must be at l
+ east 500 x 500 pixels\, or Google can stop showing the product
+DESCRIPTION:Date: 31 January 2027 (The date is in Google's yearly notice of
+  14 April 2026 about product data: "enforcement starting on January 31\, 2
+ 027". Internet Archive copies of that notice from 15 April and 20 November
+  2026 give the same day\, so we found no sign that it moved. Google gives 
+ no hour or time zone\, and 31 January is a Sunday\, so finish some days be
+ fore (our advice). Google's pages differ on when the warnings began: the n
+ otice says 14 April 2026\, the help page "How to fix: Image too small" say
+ s July 2026 (https://support.google.com/merchants/answer/12159030). An ear
+ lier step comes on 14 January 2027\, when Google switches on automatic enl
+ arging in some accounts. That day is in a guide that a Google employee pos
+ ted in Google's Merchant Center community on 22 December 2026 (https://sup
+ port.google.com/merchants/community-guide/482416773). Google's help page a
+ bout this setting does not mention the day. Read on 28 December 2026.)\n\n
+ What changes: From 31 January 2027 Google wants every product picture to b
+ e at least 500 x 500 pixels\, and a product with a smaller main picture ca
+ n disappear from Google's Shopping ads and free listings. A pixel is one d
+ ot of a digital picture. The rule is for pictures sent through Google Merc
+ hant Center\, the account that holds a shop's products for Google. Google 
+ writes that the new minimum counts "across all product categories and mark
+ eting methods"\, so it covers clothes and other goods\, paid ads and free 
+ listings. Until that day the limits are lower: "100 x 100 pixels for non-c
+ lothing and 250 x 250 pixels for clothing products" (https://support.googl
+ e.com/merchants/answer/12159030). Google says it disapproves products that
+  have no picture of the right size (https://support.google.com/merchants/a
+ nswer/12159030)\, and "Disapproved products stop showing across Google" (h
+ ttps://support.google.com/merchants/answer/12153802). Extra pictures of a 
+ product need the same size\, but the effect should be milder: Google says 
+ the product is not disapproved\, but the small extra pictures are not show
+ n (https://support.google.com/merchants/answer/6324370). Another line on t
+ hat page says products can be disapproved\, so fix those too (ours). Googl
+ e will repair some pictures itself: its notice says it will "begin optimiz
+ ing some images that are smaller than 500 x 500"\, and that this prevents 
+ disapproval for those products. And on 14 January 2027 it switches on auto
+ matic enlarging for "eligible notified accounts that do not opt out": acco
+ unts that got an e-mail from Google on 14 December 2026 (https://support.g
+ oogle.com/merchants/community-guide/482416773). Do not count on it (ours).
+  Google says the tool "may not resolve all image disapprovals" (https://su
+ pport.google.com/merchants/answer/12159030).\n\nWho must act: Anyone whose
+  products reach Google through a Merchant Center account: directly or thro
+ ugh a shop system (Shopify\, WooCommerce\, Wix and others)\, with paid ads
+  or only free listings. Also freelancers and agencies who run such account
+ s. DO THIS FIRST\, this week if you can: look for the warning "Image too s
+ mall for upcoming enforcement" (step 1) and replace those pictures. Many p
+ ictures need time: Google says "larger batches may take up to 30 days to c
+ rawl"\, which means to fetch (https://support.google.com/merchants/answer/
+ 12157889). Quotes are Google's\; parts marked "ours" are our advice. 1. FI
+ ND THE PICTURES. In Merchant Center (merchants.google.com) open Products\,
+  then "Needs attention"\, then "View history". Read the orange warnings on
+  the right. For a list\, click "View fix"\, then "Download impacted produc
+ ts" (https://support.google.com/merchants/answer/12159030). Is a switch ca
+ lled "Prioritized fixes" on? Turn it off on the "Needs attention" page\, b
+ ecause it can hide smaller issues (https://support.google.com/merchants/an
+ swer/12476548). An issue called just "Image too small" is more urgent: tha
+ t picture is probably below today's limits (our reading). 2. CHECK THE AUT
+ OMATIC SETTING before 14 January. Go to Products & store (or "Products & s
+ hop")\, Products\, Automations\, "Automatic image improvements"\, "View de
+ tails". If you do not want Google to enlarge your pictures\, choose "Don't
+  turn on" (https://support.google.com/merchants/community-guide/482416773)
+ . (A main account with sub-accounts has this under Products\, "Automatic i
+ mprovements".) If you leave it on\, still do the next steps: when a pictur
+ e cannot be improved without losing quality\, "your original image remains
+  unchanged" (https://support.google.com/merchants/answer/12724659). If you
+  got no e-mail about it\, the setting is normally off\; you can turn it on
+  here. Agencies: do steps 1 and 2 in every account\; Google sends one e-ma
+ il per admin user\, not per account. 3. GET BIGGER PICTURES. Look for the 
+ original photo first\; it is often larger than the copy in the shop (ours)
+ . If there is none\, take a new photo. Both sides need at least 500 pixels
+  (our reading)\; Google recommends 1500 x 1500 or more (https://support.go
+ ogle.com/merchants/answer/6324350). Do not just stretch the old file: Goog
+ le says "Don't scale up an image or submit a thumbnail"\, and no promotion
+ al text\, watermarks\, borders or placeholders (https://support.google.com
+ /merchants/answer/7052112). Google's own free tool\, Product Studio\, has 
+ "Increase resolution" (https://support.google.com/merchants/answer/1370816
+ 7). 4. CHANGE THEM IN YOUR SHOP if your products come from there (ours). F
+ or WooCommerce\, Google warns that edits made in Merchant Center "may be o
+ verwritten" (https://support.google.com/merchants/answer/12160276). Upload
+  the picture under a NEW file name. With the old name\, Google "may take u
+ p to 6 weeks" to notice\, which can be after 31 January\; with a new one\,
+  24 to 72 hours (https://support.google.com/merchants/answer/18353079). Pr
+ oducts typed directly into Merchant Center: click the title\, "Edit produc
+ t"\, replace the picture\, Save. 5. LOOK AGAIN after three days\, and once
+  more around 25 January (ours). Google may keep showing the old picture fo
+ r up to 30 days while it checks the new one. But if the issue is still the
+ re after 7 days\, ask your web host whether something blocks Google: after
+  30 days without success the product is disapproved (https://support.googl
+ e.com/merchants/answer/12157889). 6. "Image resolution optimizations appli
+ ed" means Google has already improved that picture. Look at it\, and repla
+ ce it if it looks wrong (ours). READING THIS AFTER 31 JANUARY\, and produc
+ ts are missing or "disapproved"? Open "Needs attention"\, filter for "Imag
+ e too small"\, then do steps 3 and 4\, best sellers first (ours). Google u
+ sually checks a new picture within 3 days\, but it can take 30. If Google 
+ shows a button to request a review or a website check\, use it once the pi
+ cture is fixed (https://support.google.com/merchants/answer/13585221). HEL
+ P: Google's "contact support" link is https://support.google.com/merchants
+ /gethelp (you must sign in).\n\nWho can ignore it: You can ignore this if 
+ your products are not in Google Merchant Center: you have no account\, no 
+ Google app or plug-in in your shop\, and nobody runs Google Shopping ads f
+ or you. Not sure? Ask the person who built the shop\; an account may have 
+ been made for you (ours). You are done if every product picture you send i
+ s at least 500 x 500 pixels. No warning in "View history"\, with "Prioriti
+ zed fixes" off\, is also a good sign: Google's community guide says pictur
+ es between today's limits and 500 x 500 "display warnings in Merchant Cent
+ er ahead of enforcement". No page promises that every small picture is fla
+ gged\, so open a few of your oldest pictures and read their size (ours). L
+ ook again when you add products. If the only warning is "Image resolution 
+ optimizations applied"\, Google says this prevents disapproval "without an
+ y action from you". These are NOT enough to ignore it. Your products show 
+ normally today: the lower limits hold until 31 January. You use only free 
+ listings: the rule covers them too. You had no e-mail from Google: that e-
+ mail is about the automatic setting\, not about who must follow the rule (
+ our reading). The automatic setting is on: it cannot repair every picture.
+  The picture looks big in your shop: Google may be getting a smaller copy\
+ , so check the file that is sent (ours).\n\nThe vendor's page: https://sup
+ port.google.com/merchants/answer/16989427\n\nLast checked: 28 December 202
+ 6\, 18:09 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; n
+ o person has reviewed it.
+URL:https://support.google.com/merchants/answer/16989427
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:google-nest-app-retires-2027@lab-p018
 DTSTAMP:20261224T233145Z
 LAST-MODIFIED:20261224T233145Z
