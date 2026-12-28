@@ -1726,6 +1726,122 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:belastingdienst-btw-alert-app-stops-2027@lab-p018
+DTSTAMP:20261228T034301Z
+LAST-MODIFIED:20261228T034301Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:The Dutch tax office's Btw-Alert app stops on 1 January 2027: switc
+ h your VAT reminders to e-mail
+DESCRIPTION:Date: 1 January 2027 (The date comes from the Belastingdienst (
+ the Dutch tax office)\, in a news item in Dutch of 22 December 2026: "Vana
+ f 1 januari 2027 stopt de Btw-Alert app." In English: the app stops from 1
+  January 2027. Its help page on VAT reminders gives the same day: "De Btw-
+ Alert app stopt per 1 januari 2027." (https://www.belastingdienst.nl/wps/w
+ cm/connect/nl/btw/content/ontvang-een-herinnering-als-het-tijd-is-om-btw-a
+ angifte-te-doen) Neither page gives a time of day\, so our advice is to ha
+ ve the e-mail reminder working by Thursday 31 December 2026. We found no o
+ ther date. When we looked\, the app's descriptions in the App Store and on
+  Google Play did not mention the end\; one reviewer on Google Play wrote o
+ n 5 December 2026 that the app itself shows a message that it stops on 1 J
+ anuary. We did not install the app to check. Read on 28 December 2026.)\n\
+ nWhat changes: From 1 January 2027 the Btw-Alert app of the Belastingdiens
+ t\, the Dutch tax office\, stops. It is the free phone app that reminds bu
+ sinesses to file their VAT return (btw-aangifte). The tax office's notice\
+ , which is in Dutch\, says: "Vanaf 1 januari 2027 stopt de Btw-Alert app."
+  Instead\, you can get a reminder by e-mail\, but nothing we read says tha
+ t app users are switched over: you turn it on yourself in Mijn Belastingdi
+ enst Zakelijk (the tax office's website for businesses). The app needed no
+  such login: its App Store page (https://apps.apple.com/nl/app/btw-alert/i
+ d968410049) says you only enter your VAT number and how many times a year 
+ you file. The e-mail does need one\, and that is the likely catch. The e-m
+ ail may also do less. The app could put your filing moments in the phone's
+  calendar and show which payment details to use. The tax office describes 
+ the e-mail only as a message when it is time to file\; it does not mention
+  a reminder to pay. The pages we read do not say whether the app will stil
+ l open after 1 January\, or what happens to details or calendar items you 
+ made with it. Only the app stops: we found nothing that says filing or pay
+ ment dates change because of it. The tax office's own list of dates is her
+ e: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
+ aangifte-en-betaaldatums\n\nWho must act: Anyone who has the Btw-Alert app
+  on a phone or tablet and counts on it for VAT reminders. The one thing to
+  do\, by 31 December if you can (our advice): turn on the e-mail reminder 
+ and confirm your e-mail address. Words in quotation marks are the tax offi
+ ce's. 1. CHECK YOUR LOGIN FIRST. Sole trader or freelancer (eenmanszaak\, 
+ zzp'er) in the Netherlands: DigiD\, the personal government login\, with t
+ he DigiD app\, a text-message code\, or a Dutch ID card or driving licence
+ . A password alone is not enough. Living outside the Netherlands: DigiD or
+ \, in some cases\, a European login. A company such as a bv or vof\, a fou
+ ndation (stichting) or another organisation: eHerkenning\, the login for o
+ rganisations\, at level 3 (EH3) or higher. Each person gets their own\, so
+  find out who in your office has it. If that person has left\, do not use 
+ their login: get one in your own name (our advice). Private person who fil
+ es VAT for solar panels: DigiD. The full table is at https://www.belasting
+ dienst.nl/wps/wcm/connect/nl/home/content/hulp-inloggen-belastingdienst-za
+ kelijk (in English: https://www.belastingdienst.nl/wps/wcm/connect/en/busi
+ ness/content/help-logging-in-mijn-belastingdienst-zakelijk). 2. NO LOGIN Y
+ ET? Put your own reminders in your calendar today (our advice)\, with the 
+ dates from the tax office's list (https://www.belastingdienst.nl/wps/wcm/c
+ onnect/nl/btw/content/uiterste-aangifte-en-betaaldatums). Then decide whet
+ her you need the login. The tax office says you need no eHerkenning if you
+ r tax adviser files for you\, or if you file with accounting software you 
+ bought\; then your own calendar can be enough (our advice). Otherwise appl
+ y now. DigiD sends a letter with an activation code within 5 working days 
+ (https://www.digid.nl/aanvragen-en-activeren/digid-aanvragen). You apply f
+ or eHerkenning at a recognised supplier\, and the tax office warns that yo
+ u do not get it at once: "En dat kost tijd." (that takes time\; https://ww
+ w.belastingdienst.nl/wps/wcm/connect/nl/ondernemers/content/zo-werkt-eherk
+ enning). 3. TURN ON THE E-MAIL. Log in through https://www.belastingdienst
+ .nl/wps/wcm/connect/nl/ondernemers/content/inloggen-voor-ondernemers . The
+  site first asks for your type of business\; a private solar-panel owner c
+ hooses 'eenmanszaak'. Go to 'Mijn gegevens' (my details)\, then 'Voorkeure
+ n voor post en e-mail' (preferences for post and e-mail)\, then 'Meldingen
+  over aangiften' (messages about returns). Tick 'btw' (VAT)\, enter your e
+ -mail address and save ('Opslaan'). 4. CONFIRM IT. You get a code by e-mai
+ l. Enter it on the same preferences screen and click 'Bevestigen' (confirm
+ ). "De code is 24 uur geldig": it works for 24 hours. Without this step yo
+ u get no reminders. No code? Look in the spam folder and check the address
+  you typed. 5. MORE THAN ONE BUSINESS? The app could follow several. The t
+ ax office does not say whether one e-mail setting covers them all\, so che
+ ck it for each business (our advice). DigiD works only for the sole-trader
+  business\; a bv or vof needs eHerkenning. 6. KEEP A SECOND REMINDER in yo
+ ur own calendar (our advice)\, also for paying. If you used the app to see
+  your payment details\, you can find them in Mijn Belastingdienst Zakelijk
+  and in the tax office's yearly letter about your VAT returns (https://www
+ .belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/
+ btw/btw_aangifte_doen_en_betalen/btw-aangifte-waar-moet-u-aan-denken/). AC
+ COUNTANTS AND BOOKKEEPERS: the tax office's site for tax advisers only rep
+ eats the notice\, and we found no page on reminders for clients' returns. 
+ Tell clients who use the app (our advice). READING THIS ON OR AFTER 1 JANU
+ ARY? Do not wait for the app: check the list of dates first\, then do step
+ s 1 to 4 (our advice)\; we found no last day for turning on the e-mail. HE
+ LP: BelastingTelefoon\, 0800 - 0543 (free)\, option 2 for businesses. On 3
+ 1 December it is open from 8:00 to 16:00\; it is closed on 1 January and o
+ pens again on Monday 4 January at 8:00 (https://www.belastingdienst.nl/wps
+ /wcm/connect/nl/contact/content/belastingdienst-bellen and https://www.bel
+ astingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/bereikbaarhe
+ id-tijdens-de-feestdagen-2026).\n\nWho can ignore it: You can ignore this 
+ if you never used the Btw-Alert app\, or if you have no Dutch VAT returns 
+ to file. You are done if you log in to Mijn Belastingdienst Zakelijk\, ope
+ n 'Mijn gegevens'\, 'Voorkeuren voor post en e-mail'\, 'Meldingen over aan
+ giften'\, and see 'btw' ticked with the right e-mail address\, still read 
+ by someone\, and you entered the code from the e-mail. Check this for each
+  business. Not enough to ignore it: the app still opens or still shows you
+ r dates\; you ticked 'btw' but never entered the code from the e-mail\; yo
+ u get other e-mails from the tax office\; or the address belongs to someon
+ e who has left. If an accountant or bookkeeper files for you\, ask them wh
+ o watches the dates before you drop your own reminder (our advice).\n\nThe
+  vendor's page: https://www.belastingdienst.nl/wps/wcm/connect/bldcontentn
+ l/berichten/nieuws/btw-herinnering-instellen\n\nLast checked: 28 December 
+ 2026\, 03:43 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\
+ ; no person has reviewed it.
+URL:https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/n
+ ieuws/btw-herinnering-instellen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bitdefender-windows-7-8-1-support-ends-2027@lab-p018
 DTSTAMP:20261225T022830Z
 LAST-MODIFIED:20261225T022830Z
