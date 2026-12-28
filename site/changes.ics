@@ -3124,6 +3124,159 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chromeos-admin-installed-chrome-apps-off-2027@lab-p018
+DTSTAMP:20261228T062511Z
+LAST-MODIFIED:20261228T062511Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:January 2027\, day not given: ChromeOS: Chrome apps that a school o
+ r office installed for its users are switched off by default from ChromeOS
+  160\, due in January 2027
+DESCRIPTION:Date: January 2027\, day not given (Google gives the month only
+ : "January 2027 (currently scheduled for ChromeOS version 160)". The words
+  "currently scheduled" mean that it can move. Google's public release cale
+ ndar (https://chromiumdash.appspot.com/schedule) shows ChromeOS 160 for th
+ e normal ("Stable") channel on Wednesday 6 January 2027. It shows 13 Janua
+ ry for the long-term support candidate channel and 31 March for the long-t
+ erm support (LTS) channel. It warns: "All dates are approximate and are su
+ bject to change without notice." Plan for 6 January. Earlier stages\, on t
+ he same Google page as the January line: July 2025\, the last version with
+  Chrome apps that users installed themselves\; July 2026 (ChromeOS 150)\, 
+ the last version with Chrome apps in kiosk mode (a device locked to one ap
+ p)\, with LTS devices supported until April 2027. Later stages: January 20
+ 28 (version 184) is the last version with any Chrome apps\, and LTS device
+ s can use them until October 2028. The page also says that "Certain Chrome
+  apps will remain available to user sessions\, managed guest sessions\, an
+ d kiosk mode until ChromeOS version 168." It does not name them\, so do no
+ t count on an exception. In April 2026 the same page said "February 2027 (
+ currently scheduled for ChromeOS version 156)" for this step and "February
+  2028 (currently scheduled for ChromeOS version168)" for the last one (Int
+ ernet Archive copy: https://web.archive.org/web/20260416082953/https://sup
+ port.google.com/chrome/a/answer/15950395?hl=en). So Google has already mov
+ ed this step once\, from February to January 2027\, and 168 is probably th
+ e old number of the last version (our reading). Google's German copy of th
+ e page still says "Februar 2028" for the last version. Two Google pages ca
+ n mislead you. The notes for ChromeOS 151 say that apps force-installed fo
+ r user sessions "will continue to be supported" (https://support.google.co
+ m/chrome/a/answer/10314655). The notes for ChromeOS 158 (on the page's Chr
+ omeOS tab)\, last updated on 25 November 2026\, do not list the January ch
+ ange among the upcoming ones (https://support.google.com/chrome/a/answer/7
+ 679408). The page about Chrome apps shows no date of its own. Read on 28 D
+ ecember 2026.)\n\nWhat changes: From ChromeOS 160\, due in January 2027\, 
+ Chromebooks will by default no longer run the Chrome apps that a school\, 
+ charity or office installed for its users. A Chrome app is an older kind o
+ f program\, made for Chrome\, that usually opens in its own window\; web a
+ pps can do that too\, so you cannot tell by looking (the steps below show 
+ how to check). Google writes: "Admin-installed Chrome apps in user session
+ s are disabled by default." Google does not define "admin-installed"\; we 
+ read it as every Chrome app that the console puts on users' Chromebooks. A
+  user session is what starts when a person signs in to a Chromebook with t
+ heir own account. An administrator can switch the apps back on with one se
+ tting\, but only for a time: ChromeOS 184\, planned for January 2028\, is 
+ the last version that runs any Chrome app (devices on the long-term suppor
+ t channel: until October 2028)\, and Google says "No exceptions will be gr
+ anted." Google's notes for ChromeOS 134 also count "Hosted apps" (https://
+ support.google.com/chrome/a/answer/10314655): icons that mainly open a web
+ site. A Chrome app is not the same as an extension\, which adds something 
+ to the browser. Google says that "Chrome browser and the Chrome Web Store 
+ will continue to support extensions" (https://developer.chrome.com/docs/ap
+ ps/overview). The Google Admin console is the website where an organisatio
+ n manages its Google accounts and Chromebooks. What a person will see\, in
+  Google's words: "If a user tries to launch a Chrome App that has been dis
+ abled\, they’ll see an on-screen message explaining why the app was not 
+ launched and advising them to contact their IT department." (https://suppo
+ rt.google.com/chrome/a/answer/2657289) For this setting\, the same page an
+ d Google's policy list (https://chromeenterprise.google/policies/#AdminIns
+ talledChromeAppsForceAllowed) name only ChromeOS\, not Chrome on Windows\,
+  Mac or Linux. Not established: the pages we read do not say whether an ap
+ p's data stays on the Chromebook while the app is switched off. For manage
+ d guest sessions (shared Chromebooks that people use without an account of
+  their own) they do not say whether the January step applies: plan as if i
+ t does (our advice). Kiosk mode (a device locked to one app) was an earlie
+ r\, separate stage: Google says ChromeOS 150 was the last version with Chr
+ ome apps in kiosk mode (devices on the long-term support channel: until Ap
+ ril 2027). The setting in the steps below is for user sessions\, not kiosk
+  mode (our reading).\n\nWho must act: The person who manages Chromebooks i
+ n the Google Admin console for a school\, charity or office. Also anyone w
+ ho made or supplies a Chrome app. Words in quote marks are Google's\; the 
+ order and the tips are our advice. THE ONE THING TO DO BEFORE 6 JANUARY (t
+ he planned day\, which can move): list every Chrome app set for your users
+ \, in every organizational unit (a group of users\, such as all teachers)\
+ , and decide on each one. No time? Do step 3 now: it buys time and can be 
+ undone. YOU USE A SCHOOL OR WORK CHROMEBOOK? The sign is a message that an
+  app was not launched\, or an app that is missing (our reading). Tell your
+  administrator the app's exact name. Do not reset the Chromebook: that wil
+ l not bring the app back (our reading). READING THIS AFTER THE UPDATE? Do 
+ step 3 today (it can take up to 24 hours)\, then steps 1 and 2. 1. MAKE TH
+ E LIST. Use both places. (a) Devices > Chrome > Reports > Apps & extension
+ s usage. The "App type" detail separates "Chrome app" from "Chrome extensi
+ on" and "Web app". Look at every "Chrome app" line\, whatever its "Install
+  type": "admin" means "Installed by an admin policy"\, and "multiple" ("In
+ stalled different ways on different browsers\, devices\, or user accounts"
+ ) can include such apps (our reading). You can choose an organizational un
+ it and export the list. An empty report proves nothing: reporting must be 
+ on\, and apps can be missing (https://support.google.com/chrome/a/answer/9
+ 902456). (b) Devices > Chrome > Apps & extensions > Users & browsers. On t
+ he left\, search by organizational unit\, then by group: look at each one 
+ (https://support.google.com/chrome/a/answer/6177447). Do the same under "M
+ anaged guest sessions" if you use them. App or extension? If you cannot te
+ ll\, compare with the report or ask the maker. No banner about Chrome apps
+  here is not proof: Google shows it only if an app is set "for your entire
+  organization". 2. DECIDE ON EACH APP. Ask the people who use it\, and ask
+  its maker: is there a web app or an extension instead? An administrator c
+ an add a web app by its address (https://support.google.com/chrome/a/answe
+ r/9367354). Let users try it before the old app goes. 3. STILL NEED THE OL
+ D APP? In Devices > Chrome > Settings\, on "User & browser settings"\, sel
+ ect the organizational unit\, or the top one for everybody. Search for "Fo
+ rce allow admin-installed Chrome Apps"\, choose "Allow admin-installed Chr
+ ome Apps to run" and click Save (or Override). Check units and groups with
+  their own settings: "Group settings override organizational units." Googl
+ e's policy list shows the setting for ChromeOS 160 and later\, so expect n
+ o difference before the update. After it\, open each app with a user's acc
+ ount. 4. DELETE OR BLOCK LAST. Deleting an app in the console\, or setting
+  it to Block\, also erases its data: at the next sign-in "the app and its 
+ associated user data are removed". First ask users to save their work else
+ where. The steps are on the page linked to this entry. 5. PLAN THE REAL EN
+ D. The setting stops helping after version 184\, planned for January 2028.
+  YOU MADE OR SUPPLY A CHROME APP? Tell your customers now. Google's guide 
+ for moving to a web app or an extension: https://developer.chrome.com/docs
+ /apps/migration . Apps you host yourself: Google's older notes for ChromeO
+ S 134 say "These deprecation timelines also apply to self-hosted Chrome Ap
+ ps" (https://support.google.com/chrome/a/answer/10314655)\; we read that a
+ s covering this step too. HELP: in the Admin console\, open Help\, then "C
+ ontact support". You need the Support administrator privilege (https://sup
+ port.google.com/chrome/a/answer/4594885).\n\nWho can ignore it: You can ig
+ nore this if nobody in your organisation uses a Chromebook or another Chro
+ meOS device (we count PCs with ChromeOS Flex too): the January change is a
+  ChromeOS one. Your own Chromebook\, used only with a personal Google acco
+ unt\, is outside this step too\, because no administrator installs apps on
+  it. To check\, select the time at the bottom right: a managed device show
+ s the managed device icon (https://support.google.com/chromebook/answer/13
+ 31549). If you also sign in with a school or work account\, ask that admin
+ istrator. Chrome apps that people installed themselves were an earlier sta
+ ge: Google says ChromeOS 138 was the last version to support them. An admi
+ nistrator has nothing to do if both places in step 1\, with every doubtful
+  item checked\, show no Chrome app in any organizational unit or group: on
+ ly extensions\, web apps or Android apps. You are done for now if each Chr
+ ome app has a working replacement\, or if the setting in step 3 is on for 
+ everyone who needs the app and you have a plan for January 2028. Do NOT ig
+ nore it only because: you see no banner in the console (the app may be set
+  for one unit only)\; the apps still open today (the change comes with Chr
+ omeOS 160\; to see the version\, open Settings\, then About ChromeOS)\; th
+ e supplier calls its product an "extension" (check the "App type" in the r
+ eport)\; your Chromebooks are on the long-term support channel (version 16
+ 0 is planned for them too\, only later)\; or you read that apps installed 
+ by an administrator "will continue to be supported" (a line about ChromeOS
+  151 in Google's release notes).\n\nThe vendor's page: https://support.goo
+ gle.com/chrome/a/answer/15950395\n\nLast checked: 28 December 2026\, 06:25
+  UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person 
+ has reviewed it.
+URL:https://support.google.com/chrome/a/answer/15950395
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cisco-anyconnect-4-support-ends-2027@lab-p018
 DTSTAMP:20261225T044249Z
 LAST-MODIFIED:20261225T044249Z
