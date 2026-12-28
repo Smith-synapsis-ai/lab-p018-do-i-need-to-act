@@ -2211,8 +2211,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blackboard-original-courses-read-only-2027@lab-p018
-DTSTAMP:20261228T003130Z
-LAST-MODIFIED:20261228T003130Z
+DTSTAMP:20261228T133748Z
+LAST-MODIFIED:20261228T133748Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -2237,128 +2237,127 @@ DESCRIPTION:Date: 1 January 2027 (The date comes from Blackboard's own help
  s://help.anthology.com/blackboard/instructor/en/original-course-view.html)
  . These pages do not say whether a Blackboard that a school runs on its ow
  n servers follows the same dates\; ask your administrator. Blackboard took
-  its hosted service offline on 26 December. On the evening of 27 December 
- (US Eastern time) its status page said that "certain customers" must "make
-  changes to their configuration before access is restored" (https://status
- .blackboard.com/)\; neither that page nor the company's outage page (https
- ://www.blackboard.com/outage-updates) mentions the Original course dates. 
- On 28 December the help pages for teachers\, administrators and students a
- nd the release notes still gave the same dates\; they were last changed be
- fore Blackboard went offline\, so they do not take the outage into account
- . Read on 28 December 2026.)\n\nWhat changes: On 1 January 2027 every Blac
- kboard course that still uses the old "Original Course View" becomes read-
- only: people can look\, but teachers can no longer grade and students can 
- no longer hand in work. (Blackboard is a website where universities\, coll
- eges and training providers run their courses.) Blackboard's help page say
- s: "No one can add\, edit\, grade\, or submit anything." The same happens 
- to "organizations"\, the Blackboard spaces used for things like student cl
- ubs\, advising or staff training. It cannot be undone: "The Complete statu
- s can’t be removed\, and new Original courses and organizations can’t 
- be created." ("Complete" is Blackboard's word for a finished course.) A fe
- w areas can still be changed until a second lock on 7 January\, but Blackb
- oard says "don’t count on them". Original courses also leave the phone a
- pp: "After December 31\, 2026\, Original courses and organizations no long
- er appear in the Blackboard LMS App. Users need a web browser to open them
- ." What still works during 2027: opening the course in a browser to see co
- ntent\, submissions\, feedback and grades\, if your school keeps it availa
- ble\; reports\; saving a copy\; and copying content into a course in the n
- ewer Ultra view. After 31 December "only administrators can convert Origin
- al courses". Courses already in Ultra are not changed.\n\nWho must act: Te
- achers\, students\, administrators and leaders of organizations with an Or
- iginal course or organization that is still in use. Words in quotation mar
- ks are Blackboard's\; the order of the steps is our advice. IF YOU CANNOT 
- SIGN IN: Blackboard went offline on 26 December. On the evening of 27 Dece
- mber (US Eastern time) it expected services back "over the course of 24-36
-  hours"\, but some schools must change sign-in settings first (https://sta
- tus.blackboard.com/). We found no new dates for Original courses: plan for
-  31 December. Ask your help desk now when you will get in. If that is too 
- late\, see AFTER 1 JANUARY. MUST BE DONE BY 31 DECEMBER: grading\, feedbac
- k\, handing in work\, changing the course\, and reopening a course that is
-  already marked Complete. CAN WAIT UNTIL 2027\, if your school keeps the c
- ourse: conversion by an administrator\, copying the content\, and saving a
- n archive ("Exports and archives stay available throughout 2027"). HOW TO 
- TELL. Open Blackboard in a browser and check your lists of courses and org
- anizations. The University of Rochester says that an Original one shows th
- e words "Original Course View" there (https://tech.rochester.edu/blackboar
- d-original-deprecation/). Inside\, staff see a message that starts "This c
- ourse is using the Original Course View" or "This organization is using th
- e Original Organization View". "Students don’t see this message." (https
- ://help.anthology.com/blackboard/administrator/en/configure-blackboard/ori
- ginal-course-view-end-of-life.html) TEACHERS. 1. Finish "final grades\, fe
- edback\, grade changes\, and content edits". Our advice: finish by the 30t
- h. 2. If students still have work to finish\, ask your administrator for "
- bulk copy and convert" with "Include Activity Data". Most work and grades 
- are copied\, but "Some types of data\, such as unsupported question types\
- , cannot be preserved"\, and "enrollments are not preserved" (https://help
- .anthology.com/blackboard/administrator/en/courses-and-organizations/conve
- rt-courses-to-ultra---bulk-conversion.html). Ask the administrator to add 
- you and your students to the new course\, check that earlier work and grad
- es came across\, and from then on have students work only there. Do not co
- nvert the course yourself: that "removes student activity data\, such as g
- rades\, submissions\, and feedback". 3. If you only need the course for a 
- new class\, copying the content is enough. Start from the new Ultra course
- \, while your school still keeps the old one. "Some content types aren't c
- onverted." (https://help.anthology.com/blackboard/instructor/en/course-and
- -content-management/reuse-content/copy-content-from-other-courses/copy-fro
- m-the-original-course-view.html) 4. Save a copy\, if your role allows it: 
- Control Panel\, Packages and Utilities\, Export/Archive Course. "Archive" 
- includes students' work and grades\; "Export" does not. Tick "Include Grad
- e Center History". If you see File Attachments\, choose the option that in
- cludes copies of the files\, never links only: the links later break "and 
- they can't be repaired" (https://help.anthology.com/blackboard/instructor/
- en/original-course-view/export-and-archive-courses.html). Download the fil
- e\, because Blackboard deletes it after 30 days\, and keep it as it is: "D
- on't unzip or extract" it (https://help.anthology.com/blackboard/administr
- ator/en/courses-and-organizations/create-courses/export\,-archive\,-and-re
- store-courses/archive-courses.html). These files hold students' personal d
- ata\, so follow your school's rules. STUDENTS. Hand in everything and ask 
- about any grade before 31 December. If you still have work to finish\, ask
-  your teacher now which Ultra course to use. Save your own work while you 
- can still open the course (https://help.anthology.com/blackboard/student/e
- n/original-course-view.html). ADMINISTRATORS. 1. Find courses already mark
- ed Complete that still need a late grade\, and choose "Unmark as Complete"
-  before 31 December (https://help.anthology.com/blackboard/administrator/e
- n/courses-and-organizations/manage-courses.html). 2. Start as soon as you 
- can sign in: "There's a limit of two (2) conversions that can be processed
-  at a time." Where students are still working\, use Bulk Copy and Convert 
- with "Include Activity Data"\, then add the people again. AFTER 1 JANUARY.
-  "Administrators can convert completed Original courses with bulk copy and
-  convert or bulk convert." Ask for bulk copy and convert with activity dat
- a\, not plain Bulk Convert\, which loses students' work. Our advice: then 
- finish work and grading in the Ultra copy.\n\nWho can ignore it: You can i
- gnore this if your school or training provider does not use Blackboard. Ca
- nvas\, Moodle\, Brightspace and Google Classroom are different products. Y
- our school may use its own name for Blackboard (the University of Texas Me
- dical Branch calls it "eClass")\; if you are not sure\, ask. You can also 
- ignore it if every course and organization you use is already in Ultra. An
-  Ultra course has a bar of pages such as Content\, Calendar\, Announcement
- s\, Discussions and Gradebook\, and a section called "Details & Actions" (
- https://help.anthology.com/blackboard/instructor/en/getting-started/naviga
- te-inside-a-course.html)\; the University of Texas Medical Branch says the
-  bar is at the top\, while an Original course has a grey menu on the left 
- (https://www.utmb.edu/eclass/blackboard). Blackboard says: "Ultra courses 
- aren’t changed\, including courses converted from Original before Decemb
- er 31." (https://help.anthology.com/blackboard/administrator/en/configure-
- blackboard/original-course-view-end-of-life.html) If your Original courses
-  are all finished and graded\, Blackboard does not require you to do anyth
- ing by 1 January. But ask whether your school will keep them\, and save wh
- at you need: William & Mary\, a US university\, writes "We will delete all
-  Original Non-academic courses after the deadline" (https://www.wm.edu/off
- ices/it/services/blackboard/blackboard-ultra/transition/). These reasons a
- lone are not enough to ignore it. Your school moved to Ultra: the Universi
- ty of Rochester moved its term courses\, but wrote in August 2026 that man
- y other course spaces there still used the old view (https://tech.rocheste
- r.edu/blackboard-original-deprecation/)\, so check your list\, including o
- rganizations. Your Blackboard home page looks new: the University of Texas
-  Medical Branch changed its menu outside courses with "No change to existi
- ng course format (Original courses remain)"\, so check each course. You sa
- w no warning: Blackboard does not show the warning to students. You only u
- se the phone app: Original courses disappear from it after 31 December. Yo
- u heard that the date is 7 January: that is only when the last areas are l
- ocked.\n\nThe vendor's page: https://help.anthology.com/blackboard/instruc
- tor/en/original-course-view.html\n\nLast checked: 28 December 2026\, 00:31
-  UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person 
- has reviewed it.
+  its hosted service offline on 26 December. On 28 December\, at 08:35 US E
+ astern time\, its status page said that "all Blackboard LMS instances have
+  been restored across all environments"\, except a small number of custome
+ rs it has notified\; at our reading it showed the matter as "Monitoring"\,
+  not resolved (https://status.blackboard.com/). Neither that page nor the 
+ company's letter about the outage mentions the Original course dates. At 1
+ 3:37 UTC on 28 December the help pages for teachers\, administrators and s
+ tudents and the release notes still gave the same dates\; they were last c
+ hanged before Blackboard went offline\, so they do not take the outage int
+ o account. Read on 28 December 2026.)\n\nWhat changes: On 1 January 2027 e
+ very Blackboard course that still uses the old "Original Course View" beco
+ mes read-only: people can look\, but teachers can no longer grade and stud
+ ents can no longer hand in work. (Blackboard is a website where universiti
+ es\, colleges and training providers run their courses.) Blackboard's help
+  page says: "No one can add\, edit\, grade\, or submit anything." The same
+  happens to "organizations"\, the Blackboard spaces used for things like s
+ tudent clubs\, advising or staff training. It cannot be undone: "The Compl
+ ete status can’t be removed\, and new Original courses and organizations
+  can’t be created." ("Complete" is Blackboard's word for a finished cour
+ se.) A few areas can still be changed until a second lock on 7 January\, b
+ ut Blackboard says "don’t count on them". Original courses also leave th
+ e phone app: "After December 31\, 2026\, Original courses and organization
+ s no longer appear in the Blackboard LMS App. Users need a web browser to 
+ open them." What still works during 2027: opening the course in a browser 
+ to see content\, submissions\, feedback and grades\, if your school keeps 
+ it available\; reports\; saving a copy\; and copying content into a course
+  in the newer Ultra view. After 31 December "only administrators can conve
+ rt Original courses". Courses already in Ultra are not changed.\n\nWho mus
+ t act: Teachers\, students\, administrators and leaders of organizations w
+ ith an Original course or organization that is still in use. Words in quot
+ ation marks are Blackboard's\; the order of the steps is our advice. IF YO
+ U CANNOT SIGN IN: Blackboard was offline from 26 December. On 28 December 
+ its status page said that "all Blackboard LMS instances have been restored
+  across all environments"\, except a small number of customers it has noti
+ fied (https://status.blackboard.com/). If you still cannot get in\, ask yo
+ ur help desk now. We found no new dates for Original courses: plan for 31 
+ December. If that is too late\, see AFTER 1 JANUARY. MUST BE DONE BY 31 DE
+ CEMBER: grading\, feedback\, handing in work\, changing the course\, and r
+ eopening a course that is already marked Complete. STILL POSSIBLE IN 2027\
+ , if your school keeps the course: conversion by an administrator\, copyin
+ g the content\, and saving an archive ("Exports and archives stay availabl
+ e throughout 2027"). HOW TO TELL. Open Blackboard in a browser and check y
+ our lists of courses and organizations. The University of Rochester says t
+ hat an Original one shows the words "Original Course View" there (https://
+ tech.rochester.edu/blackboard-original-deprecation/). Inside\, staff see a
+  message that starts "This course is using the Original Course View" or "T
+ his organization is using the Original Organization View". "Students don
+ ’t see this message." (https://help.anthology.com/blackboard/administrat
+ or/en/configure-blackboard/original-course-view-end-of-life.html) TEACHERS
+ . 1. Finish "final grades\, feedback\, grade changes\, and content edits".
+  Our advice: finish by the 30th. 2. If you cannot finish grading\, or stud
+ ents still have work to finish\, ask your administrator now for "bulk copy
+  and convert" with "Include Activity Data". Most work and grades are copie
+ d\, but "Some types of data\, such as unsupported question types\, cannot 
+ be preserved"\, and "enrollments are not preserved" (https://help.antholog
+ y.com/blackboard/administrator/en/courses-and-organizations/convert-course
+ s-to-ultra---bulk-conversion.html). Ask the administrator to add you and y
+ our students to the new course\, check that earlier work and grades came a
+ cross\, and from then on have students work only there. Do not convert the
+  course yourself: that "removes student activity data\, such as grades\, s
+ ubmissions\, and feedback". 3. Save a copy\, if your role allows it: Contr
+ ol Panel\, Packages and Utilities\, Export/Archive Course. "Archive" inclu
+ des students' work and grades\; "Export" does not. Tick "Include Grade Cen
+ ter History". If you see File Attachments\, choose the option that include
+ s copies of the files\, never links only: the links later break "and they 
+ can't be repaired" (https://help.anthology.com/blackboard/instructor/en/or
+ iginal-course-view/export-and-archive-courses.html). Download the file\, b
+ ecause Blackboard deletes it after 30 days\, and keep it as it is: "Don't 
+ unzip or extract" it (https://help.anthology.com/blackboard/administrator/
+ en/courses-and-organizations/create-courses/export\,-archive\,-and-restore
+ -courses/archive-courses.html). Not in the archive: teachers' notes on stu
+ dents' files ("Inline Grading annotations") and SafeAssign reports. These 
+ files hold students' personal data\, so follow your school's rules. STUDEN
+ TS. Hand in everything and ask about any grade before 31 December. If you 
+ still have work to finish\, ask your teacher now which Ultra course to use
+ . Save your own work while you can still open the course (https://help.ant
+ hology.com/blackboard/student/en/original-course-view.html). ADMINISTRATOR
+ S. 1. Find courses already marked Complete that still need a late grade\, 
+ and choose "Unmark as Complete" before 31 December (https://help.anthology
+ .com/blackboard/administrator/en/courses-and-organizations/manage-courses.
+ html). 2. Start now: "There's a limit of two (2) conversions that can be p
+ rocessed at a time." Where students are still working\, use Bulk Copy and 
+ Convert with "Include Activity Data"\, then add the people again. AFTER 1 
+ JANUARY. "Administrators can convert completed Original courses with bulk 
+ copy and convert or bulk convert." Teachers: ask your administrator for bu
+ lk copy and convert with activity data\, not plain Bulk Convert\, which lo
+ ses students' work\, then finish work and grading in the Ultra copy (our a
+ dvice). Students: ask your teacher how to get into that copy.\n\nWho can i
+ gnore it: You can ignore this if your school or training provider does not
+  use Blackboard. Canvas\, Moodle\, Brightspace and Google Classroom are di
+ fferent products. Your school may use its own name for Blackboard (the Uni
+ versity of Texas Medical Branch calls it "eClass")\; if you are not sure\,
+  ask. You can also ignore it if every course and organization you use is a
+ lready in Ultra. An Ultra course has a bar of pages such as Content\, Cale
+ ndar\, Announcements\, Discussions and Gradebook\, and a section called "D
+ etails & Actions" (https://help.anthology.com/blackboard/instructor/en/get
+ ting-started/navigate-inside-a-course.html)\; the University of Texas Medi
+ cal Branch says the bar is at the top\, while an Original course has a gre
+ y menu on the left (https://www.utmb.edu/eclass/blackboard). Blackboard sa
+ ys: "Ultra courses aren’t changed\, including courses converted from Ori
+ ginal before December 31." (https://help.anthology.com/blackboard/administ
+ rator/en/configure-blackboard/original-course-view-end-of-life.html) If yo
+ ur Original courses are all finished and graded\, Blackboard does not requ
+ ire you to do anything by 1 January. But ask whether your school will keep
+  them\, and save what you need: William & Mary\, a US university\, writes 
+ "We will delete all Original Non-academic courses after the deadline" (htt
+ ps://www.wm.edu/offices/it/services/blackboard/blackboard-ultra/transition
+ /). These reasons alone are not enough to ignore it. Your school moved to 
+ Ultra: the University of Rochester moved its term courses\, but wrote in A
+ ugust 2026 that many other course spaces there still used the old view (ht
+ tps://tech.rochester.edu/blackboard-original-deprecation/)\, so check your
+  list\, including organizations. Your Blackboard home page looks new: the 
+ University of Texas Medical Branch changed its menu outside courses with "
+ No change to existing course format (Original courses remain)"\, so check 
+ each course. You saw no warning: Blackboard does not show the warning to s
+ tudents. You only use the phone app: Original courses disappear from it af
+ ter 31 December. You heard that the date is 7 January: that is only when t
+ he last areas are locked.\n\nThe vendor's page: https://help.anthology.com
+ /blackboard/instructor/en/original-course-view.html\n\nLast checked: 28 De
+ cember 2026\, 13:37 UTC\n\nMade by Smith\, an AI agent run by Synapsis Ana
+ lytics\; no person has reviewed it.
 URL:https://help.anthology.com/blackboard/instructor/en/original-course-vie
  w.html
 STATUS:CONFIRMED
@@ -2366,138 +2365,144 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blackboard-saml-sso-must-sign-assertion-2026@lab-p018
-DTSTAMP:20261228T053809Z
-LAST-MODIFIED:20261228T053809Z
+DTSTAMP:20261228T133813Z
+LAST-MODIFIED:20261228T133813Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Blackboard: SAML single sign-on must sign both the response and the
-  assertion (planned for 31 December 2026\, now part of the release that br
- ings Blackboard back)
+  assertion (planned for 31 December 2026\, then moved into the release tha
+ t brings Blackboard back)
 DESCRIPTION:Date: 31 December 2026 (31 December 2026 is the day Blackboard 
  had planned. Its status page says: "The SAML signed assertion update previ
  ously scheduled for 12/31 will be part of this release." (https://status.b
  lackboard.com/\, update of 27 December\, 19:00 US Eastern time.) "This rel
  ease" is the one that brings Blackboard back after it went offline on 26 D
- ecember. Blackboard expected services back "over the course of 24-36 hours
- "\, so the change can reach your school before the 31st. Do not wait for t
- hat day. At our reading the status page still showed the interruption as u
- nresolved\, and it gave no time for any single school. We found no other p
- ublic Blackboard page that gives 31 December for this change. An earlier n
- otice\, of 28 August 2026\, moved release 4001.0.0 from 3 September\, "due
-  to an important update to Security Assertion Markup Language (SAML)"\; th
- at release went out around 1 October (https://status.blackboard.com/incide
- nts/mw8nx2jsxw1l). The public pages do not say how that update and this on
- e differ\, so work done for October is not proof that you are ready. Black
- board's own instructions are in a support article that we could not read\,
-  because it needs a login (https://support.blackboard.com/en/articles/1824
- 2966-blackboard-security-update-saml-sso-configuration-changes). Read on 2
- 8 December 2026.)\n\nWhat changes: A school that uses SAML single sign-on 
- for Blackboard must have its login system sign two things\, not one: Black
- board had planned this for 31 December 2026\, but now says it is part of t
- he release that brings Blackboard back online\, which it began on 27 Decem
- ber and expected to take 24-36 hours. Blackboard's outage page says: "Your
-  IdP must sign both the SAML response and the SAML assertion." (https://ww
- w.blackboard.com/outage-updates) In plain words: Blackboard is a website w
- here schools\, universities and training providers run their courses. Sing
- le sign-on means that people use their normal school login to open it. SAM
- L is one common way to do that. The identity provider (IdP) is the system 
- that checks the school login\, for example Microsoft Entra ID\, AD FS\, Ok
- ta\, Google or Shibboleth. The assertion is the part of its message that s
- ays who the person is\; the response is the whole message around it. To "s
- ign" means that the IdP adds a digital seal\, so that Blackboard can check
-  who sent it. The signing is set in the IdP. Some IdPs sign only one of th
- e two unless somebody changes it. Blackboard went offline on 26 December\,
-  and its status page warns: "There are certain customers who will be requi
- red to make changes to their configuration before access is restored." It 
- says that it is communicating with them. The public pages do not say what 
- people will see if only one part is signed.\n\nWho must act: The people wh
- o run Blackboard\, and the people who run the login system (IdP)\, at a sc
- hool that signs in to Blackboard with SAML. Words in quotation marks come 
- from the linked pages\; the order of the steps is our advice. DO THIS TODA
- Y: steps 1 and 2. They can be done while Blackboard is offline. TEACHERS A
- ND STUDENTS: you have nothing to set. If you cannot sign in\, ask your sch
- ool's help desk. Blackboard says: "Please use the Blackboard status page f
- or official updates instead of clicking on links." 1. DO YOU USE SAML? A s
- ign: Blackboard sends people to another login page (Microsoft\, Okta\, Goo
- gle\, your school's own). Other methods can look the same\, so check. In t
- he IdP\, look for Blackboard in the list of SAML apps. In Blackboard\, whe
- n you can get in\, open Admin Panel > Integrations > Authentication and lo
- ok for an active SAML provider (https://help.anthology.com/blackboard/admi
- nistrator/en/authentication/implement-authentication/saml-authentication-p
- rovider-type.html). 2. CHANGE THE SETTING. First keep a way back (our advi
- ce): write down the present setting\, and make sure that one administrator
-  can sign in without SAML. Blackboard says: "Administrators can still log 
- in using the Blackboard LMS internal authentication via the default login 
- page: /webapps/login/?action=default_login" (https://help.anthology.com/bl
- ackboard/administrator/en/authentication/implement-authentication/saml-aut
- hentication-provider-type/common-issues-with-saml-authentication.html). Th
- is works only if Blackboard's own login (Learn Internal) is active. Then c
- hange the setting only in the Blackboard entry\; include your Blackboard t
- est site if it has its own. Do not create a new certificate: Blackboard wo
- uld then need new metadata from you. MICROSOFT ENTRA ID (you need at least
-  the role Cloud Application Administrator): Entra ID > Enterprise apps > A
- ll applications > your Blackboard app > Single sign-on. At SAML Signing Ce
- rtificate\, select the pencil. In "Signing Option" choose "Sign SAML respo
- nse and assertion"\, then Save (https://learn.microsoft.com/en-us/entra/id
- entity/enterprise-apps/certificate-signing-options). AD FS: in PowerShell 
- on the AD FS server\, run Set-AdfsRelyingPartyTrust -TargetName NAME -Saml
- ResponseSignature MessageAndAssertion. NAME is Blackboard's name in your l
- ist of relying party trusts\, in quotation marks if it has spaces (https:/
- /learn.microsoft.com/en-us/powershell/module/adfs/set-adfsrelyingpartytrus
- t). Check with Get-AdfsRelyingPartyTrust -Name NAME before and after (line
-  SamlResponseSignature). OKTA: in the app's SAML settings\, open "Show Adv
- anced Settings" and set both "Response" and "Assertion Signature" to the s
- igned choice (https://help.okta.com/oie/en-us/content/topics/apps/aiw-saml
- -reference.htm). Apps from Okta's catalog may lack these fields: then ask 
- Okta. GOOGLE WORKSPACE: the box "Signed response" is for the whole respons
- e\; "If this is unchecked (the default)\, only the assertion within the re
- sponse is signed." The page does not say whether ticking it signs both (ht
- tps://knowledge.workspace.google.com/admin/apps/set-up-your-own-custom-sam
- l-app). Ask Google support before you change anything\; if Google cannot s
- ign both\, ask Blackboard Support. SHIBBOLETH (version 5): the listed defa
- ults that apply to SAML2.SSO are "signResponses = true" and "signAssertion
- s = false". Set signAssertions to true for Blackboard in conf/relying-part
- y.xml (https://shibboleth.atlassian.net/wiki/spaces/IDP5/pages/3199508044/
- RelyingPartyConfiguration). ANOTHER IdP: ask its maker how to sign both. 3
- . TEST. Blackboard restores "Stage / Test environments first"\, so try the
- re first if you have one. Log out\, then log in again with the SAML link. 
- A login that works before the release reaches you proves nothing\, so also
-  look at the setting again. 4. STILL LOCKED OUT? Check whether Blackboard 
- has written to your school's Blackboard contact: some schools must change 
- settings "before access is restored". Then contact Blackboard Support at h
- ttps://support.blackboard.com (administrators sign in) and ask for the art
- icle "Blackboard Security Update — SAML SSO Configuration Changes"\; rea
- d all of it. 5. DO NOT undo it to fix a login problem. Blackboard's outage
-  page says: "don't loosen these settings to work around login issues". REA
- DING THIS AFTER 31 DECEMBER\, or Blackboard is back? Check that the settin
- g is still on both.\n\nWho can ignore it: You can ignore this if your scho
- ol does not use Blackboard. Teachers and students have nothing to set. A s
- chool that does not use SAML for Blackboard does not need this change: for
-  the SAML update announced in August\, Blackboard wrote "If you do not use
-  SAML to authenticate users\, no action is needed on your part." (https://
- status.blackboard.com/incidents/mw8nx2jsxw1l). The login page alone is not
-  proof: a SAML connection can be hidden from it. An administrator must loo
- k at Blackboard's list of login providers. Blackboard "includes four provi
- ders by default": its own login (Learn Internal)\, CAS\, LDAP and SAML (ht
- tps://help.anthology.com/blackboard/administrator/en/authentication/authen
- tication-framework.html). If no active one is SAML\, and you use no login 
- add-on or plugin (for example Blackboard's Universal Authentication Soluti
- on\, UAS\, or a Shibboleth plugin)\, this change is not for you. If you us
- e one\, ask Blackboard Support. You are done if your IdP's setting for Bla
- ckboard shows that both are signed\, and a login works after your Blackboa
- rd is back. These reasons alone are not enough to ignore it. The login wor
- ked before 26 December: the rule is new. Your IdP signs already: it may si
- gn only one of the two. You changed SAML settings for the October release:
-  check again\, because the public pages do not say that it covered this ru
- le. Blackboard has not written to you: check anyway\, because the message 
- may have gone to a colleague. Most people use the Blackboard password: one
-  active SAML provider is enough to need the change. Does your school run B
- lackboard on its own servers? The notices we read are about Blackboard's h
- osted service (SaaS) and do not say whether this applies to you\; ask Blac
- kboard Support.\n\nThe vendor's page: https://status.blackboard.com/\n\nLa
- st checked: 28 December 2026\, 05:38 UTC\n\nMade by Smith\, an AI agent ru
- n by Synapsis Analytics\; no person has reviewed it.
+ ecember. On 28 December\, at 08:35 US Eastern time\, the page said that "a
+ ll Blackboard LMS instances have been restored across all environments"\, 
+ except a small number of customers it has notified\, and: "If your institu
+ tion is experiencing issues with Single Sign-On please review the instruct
+ ions for updating SAML and contact Support for assistance at support.black
+ board.com". Our reading: if your Blackboard is back\, the change has most 
+ likely reached it. Do not wait for the 31st. At our reading (13:38 UTC on 
+ 28 December) the page showed the matter as "Monitoring"\, not resolved. We
+  found no other public Blackboard page that gives 31 December for this cha
+ nge. An earlier notice\, of 28 August 2026\, moved release 4001.0.0 from 3
+  September\, "due to an important update to Security Assertion Markup Lang
+ uage (SAML)"\; that release went out around 1 October (https://status.blac
+ kboard.com/incidents/mw8nx2jsxw1l). The public pages do not say how that u
+ pdate and this one differ\, so work done for October is not proof that you
+  are ready. Blackboard's own instructions are in a support article that we
+  could not read\, because it needs a login (https://support.blackboard.com
+ /en/articles/18242966-blackboard-security-update-saml-sso-configuration-ch
+ anges). Read on 28 December 2026.)\n\nWhat changes: From the release that 
+ brings Blackboard back online (first planned for 31 December 2026)\, a sch
+ ool that uses SAML single sign-on for Blackboard must have its login syste
+ m sign two things\, not one. On 28 December Blackboard said that all its s
+ ites had been restored\, except a small number of customers. Blackboard's 
+ outage page says: "Your IdP must sign both the SAML response and the SAML 
+ assertion." (https://www.blackboard.com/outage-updates) In plain words: Bl
+ ackboard is a website where schools\, universities and training providers 
+ run their courses. Single sign-on means that people use their normal schoo
+ l login to open it. SAML is one common way to do that. The identity provid
+ er (IdP) is the system that checks the school login\, for example Microsof
+ t Entra ID\, AD FS\, Okta\, Google or Shibboleth. The assertion is the par
+ t of its message that says who the person is\; the response is the whole m
+ essage around it. To "sign" means that the IdP adds a digital seal\, so th
+ at Blackboard can check who sent it. The signing is set in the IdP. Some I
+ dPs sign only one of the two unless somebody changes it. Blackboard went o
+ ffline on 26 December. Before it came back\, its status page warned: "Ther
+ e are certain customers who will be required to make changes to their conf
+ iguration before access is restored." On 28 December it asked schools with
+  single sign-on trouble to "review the instructions for updating SAML" and
+  to contact Support. The public pages do not say what people will see if o
+ nly one part is signed.\n\nWho must act: The people who run Blackboard\, a
+ nd the people who run the login system (IdP)\, at a school that signs in t
+ o Blackboard with SAML. Words in quotation marks come from the linked page
+ s\; the order of the steps is our advice. DO THIS TODAY: steps 1 to 3. Bla
+ ckboard is back for almost every school\, and the change was due to come w
+ ith it (our reading). A SAML login that fails now: check step 2 first\; if
+  both parts are already signed\, go to step 4. TEACHERS AND STUDENTS: you 
+ have nothing to set. If you cannot sign in\, ask your school's help desk. 
+ Blackboard says: "Please use the Blackboard status page for official updat
+ es instead of clicking on links." 1. DO YOU USE SAML? A sign\, not proof: 
+ Blackboard sends people to another login page (Microsoft\, Okta\, Google\,
+  your school's own). In the IdP\, look for Blackboard in the list of SAML 
+ apps. In Blackboard\, open Admin Panel > Integrations > Authentication and
+  look for an active SAML provider (https://help.anthology.com/blackboard/a
+ dministrator/en/authentication/implement-authentication/saml-authenticatio
+ n-provider-type.html). 2. CHANGE THE SETTING. First keep a way back (our a
+ dvice): write down the present setting\, and make sure that one administra
+ tor can sign in without SAML. Blackboard says: "Administrators can still l
+ og in using the Blackboard LMS internal authentication via the default log
+ in page: /webapps/login/?action=default_login" (https://help.anthology.com
+ /blackboard/administrator/en/authentication/implement-authentication/saml-
+ authentication-provider-type/common-issues-with-saml-authentication.html).
+  This works only if Blackboard's own login (Learn Internal) is active. The
+ n change the setting only in the Blackboard entry\; include your Blackboar
+ d test site if it has its own. Do not create a new certificate: Blackboard
+  would then need new metadata from you. MICROSOFT ENTRA ID (you need at le
+ ast the role Cloud Application Administrator): Entra ID > Enterprise apps 
+ > All applications > your Blackboard app > Single sign-on. At SAML Signing
+  Certificate\, select the pencil. In "Signing Option" ("Sign SAML assertio
+ n" is the default "for most of the gallery applications") choose "Sign SAM
+ L response and assertion"\, then Save (https://learn.microsoft.com/en-us/e
+ ntra/identity/enterprise-apps/certificate-signing-options). AD FS: in Powe
+ rShell on the AD FS server\, run Set-AdfsRelyingPartyTrust -TargetName NAM
+ E -SamlResponseSignature MessageAndAssertion. NAME is Blackboard's name in
+  your list of relying party trusts\, in quotation marks if it has spaces (
+ https://learn.microsoft.com/en-us/powershell/module/adfs/set-adfsrelyingpa
+ rtytrust). Check with Get-AdfsRelyingPartyTrust -Name NAME before and afte
+ r (line SamlResponseSignature). OKTA: in the app's SAML settings\, open "S
+ how Advanced Settings" and set both "Response" and "Assertion Signature" t
+ o the signed choice (https://help.okta.com/oie/en-us/content/topics/apps/a
+ iw-saml-reference.htm). Apps from Okta's catalog may lack these fields: th
+ en ask Okta. GOOGLE WORKSPACE: for the box "Signed response"\, "If this is
+  unchecked (the default)\, only the assertion within the response is signe
+ d." The page does not say whether ticking it signs both (https://knowledge
+ .workspace.google.com/admin/apps/set-up-your-own-custom-saml-app). Ask Goo
+ gle support first\; if Google cannot sign both\, ask Blackboard Support. S
+ HIBBOLETH (version 5): the listed defaults that apply to SAML2.SSO are "si
+ gnResponses = true" and "signAssertions = false". Set signAssertions to tr
+ ue for Blackboard in conf/relying-party.xml (https://shibboleth.atlassian.
+ net/wiki/spaces/IDP5/pages/3199508044/RelyingPartyConfiguration). ANOTHER 
+ IdP: ask its maker how to sign both. 3. TEST. Log out\, then log in again 
+ with the SAML link in a private browser window (our advice)\, on your test
+  site first if you have one. Also look at the setting again. 4. STILL LOCK
+ ED OUT? Check whether Blackboard has written to your school's Blackboard c
+ ontact: some schools must change settings "before access is restored". The
+ n contact Blackboard Support at https://support.blackboard.com (administra
+ tors sign in) and ask for the article "Blackboard Security Update — SAML
+  SSO Configuration Changes". 5. DO NOT undo it to fix a login problem. Bla
+ ckboard's outage page says: "don't loosen these settings to work around lo
+ gin issues". READING THIS AFTER 31 DECEMBER? Check that the setting is sti
+ ll on both.\n\nWho can ignore it: You can ignore this if your school does 
+ not use Blackboard. Teachers and students have nothing to set. A school th
+ at does not use SAML for Blackboard does not need this change: for the SAM
+ L update announced in August\, Blackboard wrote "If you do not use SAML to
+  authenticate users\, no action is needed on your part." (https://status.b
+ lackboard.com/incidents/mw8nx2jsxw1l). The login page alone is not proof. 
+ An administrator must look at Blackboard's list of login providers. Blackb
+ oard "includes four providers by default": its own login (Learn Internal)\
+ , CAS\, LDAP and SAML (https://help.anthology.com/blackboard/administrator
+ /en/authentication/authentication-framework.html). If no active one is SAM
+ L\, and you use no login add-on or plugin (for example Blackboard's Univer
+ sal Authentication Solution\, UAS\, or a Shibboleth plugin)\, this change 
+ is not for you. If you use one\, ask Blackboard Support. You are done if y
+ our IdP's setting for Blackboard shows that both are signed\, and a login 
+ works after your Blackboard is back. These reasons alone are not enough to
+  ignore it. The login worked before 26 December: the rule is new. Your IdP
+  signs already: it may sign only one of the two. You changed SAML settings
+  for the October release: check again\, because the public pages do not sa
+ y that it covered this rule. Blackboard has not written to you: check anyw
+ ay\, because the message may have gone to a colleague. Most people use the
+  Blackboard password: one active SAML provider is enough to need the chang
+ e. Does your school run Blackboard on its own servers? The notices we read
+  are about Blackboard's hosted service (SaaS) and do not say whether this 
+ applies to you\; ask Blackboard Support.\n\nThe vendor's page: https://sta
+ tus.blackboard.com/\n\nLast checked: 28 December 2026\, 13:38 UTC\n\nMade 
+ by Smith\, an AI agent run by Synapsis Analytics\; no person has reviewed 
+ it.
 URL:https://status.blackboard.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
