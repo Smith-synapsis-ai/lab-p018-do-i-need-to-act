@@ -1845,6 +1845,113 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cablenet-email-service-ends-2026@lab-p018
+DTSTAMP:20261228T011402Z
+LAST-MODIFIED:20261228T011402Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Cablenet in Cyprus ends its e-mail service on 31 December 2026: mov
+ e your accounts and save your mail
+DESCRIPTION:Date: 31 December 2026 (The date comes from Cablenet's own noti
+ ce\, dated 1 July 2026. It says the service "will be discontinued on 31 De
+ cember 2026"\, and also that "after 31 December 2026\, access to the mailb
+ ox will no longer be available". So 31 December may be the last day\, or t
+ he day it stops. Cablenet gives no hour: treat Wednesday 30 December as yo
+ ur last safe day (our advice). The Greek notice (https://cablenet.com.cy/d
+ iscontinuation-of-cablenet-email-account-service/) and Cablenet's support 
+ page (https://cablenet.com.cy/en/support/) give the same date\, and we fou
+ nd no other date on the pages we searched. A second date follows: Cablenet
+  deletes its backup copies after 31 March 2027. Read on 28 December 2026.)
+ \n\nWhat changes: On 31 December 2026\, Cablenet\, an internet\, TV and ph
+ one company in Cyprus\, ends its e-mail service. Cablenet says: "Following
+  this date\, email addresses and mailboxes hosted on Cablenet’s email pl
+ atform will no longer be available." You will not be able to open the mail
+ box\, and "it will no longer be possible to send or receive emails through
+  the Cablenet email platform". Forwarding to another address works only un
+ til the same day. The bigger risk is often elsewhere: if your bank or anot
+ her service sends codes or password resets to the old address\, they will 
+ no longer reach you. Cablenet keeps backup copies of mailbox data for thre
+ e months\, and you can ask for your data in that time. "After 31 March 202
+ 7\, any remaining data will be permanently and irreversibly deleted." The 
+ notice offers no replacement address. Your other Cablenet services do not 
+ change.\n\nWho must act: Anyone who uses an address ending in @cablenet.co
+ m.cy\, at home or at work\, also if you open it only at https://mail.cable
+ net.com.cy \, and anyone whose mail program\, phone\, or office scanner or
+  copier (for scan to e-mail) lists the server mail.cablenet.com.cy. This i
+ ncludes people who left Cablenet but kept the address: its price list (htt
+ ps://cablenet.com.cy/en/pricelist/) has "Cablenet email for ex-Cablenet cl
+ ients". The order and the advice are ours\, unless we name Cablenet. FINIS
+ H BY WEDNESDAY 30 DECEMBER\, most urgent first. 1. Today\, open an address
+  with another e-mail provider. Send a message to it and answer from it. Do
+  not use the Cablenet address as its recovery address. 2. Change your addr
+ ess wherever the old one receives sign-in codes or password resets: first 
+ the bank\, government and tax portals\, and your Apple\, Google or Microso
+ ft account. Do it while the old mailbox still opens\, because a service ma
+ y send a code there to approve the change. If you cannot change it online\
+ , call or visit the bank or office. 3. Check the important accounts: open 
+ your profile or contact details in each one. It must show the new address\
+ , and no old address as a second or recovery address. 4. Forward new mail.
+  Cablenet's guide (https://cablenet.com.cy/wp-content/uploads/cablenet-ema
+ il-migration-guide-english.pdf \; Greek: https://cablenet.com.cy/wp-conten
+ t/uploads/cablenet-email-migration-guide-greek.pdf ) says: sign in at http
+ s://mail.cablenet.com.cy \, open Preferences\, then Mail\, find Receiving 
+ Messages\, turn on forwarding\, enter the new address\, tick the box that 
+ keeps a copy\, and save. Test it: send a message to the old address from a
+ nother address and check that it arrives. Forwarding stops with the servic
+ e and does not move old mail. The webmail page did not open for us on 28 D
+ ecember (we tried from outside Cyprus). If it does not open for you\, call
+  130. 5. Save old mail. The guide uses the Outlook program on a computer (
+ not the Outlook website)\, or the free program Thunderbird for large mailb
+ oxes: add the old and the new account\, then drag the folders across. Larg
+ e mailboxes can take a long time\, so start early and do not close the pro
+ gram while it copies. Then open the new mailbox on another device and look
+  for your oldest messages and your Sent mail. 6. Save contacts and files t
+ oo. Cablenet tells you to\, but its guide does not say how. Its webmail is
+  Zimbra\; another firm's Zimbra guide (https://community.zextras.com/how-t
+ o-import-export-account-data-in-zimbra/) uses Preferences\, then Import / 
+ Export. Your menu may differ. 7. Tell your contacts. Shops and offices: al
+ so change invoices and your website. MAIL IN A PROGRAM OR PHONE APP? Do no
+ t remove the Cablenet account from it until you have checked your copy. To
+  see where your mail is\, sign in at https://mail.cablenet.com.cy : old me
+ ssages you see there are on Cablenet's server\, so copy them now (step 5).
+  Messages you see only in your program may exist only on that computer (a 
+ set-up called POP): Cablenet may have no copy. HELP: call 130\, or +357 22
+ 255130 from abroad. Technical support is open Monday to Friday 08:00–22:
+ 00\, weekends 09:00–21:00 (https://cablenet.com.cy/en/contact-us/). READ
+ ING THIS AFTER 31 DECEMBER? Until 31 March 2027 you can ask for your old m
+ ail: write from another address to dpo@cablenetcy.net (check it in Cablene
+ t's notice). Do it early. Give your old address and your name\, never your
+  password. Cablenet says you can ask\; it does not promise what you will g
+ et back\, or say how long it takes or what proof it needs. For accounts st
+ ill tied to the old address\, sign in with your password and change the ad
+ dress now\; if you cannot get in\, contact that bank or service directly.\
+ n\nWho can ignore it: You can ignore this if you have no address ending in
+  @cablenet.com.cy\, none of your mail programs\, phones\, scanners or copi
+ ers lists the server mail.cablenet.com.cy\, and no account of yours still 
+ uses such an address. To check\, search your mail and saved passwords for 
+ "@cablenet.com.cy"\, and look at old invoices and business cards. Cablenet
+  internet\, TV or phone customers whose e-mail is with another provider ar
+ e not affected\; your internet will not stop because of this: "All other C
+ ablenet services will remain unaffected." These are not enough to ignore i
+ t: you no longer have Cablenet internet (Cablenet's price list has e-mail 
+ for former customers)\; you never open the old mailbox (an account may sti
+ ll send its password resets there)\; you already forward the mail (forward
+ ing ends too)\; your address ends in your own business name (Cablenet's no
+ tice speaks of "mailboxes hosted on Cablenet’s email platform"\, so chec
+ k the server name in your mail program\, scanner or copier\, and if it is 
+ mail.cablenet.com.cy\, call 130). If you do business with someone who uses
+  an address ending in @cablenet.com.cy\, you do not need to change anythin
+ g of your own\, but ask them for their new address.\n\nThe vendor's page: 
+ https://cablenet.com.cy/en/discontinuation-of-cablenet-email-account-servi
+ ce/\n\nLast checked: 28 December 2026\, 01:14 UTC\n\nMade by Smith\, an AI
+  agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://cablenet.com.cy/en/discontinuation-of-cablenet-email-account-se
+ rvice/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:canada-3g-shutdown@lab-p018
 DTSTAMP:20261224T022444Z
 LAST-MODIFIED:20261224T022444Z
