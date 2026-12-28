@@ -4380,6 +4380,136 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:datev-arbeitnehmer-online-sms-tan-ends-2026@lab-p018
+DTSTAMP:20261228T181642Z
+LAST-MODIFIED:20261228T181642Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DATEV Arbeitnehmer online (Germany): signing in to your payslips wi
+ th a text-message code (smsTAN) ends on 31 December 2026\; switch to a DAT
+ EV account and an authenticator app first
+DESCRIPTION:Date: 31 December 2026 (DATEV's notice says "DATEV stellt zum 3
+ 1.12.2026 die Anmeldemethode SMS-TAN im Programm DATEV Arbeitnehmer online
+  ein." (DATEV ends the SMS-TAN sign-in in Arbeitnehmer online as of 31 Dec
+ ember 2026\; all translations from German here are ours.) It gives no hour
+ . The sign-in page now warns about the day itself: "On December 31\, 2026\
+ , some users may experience issues signing in as we discontinue smsTAN sig
+ n-in." So treat Wednesday 30 December as your last safe day (our advice). 
+ DATEV's background page says staff can switch "bis zum 31.12.2026" (until 
+ 31 December 2026)\; if it fails on 31 December\, try again later that day 
+ (our advice). An earlier date has already passed: since 2 March 2026 the s
+ witch has been compulsory for anyone who wants to see payslips. The notice
+  shows no date of its own\; DATEV's list of changes links it to a letter o
+ f October 2025. A copy of the notice saved by the Internet Archive on 18 J
+ uly 2026 has the same text\, and no DATEV page we read gives a later date.
+  We could not open DATEV's user forum. Read on 28 December 2026.)\n\nWhat 
+ changes: On 31 December 2026 DATEV ends sign-in by text-message code (smsT
+ AN\, also written SMS-TAN) at DATEV Arbeitnehmer online\, the German websi
+ te where employers give staff their payslips. DATEV's notice says: "Ab die
+ sem Zeitpunkt ist eine Anmeldung mit SMS-TAN in DATEV Arbeitnehmer online 
+ nicht mehr möglich." (From then on\, signing in with SMS-TAN is no longer
+  possible.) Instead you need a free DATEV account (DATEV-Konto) and a 6-di
+ git code from an authenticator app\, a small program that shows a new code
+  every 30 seconds. Two things are easy to miss. First\, a text-message sig
+ n-in already shows no payslips: since 2 March 2026 it opens DATEV's switch
+  assistant\, and you cannot skip it. Second\, that assistant starts from t
+ he text-message sign-in\, so the easy way to switch ends too (our reading)
+ . DATEV's background page (https://wissensplattform.apps.datev.de/help/doc
+ ument/1048316) says what happens to an employee who has not switched by 31
+  December: "deaktiviert das System diesen Arbeitnehmer automatisch" (the s
+ ystem automatically deactivates this employee). The person then has no acc
+ ess to the documents there\, and can use the site again only after registe
+ ring anew\, which needs a new invitation from the employer. DATEV says pay
+ slips will then come the same way as before the person registered.\n\nWho 
+ must act: Employees who still get a text-message code when they sign in to
+  DATEV Arbeitnehmer online\, and the firms and tax advisers (Steuerberater
+ ) who invited them. The one thing to do\, by Wednesday 30 December (our ad
+ vice): sign in once more with the text-message code and finish the switch.
+  DATEV says it takes about 5 to 8 minutes. EMPLOYEES. 1. Put an authentica
+ tor app on your phone. DATEV names Microsoft Authenticator and Google Auth
+ enticator as examples. DATEV has no authenticator app of its own\; its Sma
+ rtLogin app is not one (https://wissensplattform.apps.datev.de/help/docume
+ nt/1038307). 2. Open www.datev.de/ano and sign in as before. The assistant
+  opens by itself\; choose "Umstellung starten" (English page: "Start migra
+ tion process"). 3. Save the 16-digit invitation code as a PDF and keep tha
+ t browser tab open: you need the code at the end. 4. Create the DATEV acco
+ unt with your own e-mail address and a new password\, and confirm the e-ma
+ il (look in the spam folder too). 5. Scan the QR code with the app (on the
+  phone alone: copy the key shown into the app) and type in the 6-digit cod
+ e. Print the six recovery codes or save them as a PDF: they let you back i
+ n if you lose the phone. 6. Enter the invitation code and your date of bir
+ th. DATEV's guide: https://wissensplattform.apps.datev.de/help/document/10
+ 48066 (German)\, https://wissensplattform.apps.datev.de/help/document/1050
+ 869 (English). 7. Sign in the new way\, then download the payslips you nee
+ d (our advice). Stopped halfway? DATEV says to start the assistant again\;
+  it shows the code again (https://wissensplattform.apps.datev.de/help/docu
+ ment/1022666). NO SMARTPHONE? DATEV says you can put an authenticator app 
+ on a PC\; its example is 2fast\, for Windows: https://wissensplattform.app
+ s.datev.de/help/document/1025669 (English: https://wissensplattform.apps.d
+ atev.de/help/document/1026605). DATEV says the switch is not possible with
+ out a phone or another device that can run such an app. Its general guide\
+ , though\, also names a separate code device\, the REINER SCT Authenticato
+ r: https://wissensplattform.apps.datev.de/help/document/1025824. If nothin
+ g fits\, ask your employer how you will get your payslips. OLD PHONE NUMBE
+ R\, OR PASSWORD FORGOTTEN? DATEV cannot reset this sign-in. Ask your emplo
+ yer for a new invitation (https://wissensplattform.apps.datev.de/help/docu
+ ment/1025159). READING THIS ON OR AFTER 31 DECEMBER? Try the old sign-in o
+ nce. If it fails\, ask your employer\, not DATEV\, for a new invitation (h
+ ttps://wissensplattform.apps.datev.de/help/document/1025755). DATEV says t
+ he letter comes within a week\; then register at www.datev.de/ano (https:/
+ /wissensplattform.apps.datev.de/help/document/1022725). FIRMS AND TAX ADVI
+ SERS. Tell staff today\; DATEV has a sample letter (https://wissensplattfo
+ rm.apps.datev.de/help/document/1048316). DATEV's June 2026 newsletter says
+  the Arbeitnehmer online Cockpit\, the page where you manage staff access\
+ , shows who has not switched (https://www.datev.de/content/dam/markenasset
+ s/themen-und-produktgruppen/zielgruppen/zielgruppenuebergreifend/kam-newsl
+ etter/Aktuelle_Informationen_2026_06.pdf). If you cannot open the Cockpit\
+ , ask your tax adviser to check it and to send new invitations (our advice
+ ). After 31 December\, invite again those who were switched off (https://w
+ issensplattform.apps.datev.de/help/document/1022672). If a person who cann
+ ot get in still shows as registered\, DATEV says to deactivate them with t
+ oday's date\, wait 30 minutes\, then invite them (https://wissensplattform
+ .apps.datev.de/help/document/1025209). Look at the date: the page may fill
+  in a later one. The new code is valid for 90 days. It goes by post unless
+  the Cockpit is set to show it to you\; then you can hand it over (https:/
+ /wissensplattform.apps.datev.de/help/document/1022671). Check in the payro
+ ll program how their payslips go out meanwhile. HELP. Technical questions 
+ about signing in: DATEV sends employees to a contact form\, answered by th
+ e company Adecco: https://formulare.datev.de/page/FormView?FormID=75729048
+ . Questions about the payslip itself: your employer.\n\nWho can ignore it:
+  You can ignore this if you already sign in to Arbeitnehmer online with an
+  e-mail address and a password\, or with a DATEV SmartCard or SmartLogin\,
+  plus a 6-digit code from an authenticator app\, a PC program or a code de
+ vice (https://wissensplattform.apps.datev.de/help/document/1022666). DATEV
+ 's sign-in page says: "Sign-ins with a DATEV-Konto and authenticator are n
+ ot affected." Try it once to be sure. You can also ignore it if your paysl
+ ips come on paper or through another website and you never registered at A
+ rbeitnehmer online. These are not enough to ignore it. You have not opened
+  the site for months: you may still be on the old sign-in\, so try it now.
+  You get your payslip news by e-mail: a message that only says a new docum
+ ent is ready can come from Arbeitnehmer online. You left the job: if you s
+ till sign in there with a text-message code\, switch and download your doc
+ uments now\, because DATEV says a former employer can end your access at a
+ ny time (https://wissensplattform.apps.datev.de/help/document/1022666). Yo
+ u hope to find the old payslips there later: DATEV's page on inviting some
+ one again after a manual switch-off says all documents stay available (htt
+ ps://wissensplattform.apps.datev.de/help/document/1025209)\, but no page w
+ e read promises this after the automatic switch-off on 31 December. Office
+ s: DATEV's notice is only about how employees sign in to Arbeitnehmer onli
+ ne\, not about how you sign in to other DATEV programs.\n\nThe vendor's pa
+ ge: https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/run
+ d-um-die-datev-programme/kuendigungen-und-leistungsaenderungen-von-produkt
+ en/sms-tan-in-datev-arbeitnehmer-online\n\nLast checked: 28 December 2026\
+ , 18:16 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no 
+ person has reviewed it.
+URL:https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/rund
+ -um-die-datev-programme/kuendigungen-und-leistungsaenderungen-von-produkte
+ n/sms-tan-in-datev-arbeitnehmer-online
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:datev-mittelstand-faktura-ends-2026@lab-p018
 DTSTAMP:20261224T121324Z
 LAST-MODIFIED:20261224T121324Z
