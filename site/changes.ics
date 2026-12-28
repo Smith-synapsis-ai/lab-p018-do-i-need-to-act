@@ -4260,6 +4260,128 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:drift-salesloft-chat-retired-2027@lab-p018
+DTSTAMP:20261228T073926Z
+LAST-MODIFIED:20261228T073926Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Drift\, the website chat tool from Salesloft\, is retired on 31 Jan
+ uary 2027: chat boxes on websites stop working\, and remaining data is del
+ eted on 1 May 2027
+DESCRIPTION:Date: 31 January 2027 (The date comes from Salesloft's help pag
+ e "Drift Sunset FAQ"\, which shows 26 October 2026 as both its created and
+  its last published date. 31 January 2027 is a Sunday. Your own date may b
+ e earlier: access ends on that day "or on the end date of your current con
+ tract\, whichever comes first". The page gives no hour and no time zone\, 
+ and it says both that access ends "on January 31\, 2027" and that the chat
+  box stops "after January 31\, 2027". Treat Friday 29 January\, the last w
+ orking day before it\, as your last safe day (our advice). Offline storage
+  "through April 30\, 2027" (a Friday) is promised only if your contract en
+ ds after 31 January. The FAQ then says all remaining data is deleted on 1 
+ May 2027\; it does not say when data from contracts that ended earlier is 
+ deleted. Salesloft first announced a "gradual sunset" of Drift on 5 March 
+ 2026\, without an end date (https://www.salesloft.com/company/newsroom/1-m
+ ind-partnership). We found no other end date on the Salesloft pages we ope
+ ned. The FAQ says it "will be updated as new details are confirmed"\, so l
+ ook at it again in January. Read on 28 December 2026.)\n\nWhat changes: Dr
+ ift\, a chat box that firms put on their websites\, is retired on 31 Janua
+ ry 2027: the box stops working\, and staff lose access that day\, or earli
+ er if the firm's Drift contract ends first. Drift belongs to the company S
+ alesloft. Visitors type a question in the box\, and a chat bot or a member
+  of staff answers. An agency may have added it years ago\, so you may not 
+ know its name. Salesloft says: "The Drift chat widget will stop functionin
+ g after January 31\, 2027". (The widget is the chat box.) The FAQ does not
+  say whether the box also stops when a contract ends early\; expect that i
+ t does (our advice). The pages we read do not say what visitors will see i
+ n its place. Drift Email (also called Siftrock)\, which sorts the replies 
+ to marketing e-mails\, "will also cease on the sunset date". Programs that
+  a developer connected through the Drift API\, the door other software use
+ s to reach Drift\, "will stop functioning as well". What happens to your c
+ hats and contacts depends on your contract. If it ends before 31 January\,
+  "Your access to Drift data will end on your contracted date". If it ends 
+ later\, the data goes offline on 31 January\, and you can still ask for a 
+ copy until 30 April. After that\, "All remaining Drift data will be perman
+ ently deleted on May 1\, 2027. This deletion is final and the data will no
+ t be recoverable." Until your own end date\, Salesloft says service and su
+ pport stay the same.\n\nWho must act: Any firm with Drift on its website\,
+  or whose staff use Drift or Drift Email. Quotes are from Salesloft's page
+ s\; the order and other advice are ours. FIRST: find out whether you use D
+ rift\, and ask when your contract ends. That day may come before 31 Januar
+ y. 1. IS IT ON YOUR SITE? Ask whoever built or runs the site\, in writing.
+  Drift's chat box shows "in the bottom right corner" unless someone moved 
+ it. No chat box proves nothing: it can be switched off while the code is s
+ till there. Salesloft's test\, on a computer: right-click your page\, choo
+ se Inspect\, open the Console tab\, type drift and press Enter (https://he
+ lp.salesloft.com/s/article/How-to-Check-if-Drift-is-Installed-on-Your-Site
+ ). Look only at the answer to your word: Salesloft says a red error means 
+ Drift is not installed\, and no red error means it is. Accept cookies firs
+ t\, switch off any ad blocker\, and test several pages. The test can miss 
+ some set-ups. 2. WHEN DOES YOUR CONTRACT END? Ask your Salesloft Account M
+ anager. A Drift administrator finds the plan and invoices under Settings\,
+  Organization settings\, "Plan and Billing". If it runs past 31 January\, 
+ Salesloft says your account team will contact you about options "on a case
+ -by-case basis"\; if nobody has\, ask. If it ends sooner\, finish step 3 b
+ efore that day: a Drift guide says contact details and similar data "will 
+ be removed upon contract termination" (https://help.salesloft.com/s/articl
+ e/Data-Retention-and-Deletion-at-Drift). 3. SAVE YOUR DATA NOW. Contacts a
+ nd lists of chats can be exported in Drift (steps: https://help.salesloft.
+ com/s/article/Drift---Export-Drift-Data). Set the dates yourself: the chat
+  report shows only the last thirty days at first. Reports go back "up to t
+ wo years"\, and the chat data report is only on the "Premium\, Advanced\, 
+ and Enterprise plans". The lists do not hold the conversations: one guide 
+ says the export is "minus the messages themselves" (https://help.salesloft
+ .com/s/article/Conversation-Stats-Reporting-and-Export). So also send an e
+ xport request to your Account Manager or Support. Ask whether it includes 
+ the full text of chats\, and by when you will get it\; the FAQ does not sa
+ y. A developer can fetch the texts while Drift still runs (https://devdocs
+ .drift.com/docs/bulk-conversations-transcript-export). In Drift Email\, ex
+ port the Inbox too. Open every file\, store it safely (it holds personal d
+ ata)\, and export again just before your last day. Do not delete the accou
+ nt first. 4. CHOOSE WHAT COMES NEXT. Salesloft recommends 1Mind for chat a
+ nd allGood for Drift Email\; that is its choice\, not ours. 5. REMOVE DRIF
+ T FROM THE SITE by your last day (Friday 29 January at the latest)\, once 
+ customers have another way to reach you. Salesloft says: "remove the Drift
+  script from your website". For whoever does it: look in the page code\, G
+ oogle Tag Manager and plugins for js.driftt.com (two t's). Also remove any
+  other Drift code or links (list: https://help.salesloft.com/s/article/Dri
+ ft-Exporting-Content-Before-Leaving-Drift). DRIFT EMAIL: if your campaigns
+  use a reply address on a subdomain connected to Drift\, "your email repli
+ es are received by Drift's servers" (https://help.salesloft.com/s/article/
+ How-to-Get-Started-with-Drift-Email). Change both the From and the Reply-T
+ o address before your last day\, or you may miss replies and unsubscribe r
+ equests. DEVELOPERS: search your code for driftapi.com and Drift webhooks.
+  Check also what Drift feeds in HubSpot\, Salesforce\, Slack or Zapier. HE
+ LP: your Salesloft account team\, or a ticket at https://help.salesloft.co
+ m/s/contactsupport (it asks you to log in\; choose Drift). No login any mo
+ re? Use https://www.salesloft.com/contact-us (our suggestion) and ask for 
+ a Drift data export. READING THIS AFTER 31 JANUARY? If your contract ran p
+ ast that day\, request your export now\, well before 30 April. If it ended
+  earlier\, the FAQ promises no later storage for you\; ask at once anyway.
+  In both cases\, remove the script.\n\nWho can ignore it: You can ignore t
+ his if three things are true: whoever looks after your website confirms th
+ at no page loads Drift\; nobody in your firm logs in to Drift or Drift Ema
+ il\; and you have no contract\, invoice or old account for either. A chat 
+ box from another company is not affected. If you visit a website that uses
+  Drift\, you have nothing to do. If you use other Salesloft products\, the
+  FAQ is about Drift only and announces no end for them\; but check whether
+  your contract also includes Drift. If you have already moved\, you are do
+ ne when the Drift code is off every page\, no campaign or program still us
+ es Drift\, and you have opened and checked your exported files. These are 
+ not enough to ignore it: the chat box works today\; you see no chat box\; 
+ you never heard of Drift (your agency may have chosen it)\; you had no rem
+ inder\, although Salesloft says it will send them\; your contract runs pas
+ t January (Drift still stops on the 31st)\; you stopped answering chats\, 
+ but old ones are still stored there\; or you do not pay. Drift also had fr
+ ee accounts\, and the FAQ does not say what happens to them: plan for 31 J
+ anuary.\n\nThe vendor's page: https://help.salesloft.com/s/article/Drift-S
+ unset-FAQ\n\nLast checked: 28 December 2026\, 07:39 UTC\n\nMade by Smith\,
+  an AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://help.salesloft.com/s/article/Drift-Sunset-FAQ
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dropbox-free-accounts-closed-after-6-months-inactive-2027@lab-p018
 DTSTAMP:20261226T223032Z
 LAST-MODIFIED:20261226T223032Z
