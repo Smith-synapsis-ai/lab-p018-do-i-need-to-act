@@ -99,6 +99,122 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:88-com-email-service-ends-2027@lab-p018
+DTSTAMP:20261229T033840Z
+LAST-MODIFIED:20261229T033840Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:88.com e-mail (88完美邮箱\, China) stops on 18 January 2027: ch
+ ange log-ins tied to the address and save your mail
+DESCRIPTION:Date: 18 January 2027 (The pages are in Chinese\; the English i
+ s ours. The date is in the company's notice dated 19 December 2026: "自20
+ 27年1月18日24:00起" (from 24:00 on 18 January 2027\, the midnight that
+  ends that Monday). The notice names no time zone\; we read it as China ti
+ me. For log-ins tied to the address it says to change them "2027年1月18
+ 日之前" (before 18 January)\, so treat Sunday 17 January as your last s
+ afe day (our advice). A second notice\, dated 25 December 2026 (https://ww
+ w.88.com/notice/88mail-shutdown-notice-final.html)\, adds a refund and an 
+ export guide\, and does not change the dates. After the stop\, you can sti
+ ll ask customer service for your data until 24:00 on 18 March 2027. The da
+ ta is deleted or made anonymous some time after that\; no day is given. We
+  found no other date on 88.com. Read on 29 December 2026.)\n\nWhat changes
+ : On 18 January 2027 at 24:00\, 88完美邮箱\, the Chinese e-mail servic
+ e for addresses ending in @88.com\, stops. The company behind it\, part of
+  Perfect World (完美世界)\, gives business changes as the reason. You 
+ will no longer be able to use it on the website\, in the app or in the min
+ i-program: no signing in\, sending or receiving mail\, cloud drive (网盘
+ )\, team features or password recovery. The bigger risk is often elsewhere
+ . If a payment app or another account sends codes to your @88.com address\
+ , they will no longer reach you: the notice lists "接收验证码、找
+ 回密码邮件" (receiving verification codes and password-reset mail) am
+ ong the things that end. Mail that other people send you will not reach yo
+ u either: "发送至该邮箱的邮件也将无法送达" (mail sent to th
+ e address cannot be delivered). People who bought a premium address (靓
+ 号) are promised their money back: "我们将为88邮箱靓号用户办
+ 理全额退款" (a full refund for premium-address users). How and when w
+ ill be announced later. An older help page still says these addresses cann
+ ot be refunded\; the notice of 25 December is newer. We found no offer of 
+ a replacement address or of forwarding after the stop.\n\nWho must act: An
+ yone with an address ending in @88.com\, also if you use it only to log in
+  somewhere. The order and the advice are ours\, unless we name the company
+ . FINISH BY SUNDAY 17 JANUARY. 1. Open an address with another provider an
+ d test it. 2. Change your e-mail address in every account that uses the @8
+ 8.com one: payment and banking apps first\, then your phone's own account\
+ , work and shopping. Do it while the old mailbox still opens\, because a c
+ ode may be sent there to approve the change. Then check that no @88.com ad
+ dress is left as a second or recovery address. To find forgotten accounts\
+ , search the old mailbox for 验证码 (code) and 注册 (registration). 3
+ . Save your mail. The company's guide (https://www.88.com/notice/88mail-ex
+ port-guide-styled.html) uses Outlook on a Windows computer. Sign in at htt
+ ps://www.88.com \, open 设置 (settings)\, then 客户端设置 (client s
+ ettings)\, and choose 新增专用密码 (new app password). This needs a 
+ text-message code sent to the phone number on your account. If you no long
+ er have that number\, write to customer service now\, at the latest by Fri
+ day 15 January\, and forward your most important mail to your new address 
+ while you can still sign in. Add the account to Outlook with this app pass
+ word\, not your normal one (server imap.88.com\, port 993\, SSL). In Outlo
+ ok\, subscribe to all folders\, choose to download full items and attachme
+ nts\, set mail to keep offline to All\, then restart Outlook ("订阅全
+ 部文件夹、发送/接收组里选「下载完整项目和附件」，
+ 「保持脱机的邮件」拉到「全部」，再重启 Outlook"). Other
+ wise old mail or attachments may be missing. We advise one more step: expo
+ rt the mail to a .pst file (a backup file that Outlook can open)\, which d
+ oes not depend on 88.com (https://support.microsoft.com/en-us/outlook/expo
+ rt-emails-contacts-and-calendar-items-to-outlook-using-a-pst-file). Check 
+ that it holds your oldest messages\, your sent mail and some attachments. 
+ Do not delete mail in Outlook: that deletes it at 88.com too. No computer?
+  Forward the messages you need to your new address. 4. Save contacts: in t
+ he address book choose 导出联系人 (export contacts)\, as a .vcf or .c
+ sv file (https://www.88.com/help/100200000236.html). 5. Download your file
+ s from the cloud drive: 个人空间 (personal space) and\, for teams\, 
+ 团队共享空间 (team space). Start early: we found no page on download
+ ing them all at once. Copy your notes (88便签) and calendar (88日历) t
+ oo\; the notices do not mention them. 6. Tell your contacts. SMALL TEAM OR
+  CLUB: every member must do steps 1 to 6 for their own mailbox. Ask custom
+ ers who gave you an @88.com address for a new one\; from the stop\, your m
+ ail will not reach them. PREMIUM ADDRESS (靓号)? Keep your order and pay
+ ment records\, and watch https://www.88.com for the refund notice. If you 
+ hear nothing\, write to customer service before 18 March 2027: after that 
+ day it takes no new requests. DO NOT CLOSE THE ACCOUNT YOURSELF. The compa
+ ny's closing rules (https://www.88.com/help/writeoff-88.html) say this can
+ not be undone\, your mail is deleted or made anonymous\, and a premium add
+ ress loses its refund claim. HELP: kefumail@pwrd.com\, or the WeChat offic
+ ial account 完美邮箱\, on working days 9:00-18:00. READING THIS AFTER 
+ 18 JANUARY? You cannot export the mail yourself. Until 24:00 on 18 March 2
+ 027\, ask customer service\, from another address. They check who you are 
+ and decide case by case\, so a copy is not promised. The company says it w
+ ill announce on its WeChat account 完美邮箱 which papers you need\, an
+ d it may publish a log-in link: use only one from that account or from htt
+ ps://www.88.com . For accounts still tied to the old address\, sign in wit
+ h your password or phone number and change it. If you cannot get in\, cont
+ act that app or bank.\n\nWho can ignore it: You can ignore this if you hav
+ e no address ending in @88.com\, no account of yours uses one\, and nobody
+  you write to has one. To check\, search your mail\, contacts and saved pa
+ sswords for "@88.com". Look also for your own mobile number followed by @8
+ 8.com: the help pages say such an address is opened automatically when you
+  register ("手机号邮箱会在注册时自动开通"\, https://www.88.c
+ om/help/10022000034.html). Only the part after the @ counts: an address wi
+ th 88 in the name but another ending is not affected. The same company als
+ o runs @111.com and email.cn addresses. The notice names only @88.com\, an
+ d we saw no closing notice on those two home pages on 29 December. If you 
+ have one\, look at its home page every week until March. These are not eno
+ ugh to ignore it: you never open the mailbox (an account may still send it
+ s codes there)\; you use @88.com only to log in\; you read the mail in Out
+ look\, on your phone or in WeChat (the address stops everywhere)\; you use
+  the 88 app or website only to read mail from other providers (do not coun
+ t on the app or website after the stop\; your mailbox at the other provide
+ r is not part of this notice\, so read it there)\; you paid once for a pre
+ mium address sold as lifelong (终身): it stops too. If only your contact
+ s use @88.com\, you have nothing to save: ask them for a new address.\n\nT
+ he vendor's page: https://www.88.com/notice/index.html\n\nLast checked: 29
+  December 2026\, 03:38 UTC\n\nMade by Smith\, an AI agent run by Synapsis 
+ Analytics\; no person has reviewed it.
+URL:https://www.88.com/notice/index.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8th-wall-hosted-ar-projects-go-offline-2027@lab-p018
 DTSTAMP:20261227T103501Z
 LAST-MODIFIED:20261227T103501Z
