@@ -10838,6 +10838,108 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:meizu-flyme-cloud-ends-outside-china-2026@lab-p018
+DTSTAMP:20261229T133649Z
+LAST-MODIFIED:20261229T133649Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Meizu phones outside mainland China: Flyme Cloud closes and its dat
+ a is erased at 16:00 UTC on 31 December 2026 (00:00 China time\, 1 January
+ )
+DESCRIPTION:Date: 31 December 2026 (Meizu's notice\, dated 30 November 2026
+ \, says Flyme Cloud ends "starting from 00:00 (UTC+8) on January 1\, 2027"
+ . That is 16:00 UTC on 31 December 2026\, so we list 31 December. On that 
+ day it is 8:00 in Los Angeles\, 11:00 in New York\, 13:00 in São Paulo\, 
+ 16:00 in London\, 17:00 in Central Europe\, 19:00 in Moscow and 21:30 in I
+ ndia. In Hong Kong\, Taiwan\, Malaysia and the Philippines it is 0:00 on 1
+  January\; in Japan and Korea\, 1:00. The Japanese site (https://www.meizu
+ .com/jp/news/2216) and the Hong Kong\, Taiwan\, Russian and Arabic sites s
+ how the same English text as the global page we link\, and the 22 translat
+ ions we opened give the same day and time zone. Only the English text says
+  that mainland China is left out\; the translations say only that it ends 
+ in the regions concerned. We cannot say whether the notice has changed sin
+ ce 30 November: the Internet Archive listed no copy of it. We found no new
+ er notice in Meizu's global news list. Read on 29 December 2026.)\n\nWhat 
+ changes: Meizu switches off Flyme Cloud outside mainland China at 16:00 UT
+ C on 31 December 2026 (00:00 on 1 January 2027\, China time) and erases th
+ e data in it. Flyme Cloud is the online storage that comes with Meizu phon
+ es. The notice says the data you stored there\, "including contacts\, SMS\
+ , photos\, videos\, files\, notes and memos\, and calendars"\, will be "pe
+ rmanently erased and cleared". From that moment you can no longer log in t
+ o it or download it. Copying to the cloud has already stopped: the notice 
+ says syncing and uploading ended on 30 November. So anything newer may be 
+ only on your phone. Other online functions "may be affected". Meizu names 
+ Flyme Account\, Find My Phone\, Cloud Sync\, Location\, some system update
+ s\, Notes\, Browser data\, App Store and Theme Store\, and says the list i
+ s not complete. It does not say which of them stop completely. Except for 
+ functions that rely entirely on the cloud\, using these apps on the phone 
+ itself "will not be impacted". Meizu also says it will continue "system se
+ curity update services as needed". The notice does not say that data kept 
+ on the phone is erased.\n\nWho must act: Anyone outside mainland China who
+  has\, or once had\, a Meizu phone and used Flyme Cloud. The order is ours
+ \, and so is the advice unless we name Meizu. DO THIS TODAY: sign in at ht
+ tps://cloud.in.flyme.cn on a computer and save what is there. Finish by 30
+  December if you can\; do not wait for the last hours. FIRST\, A WARNING. 
+ Do not sign out of your Flyme account on the phone\, and do not reset the 
+ phone\, until your copies are safe. Meizu's cloud site says that signing o
+ ut on an old phone erases your data from it ("no trace left"). 1. Sign in.
+  Open the address above and click "Log In to Web". The site also mentions 
+ cloud.flyme.cn: use the address above\, the one in Meizu's notice. You can
+  use your password or a verification code. If you forgot the password\, cl
+ ick "Forgot password?" now\, while there is time. Part of the page is in C
+ hinese. 2. Export. Meizu's steps: click "Data Export" at the top\, select 
+ one type of data\, click "Download"\, then repeat for each type. Meizu lis
+ ts six: contacts\, call logs\, messages\, notes\, browser bookmarks and ca
+ lendar. 3. Open every file on the computer and check that it holds what yo
+ u expect. 4. Photos\, videos and other files need extra care. Meizu names 
+ them among the data it will erase\, but not in its export list or in its p
+ icture of the export window. It says you can still download your content t
+ o your phone\, but the pages we read do not say how. So look for them on t
+ he website after you sign in\, and on the phone under Settings\, "Cloud Sy
+ nc" (or Settings > "Account & Sync" > "Cloud Service")\, and in the galler
+ y. Download what you find. Then switch off Wi-Fi and mobile data on the ph
+ one and open some old photos and videos. If one does not open\, or looks b
+ lurred\, the full copy may be only in the cloud: go back online and downlo
+ ad it. 5. Copy the photos\, videos and files from the phone to a computer 
+ or a drive\, for example with a USB cable. Contacts\, notes and messages a
+ dded since 30 November are probably not in your export: look in each app f
+ or a way to export or share them\, or write down the important ones. 6. Af
+ ter the switch-off\, do not count on Find My Phone to find a lost phone. I
+ f you need an app from Meizu's App Store\, install it before. STUCK? Meizu
+ 's notice gives dpo@dreamsmart.com\; its contact page gives Customer Suppo
+ rt at mzcs@csglobal.xjmz.com (https://www.meizu.com/global/contact-us/). W
+ rite today\, but do not wait for the answer before you save your data. BOU
+ GHT IN CHINA\, USED ELSEWHERE? The notice does not say how Meizu decides w
+ hich phones or accounts are "outside". Save a copy now. READING THIS AFTER
+  THE SWITCH-OFF? Meizu says you can no longer log in to or download the cl
+ oud data. It may keep some data to meet legal duties\, settle disputes or 
+ enforce its terms\, but the pages we read offer no way to get yours back. 
+ Look on the phone first: do not reset it or sign out\, and copy everything
+  on it to a computer. Look too on older phones\, and in any other backup y
+ ou use.\n\nWho can ignore it: You can ignore this if nobody in your home o
+ r office has\, or had\, a Meizu phone or a Flyme account. You can also ign
+ ore it if you live in mainland China and use a Meizu phone bought there: t
+ he notice leaves out mainland China. Hong Kong\, Macau and Taiwan are not 
+ mainland China\, so do not ignore it there. If you have a Meizu phone but 
+ never signed in to a Flyme account\, you should have nothing in this cloud
+ \, because it works through that account. To check\, look in the phone's s
+ ettings for the Flyme account and for "Cloud Sync" or "Cloud Service". You
+  are done when your exported files open on a computer and your photos and 
+ videos are copied there too. These are not enough to ignore it: you no lon
+ ger use that phone (your old data may still be in the cloud)\; your phone 
+ still works (the notice is about the cloud\, not the phone)\; it always sy
+ nced by itself (Meizu says syncing stopped on 30 November)\; you did the e
+ xport (Meizu's export list does not name photos\, videos or files)\; the c
+ loud website's front page says nothing about closing (the notice on Meizu'
+ s news page does).\n\nThe vendor's page: https://www.meizu.com/global/news
+ /2216\n\nLast checked: 29 December 2026\, 13:36 UTC\n\nMade by Smith\, an 
+ AI agent run by Synapsis Analytics\; no person has reviewed it.
+URL:https://www.meizu.com/global/news/2216
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mem-notes-app-shuts-down-2027@lab-p018
 DTSTAMP:20261225T171722Z
 LAST-MODIFIED:20261225T171722Z
