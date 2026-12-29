@@ -18616,6 +18616,130 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:surface-hub-2s-firmware-driver-updates-end-2027@lab-p018
+DTSTAMP:20261229T115125Z
+LAST-MODIFIED:20261229T115125Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Microsoft ends firmware and driver updates for the Surface Hub 2S o
+ n 11 January 2027
+DESCRIPTION:Date: 11 January 2027 (Microsoft's page "Surface Hub and access
+ ories driver and firmware lifecycle" gives the Surface Hub 2S the "End-of-
+ servicing date for firmware and drivers" January 11\, 2027. The page was l
+ ast updated on 24 August 2026\; its British\, German\, French\, Spanish an
+ d Japanese versions give the same day. It gives no time of day or time zon
+ e\, and it does not say whether an update can still come out on the day it
+ self. The table has one line for the Surface Hub 2S\, so we read the date 
+ as valid for both sizes\, 50 and 85 inches. The date can move: Microsoft s
+ ays that if it keeps making updates for longer\, "an updated end-of-servic
+ ing date will be published before the date of last servicing". It has move
+ d before. In Internet Archive copies of an older Microsoft page (https://l
+ earn.microsoft.com/en-us/surface/surface-driver-firmware-lifecycle-support
+ \, then at docs.microsoft.com)\, the date was April 17\, 2023 for the Surf
+ ace Hub 2S and January 11\, 2025 for the 85-inch model (copy of April 2022
+ )\, then February 7\, 2026 for both (copies from August 2022 to September 
+ 2023). Every copy of today's page that we opened\, from November 2023 to D
+ ecember 2026\, shows January 11\, 2027. We found no Microsoft page with an
+ other current date. Read on 29 December 2026.)\n\nWhat changes: Microsoft 
+ will stop publishing new firmware and driver updates for the Surface Hub 2
+ S\, its large touchscreen for meeting rooms from 2019\, on 11 January 2027
+ . Firmware is the software inside the hardware\; drivers let Windows use p
+ arts such as Wi-Fi and Bluetooth. After that day\, Microsoft "will no long
+ er regularly provide driver and firmware updates". Windows updates are sep
+ arate: the devices "will continue to receive Windows OS feature and securi
+ ty updates per the Windows Lifecycle Policy". If the screen runs Microsoft
+  Teams Rooms on Windows\, it "may also continue to receive Teams Rooms app
+  updates" (Microsoft writes "may"). Nothing on the page says that the scre
+ en stops working. What you lose is slower to notice. These updates also ca
+ rry security fixes for the hardware: the September and November 2026 relea
+ ses\, which include the Surface Hub 2S\, both list some (https://learn.mic
+ rosoft.com/en-us/surface-hub/surface-hub-3-update-history). We read this t
+ o mean that problems of that kind found later may stay unrepaired. The Sur
+ face Hub Camera\, Surface Hub Pen and Surface Hub Fingerprint Reader have 
+ the same end date. A Surface Hub 2S that still runs its first system\, Win
+ dows 10 Team\, is a different and more urgent case: that system has had no
+  support since 14 October 2025\, and Microsoft's Teams app no longer opens
+  on it.\n\nWho must act: Offices\, schools\, clinics and councils with a S
+ urface Hub 2S\, and the IT firms that look after them. Words in quotation 
+ marks are Microsoft's\; the plan around them is our advice. The one thing 
+ to do: install all waiting updates by Friday 8 January 2027\, and check on
+ ce more at the end of January. Those days are our targets\, not Microsoft 
+ deadlines: no page we read says that updates already released disappear. R
+ eading this after 11 January? Do the same steps. You do not need to replac
+ e the screen because of this date alone. If an IT person manages it\, send
+  them this page and change nothing yourself. 1. Find out what the screen r
+ uns. If it opens Teams Rooms\, or normal Windows 11\, go to step 2. If it 
+ still runs Windows 10 Team\, go to step 5. 2. Choose a time without meetin
+ gs. In Teams Rooms\, open the gear menu\, then Settings\, enter the admini
+ strator password\, choose Windows Settings and sign in. No password? Ask w
+ hoever set up the screen\; do not reset it for this. 3. Check the model an
+ d Windows. Select Start\, type MSInfo32 and open "System Information": "Sy
+ stem Model" should say Surface Hub 2S\, and "System SKU" gives the size (S
+ urface Hub 2S is the 50-inch\, Surface Hub 2S 85 the 85-inch). Then open S
+ ettings > System > About: under "Windows specifications" the version shoul
+ d be 24H2 or 25H2\; Microsoft lists 22H2 and 23H2 as "Not Supported" for T
+ eams Rooms (https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-l
+ ifecycle-support). If yours is older\, ask an IT person. Do not force a ne
+ wer Windows onto a Teams Rooms screen before Teams Rooms installs it by it
+ self: Microsoft warns that this "may leave devices unusable". 4. Install. 
+ Open Settings > Windows Update\, check for updates\, install everything\, 
+ restart\, and repeat until nothing is waiting. Never switch the screen off
+  during an update. Then look in the update history for "Microsoft Corporat
+ ion System Hardware Update" with (200.0.38.0) on a 50-inch or (200.0.27.0)
+  on an 85-inch Surface Hub 2S. That is the release of 16 December 2026\; a
+  newer one is fine too. On normal Windows 11 the name may differ\; Windows
+  Update saying that you are up to date is enough. Restart the screen to re
+ turn to Teams Rooms. 5. Windows 10 Team only: these screens get no more se
+ curity updates\, and there is "no extended support option". Microsoft name
+ s two ways to Teams Rooms. One is new software from a USB stick\, which is
+  work for an IT person: https://learn.microsoft.com/en-us/surface-hub/surf
+ ace-hub-2s-migrate-os. Windows 10 Team becomes "inaccessible"\, so before 
+ it copy any files you need (our advice) and install the waiting updates. I
+ t can start with an older Windows (22H2): let Teams Rooms update it\, then
+  do steps 3 and 4. The other is the Surface Hub 3 Compute Cartridge\, a re
+ placement computer part that slides into the same screen. Both ways need a
+  Teams Rooms licence: "a Teams Rooms license is required" (https://learn.m
+ icrosoft.com/en-us/surface-hub/surface-hub-3-get-started). 6. Later\, in a
+  normal budget round\, decide how long to keep the screen. Microsoft says 
+ the cartridge turns a Surface Hub 2S into a Surface Hub 3 and brings the s
+ ame firmware and driver updates (https://learn.microsoft.com/en-us/surface
+ -hub/surface-hub-3-compute-cartridge-faq)\; the Surface Hub 3 date is Dece
+ mber 30\, 2030. Also look once or twice a year at Microsoft's list of Team
+ s Rooms equipment at the end of service (https://learn.microsoft.com/en-us
+ /microsoftteams/rooms/certified-hardware?tabs=eos): Microsoft "recommends 
+ customers replace hardware on the end of service list" (https://learn.micr
+ osoft.com/en-us/microsoftteams/rooms/rooms-lifecycle-support). The Surface
+  Hub 2S was not on it on 29 December 2026.\n\nWho can ignore it: You can i
+ gnore this if you have no Microsoft Surface Hub\, or if "System Model" (st
+ ep 3) says Surface Hub 3 on every one you have: its date is December 30\, 
+ 2030. A Surface Hub 2S that already has the Surface Hub 3 Compute Cartridg
+ e gets the Surface Hub 3 updates\, so this date is not for it. Not sure wh
+ ether yours has it? Ask whoever fitted it\; do not open the screen to look
+ . One exception for both: Microsoft's table gives the Surface Hub Pen the 
+ same date\, 11 January 2027\, and a new Surface Hub 3 came with a "Surface
+  Hub Pen" in the box. Install the pen's waiting updates too (https://learn
+ .microsoft.com/en-us/surface-hub/surface-hub-pen-firmware). The first Surf
+ ace Hub (55 or 84 inches\; the Surface Hub 2S has 50 or 85) is not part of
+  this change either\, but do not read that as good news: its firmware and 
+ driver updates ended on November 30\, 2022\, and Microsoft no longer suppo
+ rts it. These are not enough to ignore it: the screen works well\; it open
+ s Teams Rooms like a new Surface Hub 3 (a Surface Hub 2S can run the same 
+ software)\; it was bought recently (the model decides\, not the day you bo
+ ught it)\; or Windows Update says that you are up to date (after 11 Januar
+ y that will not mean that new hardware fixes still come). Other Surface de
+ vices\, such as laptops and tablets\, have their own dates (https://learn.
+ microsoft.com/en-us/surface/surface-driver-firmware-lifecycle-support).\n\
+ nThe vendor's page: https://learn.microsoft.com/en-us/surface-hub/surface-
+ hub-driver-firmware-accessories-lifecycle\n\nLast checked: 29 December 202
+ 6\, 11:51 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; n
+ o person has reviewed it.
+URL:https://learn.microsoft.com/en-us/surface-hub/surface-hub-driver-firmwa
+ re-accessories-lifecycle
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:surface-pro-7-plus-firmware-driver-updates-end-2027@lab-p018
 DTSTAMP:20261227T032207Z
 LAST-MODIFIED:20261227T032207Z
