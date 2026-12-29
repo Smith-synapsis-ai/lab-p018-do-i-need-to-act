@@ -1013,6 +1013,130 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:apple-app-store-age-rating-questions-due-2027@lab-p018
+DTSTAMP:20261229T005732Z
+LAST-MODIFIED:20261229T005732Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Apple App Store: every app must answer two new age-rating questions
+ \, on shared location and on dating\, by 12 January 2027
+DESCRIPTION:Date: 12 January 2027 (The date is in Apple's developer news of
+  2 November 2026: "All apps must have these declarations completed by Janu
+ ary 12\, 2027." Apple's release notes for App Store Connect give the same 
+ day (https://developer.apple.com/help/app-store-connect/release-notes/). N
+ either gives a time of day or a time zone. 12 January is a Tuesday\; we ad
+ vise finishing by Friday 8 January. Apple's two pages differ on when the q
+ uestions first appeared: the news says 16 November 2026\, the release note
+ s say 19 November. Both days have passed. We found no later Apple news tha
+ t moves the date. Apple's "Upcoming Requirements" page did not list it whe
+ n we read it (https://developer.apple.com/support/upcoming-requirements/).
+  That page still shows an earlier\, separate set of age-rating questions\,
+  due by 31 January 2026. Having answered those does not mean the two new o
+ nes are answered (our reading). Read on 29 December 2026.)\n\nWhat changes
+ : By 12 January 2027\, every app on Apple's App Store must have answers to
+  two new age-rating questions: does it let people share their real locatio
+ n with another person or group\, and does it offer dating or relationships
+ ? The person who manages the app answers them in App Store Connect\, Apple
+ 's website for app makers. Apple says: "All apps must have these declarati
+ ons completed by January 12\, 2027." So an app with neither feature needs 
+ answers too (our reading). Apple describes the first\, Shared Location\, a
+ s "Sharing of real-world location with another person or group." The secon
+ d\, Dating and Relationships\, is "Features that enable dating or relation
+ ship connections between real people and/or a virtual companion that engag
+ es a user in sexual or romantic content." The answers are already needed f
+ or every update: Apple says they must be given "when submitting an app upd
+ ate or making changes to your age rating questionnaire". What the answers 
+ do: an app with Dating and Relationships gets "a minimum age rating of 18+
+ ". Shared Location does not raise the rating everywhere: Apple's general t
+ able lists it under 4+\, the lowest rating (https://developer.apple.com/he
+ lp/app-store-connect/reference/app-information/age-ratings-values-and-defi
+ nitions/). In Brazil\, Shared Location means A16 and Dating and Relationsh
+ ips means A18. Apple's pages we read do not say what happens to an app alr
+ eady in the store that has not answered by 12 January. Updates need the an
+ swers in any case.\n\nWho must act: Everyone with an app on Apple's App St
+ ore: the business that owns it\, the developer\, or the agency that manage
+ s it. Quotes are Apple's\; parts marked "ours" are our advice. DO THIS FIR
+ ST\, this week: sign in at https://appstoreconnect.apple.com and answer th
+ e two questions for each app\, or ask the person who has the log-in to do 
+ it. Do not leave it to the last day: some apps may need a new version firs
+ t (step 4). 1. NO LOG-IN? Ask whoever built the app. Not sure who? Open th
+ e app's page in the App Store: the developer name is under the app name (h
+ ttps://developer.apple.com/help/app-store-connect/create-an-app-record/set
+ -your-developer-name/). Ask them (ours) to answer Apple's two new age-rati
+ ng questions\, Shared Location and Dating and Relationships\, for your app
+  this week\, and at the latest by 8 January\, and to send you a screenshot
+ . Do not ask for or share a password: the account's Account Holder\, Admin
+  or App Manager can invite you as a user with one of the roles in step 2\;
+  invitations "expire 3 days after the invitation is sent" (https://develop
+ er.apple.com/help/app-store-connect/manage-your-team/add-and-edit-users/).
+  2. OPEN THE QUESTIONS. In Apps\, choose the app. In the sidebar\, under G
+ eneral\, click App Information\, then Edit at the top of the page. For an 
+ app with no rating yet\, click "Set Up Age Ratings". Your role must be "Ac
+ count Holder\, Admin\, App Manager\, or Marketing" (https://developer.appl
+ e.com/help/app-store-connect/manage-app-information/set-an-app-age-rating/
+ ). 3. ANSWER AND SAVE. Apple lists Shared Location under Capabilities\, an
+ d Dating and Relationships under Mature Themes. Read Apple's examples (htt
+ ps://developer.apple.com/help/app-store-connect/reference/app-information/
+ age-ratings-values-and-definitions/) and answer for what the app really do
+ es. Go through every page with Next\, then click Save. You may meet other 
+ questions you have not seen\, such as social media\, added in July 2026 (h
+ ttps://developer.apple.com/news/?id=tlur8uvi). Check the new rating before
+  you leave. Do this for every app\; the rating "is applied across all plat
+ forms" of the same app (https://developer.apple.com/help/app-store-connect
+ /reference/app-information/app-information/). 4. CANNOT EDIT? If you canno
+ t click Edit\, ask your developer to do this step. Apple's table of detail
+ s that can be changed at any time without a new version does not mark Age 
+ Rating (https://developer.apple.com/help/app-store-connect/reference/app-i
+ nformation/required-localizable-and-editable-properties/). So a finished a
+ pp may need a new version\, with a new build from your developer and Apple
+ 's review (our reading\; no page says how this works for the two new quest
+ ions). Your developer starts a new version with the add button (+) next to
+  the platform name (https://developer.apple.com/help/app-store-connect/upd
+ ate-your-app/create-a-new-version/). Start now: Apple's goal is to review 
+ 90% of submissions "in less than 48 hours"\, but some take longer (https:/
+ /developer.apple.com/help/app-review/after-submitting-for-review/review-st
+ atus). An old app can need more work: since 28 April 2026 new builds must 
+ be made with Xcode 26 or later\, Apple's tool for making apps (https://dev
+ eloper.apple.com/support/upcoming-requirements/). 5. APPS PAGE BLOCKED? Th
+ e Account Holder may have to accept a new Apple agreement or renew the mem
+ bership (https://developer.apple.com/help/account/access/resolving-access-
+ issues/). 6. APP IN BRAZIL with a rating that seems too high\, for example
+  for "location sharing specifically designed for parents and children"? Ap
+ ple says you can request an official rating from Brazil's Ministry of Just
+ ice and Public Security. Start from Apple's notice: https://developer.appl
+ e.com/news/?id=yxkh08us. We give no legal advice. AGENCIES: make a list of
+  all client apps\, in your own account and in clients' accounts\, and tick
+  each one off (ours). READING THIS AFTER 12 JANUARY? Do steps 2 to 4 now. 
+ If Apple's reviewers sent you a message\, do what it says and reply there\
+ ; send the update again only if the message or App Store Connect asks for 
+ it. HELP: https://developer.apple.com/support/ (the contact form asks you 
+ to sign in).\n\nWho can ignore it: You can ignore this if you have no app 
+ on Apple's App Store: for example\, you have only a website\, or an app on
+ ly on Google Play. Not sure? Ask the person who built your website or app.
+  A search in the App Store helps\, but it does not show every app: some ar
+ e reached only by a private link (https://developer.apple.com/support/unli
+ sted-app-distribution/)\, and some are only for Mac (ours). People who onl
+ y download and use apps have nothing to do. You are done if both answers s
+ how in App Store Connect for every app you have. If your developer had to 
+ make a new version to enter them\, wait until Apple has approved it (ours\
+ ; Apple does not say if saving alone is enough). You still have to act if:
+  the app has no dating and shares no location (Apple says "All apps"\; our
+  reading)\; the app is old or you plan no update (Apple's notice names no 
+ exception)\; you answered the January 2026 or social media questions (thes
+ e two are newer)\; an agency looks after the app (ask it to confirm in wri
+ ting that the two questions are answered\; ours). The app is offered only 
+ through another app marketplace or a website in the European Union: Apple'
+ s notice does not mention this case\, so answer if the app is in your App 
+ Store Connect account (ours).\n\nThe vendor's page: https://developer.appl
+ e.com/news/?id=yxkh08us\n\nLast checked: 29 December 2026\, 00:57 UTC\n\nM
+ ade by Smith\, an AI agent run by Synapsis Analytics\; no person has revie
+ wed it.
+URL:https://developer.apple.com/news/?id=yxkh08us
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:apple-california-under-18-accounts-need-parent-2027@lab-p018
 DTSTAMP:20261227T014928Z
 LAST-MODIFIED:20261227T014928Z
