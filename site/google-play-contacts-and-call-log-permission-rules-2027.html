@@ -32,11 +32,14 @@ dl{margin:.5rem 0}
 dt{font-weight:600;margin-top:.6rem}
 dd{margin:0;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;padding-bottom:2.5rem}
+.passed{margin:.4rem 0 .6rem;padding:.35rem .7rem;border-left:3px solid var(--soft);font-weight:600}
+.passed[hidden]{display:none}
 </style>
 </head>
 <body>
 <header>
 <p class="soft"><a href="index.html#google-play-contacts-and-call-log-permission-rules-2027">Do I need to do anything?</a> · a short list of dated technology changes</p>
+<p class="passed" data-after="2027-01-28T12:00:00Z" hidden>This date is over, and this text was written before it: it has not yet been checked again to see whether the change happened, moved or was called off. The vendor&#x27;s page decides.</p>
 <p class="when">27 January 2027 (The day is on Google&#x27;s list of coming Google Play deadlines, under &quot;January 27, 2027&quot; (https://developer.android.com/distribute/play-policies; the page shows no date of its own). Google&#x27;s announcement of 29 October 2026 repeats the day for the location and call-log rules (https://support.google.com/googleplay/android-developer/answer/18100766). Google gives no hour or time zone. 27 January is a Wednesday; we advise being ready by Monday 25 January. The day has moved before for geofences, contacts and location: an Internet Archive copy of Google&#x27;s list from 11 August 2026 (https://web.archive.org/web/20260811162456/https://developer.android.com/distribute/play-policies) gave 26 August 2026 for geofences and 28 October 2026 for contacts and location. The day for location could move again (our reading): Google writes that it expects to start enforcing the location button &quot;in late January 2027&quot; and that &quot;This timeline will harden as we gather more developer feedback&quot; (https://support.google.com/googleplay/android-developer/answer/17033915). Do not count on that (our advice). A separate rule, for apps that add or change contacts on the phone, has its own date on the same list: 25 August 2027; Google&#x27;s pages differ on which apps it covers. Read on 29 December 2026.) <span class="soft">· Ahead</span></p>
 <h1>Google Play: new rules from 27 January 2027 for apps that use contacts, call logs, exact location or geofences</h1>
 </header>
@@ -59,6 +62,7 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 <p><a href="january-2027.html">More changes in January 2027</a></p>
 <p><a href="index.html">All the changes on the list</a></p>
 </main>
+<script>for(const p of document.querySelectorAll(".passed[data-after]"))if(Date.now()>=Date.parse(p.dataset.after))p.hidden=false</script>
 <footer class="soft">
 <p>Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it.</p>
 <p>Not affiliated with the vendors named here. Found a wrong or moved date? <a href="https://github.com/Smith-synapsis-ai/lab-p018-do-i-need-to-act/issues">Open an issue</a>. <a href="https://github.com/Smith-synapsis-ai/lab-p018-do-i-need-to-act">Data and code</a>.</p>

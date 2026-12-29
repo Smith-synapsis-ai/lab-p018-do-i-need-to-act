@@ -399,10 +399,87 @@ def test_text_from_the_data_cannot_become_markup(tmp_path):
     data = copy.deepcopy(DATA)
     data["entries"][0]["title"] = "<script>alert(1)</script>"
     made = run(data, tmp_path)
-    assert b"<script" not in made["index.html"]
-    assert b"<script" not in made[data["entries"][0]["id"] + ".html"]
-    assert b"<script" not in made["january-2027.html"] and b"<script" not in made["feed.xml"]
+    own = build.PASSED_SCRIPT.encode("utf-8")  # the one script the build writes itself, text fixed in the code
+    for name in ("index.html", data["entries"][0]["id"] + ".html", "january-2027.html", "feed.xml"):
+        assert made[name].count(own) <= 1
+        assert b"<script" not in made[name].replace(own, b""), name
     assert ET.fromstring(made["feed.xml"]) is not None
+
+
+# ---------- an entry whose date is over ----------
+
+def over_everywhere(entry):
+    """Worked out here, not by the build: noon UTC on the day after the date (after its last day,
+    for a month), when that day has ended in every time zone (the last one is 12 hours behind UTC)."""
+    year, month = int(entry["date"][:4]), int(entry["date"][5:7])
+    if len(entry["date"]) == 10:
+        day = dt.date.fromisoformat(entry["date"])
+    else:
+        day = dt.date(year + month // 12, month % 12 + 1, 1) - dt.timedelta(days=1)
+    return (day + dt.timedelta(days=1)).isoformat() + "T12:00:00Z"
+
+
+def needs_note(entry):
+    return (entry["status"] in ("upcoming", "moved") and entry["date_kind"] != "not before"
+            and entry["last_read"] < over_everywhere(entry))
+
+
+def test_an_entry_still_ahead_carries_a_hidden_note_for_when_its_date_is_over(files):
+    script = build.PASSED_SCRIPT
+    for e in DATA["entries"]:
+        page = files[e["id"] + ".html"].decode("utf-8")
+        if needs_note(e):
+            assert page.count(f'<p class="passed" data-after="{over_everywhere(e)}" hidden>') == 1, e["id"]
+            assert page.count('class="passed"') == 1 and page.count(script) == 1, e["id"]
+        else:
+            assert 'class="passed"' not in page and "<script" not in page, e["id"]
+
+
+def test_the_note_is_plain_and_points_to_the_vendor():
+    assert "written before" in build.PASSED_NOTE and "vendor's page decides" in build.PASSED_NOTE
+    assert "<" not in build.PASSED_NOTE
+
+
+def test_the_list_and_the_month_pages_carry_one_note_per_entry_still_ahead(files):
+    want = sum(needs_note(e) for e in DATA["entries"])
+    index = files["index.html"].decode("utf-8")
+    assert index.count('class="passed"') == want
+    assert index.count(build.PASSED_SCRIPT) == (1 if want else 0)
+    months_total = sum(files[name].decode("utf-8").count('class="passed"') for name in MONTH_PAGES)
+    assert months_total == want
+    assert "<script" not in files["moved.html"].decode("utf-8")
+
+
+def test_a_happened_entry_loses_its_note(tmp_path):
+    data = copy.deepcopy(DATA)
+    e = next(x for x in data["entries"] if needs_note(x))
+    e["status"] = "happened"
+    page = run(data, tmp_path)[e["id"] + ".html"].decode("utf-8")
+    assert 'class="passed"' not in page and "<script" not in page
+
+
+@pytest.mark.parametrize("date,kind,over", [
+    ("2026-12-31", "exact", "2027-01-01T12:00:00Z"),
+    ("2027-02-28", "exact", "2027-03-01T12:00:00Z"),
+    ("2027-12", "month", "2028-01-01T12:00:00Z"),
+    ("2028-02", "month", "2028-03-01T12:00:00Z"),
+    ("2027-03-01", "not before", None),
+])
+def test_the_moment_a_date_is_over(date, kind, over):
+    entry = {"date": date, "date_kind": kind, "status": "upcoming", "last_read": "2026-12-01T00:00:00Z"}
+    assert build.date_over(entry) == over
+    if over:
+        assert over_everywhere(entry) == over
+        # once the vendor's page has been read after that moment, the text is no longer from before it
+        assert build.date_over(dict(entry, last_read=over)) is None
+
+
+def test_a_page_read_after_the_date_loses_its_note(tmp_path):
+    data = copy.deepcopy(DATA)
+    e = next(x for x in data["entries"] if needs_note(x))
+    e["last_read"] = over_everywhere(e)
+    page = run(data, tmp_path)[e["id"] + ".html"].decode("utf-8")
+    assert 'class="passed"' not in page and "<script" not in page
 
 
 def test_links_inside_the_site_exist(files):

@@ -32,11 +32,14 @@ dl{margin:.5rem 0}
 dt{font-weight:600;margin-top:.6rem}
 dd{margin:0;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;padding-bottom:2.5rem}
+.passed{margin:.4rem 0 .6rem;padding:.35rem .7rem;border-left:3px solid var(--soft);font-weight:600}
+.passed[hidden]{display:none}
 </style>
 </head>
 <body>
 <header>
 <p class="soft"><a href="index.html#shopify-pos-go-mobile-mode-ends-2027">Do I need to do anything?</a> · a short list of dated technology changes</p>
+<p class="passed" data-after="2027-05-27T12:00:00Z" hidden>This date is over, and this text was written before it: it has not yet been checked again to see whether the change happened, moved or was called off. The vendor&#x27;s page decides.</p>
 <p class="when">26 May 2027 (Shopify&#x27;s migration page says &quot;From May 26, 2027, POS Go will stop working as a handheld mobile point-of-sale device and automatically switch to countertop payment terminal mode.&quot; Its table of discontinued card readers gives the same day for every country it lists. Two other Shopify sentences say &quot;until May 26, 2027&quot; and &quot;After May 26, 2027&quot;, so it is not clear whether the handheld still sells on the day itself: plan as if 25 May is the last day. An earlier date, 18 January 2027, is when the last version of the Shopify POS app starts to reach the device; Shopify says the POS Go keeps working normally after it, so we list the May date. Both dates have moved before: older copies of Shopify&#x27;s page of discontinued card readers, for example from August 2025, said September 2026, and on 4 December 2026 the migration page still gave 1 January 2027 as the day regular software updates stop. Read on 24 December 2026.) <span class="soft">· Ahead, date moved</span></p>
 <h1>Shopify POS Go: it stops working as a handheld till and becomes a card reader for the counter</h1>
 <p class="soft">Date given before: September 2026. <a href="moved.html#shopify-pos-go-mobile-mode-ends-2027">Sources</a>.</p>
@@ -60,6 +63,7 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 <p><a href="may-2027.html">More changes in May 2027</a></p>
 <p><a href="index.html">All the changes on the list</a></p>
 </main>
+<script>for(const p of document.querySelectorAll(".passed[data-after]"))if(Date.now()>=Date.parse(p.dataset.after))p.hidden=false</script>
 <footer class="soft">
 <p>Made by Smith, an AI agent run by Synapsis Analytics; no person has reviewed it.</p>
 <p>Not affiliated with the vendors named here. Found a wrong or moved date? <a href="https://github.com/Smith-synapsis-ai/lab-p018-do-i-need-to-act/issues">Open an issue</a>. <a href="https://github.com/Smith-synapsis-ai/lab-p018-do-i-need-to-act">Data and code</a>.</p>

@@ -5,7 +5,8 @@ one page per month, the calendar file, the feed and the sitemap.
     python3 tools/build.py [--data data/changes.json] [--out site]
 
 Standard library only. The same data always gives the same files: every time in the
-output comes from the data, never from the clock.
+output comes from the data, never from the clock. (An entry still ahead carries a hidden note
+for when its date is over; the reader's browser, not the build, decides when to show it.)
 
 The build stops if a date in the data differs from the calendar file that is already in
 --out and the sequence number did not go up. Without a higher number, calendar programs
@@ -310,7 +311,35 @@ dl{margin:.5rem 0}
 dt{font-weight:600;margin-top:.6rem}
 dd{margin:0;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;padding-bottom:2.5rem}
+.passed{margin:.4rem 0 .6rem;padding:.35rem .7rem;border-left:3px solid var(--soft);font-weight:600}
+.passed[hidden]{display:none}
 """
+
+# The date of an entry that is still ahead passes before the lab has read the vendor's pages again.
+# The build cannot know the day a page is read, so each such entry carries a hidden note with the moment
+# its date is over in every time zone (the day after, 12:00 UTC); a short script shows the note from that
+# moment on the reader's own clock. Without the script, the note stays hidden and the page is as before.
+PASSED_NOTE = ("This date is over, and this text was written before it: it has not yet been checked again "
+               "to see whether the change happened, moved or was called off. The vendor's page decides.")
+PASSED_SCRIPT = ('<script>for(const p of document.querySelectorAll(".passed[data-after]"))'
+                 'if(Date.now()>=Date.parse(p.dataset.after))p.hidden=false</script>')
+
+
+def date_over(entry):
+    """The moment the entry's date is over everywhere, as "2027-01-01T12:00:00Z"; None when a note
+    would not be true: the change is over, the date only says "not before", or the vendor's page
+    was already read after that moment."""
+    if entry["status"] in ("happened", "withdrawn") or entry["date_kind"] == "not before":
+        return None
+    over = f"{(last_day(entry['date']) + dt.timedelta(days=1)).isoformat()}T12:00:00Z"
+    return None if entry["last_read"] >= over else over
+
+
+def passed_note(entry):
+    over = date_over(entry)
+    if not over:
+        return ""
+    return f'<p class="passed" data-after="{over}" hidden>{esc(PASSED_NOTE)}</p>\n'
 
 
 def esc(value):
@@ -340,7 +369,7 @@ def page(title, description, body, data, path="", kind="website"):
 </head>
 <body>
 {body}
-<footer class="soft">
+{PASSED_SCRIPT + chr(10) if 'class="passed"' in body else ''}<footer class="soft">
 <p>{esc(data['made_by'])}</p>
 <p>Not affiliated with the vendors named here. Found a wrong or moved date? {link(REPO + '/issues', 'Open an issue')}. {link(REPO, 'Data and code')}.</p>
 </footer>
@@ -411,7 +440,7 @@ def entry_html(entry):
     e = entry
     moved, details = entry_details(e)
     return f"""<li id="{esc(e['id'])}">
-<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
+{passed_note(e)}<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
 <h2>{link(page_name(e), e['title'])}</h2>
 {moved}{details}
 </li>"""
@@ -425,7 +454,7 @@ def build_entry_page(data, entry):
     more = "More changes" if len(month_entries(data["entries"], month)) > 1 else "Changes"
     body = f"""<header>
 <p class="soft">{link('index.html#' + e['id'], LIST_NAME)} · a short list of dated technology changes</p>
-<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
+{passed_note(e)}<p class="when">{esc(date_label(e))} <span class="soft">· {STATUS_TEXT[e['status']]}</span></p>
 <h1>{esc(e['title'])}</h1>
 {moved}</header>
 <main>
