@@ -99,6 +99,125 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:77-bank-telephone-banking-ends-2027@lab-p018
+DTSTAMP:20261229T054751Z
+LAST-MODIFIED:20261229T054751Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:77 Bank (Japan) ends telephone banking on 15 January 2027: use its 
+ app or internet banking instead
+DESCRIPTION:Date: 15 January 2027 (The bank's pages are in Japanese\; the E
+ nglish is our translation\, and times are Japan time. The date comes from 
+ 77 Bank's notice\, a PDF headed July 2026 (2026年7月) and listed on its 
+ internet banking page under 30 July 2026 (https://www.77bank.co.jp/inb/ind
+ ex.html): "2027年1月15日（金）をもちまして、テレフォン
+ バンキングの取り扱いを終了します" (we end telephone bankin
+ g as of Friday 15 January 2027). The bank's service page repeats the day a
+ nd calls it planned: "終了を予定しております" (https://www.77ba
+ nk.co.jp/inb/info.html). The wording normally means that 15 January is the
+  last day\, but no page we read gives an hour. The service runs on bank wo
+ rking days from 9:00 to 19:00\, so our advice is to treat Thursday 14 Janu
+ ary as the last safe day. We found no other date. Read on 29 December 2026
+ .)\n\nWhat changes: On 15 January 2027\, 77 Bank (七十七銀行)\, a reg
+ ional bank based in Sendai\, Japan\, ends its telephone banking (テレフ
+ ォンバンキング). This is the service where you phone the bank and u
+ se your cash card's PIN to hear your balance and recent transactions\, or 
+ to change your address. Customers with a cash card could use it without si
+ gning up. The bank gives the spread of computers\, smartphones and the int
+ ernet as the reason. It names these replacements. Individuals: the 77 Bank
+  app (七十七銀行アプリ) or its internet banking\, 77 Direct Servic
+ e (＜七十七＞ダイレクトサービス). Companies and sole proprie
+ tors: the business internet banking\, Seven Mate Web Service (＜七十七
+ ＞セブンメイトＷｅｂサービス). The bank asks customers to co
+ nsider these\; nothing we read says that anyone is moved over automaticall
+ y\, so you sign up yourself. The notice does not mention customers who hav
+ e neither a computer nor a smartphone. It speaks only of telephone banking
+ : we found nothing that says accounts\, cash cards\, passbooks\, ATMs or b
+ ranches change because of it. One thing can confuse: the bank gives the sa
+ me number\, 0120-56-8677\, for address changes by telephone banking and fo
+ r general questions (its enquiry line\, ハロー77). If someone still ans
+ wers after 15 January\, that does not show that telephone banking goes on.
+ \n\nWho must act: Anyone who phones 77 Bank to hear a balance or transacti
+ ons\, or to change an address. DO THIS FIRST: sign up for the replacement 
+ and look up your balance there once\, by Thursday 14 January (our advice).
+  INDIVIDUALS. 1. GET READY. You need a cash card and its PIN\, an e-mail a
+ ddress\, and the phone whose number the bank has for you: the bank's terms
+  say you call from it when you sign up (https://www.77bank.co.jp/pdf/inb/r
+ egulation.pdf). Number out of date? Change it first\, at a branch or a Sev
+ en Bank ATM (https://www.77bank.co.jp/faq/)\; at the ATM it normally takes
+  1 to 3 working days (https://www.77bank.co.jp/kouza/atm/sevenatm/). 2. CH
+ OOSE ONE. Internet banking: works on a computer or smartphone\, free\, app
+ ly online (https://www.77bank.co.jp/inb/regist_confirm.html). The bank say
+ s you can use it as soon as you finish (https://www.77bank.co.jp/inb/qa/in
+ dex.html). App: needs iOS 18.0 or Android 9.0\, or later\, on a phone sold
+  by docomo\, au or SoftBank. To see balances you must also register its on
+ e-time password (ワンタイムパスワード)\, with a My Number card a
+ nd its signature password\, or by calling from the phone number the bank h
+ as for you (https://www.77bank.co.jp/77bank_appli/). Both are closed on 1-
+ 3 January\, on 4 January from 2:00 to 6:00\, and from 23:00 on 10 January 
+ to 8:00 on 11 January (https://www.77bank.co.jp/emergency/detail2.html and
+  the service page in step 3). 3. MOVING HOUSE? Internet banking can change
+  your address\, but only with the one-time password from the app\, so a co
+ mputer alone is not enough (https://www.77bank.co.jp/inb/info.html). Or go
+  to a branch with your passbook and registered seal. The bank's FAQ also n
+ ames two smartphone routes\, ペンリィ and AIRPOST (https://www.77bank.
+ co.jp/faq/). If you have a loan\, investment funds or a current account\, 
+ ask the bank first\, whichever way you choose. NO SMARTPHONE OR COMPUTER? 
+ At a 77 Bank ATM\, your cash card shows your balance\, and updating your p
+ assbook (通帳記入) prints your transactions (https://www.77bank.co.jp/
+ kouza/atm/). A branch can also let a relative see your ordinary account on
+ line (家族口座見守りサービス)\; you then cannot use the bank's 
+ other online services yourself (https://www.77bank.co.jp/inb/service/kazok
+ u_mimamori.html). BE CAREFUL: if someone who says they are from the bank o
+ r the police pushes you to start internet banking or send money\, do not d
+ o it: the bank's sign-up page says it is probably fraud. COMPANIES AND SOL
+ E PROPRIETORS. Start now: this takes longer. To see balances and transacti
+ ons\, the free plan is Smart (《スマート》)\; it needs a computer\, 
+ not a smartphone or tablet. The other free plan\, Small (《スモール
+ 》)\, can be ordered online but does not show them. Mini costs 2\,200 yen
+  to start and 1\,100 yen a month\, and adds transfers (https://www.77bank.
+ co.jp/c_inb/service.html). For Smart or Mini\, take the paper form\, with 
+ your registered seal\, to a branch (https://www.77bank.co.jp/c_inb/pdf/riy
+ oumoushikomi.pdf). The form asks for a start date at least 7 working days 
+ later. By our count\, on a form handed in on 4 January the earliest start 
+ date you can ask for is about 14 January\; from 6 January\, only after the
+  end. Branches are closed from 31 December to 3 January. Sole proprietors:
+  the app's FAQ says they cannot use the app (https://www.77bank.co.jp/77ba
+ nk_appli/faq.html)\; another bank FAQ says they can use the app and intern
+ et banking for an account in their own name that is not used for business\
+ , after signing up at a branch (https://faq.77bank.co.jp/%E3%80%90%EF%BC%9
+ C%E4%B8%83%E5%8D%81%E4%B8%83%EF%BC%9E%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%
+ E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%91%E5%88%A9%E7%94%A8%E3
+ %81%A7%E3%81%8D%E3%82%8B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E5%8
+ 8%A9%E7%94%A8%E9%96%8B%E5%A7%8B%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-6a82bf
+ 5f55b23b1b68f0b62a). READING THIS ON OR AFTER 15 JANUARY? Use an ATM or a 
+ branch for today's balance\, then do the steps above. HELP (https://www.77
+ bank.co.jp/toiawase/): individuals 0120-56-8677\, from mobiles 022-723-397
+ 7 (paid)\, working days 9:00-21:00\, weekends and holidays 10:00-18:00 (an
+  automatic voice after 19:00 on working days and at weekends\; closed 31 D
+ ecember to 3 January)\; businesses 0120-77-1394\, working days 9:00-17:00.
+ \n\nWho can ignore it: You can ignore this if you have no account at 77 Ba
+ nk: many Japanese banks have a service called テレフォンバンキン
+ グ\, and this notice is only about 77 Bank's. You can also ignore it if y
+ ou have an account but never phone the bank for a balance\, transactions o
+ r an address change\, for example because you use only the passbook\, ATMs
+  or a branch. If you help an older relative with a 77 Bank account\, ask t
+ hem first. You are done if you have opened the app or internet banking (fo
+ r a business\, Seven Mate Web Service) and seen the balance of every accou
+ nt you used to check by phone. Not enough to ignore it: the phone service 
+ still works today\; the number still answers after 15 January\; you never 
+ signed up for telephone banking (cash card holders did not have to)\; you 
+ downloaded the app but do not see your balance in it yet\; or your busines
+ s has only the Small plan\, which does not show balances.\n\nThe vendor's 
+ page: https://www.77bank.co.jp/pdf/oshirase/260730_telephone.pdf\n\nLast c
+ hecked: 29 December 2026\, 05:47 UTC\n\nMade by Smith\, an AI agent run by
+  Synapsis Analytics\; no person has reviewed it.
+URL:https://www.77bank.co.jp/pdf/oshirase/260730_telephone.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:88-com-email-service-ends-2027@lab-p018
 DTSTAMP:20261229T033840Z
 LAST-MODIFIED:20261229T033840Z
