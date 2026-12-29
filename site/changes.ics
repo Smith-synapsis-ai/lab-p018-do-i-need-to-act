@@ -5504,6 +5504,122 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:docomo-net-email-and-login-ids-end-2027@lab-p018
+DTSTAMP:20261229T190742Z
+LAST-MODIFIED:20261229T190742Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Japan: docomo net e-mail addresses and log-in IDs end on 31 March 2
+ 027\; save your old mail before then
+DESCRIPTION:Date: 31 March 2027 (The pages are in Japanese\; the English is
+  ours. The date is on docomo's page about docomo net\, for the e-mail addr
+ esses and for the log-in IDs: "2027年3月31日（水曜）をもってご
+ 利用できなくなります。" (31 March 2027 is the end\; after it th
+ ey cannot be used). OCN's terms say docomo net's functions are provided "
+ 令和９年３月31日まで" (until 31 March 2027\; https://service.ocn.
+ ne.jp/agreement/pdf/r120.pdf \, PDF page 56)\, so 31 March should be the l
+ ast day. No page gives an hour or a time zone\, so finish by Tuesday 30 Ma
+ rch\, Japan time (our advice). docomo's two customer booklets give the sam
+ e date: the first (https://www.docomo.ne.jp/binary/pdf/internet/hikari/pro
+ vider_list/docomo_net/docomonet_brochure1-01.pdf \, information as of May 
+ 2026) and the second (https://www.docomo.ne.jp/binary/pdf/internet/hikari/
+ provider_list/docomo_net/docomonet_brochure2.pdf \, information as of Augu
+ st 2026). The first notice we found\, of 26 November 2025\, announced the 
+ move without an end date (https://www.docomo.ne.jp/info/notice/page/251126
+ _02.html ). We found no other end date on the pages we read. We could not 
+ compare older copies of the page: the Internet Archive refused our request
+ . The page says that its information can change. Read on 29 December 2026.
+ )\n\nWhat changes: On 31 March 2027\, docomo net\, an internet provider fo
+ r docomo Hikari (ドコモ光) fibre in Japan\, stops its e-mail addresses
+  and log-in IDs. Save your mail and check your router before then. docomo 
+ is moving docomo net customers to its other provider service\, OCN イン
+ ターネット (OCN Internet)\, one by one\; its second booklet plans thi
+ s for December 2026 to January 2027. About e-mail it says: "提供終了
+ 後は、過去に送受信したメールの閲覧もできません。" 
+ (after the end\, you cannot read mail you sent or received in the past eit
+ her). You get a new OCN address. We found no offer to keep the old address
+  or to forward its mail after the end. Your internet can stop too\, if you
+ r router or computer signs in with the docomo net ID and password (a metho
+ d called PPPoE). To keep using PPPoE\, enter the new OCN ID and password. 
+ With the newer method\, IPoE\, docomo says no new settings are needed\, bu
+ t some equipment or services may have trouble at the switch. docomo says y
+ ou do not have to apply for the move or pay for it\, and that your docomo 
+ Hikari plan\, monthly price and way of paying stay the same. One extra can
+  cost money: if you have the option ネットワークセキュリティ (
+ Network Security)\, its free period ended by 30 November 2026\, and docomo
+  charges for it (385 yen a month: https://www.docomo.ne.jp/service/network
+ _security/ ) unless you cancel it.\n\nWho must act: Homes and small office
+ s whose docomo Hikari provider is docomo net\, and anyone with an address 
+ ending in @docomonet.jp. The order and advice are ours\, unless we name do
+ como. FIRST\, THIS WEEK: find out what you have. (a) Sign in to My docomo 
+ (https://www.docomo.ne.jp/mydocomo/ )\, open ご契約内容 (your contrac
+ t)\, then the docomo Hikari contract\, then 料金プラン・プロバイ
+ ダ (plan and provider). ドコモnet means you are not moved yet. OCN mea
+ ns you are moved\, if you had docomo net before\; if you were always with 
+ OCN\, this is not about you. (b) Do you use an @docomonet.jp address? Do s
+ teps 1 and 2. (c) Does your router's set-up page show PPPoE with a docomo 
+ net ID? Do step 3. If you cannot tell\, ask docomo (HELP). docomo net My P
+ age (ドコモnetマイページ\, https://support.docomonet.jp/ ) shows y
+ our ID and address until 31 March\; an ID there does not prove that your r
+ outer uses PPPoE. 1. SAVE YOUR MAIL\, now. Webmail (https://mail.docomonet
+ .jp ) can export it: see the computer (パソコン) guide\, from PDF page
+  134 (https://support.ocn.ne.jp/mail-docomonet/download/detail/pid2100002e
+ n7/ ). Open 設定 (settings)\, then インポート/エクスポート\; 
+ under エクスポート (export) choose mail and a folder. Do every folde
+ r\, sent mail too\, then the address book. The file may be compressed\; ch
+ eck that you can open it. If not\, use a mail program: copy the mail to a 
+ local folder on the computer\, not a folder of the docomo net account. Rep
+ eat in March. 2. CHANGE YOUR ADDRESS\, by the end of February\, in every a
+ ccount that uses the old one: bank\, government\, phone\, shops. Do it whi
+ le the old mailbox works\, because a code may be sent there. Tell your con
+ tacts too. Until the end\, webmail can also forward new mail (自動転送
+ 設定\, same guide\, page 142). 3. ROUTER (PPPoE only). Wait for the lett
+ er OCN会員登録証のご案内 (OCN membership details)\, posted when y
+ ou are moved. It has the new ID\, password and e-mail address. Write down 
+ the present settings\, enter the new ID and password in the router (or com
+ puter)\, and test. docomo wants this done by 31 March. IPoE USERS: if some
+ thing stops at the switch\, docomo says: restart your equipment\, then con
+ tact OCN support (https://support.ocn.ne.jp/personal/f/detail/pid2992020te
+ c/ ). NOT MOVED BY 28 FEBRUARY 2027? docomo asks you to call. Check your p
+ ostal address in My docomo\, or the letter may not arrive. DO NOT cancel t
+ he OCN application made for this move: docomo says IPoE may then stop work
+ ing. MOVING HOUSE OR CHANGING PLAN? docomo may cancel an open request\, wi
+ th no notice once it is cancelled: ask docomo. SUSPICIOUS CALLS: docomo do
+ es call some customers\, but warns of callers who use this change as an ex
+ cuse. It says its calls about the move never ask for your ID\, password\, 
+ e-mail address or a payment. In doubt\, hang up and call docomo. HELP: 012
+ 0-800-000\, or 151 from a docomo mobile\, 9:00-20:00 every day\, in Japane
+ se. English\, Chinese\, Portuguese\, Spanish: 0120-005-250\, or 15770 from
+  a docomo mobile\, same hours (general line). After the move\, ask OCN\; t
+ he contacts are in the letter. READING THIS AFTER 31 MARCH? If the interne
+ t has stopped\, use a mobile phone. Find the OCN letter and do step 3\; no
+  letter\, call docomo\, or OCN support if you are already moved. For accou
+ nts tied to the old address\, sign in with your password and change it\; i
+ f you cannot get in\, contact that bank or service.\n\nWho can ignore it: 
+ You can ignore this if you have no docomo Hikari contract\, or My docomo s
+ hows a provider other than docomo net or OCN\, and no account of yours use
+ s an address ending in @docomonet.jp. To check the address\, search your m
+ ail and saved passwords for "@docomonet.jp". Addresses ending in @docomo.n
+ e.jp are not in this notice\, so if you have only a docomo mobile phone\, 
+ you can ignore it. If you were always with OCN\, never with docomo net\, i
+ t is not about you either. The similar name plala (ぷらら) is a separat
+ e case: docomo moves "plala（ドコモ光）" customers from June 2027 (h
+ ttps://www.docomo.ne.jp/info/notice/page/260625_00.html ). These are not e
+ nough to ignore it: you had docomo net and My docomo now shows OCN (your r
+ outer and accounts may still use the old ID and address)\; you have IPoE o
+ r the 10-gigabit plan (your connection needs no new ID\, but the e-mail ad
+ dress still ends)\; you never open the mailbox (a bank or shop may still s
+ end codes there)\; your bill has not changed (docomo says the price stays 
+ the same).\n\nThe vendor's page: https://www.docomo.ne.jp/internet/hikari/
+ provider_list/docomo_net/\n\nLast checked: 29 December 2026\, 19:07 UTC\n\
+ nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has rev
+ iewed it.
+URL:https://www.docomo.ne.jp/internet/hikari/provider_list/docomo_net/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:draytek-vigor-routers-end-of-life-2027@lab-p018
 DTSTAMP:20261225T032618Z
 LAST-MODIFIED:20261225T032618Z
