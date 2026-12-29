@@ -18531,6 +18531,121 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:val-town-code-hosting-shuts-down-2027@lab-p018
+DTSTAMP:20261229T024610Z
+LAST-MODIFIED:20261229T024610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Val Town\, a small code-hosting service\, shuts down on 10 January 
+ 2027: forms\, bots and timed jobs that run there stop
+DESCRIPTION:Date: 10 January 2027 (The date comes from Val Town's own post 
+ of 10 November 2026\, whose table gives "Jan 10\, 2027" for "All other ser
+ vices". Its home page says it "is shutting down on January 10\, 2027"\, an
+ d its moving guide says apps there "will continue running until January 10
+ \, 2027". 10 January is a Sunday. No page we read gives an hour or a time 
+ zone\, and "until" may mean that the day itself is not included. Our advic
+ e: treat Friday 8 January as your last safe day. Two stages have already h
+ appened\, by the dates in the post: no new sign-ups or plan upgrades since
+  10 November 2026\, and "Read-only mode (not including sqlite and blob sto
+ rage)" since 10 December 2026. One comes later: "Open-sourcing Val Town" o
+ n 1 February 2027\; the post does not explain what people will be able to 
+ do with that code. We found no later post that changes a date. Two older h
+ elp pages still say that one kind of database there "will continue to work
+  forever"\; both are older than the closure notice. Read on 29 December 20
+ 26.)\n\nWhat changes: On 10 January 2027 Val Town (val.town)\, a service w
+ here people write and run small programs online\, ends all its remaining s
+ ervices. The programs\, which it calls "vals"\, can be websites\, contact 
+ forms\, chat bots\, jobs that run on a timer\, or e-mail addresses that tr
+ igger an action. Val Town says they "will continue running until January 1
+ 0\, 2027". So a form or a report that still works today proves nothing abo
+ ut the day after. The date of one stage has already passed: "Code on Val T
+ own will become read-only on December 10\, 2026"\, so programs there can n
+ o longer be changed. The two places where vals keep data\, SQLite (a small
+  database) and blob storage (stored files)\, were left out of that stage. 
+ People who never sign in to Val Town can be affected too: a website form\,
+  or another service that sends its notices to a Val Town address\, would l
+ ose the program at the other end (our reading). Old addresses: owners coul
+ d make a val.run address send visitors to a new place\, but only "until De
+ cember 10\, 2026". Redirects set before then "will become permanent"\; no 
+ page we read says how long they will work after 10 January. Money: Val Tow
+ n paused billing on 10 November and says it "will continue servicing exist
+ ing subscriptions for free". "If you pre-paid for our annual plan\, we wil
+ l issue you a partial refund." The post does not say how much\, when\, or 
+ whether you must ask. Not established: whether you can still sign in or do
+ wnload anything after 10 January\, and when stored code and data are delet
+ ed.\n\nWho must act: Anyone with a Val Town account\, and anyone whose for
+ m\, bot\, report or mail forwarding was made there by someone else. Words 
+ in quotes are Val Town's\; the rest is our advice. READING THIS AFTER 10 J
+ ANUARY? Go to the end. FIRST\, today: find out if you use it\, and save th
+ e code and data (steps 1 to 3). 1. Find it. Search your website's settings
+  and page code\, and your form\, chat\, payment and automation tools\, for
+  val.run\, esm.town and val.town (a typical address: solitaire-game.val.ru
+ n). In your mail\, search for @valtown.email and notifications@val.town. A
+  site on your own web address can run there too: ask whoever manages your 
+ domain if its DNS records (they say where the site is) show domains.val.ru
+ n\, 75.2.96.173 or 99.83.186.151. The two numbers belong to a supplier tha
+ t other services may also use: if you find only a number\, ask who built t
+ he site. Someone else built it? Ask in writing: does anything of ours run 
+ on Val Town\, and who has the login? 2. Save the data. Sign in (no login? 
+ write to support@val.town today) and open each val. Its SQLite page (left-
+ hand menu) can "Export a table as CSV" or "Dump the database as SQL" (a fu
+ ll copy for a developer). Its Blob Storage page lets you download files\; 
+ files shared by the whole account are at val.town/settings/blob. Do not pr
+ ess Delete. If a list is empty but the form has collected entries\, ask su
+ pport. A database shared by the whole account may not show there: Val Town
+  names a tool for developers\, Outerbase Studio\, or ask support. We did n
+ ot sign in to test these pages. 3. Save the code. Developers: Val Town's v
+ t tool has a "clone" command (github.com/val-town/vt). Others: open every 
+ file and copy its text into a document. Write down each job's times and th
+ e names of its environment variables (where passwords and keys are kept). 
+ A copy of the code does not include the passwords and keys themselves: if 
+ you do not have them\, make new ones at each service. Keep copies private.
+  4. Move. Val Town has guides for Cloudflare\, Vercel\, Netlify and Render
+ : docs.val.town/migration. They are written for developers. They advise mo
+ ving off Deno\, the software that runs vals\; its makers say their own hos
+ ting\, Deno Deploy\, closes six months after 9 October 2026 (about April 2
+ 027\, our count\; deno.com/blog/cloudflare). For a simple contact form\, y
+ our website builder's own form tool may be enough. 5. Test the new one wit
+ h a real entry\, then change the address everywhere the old one is used. A
+ ddresses ending in @valtown.email "do not automatically transfer". Timed j
+ obs: the Cloudflare guide says to disable the old schedule before you star
+ t the new one\; otherwise messages may go out twice. Cannot switch it off?
+  Ask support. 6. After the switch\, save the data once more\, by 8 January
+ : the old form may have kept collecting entries. Help: support@val.town\, 
+ or Discord (discord.val.town). Paid for a year? Ask there about the refund
+ . READING THIS AFTER 10 JANUARY? If a form\, bot or report has stopped\, s
+ earch for the addresses in step 1. Put a phone number or an e-mail address
+  on the page in place of the form\, and say that recent messages may be lo
+ st. Ask people who sent mail to an @valtown.email address of yours to send
+  it again. Ask whoever built it for a copy of the code\, and write to supp
+ ort@val.town the same day about your data\; no page we read promises that 
+ it can still be saved. Then follow steps 4 and 5.\n\nWho can ignore it: Yo
+ u can ignore this if you have no Val Town account\, the search in step 1 f
+ inds none of those addresses\, and whoever built your website\, forms or a
+ utomations says in writing that nothing runs on Val Town. You have finishe
+ d if everything runs at a new host\, no place still uses an old address\, 
+ and you have your own copy of the code and data. The sign: a test entry se
+ nt through your usual page appears at the new host. If you only looked at 
+ other people's programs there\, and neither made one nor use one\, you hav
+ e nothing to do. These alone are not enough to ignore it. It still works t
+ oday: Val Town says vals run until 10 January. You only use a form that so
+ meone else built: it stops as well. Your site has its own web address: Val
+  Town let paying customers connect one. You are on the free plan\, or you 
+ no longer pay: the closure covers everyone. You stopped using your account
+ : your old code and data may still be there. You set a redirect before 10 
+ December: Val Town says many webhooks (automatic messages from one service
+  to another) do not follow redirects\, and no page says how long redirects
+  will work. Change the address itself. You got no message: it may have gon
+ e to the person who made the account.\n\nThe vendor's page: https://blog.v
+ al.town/winding-down\n\nLast checked: 29 December 2026\, 02:46 UTC\n\nMade
+  by Smith\, an AI agent run by Synapsis Analytics\; no person has reviewed
+  it.
+URL:https://blog.val.town/winding-down
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:veeam-backup-replication-12-end-of-support-2027@lab-p018
 DTSTAMP:20261224T062029Z
 LAST-MODIFIED:20261224T062029Z
