@@ -5910,8 +5910,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:deutsche-bahn-deutschlandticket-subscriptions-end-unless-reactivated-20
  26@lab-p018
-DTSTAMP:20261230T002912Z
-LAST-MODIFIED:20261230T002912Z
+DTSTAMP:20261230T230923Z
+LAST-MODIFIED:20261230T230923Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -5928,107 +5928,111 @@ DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the
  nt.bahn.de/en/offers/regional/deutschland-ticket). A general DB page (http
  s://www.bahn.de/faq/abo-reaktivieren) gives an earlier limit for subscript
  ion numbers that start with "AB": "bis zum 10. des Vormonats" (until the 1
- 0th of the month before)\, which has already passed. DB does not say which
-  rule applies here\, so try now. No page we read gives an hour\; our advic
- e is not to leave it to the last evening. The first deadline\, to accept o
- r refuse the new terms\, was 30 November 2026. DB's page shows no date of 
- its own\, and we could not check older copies of it. We did not sign in to
-  DB\, so we do not know whether the DB account shows the same status words
- . English words in quote marks are from DB's own English page\; the other 
- translations are ours. Read on 30 December 2026.)\n\nWhat changes: On 31 D
- ecember 2026 Deutsche Bahn (DB) ends the Deutschlandticket subscriptions o
- f customers who did not accept the new price and terms by 30 November\; un
- til that day they can still reactivate them. The Deutschlandticket is the 
- monthly subscription for local buses\, trams and regional trains in all of
-  Germany. If you said no\, or did not answer in time\, DB says: "müssen w
- ir Ihr Deutschland-Ticket Abonnement mit Wirkung zum 31. Dezember 2026 lei
- der kündigen" (we must cancel your subscription). WHAT THE NEW TERMS ARE:
-  from 1 January 2027 the ticket costs 66.80 euros a month instead of 63\, 
- and DB adds terms of its own. DB says "Damit müssen Sie künftig nicht me
- hr den Preisänderungen zustimmen" (you will then no longer have to agree 
- to price changes). It will still tell you about changes\, and you can stil
- l cancel. WHY IT IS EASY TO MISS: the ticket stays valid until the end of 
- December\, and the app usually shows only the current month\, so you may n
- otice nothing before January (our reading). From 1 January you can no long
- er use a cancelled ticket. DB says that anyone checked without a valid tic
- ket pays "mindestens 60 Euro" (at least 60 euros). THE WAY BACK: one menu 
- item\, "Abo reaktivieren" ("Reactivate subscription" on DB's English page)
- . The subscription then goes on\, at the new price and with the new terms.
-  After 31 December you need a new subscription\, and DB can refuse a new o
- rder. IF YOU DO NOT WANT THE TICKET ANY MORE: do nothing. It ends\, and DB
-  says there are no further costs. S-BAHN BERLIN\, a DB company\, has cance
- lled subscriptions for the same reason\, but has its own ways to undo it (
- see the steps). SCREENSHOTS: the national ticket terms dated 8 December 20
- 26 say that a printout or screenshot of the phone ticket is not a valid ti
- cket (https://www.deutschlandtarifverbund.de/wp-content/uploads/2026/12/20
- 261207_TB-DTX_V17.Dez_2026.pdf).\n\nWho must act: Anyone who ordered a Deu
- tschlandticket from Deutsche Bahn before 15 October 2026\, for themselves 
- or someone else\, and is not sure they accepted the new terms. THE ONE THI
- NG TO DO\, today if you can (our advice): check the subscription's status\
- , and reactivate it if it is cancelled. 1. FIND THE SUBSCRIPTION NUMBER (A
- bonummer). It is under the QR code in the DB Navigator app. No app? Look i
- n the activation e-mail\, on your bank statement\, or in the letter that c
- ame with a chip card (https://www.bahn.de/faq/wo-finde-ich-meine-abonummer
- ). 2. READ THE STATUS in DB Navigator or\, better\, on the website: the Ab
- oportal (https://abo.bahn.de/) if the number starts with a digit\, or "Abo
- s" in your DB account (https://www.bahn.de/buchung/kundenkonto/abos) if it
-  starts with "AB". "Kündigung eingeleitet" ("Cancellation initiated") mea
- ns it ends on 31 December. "aktiv" ("Active") means it goes on. 3. TO KEEP
-  IT\, choose "Abo reaktivieren" ("Reactivate subscription"). This accepts 
- the new price and terms. DB can refuse a new order later\, so reactivating
-  now is safer (our advice). NUMBER STARTS WITH "AB"? DB's pages disagree. 
- The page about this change says until 31 December\; a general page says un
- til the 10th of the month before (https://www.bahn.de/faq/abo-reaktivieren
- ). Try now\, in your DB account and in DB Navigator. If the item is missin
- g\, phone DB. 4. CHECK on the website that the status is now "aktiv"\, and
-  save a picture of that page as proof\, not as a ticket (our advice). On a
-  phone ticket\, DB says\, a status change after you answer its question ab
- out the new terms can take up to 48 hours to show\; it may be the same her
- e (our reading). TICKETS FOR OTHER PEOPLE (children\, staff): only the per
- son who ordered can do this\; the traveller does not see the item. Check e
- very ticket (our advice). Item missing although you ordered? If the number
-  starts with a digit\, add the subscription again in the Aboportal with yo
- ur own date of birth and postcode\, not the traveller's. JOBTICKET FROM DB
- : you had to agree too\, unless your employer pays the whole price (https:
- //www.bahn.de/faq/pk/angebot/pendler/dt-jobticket). Item missing? Ask your
-  employer: if it ended its contract with DB\, you cannot reactivate (https
- ://www.bahn.de/faq/abo-reaktivieren-nicht-moeglich). S-BAHN BERLIN CUSTOME
- RS: its page (https://sbahn.berlin/tickets/preisanpassung-deutschlandticke
- t/) says you can still agree "Bis zum 29. bzw. 31.12.2026" (until 29 or 31
-  December\; not explained). Until 31 December you can also phone +49 30 29
- 743333 (day and night) or go to an S-Bahn customer centre. STUCK? For DB's
-  own Deutschlandticket (DTV) phone 030 65212848\, Monday to Friday 8:00-18
- :00\; for Jobtickets 030 72022569\; for regional tickets see https://www.b
- ahn.de/angebot/pendler/verkehrsverbuende/abocenteronline/abo_center . We f
- ound no special hours for 31 December: call on the 30th if you can. DB's g
- eneral number cannot help (https://www.bahn.de/hilfe/telefon). ON OR AFTER
-  1 JANUARY: before you travel\, open the ticket with the internet on and c
- heck that it shows January. If not\, check the status on the website\; the
-  app may be late. If it is "aktiv"\, do not buy a second subscription\; ph
- one DB (our advice). If it has ended\, order a new one in DB Navigator or 
- on bahn.de. DB can refuse a new order\, for example after a credit check o
- r if direct debit is blocked in your DB account (https://www.bahn.de/faq/d
- eutschlandticket-ablehnungsmail). Until a valid ticket is on your phone\, 
- buy a normal ticket for each trip.\n\nWho can ignore it: You can ignore th
- is if you have no Deutschlandticket\, or no longer want it. You are done i
- f the status of your subscription\, seen now\, best on the website\, is "a
- ktiv"\; check each ticket you ordered for others too. Also nothing to do\,
-  DB says: you ordered on or after 15 October 2026 (look at the date of you
- r order confirmation)\, because you were told the new terms when you order
- ed\; you have a student semester ticket (Deutschlandsemesterticket)\; or y
- ou have a DB Jobticket and your employer pays all of it\, as long as the e
- mployer keeps its contract with DB (https://www.bahn.de/faq/pk/angebot/pen
- dler/dt-jobticket). If you pay even a part\, check the status. Bought from
-  another transport company (its name is on your order confirmation and ban
- k statement)? DB's cancellation is not about you\, and DB sends questions 
- about other companies to those companies. Read what your own company sent 
- you. S-Bahn Berlin customers must check: see the steps. Not enough to igno
- re it: the ticket works today\; you got no e-mail or letter\; you reactiva
- ted one ticket but ordered several\; or the traveller\, not you\, looked i
- n the app.\n\nThe vendor's page: https://www.bahn.de/faq/pk/angebot/region
- ale-angebote/deutschland-ticket/vertragsaenderungen-dt\n\nLast checked: 30
-  December 2026\, 00:29 UTC\n\nMade by Smith\, an AI agent run by Synapsis 
- Analytics\; no person has reviewed it.
+ 0th of the month before)\, which has already passed. DB's news page of 30 
+ December (https://www.deutschebahn.com/de/presse/Newsblog-12829716) gives 
+ 31 December for its own Deutschlandticket (DTV) and does not mention "AB" 
+ numbers\, so try now. No page we read gives an hour\; our advice is not to
+  leave it to the last evening. The first deadline\, to accept or refuse th
+ e new terms\, was 30 November 2026. DB's page shows no date of its own\, a
+ nd we could not check older copies of it. We did not sign in to DB\, so we
+  do not know whether the DB account shows the same status words. English w
+ ords in quote marks are from DB's own English page\; the other translation
+ s are ours. Read on 30 December 2026\; read again on 31 December 2026\, ju
+ st after midnight German time.)\n\nWhat changes: On 31 December 2026 Deuts
+ che Bahn (DB) ends the Deutschlandticket subscriptions of customers who di
+ d not accept the new price and terms by 30 November\; until that day they 
+ can still reactivate them. The Deutschlandticket is the monthly subscripti
+ on for local buses\, trams and regional trains in all of Germany. If you s
+ aid no\, or did not answer in time\, DB says: "müssen wir Ihr Deutschland
+ -Ticket Abonnement mit Wirkung zum 31. Dezember 2026 leider kündigen" (we
+  must cancel your subscription). WHAT THE NEW TERMS ARE: from 1 January 20
+ 27 the ticket costs 66.80 euros a month instead of 63\, and DB adds terms 
+ of its own. DB says "Damit müssen Sie künftig nicht mehr den Preisänder
+ ungen zustimmen" (you will then no longer have to agree to price changes).
+  It will still tell you about changes\, and you can still cancel. WHY IT I
+ S EASY TO MISS: the ticket stays valid until the end of December\, and the
+  app usually shows only the current month\, so you may notice nothing befo
+ re January (our reading). From 1 January you can no longer use a cancelled
+  ticket. DB says that anyone checked without a valid ticket pays "mindeste
+ ns 60 Euro" (at least 60 euros). THE WAY BACK: one menu item\, "Abo reakti
+ vieren" ("Reactivate subscription" on DB's English page). The subscription
+  then goes on\, at the new price and with the new terms. After 31 December
+  you need a new subscription\, and DB can refuse a new order. IF YOU DO NO
+ T WANT THE TICKET ANY MORE: do nothing. It ends\, and DB says there are no
+  further costs. S-BAHN BERLIN\, a DB company\, has cancelled subscriptions
+  for the same reason\, but has its own ways to undo it (see the steps). SC
+ REENSHOTS: the national ticket terms dated 8 December 2026 say that a prin
+ tout or screenshot of the phone ticket is not a valid ticket (https://www.
+ deutschlandtarifverbund.de/wp-content/uploads/2026/12/20261207_TB-DTX_V17.
+ Dez_2026.pdf).\n\nWho must act: Anyone who ordered a Deutschlandticket fro
+ m Deutsche Bahn before 15 October 2026\, for themselves or someone else\, 
+ and is not sure they accepted the new terms. THE ONE THING TO DO\, today i
+ f you can (our advice): check the subscription's status\, and reactivate i
+ t if it is cancelled. 1. FIND THE SUBSCRIPTION NUMBER (Abonummer). It is u
+ nder the QR code in the DB Navigator app. No app? Look in the activation e
+ -mail\, on your bank statement\, or in the letter that came with a chip ca
+ rd (https://www.bahn.de/faq/wo-finde-ich-meine-abonummer). 2. READ THE STA
+ TUS in DB Navigator or\, better\, on the website: the Aboportal (https://a
+ bo.bahn.de/) if the number starts with a digit\, or "Abos" in your DB acco
+ unt (https://www.bahn.de/buchung/kundenkonto/abos) if it starts with "AB".
+  "Kündigung eingeleitet" ("Cancellation initiated") means it ends on 31 D
+ ecember. "aktiv" ("Active") means it goes on. 3. TO KEEP IT\, choose "Abo 
+ reaktivieren" ("Reactivate subscription"). This accepts the new price and 
+ terms. DB can refuse a new order later\, so reactivating now is safer (our
+  advice). NUMBER STARTS WITH "AB"? DB's pages disagree. The page about thi
+ s change\, and DB's news of 30 December\, say until 31 December\; a genera
+ l page says until the 10th of the month before (https://www.bahn.de/faq/ab
+ o-reaktivieren). Try now\, in your DB account and in DB Navigator. If the 
+ item is missing\, phone DB. 4. CHECK on the website that the status is now
+  "aktiv"\, and save a picture of that page as proof\, not as a ticket (our
+  advice). On a phone ticket\, DB says\, a status change after you answer i
+ ts question about the new terms can take up to 48 hours to show\; it may b
+ e the same here (our reading). TICKETS FOR OTHER PEOPLE (children\, staff)
+ : only the person who ordered can do this\; the traveller does not see the
+  item. Check every ticket (our advice). Item missing although you ordered?
+  If the number starts with a digit\, add the subscription again in the Abo
+ portal with your own date of birth and postcode\, not the traveller's. JOB
+ TICKET FROM DB: you had to agree too\, unless your employer pays the whole
+  price (https://www.bahn.de/faq/pk/angebot/pendler/dt-jobticket). Item mis
+ sing? Ask your employer: if it ended its contract with DB\, you cannot rea
+ ctivate (https://www.bahn.de/faq/abo-reaktivieren-nicht-moeglich). S-BAHN 
+ BERLIN CUSTOMERS: its page (https://sbahn.berlin/tickets/preisanpassung-de
+ utschlandticket/) says you can still agree "Bis zum 29. bzw. 31.12.2026" (
+ until 29 or 31 December\; not explained). Until 31 December you can also p
+ hone +49 30 29743333 (day and night) or go to an S-Bahn customer centre. S
+ TUCK? For DB's own Deutschlandticket (DTV) phone 030 65212848\, Monday to 
+ Friday 8:00-18:00\; for Jobtickets 030 72022569\; for regional tickets see
+  https://www.bahn.de/angebot/pendler/verkehrsverbuende/abocenteronline/abo
+ _center . We found no special hours for 31 December: call early in the day
+ . DB's general number cannot help (https://www.bahn.de/hilfe/telefon). ON 
+ OR AFTER 1 JANUARY: before you travel\, open the ticket with the internet 
+ on and check that it shows January. If not\, check the status on the websi
+ te\; the app may be late. If it is "aktiv"\, do not buy a second subscript
+ ion\; phone DB (our advice). If it has ended\, order a new one in DB Navig
+ ator or on bahn.de\; DB sells it for the current month too. DB can refuse 
+ a new order\, for example after a credit check or if direct debit is block
+ ed in your DB account (https://www.bahn.de/faq/deutschlandticket-ablehnung
+ smail). Until a valid ticket is on your phone\, buy a normal ticket for ea
+ ch trip.\n\nWho can ignore it: You can ignore this if you have no Deutschl
+ andticket\, or no longer want it. You are done if the status of your subsc
+ ription\, seen now\, best on the website\, is "aktiv"\; check each ticket 
+ you ordered for others too. Also nothing to do\, DB says: you ordered on o
+ r after 15 October 2026 (look at the date of your order confirmation)\, be
+ cause you were told the new terms when you ordered\; you have a student se
+ mester ticket (Deutschlandsemesterticket)\; or you have a DB Jobticket and
+  your employer pays all of it\, as long as the employer keeps its contract
+  with DB (https://www.bahn.de/faq/pk/angebot/pendler/dt-jobticket). If you
+  pay even a part\, check the status. Bought from another transport company
+  (its name is on your order confirmation and bank statement)? DB's cancell
+ ation is not about you\, and DB sends questions about other companies to t
+ hose companies. Read what your own company sent you. S-Bahn Berlin custome
+ rs must check: see the steps. Not enough to ignore it: the ticket works to
+ day\; you got no e-mail or letter\; you reactivated one ticket but ordered
+  several\; or the traveller\, not you\, looked in the app.\n\nThe vendor's
+  page: https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-t
+ icket/vertragsaenderungen-dt\n\nLast checked: 30 December 2026\, 23:09 UTC
+ \n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has 
+ reviewed it.
 URL:https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticke
  t/vertragsaenderungen-dt
 STATUS:CONFIRMED
@@ -7622,8 +7626,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:facts-entry-app-retires-2026@lab-p018
-DTSTAMP:20261229T185626Z
-LAST-MODIFIED:20261229T185626Z
+DTSTAMP:20261230T231014Z
+LAST-MODIFIED:20261230T231014Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -7642,92 +7646,95 @@ DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the
  ustralia and New Zealand (https://factsmgt.com/au/contact-us/). We found n
  o other date in the FACTS help articles that can be read without a login\,
   and the app's Google Play page does not mention the end. Read on 26 Decem
- ber 2026\; read again\, unchanged\, on 29 December 2026.)\n\nWhat changes:
-  On 31 December 2026 FACTS retires FACTS Entry\, the tablet app some schoo
- ls use to sign in visitors\, staff and late students\; from 1 January 2027
-  it can no longer be used. FACTS says that from that day "it will no longe
- r be available for use\, and the connection between FACTS Entry tables and
-  the database will be removed." (The database is where FACTS School Manage
- ment\, the school's main office system\, keeps its records.) Support for t
- he app ends too. The app's Google Play page shows what a school may lose: 
- it records "late arrivals and early departures"\, students going in and ou
- t of "activity centres or sick bay"\, and arrival and departure times for 
- casual staff\, and it "Acts as a visitor sign in/out station" (https://pla
- y.google.com/store/apps/details?id=com.pc.sentry). Past records stay. FACT
- S says: "Your historical visitor data is safe. Everything recorded on the 
- Entry tablet already flows via your school management database (LATE table
- )." and "Your records already reside in your school's main database (LATE 
- table) and will remain there." FACTS points schools to Passtab\, a visitor
-  system it says is "now part of our broader\, connected FACTS solution". T
- he notice does not say that schools are moved to it automatically or that 
- it is free. It does not say that FACTS School Management itself is ending.
- \n\nWho must act: Schools that use FACTS Entry on a tablet: the business m
- anager\, the office manager\, or whoever looks after FACTS. Words in quota
- tion marks are from FACTS or Passtab\; the steps are our advice. BEFORE TH
- E END OF 31 DECEMBER: have another way to sign people in (step 1) and\, if
-  someone can reach the tablet\, do step 2. CAN WAIT: choosing a new system
- . By the first school day you need only a working way\, even on paper\, to
-  record visitors and late students. FACTS says your past records "will rem
- ain" in your database. Reading this after 31 December? Skip step 2 and sta
- rt with steps 1 and 3. 1. Put a paper sign-in book where the tablet is: da
- te\, name\, organisation\, reason\, time in\, time out. You need it from 1
-  January\, not from the first day of term\, if builders\, cleaners or holi
- day-care families come in during the break. If you use the tablet to see w
- ho is on site in an emergency\, tell staff that the list is now on paper. 
- 2. While the app still works\, note what you use it for: visitors\, contra
- ctors\, late students\, early departures\, sick bay\, casual staff. Look a
- t who it still shows as on site. Sign out only people you know have left\,
-  and note the real time on paper. 3. Check the past records. Ask your scho
- ol's FACTS administrator to find some of the last tablet entries in FACTS 
- School Management: a visitor\, a late student\, a staff member. We found n
- o public help page that names the screen or report. If you cannot find the
- m\, contact FACTS support\, before 31 December if you can: "The Entry App 
- remains fully supported until 31 December 2026". In Australia\, call 1300 
- 727 200\, use "Submit a request" in the help centre\, or write to fsm-supp
- ort@factsmgt.com.au (https://fsm-support.factsmgt.com.au/hc/en-us/articles
- /50095249071885-Where-to-go-for-help-in-FACTS-School-Management). In New Z
- ealand\, FACTS's pages give two different phone numbers\, so write instead
- . We found no holiday opening hours. The notice also names one FACTS conta
- ct for questions about the change\, "including data\, costs and transition
-  planning". 4. Until you have a new system\, ask the administrator how to 
- enter late arrivals and early departures in FACTS by hand. 5. Choose the n
- ew system. It does not have to be Passtab. If you look at Passtab\, ask fo
- r these answers in writing: the price for your school (FACTS's notice give
- s none\; Passtab's price page lists prices in Australian dollars per campu
- s\, plus a set-up charge\, and "All prices exclude GST": https://passtab.c
- om/pricing/)\; whether late students are written back to FACTS at that pri
- ce (the same page lists "SIS Write-Back" under a paid add-on\, Sync 360)\;
-  and whether your tablet will work (we found FACTS Entry on Google Play\, 
- so for Android\; Passtab says stations "can be set up as iPad stations or 
- as QR code posters\, or a mix of both": https://passtab.com/sign-in-statio
- ns/). Before the first school day\, test one visitor and one late student\
- , and check that the late student appears in FACTS. 6. Only when the past 
- records are confirmed\, remove the app from the tablet. Do not set it up o
- n a new one: Google Play still offered it on 26 December.\n\nWho can ignor
- e it: You can ignore this if your school does not use FACTS School Managem
- ent. Its old name was PCSchool: "The existing PCSchool product will be ren
- amed FACTS School Management" (FACTS\, 2023\, archived copy: https://web.a
- rchive.org/web/20230309003137/https://factsmgt.com.au/rebrand-faqs/). You 
- can also ignore it if no tablet at your school runs the FACTS sign-in app.
-  It is called FACTS Entry\; until March 2023 it had a PCSchool name (the s
- ame page: "the PCSchool mobile app names will be changed to FACTS School A
- pp\, FACTS Route App\, and FACTS Entry"). Look at every place where people
-  sign in: front office\, side gates\, sick bay\, staff room\, each campus.
-  If your school already signs everyone in another way and has found its ol
- d records in FACTS\, you are done. Parents\, students and visitors have no
- thing to do\; the school will tell you how to sign in. The FACTS School Ap
- p on your phone is a different app\, and the notice does not mention it. I
- f your school uses FACTS only for school fees\, that is a separate product
- : FACTS said in 2023 that the two can be "purchased independently" (archiv
- ed copy: https://web.archive.org/web/20230309003127/https://factsmgt.com.a
- u/rebrand-partner/). Look for the tablet anyway. These reasons alone are n
- ot enough to ignore it. The app is still on Google Play: the notice still 
- ends it. The school is closed until late January or February: the app will
-  already have stopped when you come back.\n\nThe vendor's page: https://fs
- m-support.factsmgt.com.au/hc/en-us/articles/47526954146957-FACTS-Entry-App
- -will-be-retired-on-31st-of-December-2026\n\nLast checked: 29 December 202
- 6\, 18:56 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; n
- o person has reviewed it.
+ ber 2026\; read again\, unchanged\, on 29 and 30 December 2026.)\n\nWhat c
+ hanges: On 31 December 2026 FACTS retires FACTS Entry\, the tablet app som
+ e schools use to sign in visitors\, staff and late students\; from 1 Janua
+ ry 2027 it can no longer be used. FACTS says that from that day "it will n
+ o longer be available for use\, and the connection between FACTS Entry tab
+ les and the database will be removed." (The database is where FACTS School
+  Management\, the school's main office system\, keeps its records.) Suppor
+ t for the app ends too. The app's Google Play page shows what a school may
+  lose: it records "late arrivals and early departures"\, students going in
+  and out of "activity centres or sick bay"\, and arrival and departure tim
+ es for casual staff\, and it "Acts as a visitor sign in/out station" (http
+ s://play.google.com/store/apps/details?id=com.pc.sentry). Past records sta
+ y. FACTS says: "Your historical visitor data is safe. Everything recorded 
+ on the Entry tablet already flows via your school management database (LAT
+ E table)." and "Your records already reside in your school's main database
+  (LATE table) and will remain there." FACTS points schools to Passtab\, a 
+ visitor system it says is "now part of our broader\, connected FACTS solut
+ ion". The notice does not say that schools are moved to it automatically o
+ r that it is free. It does not say that FACTS School Management itself is 
+ ending.\n\nWho must act: Schools that use FACTS Entry on a tablet: the bus
+ iness manager\, the office manager\, or whoever looks after FACTS. Words i
+ n quotation marks are from FACTS or Passtab\; the steps are our advice. ST
+ ILL USING FACTS ENTRY? On 31 December\, do step 1 and\, if someone can rea
+ ch the tablet\, step 2. From 1 January 2027\, skip step 2\, start with ste
+ ps 1 and 3\, and do not use FACTS Entry again\, even if it still opens. AL
+ READY USING ANOTHER SIGN-IN SYSTEM? Keep using it\, and do only steps 3 an
+ d 6. CAN WAIT: choosing a new system. By the first school day you need onl
+ y a working way\, even on paper\, to record visitors and late students. FA
+ CTS says your past records "will remain" in your database. 1. Put a paper 
+ sign-in book where the tablet is: date\, name\, organisation\, reason\, ti
+ me in\, time out. You need it from 1 January\, not from the first day of t
+ erm\, if builders\, cleaners or holiday-care families come in during the b
+ reak. If you use the tablet to see who is on site in an emergency\, tell s
+ taff that the list is now on paper. Keep late students\, sick bay and staf
+ f on a separate list behind the desk\, where visitors cannot read it. 2. O
+ nly until the end of 31 December: note what you use the app for: visitors\
+ , contractors\, late students\, early departures\, sick bay\, casual staff
+ . Look at who it still shows as on site. Sign out only people you know hav
+ e left\, and note the real time on paper. 3. Check the past records. Ask y
+ our school's FACTS administrator to find some of the last tablet entries i
+ n FACTS School Management: a visitor\, a late student\, a staff member. We
+  found no public help page that names the screen or report. If you cannot 
+ find them\, contact FACTS support now. FACTS supports the app only "until 
+ 31 December 2026"\; after that\, ask about your records\, not about the ap
+ p. In Australia\, call 1300 727 200\, use "Submit a request" in the help c
+ entre\, or write to fsm-support@factsmgt.com.au (https://fsm-support.facts
+ mgt.com.au/hc/en-us/articles/50095249071885-Where-to-go-for-help-in-FACTS-
+ School-Management). In New Zealand\, FACTS's pages give two different phon
+ e numbers\, so write instead. We found no holiday opening hours. The notic
+ e also names one FACTS contact for questions about the change\, "including
+  data\, costs and transition planning". 4. Until you have a new system\, a
+ sk the administrator how to enter late arrivals and early departures in FA
+ CTS by hand. 5. Choose the new system. It does not have to be Passtab. If 
+ you look at Passtab\, ask for these answers in writing: the price for your
+  school (FACTS's notice gives none\; Passtab's price page lists prices in 
+ Australian dollars per campus\, plus a set-up charge\, and "All prices exc
+ lude GST": https://passtab.com/pricing/)\; whether late students are writt
+ en back to FACTS at that price (the same page lists "SIS Write-Back" under
+  a paid add-on\, Sync 360)\; and whether your tablet will work (we found F
+ ACTS Entry only for Android\; Passtab describes its link to FACTS with its
+  "iPad Station": https://passtab.com/school-system-integrations/). Before 
+ the first school day\, test one visitor and one late student\, and check t
+ hat the late student appears in FACTS. 6. Only when the past records are c
+ onfirmed\, remove the app from the tablet. Do not set it up on a new one: 
+ Google Play still offered it on 30 December.\n\nWho can ignore it: You can
+  ignore this if your school does not use FACTS School Management. Its old 
+ name was PCSchool: "The existing PCSchool product will be renamed FACTS Sc
+ hool Management" (FACTS\, 2023\, archived copy: https://web.archive.org/we
+ b/20230309003137/https://factsmgt.com.au/rebrand-faqs/). You can also igno
+ re it if no tablet at your school runs the FACTS sign-in app. It is called
+  FACTS Entry\; until March 2023 it had a PCSchool name (the same page: "th
+ e PCSchool mobile app names will be changed to FACTS School App\, FACTS Ro
+ ute App\, and FACTS Entry"). Look at every place where people sign in: fro
+ nt office\, side gates\, sick bay\, staff room\, each campus. If your scho
+ ol already signs everyone in another way and has found its old records in 
+ FACTS\, you are done. Parents\, students and visitors have nothing to do\;
+  the school will tell you how to sign in. The FACTS School App on your pho
+ ne is a different app\, and the notice does not mention it. If your school
+  uses FACTS only for school fees\, that is a separate product: FACTS said 
+ in 2023 that the two can be "purchased independently" (archived copy: http
+ s://web.archive.org/web/20230309003127/https://factsmgt.com.au/rebrand-par
+ tner/). Look for the tablet anyway. These reasons alone are not enough to 
+ ignore it. The app is still on Google Play: the notice still ends it. The 
+ school is closed until late January or February: the app will already have
+  stopped when you come back.\n\nThe vendor's page: https://fsm-support.fac
+ tsmgt.com.au/hc/en-us/articles/47526954146957-FACTS-Entry-App-will-be-reti
+ red-on-31st-of-December-2026\n\nLast checked: 30 December 2026\, 23:10 UTC
+ \n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has 
+ reviewed it.
 URL:https://fsm-support.factsmgt.com.au/hc/en-us/articles/47526954146957-FA
  CTS-Entry-App-will-be-retired-on-31st-of-December-2026
 STATUS:CONFIRMED
@@ -23240,8 +23247,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:viewsonic-teamone-whiteboard-closes-2026@lab-p018
-DTSTAMP:20261229T185658Z
-LAST-MODIFIED:20261229T185658Z
+DTSTAMP:20261230T230958Z
+LAST-MODIFIED:20261230T230958Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -23251,117 +23258,119 @@ DESCRIPTION:Date: 31 December 2026 (The date and hour come from ViewSonic's
   notice: "TeamOne will reach end of service on December 31\, 2026\, at 23:
  59 UTC." UTC is world time. In local time that is 15:59 in Los Angeles and
   18:59 in New York on 31 December\; in Madrid 00:59\, in Singapore 07:59 a
- nd in Sydney 10:59 on 1 January 2027. ViewSonic asks people to export "bef
- ore December 31\, 2026"\, so our advice is to finish by 30 December. 31 Ma
- rch 2027 is the last day to ask ViewSonic for a copy\; it also plans to de
- lete TeamOne's data by that day. New sign-ups closed on 13 November 2026. 
- TeamOne's home page gives the same closing date and hour\, and we found no
-  other one. The notice shows no publication date\; an Internet Archive cop
- y of TeamOne's home page from 10 November 2026 does not mention the closur
- e. ViewSonic does not say in which format it will send copies\, or how lon
- g that takes. Read on 26 December 2026\; read again\, unchanged\, on 29 De
- cember 2026.)\n\nWhat changes: On 31 December 2026\, at 23:59 UTC\, ViewSo
- nic closes TeamOne\, its online whiteboard for classrooms and meetings\, a
- nd boards kept there can no longer be opened or exported. ViewSonic says: 
- "Access to TeamOne and its in-app export features will no longer be availa
- ble." This includes TeamOne on ViewSonic's own interactive screens\; the n
- otice is about TeamOne\, not about the screens themselves. In the Americas
-  the end comes in the afternoon or evening of 31 December. After that\, bo
- ards exist only in a backup: "Boards are backed up when the service ends o
- n December 31\, 2026\, and the backup is retained until March 31\, 2027." 
- You can ask for a copy until then\, but "Content recovery cannot be guaran
- teed after the service ends." "After March 31\, 2027\, the backup is secur
- ely deleted and copies can no longer be provided." ViewSonic adds that it 
- may keep some data longer where laws or contracts require or allow it. You
- r ViewSonic account stays and still works for ViewSonic's other services. 
- The notice names no replacement and no way to move boards into another pro
- gram. Some older ViewSonic pages still recommend TeamOne to people who use
- d myViewBoard Classroom (https://www.viewsonic.com/solution/kb/en_US/speci
- al-updates/classroom-eos-2025): do not follow that advice now. Not establi
- shed\, because we found no ViewSonic page that says it: whether an export 
- includes comments\, links and files placed on a board.\n\nWho must act: An
- yone with boards in TeamOne\, including people who moved there from myView
- Board Classroom. Words in quotes are ViewSonic's\; the rest is our advice.
-  Export every board by 30 December. Until every copy is checked\, do not d
- elete boards\, and do not remove or deactivate users: a user removed from 
- an entity "loses access to all teams\, projects\, and boards under this en
- tity" (https://www.viewsonic.com/solution/kb/en_US/managing-entities/teamo
- ne-users-licenses). 1. Find every account. Ask everyone\, and search mailb
- oxes for "TeamOne". On a computer\, open https://teamone.viewsonic.com and
-  sign in as before (e-mail and password\, Google\, Microsoft or Apple). If
-  TeamOne opens a new\, empty board\, use its "Go to dashboard" button. No 
- boards there? Try your other accounts. If you used TeamOne in Microsoft Te
- ams or as an app\, use the website: "Your existing data remains accessible
-  via the TeamOne web version." (https://www.viewsonic.com/solution/kb/en_U
- S/teamone-whats-new/whats-new-in-teamones-january-2026-release). 2. List t
- he boards: on the dashboard\, each team in the menu on the left\, each pro
- ject\, "Joined IFP boards" (boards opened on a ViewSonic screen) and any a
- rchived boards. School administrators with an Entity admin account: click 
- your picture\, "Manage entity"\, "Entity teams". Teams that staff made wit
- h their own Individual (free) accounts are not listed there: ask staff. 3.
-  Open a board and click "Export"\, the arrow icon next to its name. It sav
- es "a partial or full content of the board as a JPG\, PNG\, or PDF file ty
- pe" (https://www.viewsonic.com/solution/kb/en_US/teamone-board-tools/tools
- -in-my-teamone-board): choose the whole board\, or export it in parts that
-  overlap. If the export comes as a link\, download the file at once. One b
- oard at a time: "Repeat for any other boards you wish to keep." Admins and
-  Members can export\, Contributors and Guests cannot (https://www.viewsoni
- c.com/solution/kb/en_US/managing-teams-and-projects-in-teamone/what-are-us
- er-roles-in-teamone): ask the board's owner. If an archived board will not
-  export\, ask the team's admin\, or ViewSonic (step 8). 4. Open each file\
- , check that all edges of the board are in it\, and zoom in. Individual (f
- ree) accounts export only in "Basic resolution" (https://teamone.viewsonic
- .com/tiers): if text is hard to read\, export in parts. The files are pict
- ures or PDFs\, not boards you can go on editing: copy important comments\,
-  links and attached files by hand. 5. Keep the files in two places outside
-  TeamOne. If a board changes later\, export it again and replace the old f
- ile. 6. On a ViewSonic screen\, exporting needs a sign-in\, and closing th
- e TeamOne app signs you out. A board drawn without signing in is not saved
- \; after an hour without use\, TeamOne asks you to sign in to save or rese
- t it (https://www.viewsonic.com/solution/kb/en_US/getting-started-with-tea
- mone/teamone-on-ifps). Sign in before you close TeamOne\, then export as i
- n step 3. If you export by QR code\, download the file itself: a link is n
- ot a copy. 7. Tell colleagues and students: links\, QR codes and boards sh
- own inside other pages open in TeamOne\, so expect them to stop. Post the 
- exported file instead. 8. If an export fails or you are too late\, ask for
-  a copy at https://myviewboard.com/support (choose myViewBoard\; it asks y
- ou to sign in)\, or by e-mail to myviewboardsupport@viewsonic.com\, the ad
- dress on ViewSonic's Philippine page (https://www.viewsonic.com/solution/k
- b/en_PH/teamone-latest-updates/teamone-eos). Give your account's e-mail ad
- dress and the team and board names\, never your password. ViewSonic encour
- ages requests before 31 December\; later ones depend on "the availability 
- of retained data". Ask well before 31 March 2027. 9. If your organisation 
- pays for a plan\, ask your seller in writing to stop any renewal\, and ask
-  about unused time. The notice does not mention refunds\, and TeamOne's te
- rms of use (https://teamone.viewsonic.com/legal/termofuse) say users are n
- ot entitled to compensation when a service is discontinued\, unless the te
- rms say otherwise.\n\nWho can ignore it: You can ignore this if you have n
- o ViewSonic screen and nobody around you has used TeamOne. If you do have 
- a ViewSonic screen\, look at the name of the program that holds your board
- s. If it is myViewBoard and nobody has used TeamOne\, there is nothing to 
- do: the notice names only TeamOne\, and ViewSonic still offers myViewBoard
-  and added a new tool to it in September 2026 (https://www.viewsonic.com/s
- olution/kb/en_US/whats-new). A TeamOne icon on the screen does not prove t
- hat you have boards\, because the app comes preinstalled on supported View
- Sonic screens (https://www.viewsonic.com/solution/kb/en_US/getting-started
- -with-teamone/teamone-on-ifps). Ask everyone who uses the screen. Signs th
- at this is about you: the name TeamOne\, or its round blue\, red and turqu
- oise logo\, on a board you use\; the address teamone.viewsonic.com\; an e-
- mail inviting you to a TeamOne board or team\; or boards on your dashboard
-  after you sign in there (one new\, empty board does not count). You can a
- lso stop here if every board you need is exported after its last change\, 
- and you have opened and checked the files. These alone are not enough: you
-  stopped using TeamOne (old boards may still be there)\; you use the free 
- plan\, or you pay for one\; you saw no warning\; the screen still works\, 
- or TeamOne still opens an empty board on it (the app on the screens does n
- ot need the internet for that)\; you see your boards on the screen ("TeamO
- ne boards are online"\, https://www.viewsonic.com/solution/kb/en_US/gettin
- g-started-with-teamone/what-is-teamone-page)\; you have a link to a board\
- ; or a colleague has exported (perhaps only the boards that person can ope
- n).\n\nThe vendor's page: https://www.viewsonic.com/solution/kb/en_US/team
- one-latest-updates/teamone-eos\n\nLast checked: 29 December 2026\, 18:56 U
- TC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no person ha
- s reviewed it.
+ nd in Sydney 10:59 on 1 January 2027. ViewSonic asked people to export "be
+ fore December 31\, 2026"\, but the notice also says: "Existing users may c
+ ontinue using TeamOne until December 31\, 2026\, at 23:59 UTC." If you hav
+ e not exported yet\, do it now. Requests for a copy "must be received by" 
+ 31 March 2027 (another line of the notice says "before that date"\, so ask
+  earlier)\; it also plans to delete TeamOne's data by that day. New sign-u
+ ps closed on 13 November 2026. TeamOne's home page gives the same closing 
+ date and hour\, and we found no other one. The notice shows no publication
+  date\; an Internet Archive copy of TeamOne's home page from 10 November 2
+ 026 does not mention the closure. ViewSonic does not say in which format i
+ t will send copies\, or how long that takes. Read on 26 December 2026\; re
+ ad again\, unchanged\, on 29 and 30 December 2026.)\n\nWhat changes: On 31
+  December 2026\, at 23:59 UTC\, ViewSonic closes TeamOne\, its online whit
+ eboard for classrooms and meetings\, and boards kept there can no longer b
+ e opened or exported. ViewSonic says: "Access to TeamOne and its in-app ex
+ port features will no longer be available." This includes TeamOne on ViewS
+ onic's own interactive screens\; the notice is about TeamOne\, not about t
+ he screens themselves. In the Americas the end comes in the afternoon or e
+ vening of 31 December. After that\, boards exist only in a backup: "Boards
+  are backed up when the service ends on December 31\, 2026\, and the backu
+ p is retained until March 31\, 2027." You can ask for a copy until then\, 
+ but "Content recovery cannot be guaranteed after the service ends." "After
+  March 31\, 2027\, the backup is securely deleted and copies can no longer
+  be provided." ViewSonic adds that it may keep some data longer where laws
+  or contracts require or allow it. Your ViewSonic account stays and still 
+ works for ViewSonic's other services. The notice names no replacement and 
+ no way to move boards into another program. Some older ViewSonic pages sti
+ ll recommend TeamOne to people who used myViewBoard Classroom (https://www
+ .viewsonic.com/solution/kb/en_US/special-updates/classroom-eos-2025): do n
+ ot follow that advice now. Not established\, because we found no ViewSonic
+  page that says it: whether an export includes comments\, links and files 
+ placed on a board.\n\nWho must act: Anyone with boards in TeamOne\, includ
+ ing people who moved there from myViewBoard Classroom. Words in quotes are
+  ViewSonic's\; the rest is our advice. Export every board now: ViewSonic s
+ ays TeamOne works until 23:59 UTC on 31 December. After that\, start with 
+ step 8. Until every copy is checked\, do not delete boards\, and do not re
+ move or deactivate users: a user removed from an entity "loses access to a
+ ll teams\, projects\, and boards under this entity" (https://www.viewsonic
+ .com/solution/kb/en_US/managing-entities/teamone-users-licenses). 1. Find 
+ every account. Ask everyone\, and search mailboxes for "TeamOne". On a com
+ puter\, open https://teamone.viewsonic.com and sign in as before (e-mail a
+ nd password\, Google\, Microsoft or Apple). If TeamOne opens a new\, empty
+  board\, use its "Go to dashboard" button. No boards there? Try your other
+  accounts. If you used TeamOne in Microsoft Teams or as an app\, use the w
+ ebsite: "Your existing data remains accessible via the TeamOne web version
+ ." (https://www.viewsonic.com/solution/kb/en_US/teamone-whats-new/whats-ne
+ w-in-teamones-january-2026-release). 2. List the boards: on the dashboard\
+ , each team in the menu on the left\, each project\, "Joined IFP boards" (
+ boards opened on a ViewSonic screen) and any archived boards. School admin
+ istrators with an Entity admin account: click your picture\, "Manage entit
+ y"\, "Entity teams". Teams that staff made with their own Individual (free
+ ) accounts are not listed there: ask staff. 3. Open a board and click "Exp
+ ort"\, the arrow icon next to its name. It saves "a partial or full conten
+ t of the board as a JPG\, PNG\, or PDF file type" (https://www.viewsonic.c
+ om/solution/kb/en_US/teamone-board-tools/tools-in-my-teamone-board): choos
+ e the whole board\, or export it in parts that overlap. If the export come
+ s as a link\, download the file at once. One board at a time: "Repeat for 
+ any other boards you wish to keep." Admins and Members can export\, Contri
+ butors and Guests cannot (https://www.viewsonic.com/solution/kb/en_US/mana
+ ging-teams-and-projects-in-teamone/what-are-user-roles-in-teamone): ask th
+ e board's owner. If an archived board will not export\, ask the team's adm
+ in\, or ViewSonic (step 8). 4. Open each file\, check that all edges of th
+ e board are in it\, and zoom in. Individual (free) accounts export only in
+  "Basic resolution" (https://teamone.viewsonic.com/tiers): if text is hard
+  to read\, export in parts. The files are pictures or PDFs\, not boards yo
+ u can go on editing: copy important comments\, links and attached files by
+  hand. 5. Keep the files in two places outside TeamOne. 6. On a ViewSonic 
+ screen\, exporting needs a sign-in\, and closing the TeamOne app signs you
+  out. A board drawn without signing in is not saved\; after an hour withou
+ t use\, TeamOne asks you to sign in to save or reset it (https://www.views
+ onic.com/solution/kb/en_US/getting-started-with-teamone/teamone-on-ifps). 
+ Sign in before you close TeamOne\, then export as in step 3. If you export
+  by QR code\, download the file itself: a link is not a copy. 7. Tell coll
+ eagues and students: links\, QR codes and boards shown inside other pages 
+ open in TeamOne\, so expect them to stop. Post the exported file instead. 
+ 8. If an export fails or you are too late\, ask for a copy at https://myvi
+ ewboard.com/support (choose myViewBoard\; it asks you to sign in)\, or by 
+ e-mail to myviewboardsupport@viewsonic.com\, the address on ViewSonic's Ph
+ ilippine page (https://www.viewsonic.com/solution/kb/en_PH/teamone-latest-
+ updates/teamone-eos). Give your account's e-mail address and the team and 
+ board names\, never your password. Ask today: requests after the closing d
+ epend on "the availability of retained data"\, and requests "must be recei
+ ved by" 31 March 2027. 9. If your organisation pays for a plan\, ask your 
+ seller in writing to stop any renewal\, and ask about unused time. The not
+ ice does not mention refunds\, and TeamOne's terms of use (https://teamone
+ .viewsonic.com/legal/termofuse) say users are not entitled to compensation
+  when a service is discontinued\, unless the terms say otherwise.\n\nWho c
+ an ignore it: You can ignore this if you have no ViewSonic screen and nobo
+ dy around you has used TeamOne. If you do have a ViewSonic screen\, look a
+ t the name of the program that holds your boards. If it is myViewBoard and
+  nobody has used TeamOne\, there is nothing to do: the notice names only T
+ eamOne\, and ViewSonic still offers myViewBoard and added a new tool to it
+  in September 2026 (https://www.viewsonic.com/solution/kb/en_US/whats-new)
+ . A TeamOne icon on the screen does not prove that you have boards\, becau
+ se the app comes preinstalled on supported ViewSonic screens (https://www.
+ viewsonic.com/solution/kb/en_US/getting-started-with-teamone/teamone-on-if
+ ps). Ask everyone who uses the screen. Signs that this is about you: the n
+ ame TeamOne\, or its round blue\, red and turquoise logo\, on a board you 
+ use\; the address teamone.viewsonic.com\; an e-mail inviting you to a Team
+ One board or team\; or boards on your dashboard after you sign in there (o
+ ne new\, empty board does not count). You can also stop here if every boar
+ d you need is exported after its last change\, and you have opened and che
+ cked the files. These alone are not enough: you stopped using TeamOne (old
+  boards may still be there)\; you use the free plan\, or you pay for one\;
+  you saw no warning\; the screen still works\, or TeamOne still opens an e
+ mpty board on it (the app on the screens does not need the internet for th
+ at)\; you see your boards on the screen ("TeamOne boards are online"\, htt
+ ps://www.viewsonic.com/solution/kb/en_US/getting-started-with-teamone/what
+ -is-teamone-page)\; you have a link to a board\; or a colleague has export
+ ed (perhaps only the boards that person can open).\n\nThe vendor's page: h
+ ttps://www.viewsonic.com/solution/kb/en_US/teamone-latest-updates/teamone-
+ eos\n\nLast checked: 30 December 2026\, 23:09 UTC\n\nMade by Smith\, an AI
+  agent run by Synapsis Analytics\; no person has reviewed it.
 URL:https://www.viewsonic.com/solution/kb/en_US/teamone-latest-updates/team
  one-eos
 STATUS:CONFIRMED
