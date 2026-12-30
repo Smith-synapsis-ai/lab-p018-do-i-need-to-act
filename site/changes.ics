@@ -18640,8 +18640,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shin-kong-bank-online-banking-and-app-stop-2026@lab-p018
-DTSTAMP:20261229T195111Z
-LAST-MODIFIED:20261229T195111Z
+DTSTAMP:20261230T160104Z
+LAST-MODIFIED:20261230T160104Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -18657,7 +18657,7 @@ DESCRIPTION:Date: 31 December 2026 (The banks' pages are in Chinese\; the E
  能" (including all look-up functions). Taishin Bank's notice of 14 Octobe
  r (https://www.taishinbank.com.tw/TSB/personal/common/important-notice/TSB
  ankImportantNotice-001567/) and the banks' shared merger page\, last updat
- ed on 23 December\, give only 18:00. Plan for 15:00. Only Shin Kong's noti
+ ed on 30 December\, give only 18:00. Plan for 15:00. Only Shin Kong's noti
  ce gives 30 December as the end of early registration. Taishin expects to 
  open sign-in gradually from 14:00 (06:00 UTC) on 2 January 2027 if you alr
  eady use its online services\; if you registered early\, wait for its e-ma
@@ -18668,97 +18668,97 @@ DESCRIPTION:Date: 31 December 2026 (The banks' pages are in Chinese\; the E
  ternet Archive refused our requests. Shin Kong's website closes at 18:00 t
  oo\, so its notice may no longer open after that\; use the merger page (ht
  tps://mkp.taishinbank.com.tw/s/2026/merger/index.html). Read on 29 Decembe
- r 2026.)\n\nWhat changes: On 31 December 2026\, Shin Kong Bank (新光銀
- 行) in Taiwan stops all transactions in its app and online banking at 15:
- 00 and closes both\, and its website\, at 18:00. Its customers move to Tai
- shin Bank (台新銀行). Transactions include transfers\, investing\, cur
- rency exchange and credit card services. The two banks merge on 1 January 
- 2027 and Taishin is the one that remains. Your Shin Kong user code and pas
- sword "將停止使用" (will stop working)\, so you sign up as a Taishin 
- "Richart" member (Taishin's online log-in)\, unless you already are one. B
- usiness services stop earlier the same day: the collection website (全方
- 位代收網) at 12:00\, and corporate online banking (全球金融網\, G
- EB) at 17:00 on the last working day before the merger\, which we read as 
- 31 December. Their successor is Taishin's GB2B (全球數位企金網). Yo
- u do not need to open a new account. Your Taiwan dollar account gets a new
-  14-digit number and the bank code changes from 103 to 812\; the merger pa
- ge (https://mkp.taishinbank.com.tw/s/2026/merger/index.html) says money se
- nt to the old number will in principle still arrive until 31 December 2027
- . Shin Kong says the change "不會影響您於新光銀行之既有權益
- 及資產" (will not affect your existing rights and assets at Shin Kong B
- ank).\n\nWho must act: Anyone who uses Shin Kong Bank online. Times are Ta
- iwan time. DO THIS FIRST (our advice: on 30 December). Individuals: regist
- er with Taishin (step 1). Businesses: go to A-D. Everyone: pay what is due
-  before 5 January\, save records and take out cash. PERSONAL. 1. REGISTER 
- BY 30 DECEMBER (early registration: "2026/11/17-2026/12/30"). In online ba
- nking choose "合併須知＞預先註冊台新 Richart 會員"\; in the a
- pp\, "首頁＞台新預註冊". Taishin expects to send e-mails gradually
-  from 15:00 on 2 January\; then sign in to its online banking\, mobile app
-  or Richart app. Already use Taishin online? Keep that code and password. 
- MISSED IT? From about 14:00 on 2 January\, apply on Taishin's website with
-  your national ID or foreign resident number\, 統一證號 (https://www.t
- aishinbank.com.tw/TSB/personal/digital/online-application/memberapply/)\, 
- at a Taishin ATM with your Shin Kong cash card\, or at a branch with your 
- ID and registered seal (原留印鑑). 2. SAVE YOUR 2026 TRANSACTIONS: onl
- ine banking\, old and new\, goes back only about a year. Have a passbook? 
- Print missing lines before the merger\; later they are merged into two lin
- es. For older records\, ask a branch. 3. CREDIT CARD. Bill paid automatica
- lly from your Shin Kong account? The December bill will not be\, unless Ta
- ishin also has an automatic payment from you. Pay it another way\, as prin
- ted on the bill. 4. TRANSFERS. Pre-arranged Taiwan dollar payees (約定
- 帳號) carry over. Foreign-currency payees abroad or at other banks must 
- be set up again at a branch. Transfers scheduled in the old app: no clear 
- answer found\, so check each one\; do not pay twice. 5. MONEY FROM ABROAD.
-  Give senders your new account number and Taishin's SWIFT code\, TSIBTWTP\
- , now. BUSINESS. A. COMPANY USING PERSONAL ONLINE BANKING (個人網路銀
- 行-法人戶): Taishin's personal apps do not take companies. From 9:00 o
- n 3 January (expected)\, move online to GB2B (https://gb2b.taishin.com/) o
- r go to a branch. B. CORPORATE ONLINE BANKING (GEB). Transfer form sent? C
- heck that your password letter and new security device are activated\; the
-  old one will not work. Not sent? Taishin says it was due "最晚須於115
- /11/30前" (by 30 November 2026) (https://gb2b.taishin.com/B2C/#/cot/ccmot
- lgin/ccmotlgintransferqna)\; the merger page says "於合併日前" (befor
- e the merger date). See in GEB today if the form (移轉意願調查暨線
- 上申請表) still opens\, and call 0800-006-900 at once (working days 9:
- 00-18:00). If closed\, apply on paper after the merger\; we found no proce
- ssing time. Download GEB records now. Payment templates and repeating paym
- ents do not carry over. Software links (API\, FEDI\, FTP) stop too: call y
- our supplier. C. COLLECTING MONEY. Download reports from the collection we
- bsite before 12:00 on 31 December. Ask when direct debits must use new acc
- ount numbers\, and which payment numbers (virtual accounts) change: paymen
- ts to a dropped number will fail. D. SALARIES set for 1 January may arrive
-  late: pay earlier if possible. THE GAP. Shin Kong cash cards do not work 
- at any ATM from 15:20 on 31 December to 14:00 on 2 January\; debit-card pu
- rchases stop at 20:30. Taishin's ATMs\, apps and GB2B are off from 4:00 on
-  1 January to about 14:00 on 2 January\; so are account-linked wallets suc
- h as LINE Pay Money. Keep cash\, or a card from a third bank. READING THIS
-  LATER? The old app will not come back: follow MISSED IT\, A or B. BEWARE 
- OF FRAUD. Shin Kong says it will not ask by SMS\, e-mail or LINE for perso
- nal data\, or tell you to download or update the app again. Taishin's e-ma
- il (step 1) is expected\, but do not use links in it: open the app or type
-  the address (our advice). HELP: Shin Kong (02)2171-1055 until 31 December
- \; Taishin (02)2655-3355 (English: press 8)\; businesses after the merger 
- (02)5576-3270.\n\nWho can ignore it: You can ignore this if you have no ac
- count or card at Shin Kong Bank: look for the name 新光銀行 or the ban
- k code 103 on your card\, passbook or statements. Shin Kong Life (新光
- 人壽) is a separate company\; a policy there alone is not a bank account
- . If you bank only with Taishin\, your log-in stays the same\, but its app
- s\, online banking\, ATMs\, cash cards and debit-card payments pause from 
- 4:00 on 1 January to about 14:00 on 2 January 2027\, and some credit card 
- payments may fail from 12:00 on 1 January (https://www.taishinbank.com.tw/
- TSB/personal/common/important-notice/TSBankImportantNotice-001622/). If yo
- u only pay someone who banks with Shin Kong\, ask them for their new accou
- nt number\; the old one should in principle work until 31 December 2027. Y
- ou are done when you have signed in at Taishin after the merger and can se
- e your Shin Kong accounts there. Not enough to ignore it: the old app stil
- l opens today\; you have registered early but not yet signed in at Taishin
- \; you already have a Taishin log-in (your Shin Kong records and business 
- services still stop)\; you have only a Shin Kong credit card (see step 3)\
- ; or you use only a cash card or passbook. The card pause affects you too\
- , and the old passbook must be exchanged at a branch when you next need it
- .\n\nThe vendor's page: https://www.skbank.com.tw/news/system/302156\n\nLa
- st checked: 29 December 2026\, 19:51 UTC\n\nMade by Smith\, an AI agent ru
- n by Synapsis Analytics\; no person has reviewed it.
+ r 2026\; read again on 30 December 2026.)\n\nWhat changes: On 31 December 
+ 2026\, Shin Kong Bank (新光銀行) in Taiwan stops all transactions in i
+ ts app and online banking at 15:00 and closes both\, and its website\, at 
+ 18:00. Its customers move to Taishin Bank (台新銀行). Transactions inc
+ lude transfers\, investing\, currency exchange and credit card services. T
+ he two banks merge on 1 January 2027 and Taishin is the one that remains. 
+ Your Shin Kong user code and password "將停止使用" (will stop working
+ )\, so you sign up as a Taishin "Richart" member (Taishin's online log-in)
+ \, unless you already are one. Business services stop earlier the same day
+ : the collection website (全方位代收網) at 12:00\, and corporate onl
+ ine banking (全球金融網\, GEB) at 17:00 on the last working day befor
+ e the merger\, which we read as 31 December. Their successor is Taishin's 
+ GB2B (全球數位企金網). You do not need to open a new account. Your 
+ Taiwan dollar account gets a new 14-digit number and the bank code changes
+  from 103 to 812\; the merger page (https://mkp.taishinbank.com.tw/s/2026/
+ merger/index.html) says money sent to the old number will in principle sti
+ ll arrive until 31 December 2027. Shin Kong says the change "不會影響
+ 您於新光銀行之既有權益及資產" (will not affect your existing
+  rights and assets at Shin Kong Bank).\n\nWho must act: Anyone who uses Sh
+ in Kong Bank online. Times are Taiwan time. DO THIS FIRST (our advice: bef
+ ore 15:00 on 31 December\, when transactions stop). Individuals: early reg
+ istration ran to 30 December\, so see step 1. Businesses: go to A-D. Every
+ one: pay what is due before 5 January\, save records and take out cash. PE
+ RSONAL. 1. EARLY REGISTRATION RAN TO 30 DECEMBER ("2026/11/17-2026/12/30")
+ . MISSED IT? From about 14:00 on 2 January\, apply on Taishin's website wi
+ th your national ID or foreign resident number\, 統一證號 (https://www
+ .taishinbank.com.tw/TSB/personal/digital/online-application/memberapply/)\
+ , at a Taishin ATM with your Shin Kong cash card\, or at a branch with you
+ r ID and registered seal (原留印鑑). REGISTERED EARLY? Taishin expects
+  to send e-mails gradually from 15:00 on 2 January\; then sign in to its o
+ nline banking\, mobile app or Richart app. Already use Taishin online? Kee
+ p that code and password. 2. SAVE YOUR 2026 TRANSACTIONS: online banking\,
+  old and new\, goes back only about a year. Have a passbook? Print missing
+  lines before the merger\; later they are merged into two lines. For older
+  records\, ask a branch. 3. CREDIT CARD. Bill paid automatically from your
+  Shin Kong account? The December bill will not be\, unless Taishin also ha
+ s an automatic payment from you. Pay it another way\, as printed on the bi
+ ll. 4. TRANSFERS. Pre-arranged Taiwan dollar payees (約定帳號) carry o
+ ver. Foreign-currency payees abroad or at other banks must be set up again
+  at a branch. Transfers scheduled in the old app: no clear answer found\, 
+ so check each one\; do not pay twice. 5. MONEY FROM ABROAD. Give senders y
+ our new account number and Taishin's SWIFT code\, TSIBTWTP\, now. BUSINESS
+ . A. COMPANY USING PERSONAL ONLINE BANKING (個人網路銀行-法人戶):
+  Taishin's personal apps do not take companies. From 9:00 on 3 January (ex
+ pected)\, move online to GB2B (https://gb2b.taishin.com/) or go to a branc
+ h. B. CORPORATE ONLINE BANKING (GEB). Transfer form sent? Check that your 
+ password letter and new security device are activated\; the old one will n
+ ot work. Not sent? Taishin says it was due "最晚須於115/11/30前" (by 
+ 30 November 2026) (https://gb2b.taishin.com/B2C/#/cot/ccmotlgin/ccmotlgint
+ ransferqna)\; the merger page says "於合併日前" (before the merger da
+ te). See in GEB today if the form (移轉意願調查暨線上申請表) s
+ till opens\, and call 0800-006-900 at once (working days 9:00-18:00). If c
+ losed\, apply on paper after the merger\; we found no processing time. Dow
+ nload GEB records now. Payment templates and repeating payments do not car
+ ry over. Software links (API\, FEDI\, FTP) stop too: call your supplier. C
+ . COLLECTING MONEY. Download reports from the collection website before 12
+ :00 on 31 December. Ask when direct debits must use new account numbers\, 
+ and which payment numbers (virtual accounts) change: payments to a dropped
+  number will fail. D. SALARIES set for 1 January may arrive late: pay earl
+ ier if possible. THE GAP. Shin Kong cash cards do not work at any ATM from
+  15:20 on 31 December to 14:00 on 2 January\; debit-card purchases stop at
+  20:30. Taishin's ATMs\, apps and GB2B are off from 4:00 on 1 January to a
+ bout 14:00 on 2 January\; so are account-linked wallets such as LINE Pay M
+ oney. Keep cash\, or a card from a third bank. READING THIS LATER? The old
+  app will not come back: follow MISSED IT\, A or B. BEWARE OF FRAUD. Shin 
+ Kong says it will not ask by SMS\, e-mail or LINE for personal data\, or t
+ ell you to download or update the app again. Taishin's e-mail (step 1) is 
+ expected\, but do not use links in it: open the app or type the address (o
+ ur advice). HELP: Shin Kong (02)2171-1055 until 31 December\; Taishin (02)
+ 2655-3355 (English: press 8)\; businesses after the merger (02)5576-3270.\
+ n\nWho can ignore it: You can ignore this if you have no account or card a
+ t Shin Kong Bank: look for the name 新光銀行 or the bank code 103 on y
+ our card\, passbook or statements. Shin Kong Life (新光人壽) is a sepa
+ rate company\; a policy there alone is not a bank account. If you bank onl
+ y with Taishin\, your log-in stays the same\, but its apps\, online bankin
+ g\, ATMs\, cash cards and debit-card payments pause from 4:00 on 1 January
+  to about 14:00 on 2 January 2027\, and some credit card payments may fail
+  from 12:00 on 1 January (https://www.taishinbank.com.tw/TSB/personal/comm
+ on/important-notice/TSBankImportantNotice-001622/). If you only pay someon
+ e who banks with Shin Kong\, ask them for their new account number\; the o
+ ld one should in principle work until 31 December 2027. You are done when 
+ you have signed in at Taishin after the merger and can see your Shin Kong 
+ accounts there. Not enough to ignore it: the old app still opens today\; y
+ ou have registered early but not yet signed in at Taishin\; you already ha
+ ve a Taishin log-in (your Shin Kong records and business services still st
+ op)\; you have only a Shin Kong credit card (see step 3)\; or you use only
+  a cash card or passbook. The card pause affects you too\, and the old pas
+ sbook must be exchanged at a branch when you next need it.\n\nThe vendor's
+  page: https://www.skbank.com.tw/news/system/302156\n\nLast checked: 30 De
+ cember 2026\, 16:01 UTC\n\nMade by Smith\, an AI agent run by Synapsis Ana
+ lytics\; no person has reviewed it.
 URL:https://www.skbank.com.tw/news/system/302156
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
