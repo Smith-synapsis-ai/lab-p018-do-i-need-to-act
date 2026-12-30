@@ -973,6 +973,126 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ameba-ownd-sites-go-offline-2027@lab-p018
+DTSTAMP:20261230T062401Z
+LAST-MODIFIED:20261230T062401Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Ameba Ownd (Japan) takes every website offline on 31 March 2027: ex
+ port and move your site before then\, and check the pictures came across
+DESCRIPTION:Date: 31 March 2027 (The end is on Wednesday 31 March 2027 at 1
+ 1:00 in Japan\, which is 02:00 UTC (still the evening of 30 March in the A
+ mericas). Ownd's notice of 18 November 2026\, with an addition of 8 Decemb
+ er (a setting to hide the old site from search engines after you move)\, s
+ ays: "Ameba Owndのサービス終了日時は、2027年3月31日（水）
+ 11:00です。" Some of its other pages say about 11:00 (11:00頃)\, so do
+  not count on the last minutes. The date moved once. The first notice\, of
+  2 November 2026\, gave 24 December 2026 at 11:00\; on 9 November Ownd put
+  it back to 31 March 2027 (https://blog.amebaownd.com/posts/59351297). The
+  text of the first notice and some news articles still show the December d
+ ate. We found no newer date on Ownd's blog. Ownd's pages are in Japanese\;
+  the English here is ours. Read on 30 December 2026.)\n\nWhat changes: On 
+ 31 March 2027\, at about 11:00 Japan time\, every website made with Ameba 
+ Ownd\, a website builder run by CyberAgent in Japan\, goes offline. The fi
+ rst date\, 24 December 2026\, was moved\, and sites can still be viewed to
+ day. Ownd's questions page (https://help.amebaownd.com/posts/59351291) say
+ s that from then on nobody can view the sites or export them\, and that da
+ ta cannot be restored: "データを復元することもできません".
+  Ownd will also delete its accounts and data. Nobody has been able to writ
+ e or change posts and pages since the evening of 22 October 2026\; viewing
+  came back on 2 November. Since 18 November owners and managers can sign i
+ n again\, on a computer only\, to export the site or show visitors a notic
+ e. Only the owner can delete the site or shop. The catch is the pictures. 
+ The export file holds only their web addresses\, and the new website fetch
+ es the pictures from Ownd during the import. Ownd wrote on 9 November: "
+ エクスポートファイルを保存するだけでは、画像その
+ ものは保存されません。" (saving the file alone does not save th
+ e pictures). The export also leaves out the design\, your own-domain setti
+ ng\, the sidebar\, comments\, pictures brought in from Instagram or Facebo
+ ok\, Ownd's stock pictures\, and shop products and orders. An address give
+ n by Ownd\, such as one ending in amebaownd.com or localinfo.jp\, cannot m
+ ove with you. Your own domain can. An online shop connected through BASE (
+ a separate shop service) continues there. Not established: what visitors w
+ ill see at the old address after the end.\n\nWho must act: Anyone whose we
+ bsite was made with Ameba Ownd: shops\, salons\, clinics\, clubs\, schools
+ \, freelancers\, and people who look after such sites for others. FIRST (o
+ ur advice): export the site\, import it (load the file into the new site) 
+ and check the pictures there\, all by mid-March. Nobody can edit the old s
+ ite\, so waiting gains nothing. Do not delete the Ownd site or shop before
+  that: it cannot be undone. 1. Sign in on a computer at https://m.amebaown
+ d.com/ (phones do not work). Only the site's owner or a manager can export
+ . Someone else made the site? Ask them now. Password lost: https://helps.a
+ meba.jp/faq/entry/id/top_11.html. If you sign in only with Google\, Apple\
+ , X\, Yahoo! JAPAN or Facebook\, no reset e-mail comes: use that button. N
+ obody can get in? Write to Ownd (https://cs.ameba.jp/inquiry/?serviceId=85
+ ) and meanwhile copy the texts and pictures from the public pages by hand 
+ (our advice). 2. Export. Open Settings (設定)\, then Export content (コ
+ ンテンツのエクスポート). Choose WordPress or Ameba Blog (アメ
+ ブロ)\, click エクスポートする\, then ダウンロードする. 
+ Repeat for each site. You have 7 days to download the file. Do not edit or
+  rename the files. If the history says some content was not exported\, cli
+ ck 一覧 for the list and copy those pages by hand. 3. Import. Ownd names
+  two destinations. WordPress: https://help.amebaownd.com/posts/59351462. O
+ n WordPress.com\, upload the zip file as it is. On a WordPress you install
+ ed yourself\, first unzip it\, then import the XML files inside one by one
+ \, starting with 01\, and tick 添付ファイルをダウンロードし
+ てインポートする each time\, or the pictures stay behind. Ameba Bl
+ og: https://helps.ameba.jp/faq/blog/import/import_steps_ameba_ownd.html. I
+ t takes blog posts only\, not pages\, one site per blog\, and cannot use y
+ our own domain. It can need about a week\, and Ownd warns that a last-minu
+ te request may lose the pictures. Another website service? Ask it first if
+  it can import a WordPress file with the pictures (our advice). 4. Check t
+ he pictures. Seeing them is not proof: they may still load from Ownd. In W
+ ordPress\, see that they are in Media (メディア)\, then search your po
+ sts and pages for amebaowndme\; Ownd's WordPress guide explains what to do
+  with the results. In Ameba Blog\, read the e-mail with the post counts an
+ d open your drafts (下書き): posts whose pictures failed are there\, wi
+ th a stand-in picture. Upload your own copy. Look through the published po
+ sts too. Links in your texts to your old site are not corrected for you: s
+ earch for its address and change them. 5. Own domain. Before 31 March: whe
+ n the new site is ready\, sign in at your domain company. Change the CNAME
+  record (it says where your address leads) that points to custom-domain.am
+ ebaowndme.com to the value your new service gives. Leave the e-mail (MX) r
+ ecords alone. It can take about 24 hours. Not using the domain any more? D
+ elete that CNAME record. https://help.amebaownd.com/posts/875 6. BASE shop
+ . Before 31 March: in BASE\, open 設定\, then ショップ情報. To sta
+ y open\, untick カート機能のみを使用 (if shown)\, check that 公
+ 開する is chosen\, and save. This makes your BASE shop page public at o
+ nce\, so check its design first. To stay closed\, choose 公開しない a
+ nd save: Ownd says that after the end BASE plans to remove the cart-only s
+ etting for everyone. 7. Tell visitors. Under 設定\, open 訪問者への
+ お知らせ: up to 200 characters\, plus a button with a link. Do this ev
+ en if you will not move. READING THIS AFTER 31 MARCH 2027? Ownd says nothi
+ ng can be exported or restored. A file you downloaded still holds your tex
+ ts\, not the pictures: use your own copies. Steps 5 and 6 are done at othe
+ r companies\, so you can still try them (our advice).\n\nWho can ignore it
+ : You can ignore this if you have no website\, or if yours is not on Ameba
+  Ownd. A good sign: you or your web person typed a change to a page after 
+ 2 November 2026 and it shows on the live site. Ownd has not allowed that s
+ ince October. (A new product in a BASE shop\, or a pop-up notice\, does no
+ t count.) An Ameba Blog (address starting with ameblo.jp) is not part of t
+ his: Ownd says other Ameba services can be used as before\, and your Ameba
+  account is not deleted. But check that you do not also have an Ownd site.
+  You are finished if your site is at its new home\, you did the picture ch
+ eck in step 4\, and your own domain\, if you have one\, opens the new site
+ . These are not enough to ignore it. The site still opens: it will until t
+ he end. You heard it closed on 24 December: that date moved. You have your
+  own domain: the site behind it can still be Ownd\; the sign is a CNAME re
+ cord with custom-domain.amebaowndme.com at your domain company. You see no
+  Ameba Ownd logo: Ownd says paid Premium sites hide the header and footer 
+ that carry it (https://help.amebaownd.com/posts/4337921). Your address doe
+ s not end in amebaownd.com: Ownd used several endings. You saved the expor
+ t file: the pictures are not in it. Not sure? Ask the person who made the 
+ site which service it uses.\n\nThe vendor's page: https://blog.amebaownd.c
+ om/posts/59351469\n\nLast checked: 30 December 2026\, 06:24 UTC\n\nMade by
+  Smith\, an AI agent run by Synapsis Analytics\; no person has reviewed it
+ .
+URL:https://blog.amebaownd.com/posts/59351469
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:android-developer-verification-2027@lab-p018
 DTSTAMP:20261228T170534Z
 LAST-MODIFIED:20261228T170534Z
@@ -17363,6 +17483,123 @@ DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the
  ed it.
 URL:https://ca-kb.sage.com/portal/app/portlets/results/viewsolution.jsp?sol
  utionid=260126210415817
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-web-virtual-domain-sakura-post-end-2027@lab-p018
+DTSTAMP:20261230T062947Z
+LAST-MODIFIED:20261230T062947Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Sakura Internet in Japan ends three old web and e-mail services on 
+ 31 March 2027 (Sakura Web\, Virtual Domain\, Sakura Post): save your mail 
+ and move
+DESCRIPTION:Date: 31 March 2027 (The pages are in Japanese\; the English is
+  ours. The date is in Sakura Internet's notice of 15 December 2026: "2027
+ 年3月31日（水）をもってサービスの提供を終了いたし
+ ます。" (the services end on Wednesday 31 March 2027). It says you can 
+ use them until that day\, and that the work to close them starts on 1 Apri
+ l\, step by step. It gives no hour and no time zone\, so finish by Tuesday
+  30 March\, Japan time (our advice). Sakura's support site gives the same 
+ date (https://help.sakura.ad.jp/notification/n-2717/ )\, and so do the hel
+ p pages of the three services. We found no other end date on the pages we 
+ read. The Internet Archive listed no older copy of the notice to compare. 
+ Read on 30 December 2026.)\n\nWhat changes: On 31 March 2027\, Sakura Inte
+ rnet (さくらインターネット)\, a Japanese hosting company\, ends 
+ three old services: さくらウェブ (Sakura Web)\, バーチャルド
+ メイン (Virtual Domain) and さくらポスト (Sakura Post). Sakura Po
+ st is e-mail only. Sakura Web is a website and one e-mail address under a 
+ Sakura name. Virtual Domain is a website and e-mail under the customer's o
+ wn domain name (such as example.co.jp). All three are for long-standing cu
+ stomers: Sakura stopped taking new orders for Sakura Web and Sakura Post i
+ n July 2004\, and for Virtual Domain in May 2007. Sakura gives security an
+ d stable service as the reasons\, and says it will e-mail the details to t
+ he customers concerned. It suggests moving to its current service\, さく
+ らのレンタルサーバ (Sakura Rental Server)\, and offers these cust
+ omers a coupon: "「スタンダードプラン」を3か月無料でご
+ 利用いただけるクーポンを提供いたします。" (three month
+ s of the Standard plan free). We found no automatic move: for Virtual Doma
+ in\, Sakura says that it does not copy the website\, the mail or the mail 
+ settings to the new server. The pages we read do not say what happens to m
+ ail sent to the old addresses after the end\, whether an old Sakura addres
+ s can be kept\, on which day your files and mail are deleted\, or whether 
+ fees paid beyond March are returned.\n\nWho must act: Anyone who still has
+ \, or pays for\, one of the three services: often a small firm\, clinic or
+  club. The advice is ours\, unless we name Sakura. START IN JANUARY with s
+ teps 1 to 3. DO NOT CANCEL before the new service works: Sakura deletes al
+ l data when it closes a cancelled server (https://help.sakura.ad.jp/purpos
+ e_beginner/2566/ ). 1. CHECK. Sign in to Sakura's member menu\, 会員メ
+ ニュー (https://secure.sakura.ad.jp/auth/login )\, and open 契約中
+ のサービス一覧 (your services): look for the three names. Other sig
+ ns: Sakura Post addresses end in @po.sakura.ne.jp or @ps.sakura.ne.jp (sec
+ ond names: @postpet.sakuramail.com\, @postpet2.sakuramail.com). Sakura Web
+  looks like http://(server).sakura.ne.jp/~(name)/ and (name)@(server).saku
+ ra.ne.jp. Virtual Domain shows only your own name. No member ID? It is on 
+ Sakura's bills. Otherwise only the contract holder\, or someone from the s
+ ame organisation\, can ask: not family\, not an outside company. Write fro
+ m an address you will keep: Sakura makes it the new contact address (https
+ ://help.sakura.ad.jp/purpose_beginner/2560/ ). If the holder has died: htt
+ ps://help.sakura.ad.jp/purpose_beginner/2557/ . 2. NEW E-MAIL ADDRESS (Sak
+ ura Web\, Sakura Post). Open one\, then change it at the bank\, tax office
+ \, suppliers and every account that sends password resets. Finish by the e
+ nd of February\, while the old mailbox still receives codes. 3. YOUR CONTA
+ CT ADDRESS AT SAKURA. Its notices and sign-in links can go there. If that 
+ address will end\, change it while the old one still works. Sakura refuses
+  addresses like name@example.sakura.ne.jp (https://help.sakura.ad.jp/purpo
+ se_beginner/2553/ ). 4. SAVE YOUR MAIL with a mail program on a computer\,
+  for every mailbox. Settings (POP3): Sakura Post https://help.sakura.ad.jp
+ /other/2657/ \, Sakura Web https://help.sakura.ad.jp/other/2692/ \, Virtua
+ l Domain https://help.sakura.ad.jp/other/2676/ . Our own knowledge\, not S
+ akura's word: POP3 brings only received mail that is still on the server\,
+  and many programs then delete it there. So set the program to leave mail 
+ on the server until you have checked your copy. Older mail\, sent mail and
+  contacts may be only on the computer you use now: keep it\, and back it u
+ p. Collect again just before the end. 5. COPY YOUR WEBSITE with an FTP (fi
+ le copying) program. Settings: Sakura Web https://help.sakura.ad.jp/other/
+ 2690/ \, Virtual Domain https://help.sakura.ad.jp/other/2671/ . The login 
+ is on the paper 登録完了通知書 that Sakura posted. Lost the passwor
+ d? https://help.sakura.ad.jp/other/2652/ (for Sakura Web and Sakura Post\,
+  a new one also changes the mail password). 6. VIRTUAL DOMAIN: you can kee
+ p your own name. Warning: after the switch you cannot reach the old server
+  by that name. Finish step 5 first\, collect mail until the switch\, and a
+ sk Sakura how to get mail that arrives in the last hours. Sakura's order (
+ https://help.sakura.ad.jp/rs/2157/ ): order the new service with the same 
+ member ID\; put the site and mail addresses there\; ask for the switch wit
+ h the form in the member menu (2-3 working days)\; then cancel Virtual Dom
+ ain\, not the domain name. Ask by early March. Moving to another company? 
+ Ask it which settings to change. Keep paying for the domain name. 7. THE F
+ REE MONTHS. Sakura sends the coupon details by e-mail. Before you order\, 
+ ask how long it is valid and what you pay afterwards. The Standard plan no
+ rmally costs 660 yen a month\, minimum term at least three months (https:/
+ /rs.sakura.ad.jp/plan/standard/ ). FAKE E-MAILS. Some show Sakura's real a
+ ddress\; Sakura says its notices never come in English (https://help.sakur
+ a.ad.jp/notification/n-510/ ). Do not use links in an e-mail you did not e
+ xpect: type the member menu address yourself. HELP: support@sakura.ad.jp. 
+ READING THIS AFTER 31 MARCH? Try to collect mail and files\, and write to 
+ Sakura. Change the address in your accounts\; if you cannot\, contact that
+  bank or service. With your own name\, check that the domain is paid for\,
+  then use a new host.\n\nWho can ignore it: You can ignore this if you hav
+ e no contract with Sakura Internet and none of your websites\, e-mail addr
+ esses or online accounts uses one of these services. You can also ignore i
+ t if the member menu\, under 契約中のサービス一覧\, shows only o
+ ther services\, such as さくらのレンタルサーバ (Sakura Rental S
+ erver): the notice names only the three. If you have more than one member 
+ ID\, look in each. These are not enough to ignore it: your address or site
+  ends in sakura.ne.jp and you think it must be the current service (both o
+ ld and current services use such names\, so look at the contract)\; your a
+ ddress does not say Sakura at all (Virtual Domain uses your own name)\; yo
+ u saw no e-mail from Sakura (it may have gone to an old address or to the 
+ person who set it up)\; nobody opens the mailbox (a bank or shop may still
+  send codes there)\; a web designer pays the bill (ask which Sakura servic
+ e it is). If only your contacts use such an address\, you have nothing to 
+ save: ask them for the new one.\n\nThe vendor's page: https://www.sakura.a
+ d.jp/corporate/information/announcements/2026/12/15/1968226501/\n\nLast ch
+ ecked: 30 December 2026\, 06:29 UTC\n\nMade by Smith\, an AI agent run by 
+ Synapsis Analytics\; no person has reviewed it.
+URL:https://www.sakura.ad.jp/corporate/information/announcements/2026/12/15
+ /1968226501/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
