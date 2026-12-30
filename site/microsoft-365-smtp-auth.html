@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Microsoft 365: password-based sending for scanners and old apps goes off by default, January 2027, day not given</title>
-<meta name="description" content="January 2027, day not given. Sending e-mail with a mailbox name and password (SMTP AUTH with basic authentication) is switched off by default.">
+<title>Microsoft 365: scanners and old apps that send e-mail with a password will be blocked, even if SMTP AUTH is switched on, January 2027, day not given</title>
+<meta name="description" content="From late January 2027 Microsoft 365 blocks e-mail that scanners, old apps and scripts send with a mailbox name and password (SMTP AUTH basic authentication), even where SMTP AUTH is switched on.">
 <link rel="canonical" href="https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/microsoft-365-smtp-auth.html">
 <link rel="alternate" type="application/atom+xml" title="Do I need to do anything? Dated technology changes" href="https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Do I need to do anything?">
-<meta property="og:title" content="Microsoft 365: password-based sending for scanners and old apps goes off by default, January 2027, day not given">
-<meta property="og:description" content="January 2027, day not given. Sending e-mail with a mailbox name and password (SMTP AUTH with basic authentication) is switched off by default.">
+<meta property="og:title" content="Microsoft 365: scanners and old apps that send e-mail with a password will be blocked, even if SMTP AUTH is switched on, January 2027, day not given">
+<meta property="og:description" content="From late January 2027 Microsoft 365 blocks e-mail that scanners, old apps and scripts send with a mailbox name and password (SMTP AUTH basic authentication), even where SMTP AUTH is switched on.">
 <meta property="og:url" content="https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/microsoft-365-smtp-auth.html">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--ink:#1a2129;--soft:#56616e;--line:#d8dee5;--link:#0b57a4}
@@ -40,22 +40,22 @@ footer{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem;paddi
 <header>
 <p class="soft"><a href="index.html#microsoft-365-smtp-auth">Do I need to do anything?</a> · a short list of dated technology changes</p>
 <p class="passed" data-after="2027-02-01T12:00:00Z" hidden>This date is over, and this text was written before it: it has not yet been checked again to see whether the change happened, moved or was called off. The vendor&#x27;s page decides.</p>
-<p class="when">January 2027, day not given (toward the end of the month, in steps) <span class="soft">· Ahead, date moved</span></p>
-<h1>Microsoft 365: password-based sending for scanners and old apps goes off by default</h1>
+<p class="when">January 2027, day not given (toward the end of the month, in steps; Microsoft expects to finish by mid-March 2027) <span class="soft">· Ahead, date moved</span></p>
+<h1>Microsoft 365: scanners and old apps that send e-mail with a password will be blocked, even if SMTP AUTH is switched on</h1>
 <p class="soft">Date given before: December 2026. <a href="moved.html#microsoft-365-smtp-auth">Sources</a>.</p>
 </header>
 <main>
 <dl>
 <dt>What changes</dt>
-<dd>Sending e-mail with a mailbox name and password (SMTP AUTH with basic authentication) is switched off by default. Microsoft says the change &quot;will begin rolling out toward the end of January 2027&quot;, in &quot;a slow, gradual rollout&quot;, so your organisation&#x27;s day may be later.</dd>
+<dd>From late January 2027 Microsoft 365 blocks e-mail that scanners, old apps and scripts send with a mailbox name and password (SMTP AUTH basic authentication), even where SMTP AUTH is switched on. Microsoft&#x27;s reminder of 16 December 2026 says &quot;No settings available in the service grant this exemption and customers need to use the diagnostic above&quot;, and that settings such as &quot;SmtpClientAuthenticationDisabled = $false do not apply to this change&quot;. The change comes in steps: Microsoft&#x27;s message to administrators of 23 December 2026 (MC1603745; we read a public copy, https://mc.merill.net/message/MC1603745) says &quot;We will begin rolling out on late January 2027 and expect to complete by mid-March 2027.&quot; So your organisation&#x27;s day may be later. Microsoft&#x27;s older post of 27 January 2026 still says &quot;Administrators will still be able to enable it if needed&quot;; a note added to it on 22 December 2026 points to the newer post. Microsoft says that customers whose mail is blocked &quot;will not be able to raise an urgent escalation&quot;.</dd>
 <dt>Who must act</dt>
-<dd>Organisations on Microsoft 365 with a scanner, printer, older application or script that sends mail with a mailbox name and password. This includes mailboxes for which an administrator has switched SMTP AUTH on: Microsoft says that no setting grants an exemption. Move them to another sending method before late January. If you cannot move in time, an administrator can request an exemption for up to 50 mailboxes with the diagnostic that Microsoft&#x27;s page links. The exemption ends on 31 March 2027.</dd>
+<dd>Organisations on Microsoft 365 with a scanner, printer, older application or script that sends mail with a mailbox name and password. This includes mailboxes for which an administrator has switched SMTP AUTH on: Microsoft says that no setting grants an exemption. Move them to another sending method before late January: ask the maker or supplier of each scanner or app whether it can sign in to Microsoft 365 with OAuth (our advice). Keep SMTP AUTH switched on for mailboxes that still send this way, also after a move to OAuth (our reading): Microsoft&#x27;s page about it says &quot;SMTP AUTH supports modern authentication (Modern Auth) through OAuth in addition to basic authentication&quot; (https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). If you cannot move in time, an administrator (with the Global Admin or Exchange Admin role) can request an exemption for up to 50 mailboxes with the diagnostic that Microsoft&#x27;s page links. The exemption ends on 31 March 2027.</dd>
 <dt>Who can ignore it</dt>
 <dd>Organisations where no device, application or script sends mail through Microsoft 365 with a mailbox name and password. An empty SMTP AUTH report in the Exchange admin center is not proof: it shows the last 7 days unless you change the range, and 90 days at most, so a device that rarely sends can be missing.</dd>
 <dt>The vendor's page</dt>
 <dd><a href="https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078">https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078</a></dd>
 </dl>
-<p class="soft">Last checked 23 December 2026, 18:22 UTC</p>
+<p class="soft">Last checked 30 December 2026, 19:26 UTC</p>
 <p>“Who can ignore it” is about this one change and nothing else. If you are not sure, read the vendor&#x27;s page: it decides, not this list.</p>
 <p><strong>Follow the list in your calendar.</strong> Subscribe to this address (do not import the file, or a moved date will not reach you):<br>
 <code>https://cdn.jsdelivr.net/gh/Smith-synapsis-ai/lab-p018-do-i-need-to-act@main/site/changes.ics</code><br>
