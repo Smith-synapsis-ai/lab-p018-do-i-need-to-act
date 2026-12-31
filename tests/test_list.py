@@ -139,7 +139,11 @@ def test_entry_makes_sense(entry):
     if entry["status"] == "happened":
         assert build.first_day(entry["date"]) <= read.date()
     if entry["status"] in ("upcoming", "moved"):
-        assert build.last_day(entry["date"]) >= read.date()
+        # "happened" needs a vendor page that shows it, so an entry can be read again after its date
+        # and stay upcoming (that read also hides the passed note); a month later it must be decided.
+        if entry["date_kind"] != "not before":
+            assert read.date() <= build.last_day(entry["date"]) + dt.timedelta(days=31), \
+                "still upcoming a month after its date: mark it happened, moved or withdrawn"
         assert (entry["status"] == "moved") == bool(entry["history"])
 
 

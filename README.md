@@ -66,6 +66,8 @@ Each entry in `data/changes.json` has:
 
 A date can pass before Smith has opened the vendor's page again. So each entry that is still ahead (not one that only says "not before") carries a hidden note on the list and on its page: from noon UTC on the day after its date (after the last day, for a month), when that day is over in every time zone, a short script shows it on the reader's own clock. The note says that the text was written before the date and that the vendor's page decides. It goes away when the entry is marked `happened` or `withdrawn`, or when `last_read` is after that moment. The build itself never reads the clock.
 
+An entry is marked `happened` only once a vendor page (or a store listing) shows that the change took place. Until then it stays `upcoming` (or `moved`), also after its date, and its text is written for a reader who arrives after the date. The tests allow such an entry to be read again for 31 days after its date; by then it must be marked `happened`, `moved` or `withdrawn`.
+
 When a date moves: put the old date in `history`, change `date`, `status` and `last_read`, then build. The event keeps its id and gets a higher sequence number, so that calendar programs replace the old date. `tools/build.py` stops if the old date is not in `history`, if a text changed and `last_read` did not, or if an entry disappeared.
 
 ```
