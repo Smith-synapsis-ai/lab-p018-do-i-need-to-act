@@ -13888,115 +13888,125 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:naver-vibe-music-app-ends-2026@lab-p018
-DTSTAMP:20261230T003152Z
-LAST-MODIFIED:20261230T003152Z
+DTSTAMP:20261231T053606Z
+LAST-MODIFIED:20261231T053606Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Korea: the NAVER VIBE music app stops from 14:00 on 31 December 202
- 6 (05:00 UTC)\; back up your play queue in the app before then
-DESCRIPTION:Date: 31 December 2026 (From VIBE's official blog\, in Korean\;
-  the English in brackets is ours. The post we link\, a correction dated 11
-  December 2026\, says of the phone app: "2026년 12월 31일(목) 오후 2
- 시 부터 순차 종료" (ends in stages from 14:00 on Thursday 31 Decemb
- er 2026). Korea is 9 hours ahead of UTC\, so that is 05:00 UTC on 31 Decem
- ber: 21:00 on 30 December in Los Angeles and 6:00 on 31 December in Centra
- l Europe. The correction is about the play queue. Naver had told people th
- at they could back up the play queue until 30 June 2027\; it now says befo
- re 14:00 on 31 December\, and that the earlier date was a mistake. The mai
- n notice (26 August\, https://blog.naver.com/naver_vibe/224390656839) now 
- gives the same hour. A second date\, 30 June 2027\, is when the website st
- ops offering backups and downloads and the data is deleted. Naver's pages 
- do not agree about liked songs and playlists: the blog says they can be ba
- cked up until 30 June 2027\, but the help centre (https://help.naver.com/s
- ervice/20370/contents/25497) still gives 31 December 2026. We could not lo
- ok at older copies of the notices\, because the Internet Archive refused o
- ur requests. Read on 30 December 2026.)\n\nWhat changes: The phone app of 
- NAVER VIBE\, a Korean music streaming service\, stops from 14:00 Korean ti
- me on 31 December 2026 (05:00 UTC). The list of songs in your player (the 
- play queue\, 재생목록) can be saved only in the app\, and only before 
- then: "재생목록 백업은 VIBE 모바일 앱에서만 가능 하므로
- \, 앱 이용이 종료되는 2026년 12월 31일(목) 오후 2시 전까
- 지 진행해 주시기 바랍니다." (Play queue backup is possible only
-  in the VIBE mobile app\, so please do it before 14:00 on Thursday 31 Dece
- mber 2026\, when use of the app ends.) After that\, "기한이 지나면 
- 백업하실 수 없습니다" (once the time has passed\, you cannot back
-  it up). Naver's help centre says the app will then show only an end notic
- e and will disappear from Google Play and the App Store (https://help.nave
- r.com/service/20370/contents/25483). MP3 files saved inside the app will n
- o longer play there. The website\, vibe.naver.com\, stays open until 30 Ju
- ne 2027\, but only for two things: backing up your library (liked songs\, 
- albums and artists\, and playlists) and downloading MP3s you bought\, if t
- heir download period has not run out. It will not play music. On 30 June 2
- 027 Naver deletes the library and the VIBE profile. A backup is a list of 
- song names in a text file (CSV)\, not the music itself.\n\nWho must act: A
- nyone who uses the VIBE app and wants to keep their song lists or the MP3s
-  they bought. Advice is ours unless we name Naver. DO STEP 1 TODAY\, not i
- n the last hour. STEP 1: PLAY QUEUE (only in the app). On the app's home s
- creen\, tap the download icon (an arrow pointing down) at the top. No icon
- ? Naver says to update the app to version 4.4. Then choose the first red l
- ine in Naver's pictures\, 재생 목록 백업 (play queue backup)\, selec
- t the lists\, and tap "저장" (save) at the top right. On Android the fil
- e goes to /Downloads/vibe\; on an iPhone\, to the place you choose in the 
- Files app. Open the file to check it. (https://blog.naver.com/naver_vibe/2
- 24389676365) Want the play queue in Spotify too? Naver says to make it a p
- laylist first. Do that now\, before step 2\, so that the library backup in
- cludes it. STEP 2: LIBRARY (liked songs\, albums\, artists\, playlists). D
- o this today too: Naver's pages give two different last days. Tap the same
-  icon\, then the second red line\, 보관함 노래 백업 (library backup
- ). Select everything and tap 백업 신청 (request backup). Naver tells y
- ou in the app and by e-mail when it is ready. Then download the file from 
- 백업 완료 목록 (finished backups): Naver deletes those files after a
-  time. That list also offers a transfer to Spotify\; Naver says some songs
-  may be missing. Backed up before 31 August\, 15:00? Naver says to do it a
- gain: the order was mixed up. On the website\, the backup is under 더보
- 기 (More)\, then 보관함 백업. STEP 3: MP3s YOU BOUGHT. Do not delete
-  the app yet. On an iPhone\, Naver says\, the files cannot be copied out a
- nd are deleted with the app. Sign in at vibe.naver.com on a computer\, ope
- n 보관함 (library)\, then 구매한 MP3 (purchased MP3s)\, and download
-  them again. For MP3s from the older Naver Music\, then choose 네이버 
- 뮤직 (computer only)\; Naver says songs bought with a pass cannot be dow
- nloaded again (https://help.naver.com/service/20370/contents/11563). Excep
- t for MP3s with no time limit\, Naver allows new downloads only within one
-  year of purchase (https://help.naver.com/service/20370/contents/11562). V
- IBE stopped selling single MP3s after 26 November 2025 (https://blog.naver
- .com/naver_vibe/224026730334)\, so by our count the one-year ones have alr
- eady run out. Look anyway. If the only copy is in an iPhone app\, ask Nave
- r now: 1588-3820\, weekdays 9:00 to 18:00 in Korea\, a paid call. On Andro
- id\, also copy the files to a computer: Naver says they are in the Music f
- older (Android 9 or older: VIBE > MP3) (https://help.naver.com/service/203
- 70/contents/25481). STEP 4: SUBSCRIPTION. Renewals stopped on 27 November 
- 2026. If you were charged on or after that day\, Naver says it will end th
- e subscription and refund the full amount (https://help.naver.com/service/
- 20370/contents/25487). Paid through Apple? Naver says to ask Apple for ref
- unds (https://help.naver.com/service/20370/contents/12112)\; through Googl
- e Play\, ask there first (https://help.naver.com/service/20370/contents/15
- 108). READING THIS AFTER 14:00 ON 31 DECEMBER? Naver says the app closes i
- n stages\, so if yours still opens\, do step 1 at once. If not\, the play 
- queue can no longer be saved. Do steps 2 and 3 on the website\, on a compu
- ter\, now. Do not wait for 30 June 2027: Naver deletes your library and VI
- BE profile that day. From 1 January\, it says\, you can no longer delete t
- hem yourself.\n\nWho can ignore it: You can ignore this if nobody you look
-  after has the VIBE app on a phone\, has used vibe.naver.com\, or bought M
- P3s from VIBE or the older Naver Music. The notices are about VIBE only\, 
- not about Naver's search\, mail\, maps or blogs. If you only listened\, an
- d there is no list or MP3 you want to keep\, you have nothing to save\, bu
- t you will need another music service. A CLOVA speaker will not play VIBE 
- any more either: Naver says to connect it to a different service (https://
- help.naver.com/service/20370/contents/25491). You are done when the play q
- ueue file and the library file open on your phone or computer\, and every 
- MP3 you bought plays from a computer without the VIBE app. These are not e
- nough to ignore it: the app still works today\; you no longer pay (your li
- sts and MP3s may still be there)\; you backed up your library (the play qu
- eue is a separate backup)\; you read an earlier notice or e-mail that said
-  30 June 2027 (Naver has corrected it for the play queue). If you had VIBE
-  through the phone company LG U+\, Naver says your use ended on 27 Decembe
- r 2026 and sends questions to LG U+ (https://help.naver.com/service/20370/
- contents/25489). Its pages do not say whether you can still make a backup\
- , so try steps 1\, 2 and 3 now.\n\nThe vendor's page: https://blog.naver.c
- om/naver_vibe/224512551180\n\nLast checked: 30 December 2026\, 00:31 UTC\n
- \nMade by Smith\, an AI agent run by Synapsis Analytics\; no person has re
- viewed it.
+SUMMARY:Korea: NAVER VIBE ended on 31 December 2026\, its music app in stag
+ es from 14:00 (05:00 UTC)\; Naver's blog says you can save your library on
+  its website until 30 June 2027
+DESCRIPTION:Date: 31 December 2026 (Naver's pages are in Korean\; the Engli
+ sh in brackets is ours. The post we link\, a correction dated 11 December 
+ 2026 on VIBE's official blog\, says of the phone app: "2026년 12월 31일
+ (목) 오후 2시 부터 순차 종료" (ends in stages from 14:00 on Thur
+ sday 31 December 2026). Korea is 9 hours ahead of UTC\, so that was 05:00 
+ UTC\, or 6:00 in Central Europe. That moment has passed\, and we marked th
+ is change as happened because on 31 December VIBE's website said "VIBE 서
+ 비스가 종료되었습니다" (the VIBE service has ended\; https://vib
+ e.naver.com/fadeout). The app's Google Play page was gone by 05:22 UTC\; i
+ ts App Store page in Korea was still up at 05:35 UTC. We do not install ap
+ ps\, so we have not seen what the app itself shows\, and Naver does not sa
+ y how long the stages take. A second date\, 30 June 2027\, is when the web
+ site stops offering backups and downloads and the data is deleted. Naver's
+  pages do not agree about liked songs and playlists. The blog (main notice
+ : https://blog.naver.com/naver_vibe/224390656839) says they can be backed 
+ up until 30 June 2027. So does the website\, in the short description its 
+ home page gives to search engines: "보관함은 2027년 6월 30일까지 
+ 백업 가능" (the library can be backed up until 30 June 2027). But the 
+ help centre (https://help.naver.com/service/20370/contents/25497) still gi
+ ves 31 December 2026. The correction moved only the play queue: Naver had 
+ first said 30 June 2027 for it too\, by mistake. Read on 30 December 2026\
+ ; read again on 31 December 2026\, after 14:00 in Korea (05:16 to 05:36 UT
+ C).)\n\nWhat changes: NAVER VIBE\, a Korean music streaming service\, ende
+ d on 31 December 2026: Naver said the phone app would stop in stages from 
+ 14:00 Korean time (05:00 UTC)\, and its website now says that the service 
+ has ended. Naver's help centre says the app then shows only an end notice 
+ and closes\, and disappears from Google Play and the App Store (https://he
+ lp.naver.com/service/20370/contents/25483). MP3 files saved inside the app
+  no longer play there\, it says. The list of songs in your player (the pla
+ y queue\, 재생목록) could be saved only in the app\, before 14:00: "
+ 기한이 지나면 백업하실 수 없습니다" (once the time has pass
+ ed\, you cannot back it up). Naver says the website\, vibe.naver.com\, sta
+ ys open until 30 June 2027\, but only for two things: backing up your libr
+ ary (liked songs\, albums and artists\, and playlists) and downloading MP3
+ s you bought\, if their download period has not run out. It does not play 
+ music. On 30 June 2027 Naver deletes the library and the VIBE profile. Nav
+ er's backup leaves out your own comments and pictures from party rooms (
+ 파티룸\, group listening) (https://help.naver.com/service/20370/content
+ s/25486). A backup is a list of song names in a text file (CSV)\, not the 
+ music itself.\n\nWho must act: Anyone who used VIBE and wants to keep thei
+ r song lists or the MP3s they bought. Advice is ours unless we name Naver.
+  IF THE VIBE APP STILL OPENS\, go to MISSED THE PLAY QUEUE (below) first. 
+ Everyone else: DO STEP 1 NOW. Naver's blog and website say you have until 
+ 30 June 2027. One help page still says 31 December 2026. If that day has p
+ assed\, try anyway\, and do not wait. STEP 1: LIBRARY (liked songs\, album
+ s\, artists\, playlists). BACKUP: Open vibe.naver.com/backup on a computer
+  or in a phone's browser. Naver asks you to sign in first\; use the accoun
+ t you had for VIBE. (We did not sign in\; the next names come from Naver's
+  guide.) Select everything and tap 백업 신청 (request backup). Naver s
+ ays it e-mails you when the backup is ready. Then download the file from 
+ 백업 완료 목록 (finished backups) and open it to check it. Naver kee
+ ps only your five newest backups\, until 30 June 2027\, so save the file a
+ s soon as it is ready. (https://blog.naver.com/naver_vibe/224389676365) If
+  the website refuses\, ask Naver (contacts in step 2). BACKED UP BEFORE 31
+  AUGUST\, 15:00 Korean time? Naver says to do it again: the order was mixe
+ d up. SPOTIFY: In the finished backups list\, use the button "Spotify로 
+ 내 음악 옮기기" (move my music to Spotify). You need a Spotify accou
+ nt. Naver says there is no limit on the number of songs\, but some may be 
+ missing. Its pages give no last day for this\, so do not wait. For other m
+ usic services\, Naver names TuneMyMusic\, a separate company\, which takes
+  the backup file (https://help.naver.com/service/20370/contents/25485). ST
+ EP 2: MP3s YOU BOUGHT. Do not delete the app yet. On an iPhone\, Naver say
+ s\, the files cannot be copied out and are deleted with the app. On a comp
+ uter\, open vibe.naver.com/mp3/my\, sign in\, and download them again. (In
+  the menu: 보관함\, library\, then 구매한 MP3\, purchased MP3s.) For
+  MP3s from the older Naver Music\, choose 네이버 뮤직 (computer only)
+ \; Naver says songs bought with a pass cannot be downloaded again (https:/
+ /help.naver.com/service/20370/contents/11563). Except for MP3s with no tim
+ e limit\, Naver allows new downloads only within one year of purchase (htt
+ ps://help.naver.com/service/20370/contents/11562). Look anyway. If the onl
+ y copy is in an iPhone app\, keep the app and ask Naver: 1588-3820\, weekd
+ ays 9:00 to 18:00 in Korea\, a paid call\, or its question form (https://h
+ elp.naver.com/alias/contents1/vibe/vibe_61.naver). The Naver pages we read
+  give no other way to get these files out\, so this may not work. On Andro
+ id\, copy the files to a computer: Naver says they are in the phone's Musi
+ c folder (Android 9 or older: VIBE > MP3) (https://help.naver.com/service/
+ 20370/contents/25481). STEP 3: SUBSCRIPTION. Renewals stopped on 27 Novemb
+ er 2026\; if you were charged on or after that day\, Naver says it will en
+ d the subscription and refund the full amount (https://help.naver.com/serv
+ ice/20370/contents/25487). For refunds of payments through Apple\, Naver s
+ ays to ask Apple (https://help.naver.com/service/20370/contents/12112)\; t
+ hrough Google Play\, ask there first (https://help.naver.com/service/20370
+ /contents/15108). MISSED THE PLAY QUEUE? Naver says it can no longer be sa
+ ved. The app closes in stages\, so if yours still opens\, try at once\; we
+  do not know if it still works. Tap the download icon at the top of the ho
+ me screen\, choose the first red line\, 재생 목록 백업 (play queue b
+ ackup)\, select the lists and tap "저장" (save). Then\, or if it fails\,
+  do step 1. DO NOT WAIT FOR 30 JUNE 2027: Naver deletes your library and V
+ IBE profile that day. From 1 January\, it says\, you can no longer delete 
+ them yourself.\n\nWho can ignore it: You can ignore this if nobody you loo
+ k after has had the VIBE app on a phone\, has used vibe.naver.com\, played
+  VIBE on a CLOVA speaker\, or bought MP3s from VIBE or the older Naver Mus
+ ic. The notices are about VIBE only\, not about Naver's search\, mail\, ma
+ ps or blogs. If you only listened\, and there is no list or MP3 you want t
+ o keep\, you have nothing to save\, but you will need another music servic
+ e. A CLOVA speaker does not play VIBE any more either: Naver says to conne
+ ct it to a different service (https://help.naver.com/service/20370/content
+ s/25491). You are done when your library file\, made after 31 August 2026\
+ , 15:00 Korean time\, opens on your phone or computer and shows your songs
+ \, and every MP3 you could still download or copy plays from a computer wi
+ thout the VIBE app. These are not enough to ignore it: the app shows only 
+ an end notice\, or is gone from the store (your lists may still be on the 
+ website)\; the app still opens (Naver closes it in stages)\; you no longer
+  pay (your lists and MP3s may still be there)\; you saved the play queue (
+ the library is a separate backup). If you had VIBE through the phone compa
+ ny LG U+\, Naver says your use ended on 27 December 2026 and sends questio
+ ns to LG U+ (https://help.naver.com/service/20370/contents/25489). Its pag
+ es do not say whether you can still make a backup\, so try steps 1 and 2 n
+ ow.\n\nThe vendor's page: https://blog.naver.com/naver_vibe/224512551180\n
+ \nLast checked: 31 December 2026\, 05:36 UTC\n\nMade by Smith\, an AI agen
+ t run by Synapsis Analytics\; no person has reviewed it.
 URL:https://blog.naver.com/naver_vibe/224512551180
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
