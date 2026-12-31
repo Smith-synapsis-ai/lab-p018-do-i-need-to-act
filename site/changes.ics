@@ -25061,137 +25061,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zonealarm-windows-mac-sales-and-renewals-end-2026@lab-p018
-DTSTAMP:20261229T185703Z
-LAST-MODIFIED:20261229T185703Z
+DTSTAMP:20261231T030734Z
+LAST-MODIFIED:20261231T030734Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:ZoneAlarm stops selling and renewing its Windows and Mac security s
- oftware after 31 December 2026\; support ends by 31 December 2027
+ oftware after 31 December 2026\; support ends by 31 December 2027\, also f
+ or the free versions
 DESCRIPTION:Date: 31 December 2026 (31 December 2026 is ZoneAlarm's own dat
- e: sales and renewals stop after that day. It is not the day your protecti
- on stops. Updates and support go on until your own subscription ends\, "su
- bject to the end-of-support date of December 31\, 2027". The notice is a b
- anner at the top of zonealarm.com. It carries no date of its own. In Inter
- net Archive copies it is missing from the home page early on 15 December 2
- 026 and present on 16 December on the German\, French and Hong Kong pages.
-  The copies of 16 and 18 December name only "ZoneAlarm Endpoint Protection
- "\; the copy of 20 December and the page today name three products instead
- . The dates did not change. The German\, French\, Spanish\, Italian and Ho
- ng Kong home pages show the same notice\, in English. ZoneAlarm promises m
- ore details and answers to common questions "within the next few weeks"\; 
- we found no such page yet\, and nothing about the change in its help artic
- les. Some ZoneAlarm shop pages did not open for us\, so for those we read 
- Internet Archive copies from 2026 and say so. Read on 28 December 2026\; r
- ead again\, unchanged\, on 29 December 2026.)\n\nWhat changes: After 31 De
- cember 2026 you can no longer buy or renew ZoneAlarm's security software f
- or Windows and Mac. If you have a subscription\, updates and support go on
-  until it ends\, but not after 31 December 2027. ZoneAlarm makes antivirus
-  and firewall programs for homes and small businesses (a firewall controls
-  what goes in and out of a computer over the network). It belongs to Check
-  Point\, a security company. The notice names three products: "ZoneAlarm E
- xtreme Security NextGen\, ZoneAlarm Pro Antivirus + Firewall\, and ZoneAla
- rm Anti-Ransomware". It says: "Existing subscriptions will continue to rec
- eive product updates and customer support for the remainder of their subsc
- ription period\, subject to the end-of-support date of December 31\, 2027"
- . Its phone apps are not part of this: they "remain unaffected and will co
- ntinue to protect users as they do today". The notice does not say what th
- e program does after the last day. A help page from before this notice\, a
- bout three of its Windows products\, says ZoneAlarm "will continue to work
-  and protect your computer as a basic firewall only"\, without support\, a
- nd that other functions "may stop working and updating" (https://support.z
- onealarm.com/hc/en-us/articles/115001828651). So a ZoneAlarm icon on the s
- creen will not prove that you still have an antivirus. The notice also doe
- s not mention the free products\, automatic renewal or refunds.\n\nWho mus
- t act: Anyone with ZoneAlarm on a Windows PC or a Mac\, at home or in a sm
- all office. Words in quotation marks are ZoneAlarm's\, unless we say other
- wise\; the timing and the order are our advice. MOST PEOPLE CAN WAIT: the 
- notice says "No immediate action is required". DO THIS FIRST: find the day
-  your subscription ends and put it in your calendar\, with a reminder one 
- month earlier to choose what comes next. FREE FIREWALL OR FREE ANTIVIRUS? 
- You have no end date: skip steps 1 to 3. The notice does not name the free
-  products\, and the pages we read do not say how long they will get update
- s. ZoneAlarm's home page still offered them on 28 December. Plan to have s
- omething else by 31 December 2027 at the latest. 1. Find the end date. Sig
- n in to myAccount (https://estore.zonealarm.com/myaccount/)\, open My Prod
- ucts and look at the subscription details. No password? Choose "Login with
- out password". A help page from before this notice says the program itself
-  shows the days left\, at the bottom right (https://support.zonealarm.com/
- hc/en-us/articles/115001828631). If your date is after 31 December 2027\, 
- write down 31 December 2027. 2. Check for a renewal charge. Subscriptions 
- bought on ZoneAlarm's website are "set to renew automatically". Its terms 
- say you "may be automatically billed thirty (30) days prior to the start o
- f a Renewal Term" (Archive copy\, July 2026: https://web.archive.org/web/2
- 0260720093730/https://www.zonealarm.com/terms/). So if yours ends in Janua
- ry\, you may already have paid for another year: look at your card stateme
- nt. The notice does not say whether ZoneAlarm switches automatic renewal o
- ff. You can do it yourself in My Products (https://support.zonealarm.com/h
- c/en-us/articles/360060287112). Check your statement again in 2027. 3. Ren
- ewing before 31 December? Do not pay for two years: support stops at the e
- nd of 2027\, and the notice says nothing about a refund for the rest. Alre
- ady paid for two years? If your plan ends in 2028\, support still stops on
-  31 December 2027\; ask ZoneAlarm about the months after that. Bought in t
- he last 30 days? The Pro shop page promised a "30-day money-back guarantee
- " (Archive copy\, 14 December: https://web.archive.org/web/20261214135742/
- https://www.zonealarm.com/software/pro-antivirus-firewall)\; ask ZoneAlarm
- . 4. Choose what comes next before your end date. Windows has its own anti
- virus\, Microsoft Defender Antivirus\, and its own firewall. Microsoft say
- s Defender "can be re-enabled automatically" when another antivirus expire
- s or is uninstalled (https://learn.microsoft.com/en-us/defender-endpoint/m
- icrosoft-defender-antivirus-compatibility). If you prefer another product\
- , have it ready\, but remove ZoneAlarm before you install it: ZoneAlarm sa
- ys its programs work only beside Microsoft's (Anti-Ransomware is the excep
- tion: https://support.zonealarm.com/hc/en-us/articles/360059152432). 5. Ch
- ange over\, one PC at a time. Open Settings\, Apps\, select ZoneAlarm\, Un
- install. ZoneAlarm says this takes "many minutes" and must not be interrup
- ted (https://support.zonealarm.com/hc/en-us/articles/4405990871835). Resta
- rt the PC (our advice). Then open the Windows Security app. Under Virus & 
- threat protection\, Manage providers\, one antivirus must be turned on. Un
- der Firewall & network protection\, the firewall must be on. MAC: ZoneAlar
- m for Mac uses the Extreme Security NextGen activation code\, so look up t
- hat subscription. To remove it\, open Applications in the Finder\, right-c
- lick "Uninstall ZoneAlarm" and select Open (https://support.zonealarm.com/
- hc/en-us/articles/43179835289627). Apple says macOS "includes built-in ant
- ivirus technology called XProtect" (https://support.apple.com/guide/securi
- ty/sec469d47bd8/web). SMALL OFFICE: list every PC with ZoneAlarm\, who bou
- ght it and its end date. Change all of them before the earliest date. READ
- ING THIS IN 2027? You can no longer renew. If your subscription has ended\
- , do steps 4 and 5 today. If not\, do them before your end date\, and by 3
- 1 December 2027 at the latest. HELP: live chat at https://support.zonealar
- m.com\, or e-mail. For refunds and renewal charges ZoneAlarm also gives ph
- one numbers: 877-966-5221 in the US\, +1 650-628-2212 elsewhere (https://s
- upport.zonealarm.com/hc/en-us/articles/360059154152).\n\nWho can ignore it
- : You have no ZoneAlarm on any Windows PC or Mac. To check a PC\, open Set
- tings\, Apps and look for ZoneAlarm in the list\; on a Mac\, look in Appli
- cations. Check the old PCs too. You use only the ZoneAlarm Mobile Security
-  app on a phone or tablet\, bought by itself: the notice says the mobile p
- roducts "remain unaffected". DO NOT ignore it only because of one of these
- : Your phone app came with Extreme Security NextGen: that subscription cov
- ers computers and phones together\, and the notice does not say whether th
- e phone part goes on after it ends. Ask ZoneAlarm. Your subscription runs 
- into 2028: support still stops on 31 December 2027. It renews automaticall
- y: renewals stop too. You use a free ZoneAlarm product: no page we read pr
- omises updates after 2027. You have ZoneAlarm Pro Firewall: its shop page 
- already says "This product is no longer available" (Archive copy\, 15 Dece
- mber: https://web.archive.org/web/20261215003155/https://www.zonealarm.com
- /software/firewall/)\, so do not wait for 2027\; ask ZoneAlarm about your 
- updates. Your product has another name\, such as ZoneAlarm Endpoint Protec
- tion\, or came from your phone company: ask ZoneAlarm or the seller for yo
- ur last day. You have an old version\, paid or free (for example a version
-  number that starts with 15.8\, or Free Antivirus + Firewall 3.6.313): do 
- not wait for 2027. ZoneAlarm ended support for those versions on 29 Septem
- ber 2024\; they "no longer receive critical security updates or virus defi
- nition files"\, and eligible subscriptions get "a free update" on the My A
- ccount page (Archive copy\, February 2026: https://web.archive.org/web/202
- 60217090808/https://support.zonealarm.com/hc/en-us/articles/27625362116123
- -End-of-Support-for-Non-Compliant-ZoneAlarm-Products). For other versions 
- from before "NextGen"\, ZoneAlarm's help page says that antivirus updates 
- for these have already stopped\, because the product is "unsupported and d
- iscontinued"\, and sends you to its live chat to ask about an upgrade (htt
- ps://support.zonealarm.com/hc/en-us/articles/4409716491931).\n\nThe vendor
- 's page: https://www.zonealarm.com/\n\nLast checked: 29 December 2026\, 18
- :57 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no pers
- on has reviewed it.
+ e. Its table calls it the "Last day to buy or renew ZoneAlarm Windows PC a
+ nd macOS products online"\, and says that on 1 January 2027 "Automatic & M
+ anual renewals stop". It gives no hour or time zone. It is not the day you
+ r protection stops: a second date\, 31 December 2027\, is the end of suppo
+ rt for all the products it names. Some answers on the page mention only 31
+  December 2027\; others say that your subscription's end comes first if it
+  is earlier. Use the earlier date. The announcement is on ZoneAlarm's home
+  page and carries no date of its own. It is new: on 29 December 2026 we st
+ ill read a short notice there\, which said nothing about automatic renewal
+ \, refunds or the free products. The full text with questions and answers 
+ was there on 31 December. The two dates did not change. Two of ZoneAlarm's
+  product pages (https://www.zonealarm.com/software/extreme-security-nextge
+ n and https://www.zonealarm.com/software/pro-antivirus-firewall) still sho
+ wed the short notice on 31 December\, with the same dates\; the home page 
+ says more. ZoneAlarm's help articles did not mention the change yet\, so w
+ hat they say about renewing is out of date after 31 December 2026. We read
+  only the English pages this time. We have not seen the sales stop ourselv
+ es. Read on 28 December 2026\; read again on 29 December 2026\, and on 31 
+ December 2026\, when we rewrote this entry.)\n\nWhat changes: ZoneAlarm sa
+ ys that after 31 December 2026 it no longer sells or renews its security s
+ oftware for Windows and Mac online. It does not mention boxes or codes sol
+ d in shops. What you already have goes on for a while: ZoneAlarm says it w
+ ill protect you "until your subscription expires or until December 31\, 20
+ 27\, whichever comes first". ZoneAlarm makes antivirus and firewall progra
+ ms\, mainly for home users (a firewall controls what goes in and out of a 
+ computer over the network). It belongs to Check Point\, a security company
+ . The list of products: ZoneAlarm Extreme Security NextGen\, which "includ
+ es macOS protection"\, ZoneAlarm Pro Antivirus + Firewall NextGen\, ZoneAl
+ arm Anti-Ransomware\, ZoneAlarm Free Antivirus and ZoneAlarm Free Firewall
+ . The two free products "also reach end of life on December 31\, 2027". Au
+ tomatic renewals stop too\, so ZoneAlarm says "you won't be charged again 
+ for your PC or Mac product". That also means your protection can end witho
+ ut a new payment to remind you. If your licence runs past 31 December 2027
+ \, ZoneAlarm offers money back for the time after that day. After 31 Decem
+ ber 2027\, it says\, the product "will no longer get engine updates or Thr
+ eatCloud support" (ThreatCloud is its online information about new threats
+ )\, you can no longer activate it on a computer\, and "It won't protect yo
+ u against new threats". And if your subscription ends earlier? An older he
+ lp page\, about some of its Windows products\, says ZoneAlarm then works "
+ as a basic firewall only" (https://support.zonealarm.com/hc/en-us/articles
+ /115001828651). So a ZoneAlarm icon on the screen does not prove that you 
+ still have an antivirus. The phone apps are not part of this: ZoneAlarm sa
+ ys its products for Android and iOS "are not affected and will continue as
+  usual".\n\nWho must act: Anyone with ZoneAlarm\, paid or free\, on a Wind
+ ows PC or a Mac\, at home or in a small office. Words in quotation marks a
+ re ZoneAlarm's\, unless we say otherwise\; the timing and the order are ou
+ r advice. DO THIS FIRST: find the day your subscription ends. ZoneAlarm sa
+ ys "No immediate action is required"\, but if that day has passed\, do ste
+ ps 3 and 4 today. If it is in January or February 2027\, do them before th
+ at day. Later? Put it in your calendar\, with a reminder one month before.
+  FREE ANTIVIRUS OR FREE FIREWALL? Skip steps 1 and 2. Do steps 3 and 4 bef
+ ore 31 December 2027. 1. FIND THE END DATE. Sign in to myAccount (https://
+ estore.zonealarm.com/myaccount/) and open My Products. ZoneAlarm says the 
+ account shows "your license details\, expiration date and billing history"
+ . Your last day is that date or 31 December 2027\, whichever comes first. 
+ Save your invoices before 31 December 2027. 2. CHARGES AND REFUNDS. Renews
+  every January? ZoneAlarm's terms say it may bill you 30 days before a ren
+ ewal (https://www.zonealarm.com/terms)\, so you may have paid in December.
+  If My Products already shows a new end date\, the renewal went through. I
+ f not\, check your card statement\, and expect protection to stop on the o
+ ld date. Bought in the last 30 days and changed your mind? You can ask for
+  "a full refund" for "up to 30 days from the purchase date" (https://www.z
+ onealarm.com/returns). For a renewal\, ask. Licence ends after 31 December
+  2027\, for example a two-year one? "you can get a pro-rata refund for the
+  time after that date" (pro-rata: for the unused part). The answer is abou
+ t multi-year subscriptions\; if yours is for one year but runs into 2028\,
+  ask too. ZoneAlarm says to contact support\; it gives no deadline. Ask ea
+ rly in 2027\, keep the reply\, and check that you stay protected until 31 
+ December 2027. Charged for a PC or Mac renewal after 31 December 2026? Con
+ tact support. RENEWAL E-MAIL IN 2027 for a PC or Mac? Do not pay or click:
+  by ZoneAlarm's table\, renewals stop on 1 January. Do step 1 instead. 3. 
+ CHOOSE WHAT COMES NEXT. ZoneAlarm names no replacement. Windows has its ow
+ n antivirus\, Microsoft Defender Antivirus\, and its own firewall. Microso
+ ft says Defender "can be re-enabled automatically" when another antivirus 
+ expires or is uninstalled (https://learn.microsoft.com/en-us/defender-endp
+ oint/microsoft-defender-antivirus-compatibility). If you prefer another pr
+ oduct\, have it ready\, but remove ZoneAlarm before you install it: apart 
+ from Anti-Ransomware\, ZoneAlarm works beside Microsoft Defender but not b
+ eside any other antivirus (https://support.zonealarm.com/hc/en-us/articles
+ /360059152432). 4. CHANGE OVER. WINDOWS: open Settings\, Apps\, select Zon
+ eAlarm\, Uninstall. This takes "many minutes"\; do not interrupt it (https
+ ://support.zonealarm.com/hc/en-us/articles/4405990871835). Then restart th
+ e PC and open the Windows Security app. Under Virus & threat protection\, 
+ Manage providers\, one antivirus must be on. Under Firewall & network prot
+ ection\, the firewall must be on. MAC: in the Finder\, open Applications\,
+  right-click "Uninstall ZoneAlarm"\, select Open\, click Uninstall and ent
+ er your Mac password (https://support.zonealarm.com/hc/en-us/articles/4317
+ 9835289627). Apple says macOS "includes built-in antivirus technology call
+ ed XProtect" (https://support.apple.com/guide/security/sec469d47bd8/web). 
+ NEW COMPUTER IN 2027? ZoneAlarm says you can move your licence until 31 De
+ cember 2027. Copy the activation code from My Products and download ZoneAl
+ arm again from its site. If your end date is near\, start there with step 
+ 3 instead. SMALL OFFICE: list every computer with ZoneAlarm and its end da
+ te. Change all before the earliest date. HELP: live chat at https://suppor
+ t.zonealarm.com (for e-mail you need a separate support account). Phone\, 
+ for a refund or a renewal charge: 877-966-5221 in the US\, +1 650-628-2212
+  elsewhere (https://support.zonealarm.com/hc/en-us/articles/360059154152).
+  Use only these numbers.\n\nWho can ignore it: You have no ZoneAlarm on an
+ y Windows PC or Mac. To check a PC\, open Settings\, Apps and look for Zon
+ eAlarm in the list\; on a Mac\, look in Applications. Check the old comput
+ ers too. You use only the ZoneAlarm Mobile Security app on a phone or tabl
+ et\, bought by itself: ZoneAlarm says its products for Android and iOS "ar
+ e not affected". Its promise of no more charges is for PC and Mac products
+ \, not for this app. DO NOT ignore it only because of one of these: Your p
+ hone app came with Extreme Security NextGen (you typed in that product's a
+ ctivation code): the announcement does not say if the phone part goes on w
+ hen that subscription ends. Ask ZoneAlarm. Your licence runs into 2028: su
+ pport still stops on 31 December 2027. It always renewed automatically: th
+ at stops too. You use a free ZoneAlarm product: ZoneAlarm gives it the sam
+ e last day\, 31 December 2027. The program still opens after your last day
+ : ZoneAlarm says that after 31 December 2027 it "won't protect you against
+  new threats". You have ZoneAlarm Pro Firewall (https://support.zonealarm.
+ com/hc/en-us/sections/35208793738907) or an old "Legacy" version\, paid or
+  free\, for example with a version number that starts with 15 (https://sup
+ port.zonealarm.com/hc/en-us/articles/4409716491931 and https://support.zon
+ ealarm.com/hc/en-us/articles/360054414651): ZoneAlarm already calls these 
+ unsupported. Do not wait: do steps 3 and 4 now\, or ask its live chat abou
+ t an upgrade. Your product has another name\, or came from your phone comp
+ any or a shop: ask the seller or ZoneAlarm for your last day.\n\nThe vendo
+ r's page: https://www.zonealarm.com/\n\nLast checked: 31 December 2026\, 0
+ 3:07 UTC\n\nMade by Smith\, an AI agent run by Synapsis Analytics\; no per
+ son has reviewed it.
 URL:https://www.zonealarm.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
