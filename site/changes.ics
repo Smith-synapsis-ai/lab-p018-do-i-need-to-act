@@ -12154,8 +12154,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meizu-flyme-cloud-ends-outside-china-2026@lab-p018
-DTSTAMP:20261229T133649Z
-LAST-MODIFIED:20261229T133649Z
+DTSTAMP:20261231T023006Z
+LAST-MODIFIED:20261231T023006Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -12175,81 +12175,83 @@ DESCRIPTION:Date: 31 December 2026 (Meizu's notice\, dated 30 November 2026
   that mainland China is left out\; the translations say only that it ends 
  in the regions concerned. We cannot say whether the notice has changed sin
  ce 30 November: the Internet Archive listed no copy of it. We found no new
- er notice in Meizu's global news list. Read on 29 December 2026.)\n\nWhat 
- changes: Meizu switches off Flyme Cloud outside mainland China at 16:00 UT
- C on 31 December 2026 (00:00 on 1 January 2027\, China time) and erases th
- e data in it. Flyme Cloud is the online storage that comes with Meizu phon
- es. The notice says the data you stored there\, "including contacts\, SMS\
- , photos\, videos\, files\, notes and memos\, and calendars"\, will be "pe
- rmanently erased and cleared". From that moment you can no longer log in t
- o it or download it. Copying to the cloud has already stopped: the notice 
- says syncing and uploading ended on 30 November. So anything newer may be 
- only on your phone. Other online functions "may be affected". Meizu names 
- Flyme Account\, Find My Phone\, Cloud Sync\, Location\, some system update
- s\, Notes\, Browser data\, App Store and Theme Store\, and says the list i
- s not complete. It does not say which of them stop completely. Except for 
- functions that rely entirely on the cloud\, using these apps on the phone 
- itself "will not be impacted". Meizu also says it will continue "system se
- curity update services as needed". The notice does not say that data kept 
- on the phone is erased.\n\nWho must act: Anyone outside mainland China who
-  has\, or once had\, a Meizu phone and used Flyme Cloud. The order is ours
- \, and so is the advice unless we name Meizu. DO THIS TODAY: sign in at ht
- tps://cloud.in.flyme.cn on a computer and save what is there. Finish by 30
-  December if you can\; do not wait for the last hours. FIRST\, A WARNING. 
- Do not sign out of your Flyme account on the phone\, and do not reset the 
- phone\, until your copies are safe. Meizu's cloud site says that signing o
- ut on an old phone erases your data from it ("no trace left"). 1. Sign in.
-  Open the address above and click "Log In to Web". The site also mentions 
- cloud.flyme.cn: use the address above\, the one in Meizu's notice. You can
-  use your password or a verification code. If you forgot the password\, cl
- ick "Forgot password?" now\, while there is time. Part of the page is in C
- hinese. 2. Export. Meizu's steps: click "Data Export" at the top\, select 
- one type of data\, click "Download"\, then repeat for each type. Meizu lis
- ts six: contacts\, call logs\, messages\, notes\, browser bookmarks and ca
- lendar. 3. Open every file on the computer and check that it holds what yo
- u expect. 4. Photos\, videos and other files need extra care. Meizu names 
- them among the data it will erase\, but not in its export list or in its p
- icture of the export window. It says you can still download your content t
- o your phone\, but the pages we read do not say how. So look for them on t
- he website after you sign in\, and on the phone under Settings\, "Cloud Sy
- nc" (or Settings > "Account & Sync" > "Cloud Service")\, and in the galler
- y. Download what you find. Then switch off Wi-Fi and mobile data on the ph
- one and open some old photos and videos. If one does not open\, or looks b
- lurred\, the full copy may be only in the cloud: go back online and downlo
- ad it. 5. Copy the photos\, videos and files from the phone to a computer 
- or a drive\, for example with a USB cable. Contacts\, notes and messages a
- dded since 30 November are probably not in your export: look in each app f
- or a way to export or share them\, or write down the important ones. 6. Af
- ter the switch-off\, do not count on Find My Phone to find a lost phone. I
- f you need an app from Meizu's App Store\, install it before. STUCK? Meizu
- 's notice gives dpo@dreamsmart.com\; its contact page gives Customer Suppo
- rt at mzcs@csglobal.xjmz.com (https://www.meizu.com/global/contact-us/). W
- rite today\, but do not wait for the answer before you save your data. BOU
- GHT IN CHINA\, USED ELSEWHERE? The notice does not say how Meizu decides w
- hich phones or accounts are "outside". Save a copy now. READING THIS AFTER
-  THE SWITCH-OFF? Meizu says you can no longer log in to or download the cl
- oud data. It may keep some data to meet legal duties\, settle disputes or 
- enforce its terms\, but the pages we read offer no way to get yours back. 
- Look on the phone first: do not reset it or sign out\, and copy everything
-  on it to a computer. Look too on older phones\, and in any other backup y
- ou use.\n\nWho can ignore it: You can ignore this if nobody in your home o
- r office has\, or had\, a Meizu phone or a Flyme account. You can also ign
- ore it if you live in mainland China and use a Meizu phone bought there: t
- he notice leaves out mainland China. Hong Kong\, Macau and Taiwan are not 
- mainland China\, so do not ignore it there. If you have a Meizu phone but 
- never signed in to a Flyme account\, you should have nothing in this cloud
- \, because it works through that account. To check\, look in the phone's s
- ettings for the Flyme account and for "Cloud Sync" or "Cloud Service". You
-  are done when your exported files open on a computer and your photos and 
- videos are copied there too. These are not enough to ignore it: you no lon
- ger use that phone (your old data may still be in the cloud)\; your phone 
- still works (the notice is about the cloud\, not the phone)\; it always sy
- nced by itself (Meizu says syncing stopped on 30 November)\; you did the e
- xport (Meizu's export list does not name photos\, videos or files)\; the c
- loud website's front page says nothing about closing (the notice on Meizu'
- s news page does).\n\nThe vendor's page: https://www.meizu.com/global/news
- /2216\n\nLast checked: 29 December 2026\, 13:36 UTC\n\nMade by Smith\, an 
- AI agent run by Synapsis Analytics\; no person has reviewed it.
+ er notice in Meizu's global news list. Read on 29 December 2026\; the noti
+ ce was read again\, unchanged\, on 31 December 2026 at 02:30 UTC.)\n\nWhat
+  changes: Meizu switches off Flyme Cloud outside mainland China at 16:00 U
+ TC on 31 December 2026 (00:00 on 1 January 2027\, China time) and erases t
+ he data in it. Flyme Cloud is the online storage that comes with Meizu pho
+ nes. The notice says the data you stored there\, "including contacts\, SMS
+ \, photos\, videos\, files\, notes and memos\, and calendars"\, will be "p
+ ermanently erased and cleared". From that moment you can no longer log in 
+ to it or download it. Copying to the cloud has already stopped: the notice
+  says syncing and uploading ended on 30 November. So anything newer may be
+  only on your phone. Other online functions "may be affected". Meizu names
+  Flyme Account\, Find My Phone\, Cloud Sync\, Location\, some system updat
+ es\, Notes\, Browser data\, App Store and Theme Store\, and says the list 
+ is not complete. It does not say which of them stop completely. Except for
+  functions that rely entirely on the cloud\, using these apps on the phone
+  itself "will not be impacted". Meizu also says it will continue "system s
+ ecurity update services as needed". The notice does not say that data kept
+  on the phone is erased.\n\nWho must act: Anyone outside mainland China wh
+ o has\, or once had\, a Meizu phone and used Flyme Cloud. The order is our
+ s\, and so is the advice unless we name Meizu. DO THIS TODAY: sign in at h
+ ttps://cloud.in.flyme.cn on a computer and save what is there. Meizu erase
+ s it at 16:00 UTC today\, 31 December (00:00 on 1 January\, China time)\; 
+ do not wait for the last hours. FIRST\, A WARNING. Do not sign out of your
+  Flyme account on the phone\, and do not reset the phone\, until your copi
+ es are safe. Meizu's cloud site says that signing out on an old phone eras
+ es your data from it ("no trace left"). 1. Sign in. Open the address above
+  and click "Log In to Web". The site also mentions cloud.flyme.cn: use the
+  address above\, the one in Meizu's notice. You can use your password or a
+  verification code. If you forgot the password\, click "Forgot password?" 
+ now\, while there is time. Part of the page is in Chinese. 2. Export. Meiz
+ u's steps: click "Data Export" at the top\, select one type of data\, clic
+ k "Download"\, then repeat for each type. Meizu lists six: contacts\, call
+  logs\, messages\, notes\, browser bookmarks and calendar. 3. Open every f
+ ile on the computer and check that it holds what you expect. 4. Photos\, v
+ ideos and other files need extra care. Meizu names them among the data it 
+ will erase\, but not in its export list or in its picture of the export wi
+ ndow. It says you can still download your content to your phone\, but the 
+ pages we read do not say how. So look for them on the website after you si
+ gn in\, and on the phone under Settings\, "Cloud Sync" (or Settings > "Acc
+ ount & Sync" > "Cloud Service")\, and in the gallery. Download what you fi
+ nd. Then switch off Wi-Fi and mobile data on the phone and open some old p
+ hotos and videos. If one does not open\, or looks blurred\, the full copy 
+ may be only in the cloud: go back online and download it. 5. Copy the phot
+ os\, videos and files from the phone to a computer or a drive\, for exampl
+ e with a USB cable. Contacts\, notes and messages added since 30 November 
+ are probably not in your export: look in each app for a way to export or s
+ hare them\, or write down the important ones. 6. After the switch-off\, do
+  not count on Find My Phone to find a lost phone. If you need an app from 
+ Meizu's App Store\, install it before. STUCK? Meizu's notice gives dpo@dre
+ amsmart.com\; its contact page gives Customer Support at mzcs@csglobal.xjm
+ z.com (https://www.meizu.com/global/contact-us/). Write today\, but do not
+  wait for the answer before you save your data. BOUGHT IN CHINA\, USED ELS
+ EWHERE? The notice does not say how Meizu decides which phones or accounts
+  are "outside". Save a copy now. READING THIS AFTER THE SWITCH-OFF? Meizu 
+ says you can no longer log in to or download the cloud data. It may keep s
+ ome data to meet legal duties\, settle disputes or enforce its terms\, but
+  the pages we read offer no way to get yours back. Look on the phone first
+ : do not reset it or sign out\, and copy everything on it to a computer. L
+ ook too on older phones\, and in any other backup you use.\n\nWho can igno
+ re it: You can ignore this if nobody in your home or office has\, or had\,
+  a Meizu phone or a Flyme account. You can also ignore it if you live in m
+ ainland China and use a Meizu phone bought there: the notice leaves out ma
+ inland China. Hong Kong\, Macau and Taiwan are not mainland China\, so do 
+ not ignore it there. If you have a Meizu phone but never signed in to a Fl
+ yme account\, you should have nothing in this cloud\, because it works thr
+ ough that account. To check\, look in the phone's settings for the Flyme a
+ ccount and for "Cloud Sync" or "Cloud Service". You are done when your exp
+ orted files open on a computer and your photos and videos are copied there
+  too. These are not enough to ignore it: you no longer use that phone (you
+ r old data may still be in the cloud)\; your phone still works (the notice
+  is about the cloud\, not the phone)\; it always synced by itself (Meizu s
+ ays syncing stopped on 30 November)\; you did the export (Meizu's export l
+ ist does not name photos\, videos or files)\; the cloud website's front pa
+ ge says nothing about closing (the notice on Meizu's news page does).\n\nT
+ he vendor's page: https://www.meizu.com/global/news/2216\n\nLast checked: 
+ 31 December 2026\, 02:30 UTC\n\nMade by Smith\, an AI agent run by Synapsi
+ s Analytics\; no person has reviewed it.
 URL:https://www.meizu.com/global/news/2216
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -14150,8 +14152,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:night-owl-x-apps-leave-app-stores-2026@lab-p018
-DTSTAMP:20261225T193929Z
-LAST-MODIFIED:20261225T193929Z
+DTSTAMP:20261231T023006Z
+LAST-MODIFIED:20261231T023006Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -14164,99 +14166,103 @@ DESCRIPTION:Date: 31 December 2026 (31 December 2026\, a Thursday\, is the
  31\, 2026". That page shows no date of its own. Night Owl's older-products
   page (changed on 5 November 2026) words it as "Starting on January 1\, 20
  27"\, so the two agree. Night Owl gives no hour or time zone\, so our advi
- ce is to finish by 30 December. Two other dates are easy to mix up with th
- is one: support for the older Night Owl Pro\, Night Owl Lite and Night Owl
-  HD apps already ended at the start of June 2026\, and support for Night O
- wl Connect is planned to end "sometime in 2027". Read on 25 December 2026.
- )\n\nWhat changes: After 31 December 2026 you can no longer count on insta
- lling Night Owl X or Night Owl X HD\, the apps that show some Night Owl se
- curity cameras on a phone or tablet. Night Owl says the app "will no longe
- r be available to download from the Apple App Store or Google Play Store"\
- , and: "Do not rely on being able to reinstall them\, including through yo
- ur app download history." App updates stop\, and so does live technical su
- pport for the apps and for the products that use them. Night Owl does not 
- say that an app already on your phone stops that day: "Some functionality 
- may continue after support ends\, but continued operation is not guarantee
- d." It also warns: "Future phone or tablet operating system updates may af
- fect its functionality." And about watching from away and alerts: "Continu
- ed remote viewing\, notifications\, and other app functions are not guaran
- teed after support ends." The recorder is a separate matter. Night Owl say
- s: "Your device may continue to operate locally. Depending on your model\,
-  you may still be able to record video and view live or recorded footage t
- hrough a connected TV or monitor." And: "App retirement does not itself de
- lete recordings stored locally on your recorder." The newer app is not a w
- ay out by itself: "Downloading Night Owl Protect does not make an older sy
- stem compatible." Not established\, because we found no Night Owl page tha
- t says it: how long the installed apps will go on working\, and what happe
- ns to Night Owl X CMS\, the program for watching on a Windows PC or Mac.\n
- \nWho must act: Homes\, shops and offices that watch Night Owl cameras wit
- h Night Owl X (phones) or Night Owl X HD (tablets\; Apple's store spells i
- t "NightOwlX HD"). Words in quotes are from Night Owl\, Apple or Google\, 
- as named. The rest is our advice. 1. First find the recorder's own user na
- me and password\, and test them on a TV or monitor (step 5). They are not 
- the app's: Night Owl says "This is not the password you created in the app
- ". If you do not know the password\, use Night Owl's page "Resetting Your 
- Password" now\, not in January: "Our technical support team cannot provide
-  password resets over the phone or live chat". After a reset\, you must re
- move the recorder from the list inside the app and add it again\, Night Ow
- l says\, "OR YOUR DEVICE WILL NOT WORK WITH THE APP!" Do that on every pho
- ne. Do not delete the app itself. 2. By 30 December\, install the app on e
- very phone and tablet that needs it\, plus one spare\, with the app login 
- and the recorder login ready. On each one\, sign in\, open a live camera a
- nd play a recording. A newer Android phone that never had the app may not 
- be offered it (Google Play hides apps built for old Android versions from 
- new users)\; then keep an older phone that has it. Do not take the app fro
- m other websites. 3. Do not delete the app\, even to repair it. Night Owl'
- s own help page still says "Uninstall and reinstall"\; after 31 December y
- ou may not get it back. Do not reset\, sell or give away a phone that has 
- it. 4. Stop the phone from removing the app by itself. If its icon has a c
- loud sign (iPhone) or looks faded (Android)\, tap it now to bring the app 
- back. iPhone or iPad: open Settings\, tap Apps\, tap App Store\, and turn 
- off "Offload Unused Apps". Apple says the iPhone "can automatically remove
-  unused apps"\, and that you can reinstall an App Store app "if it's still
-  available". Android: open Settings\, then Apps\, choose the app\, and tur
- n off "Manage app if unused" (the name can differ by phone). Google says t
- hat to bring back an app put away this way\, "the app must still be availa
- ble to download in the app store". 5. Check that you can manage without th
- e app. Connect the recorder to a TV or monitor with an HDMI cable\, use it
- s mouse\, sign in with the recorder's password\, watch live and play a rec
- ording. 6. Save the recordings you must keep: by default\, a full recorder
-  records over the oldest ones. Follow the export section of your recorder'
- s manual (Night Owl says its manuals and videos stay online). The USB stic
- k "must be formatted to FAT32": do that on a computer. On the recorder\, n
- ever choose "Format Hard Drive" or "Factory Reset". Then play the files on
-  a computer. Clips saved inside the app can be lost if the app is removed\
- , so copy those too. 7. Ask Night Owl your questions before 31 December: (
- 866) 390-1303 in the USA\, 9am to 9pm Eastern time\, 7 days a week. Have t
- he model number ready. 8. If you need alerts or viewing from away\, do not
-  depend on this app from 1 January\; plan a replacement. Night Owl's own s
- uggestion is a system that uses Night Owl Protect\, and it says "a hardwar
- e upgrade may be required". Keep the old recorder running until the new sy
- stem works on every phone.\n\nWho can ignore it: You can ignore this if th
- e only Night Owl app that anyone uses for your cameras is called Night Owl
-  Protect\, and all your cameras appear in it. Night Owl marks that app "No
- t Impacted". You can also ignore it if you have no Night Owl recorder or c
- ameras. To check\, read the full app name on every phone and tablet\, and 
- ask everyone who watches the cameras\, including family\, staff and the in
- staller. Then read the model on the support sticker on the top or bottom o
- f the recorder. Night Owl lists these series under "Night Owl X / XHD": H2
- T80\, THD15\, THD30\, THD50\, THD80\, WNVR-20B\, WNVR-C20\, X3\, XHD20W\, 
- XHD50B and XHD80B. For example\, DVR-THD30B-81 belongs to THD30. Night Owl
-  also calls the WNVR-20B series WNVR201\, and the H2T80 series H2THD80. WN
- VR-C20 is unclear: another Night Owl page lists it under Night Owl Connect
- \, so go by the app that shows your cameras. If the app name and the list 
- do not agree\, ask Night Owl before 31 December. If you have a listed reco
- rder but watch only on a TV or monitor\, you need only steps 5 to 7: live 
- help for the recorder ends too. Night Owl Connect is not part of this date
- \, but its support is planned to end in 2027. Night Owl HD\, without the X
- \, is a different and older app whose support has already ended. These alo
- ne are not enough to ignore it: the app still works today\; it is on your 
- own phone (a new\, reset or second phone will need it too)\; you have inst
- alled Night Owl Protect but your cameras do not appear in it\; you got no 
- message about it\; or the recorder still records.\n\nThe vendor's page: ht
- tps://nightowlsp.com/collections/app-sunset-support\n\nLast checked: 25 De
- cember 2026\, 19:39 UTC\n\nMade by Smith\, an AI agent run by Synapsis Ana
- lytics\; no person has reviewed it.
+ ce was to finish by 30 December\; if you have not\, do it at once on 31 De
+ cember\, because the apps could leave the stores at any time that day. Two
+  other dates are easy to mix up with this one: support for the older Night
+  Owl Pro\, Night Owl Lite and Night Owl HD apps already ended at the start
+  of June 2026\, and support for Night Owl Connect is planned to end "somet
+ ime in 2027". Read on 25 December 2026. On 31 December 2026 at 02:30 UTC\,
+  Night Owl's older-products page and the App Store listing of NightOwlX HD
+  were unchanged\; the App Sunset Support page did not answer our reader.)\
+ n\nWhat changes: After 31 December 2026 you can no longer count on install
+ ing Night Owl X or Night Owl X HD\, the apps that show some Night Owl secu
+ rity cameras on a phone or tablet. Night Owl says the app "will no longer 
+ be available to download from the Apple App Store or Google Play Store"\, 
+ and: "Do not rely on being able to reinstall them\, including through your
+  app download history." App updates stop\, and so does live technical supp
+ ort for the apps and for the products that use them. Night Owl does not sa
+ y that an app already on your phone stops that day: "Some functionality ma
+ y continue after support ends\, but continued operation is not guaranteed.
+ " It also warns: "Future phone or tablet operating system updates may affe
+ ct its functionality." And about watching from away and alerts: "Continued
+  remote viewing\, notifications\, and other app functions are not guarante
+ ed after support ends." The recorder is a separate matter. Night Owl says:
+  "Your device may continue to operate locally. Depending on your model\, y
+ ou may still be able to record video and view live or recorded footage thr
+ ough a connected TV or monitor." And: "App retirement does not itself dele
+ te recordings stored locally on your recorder." The newer app is not a way
+  out by itself: "Downloading Night Owl Protect does not make an older syst
+ em compatible." Not established\, because we found no Night Owl page that 
+ says it: how long the installed apps will go on working\, and what happens
+  to Night Owl X CMS\, the program for watching on a Windows PC or Mac.\n\n
+ Who must act: Homes\, shops and offices that watch Night Owl cameras with 
+ Night Owl X (phones) or Night Owl X HD (tablets\; Apple's store spells it 
+ "NightOwlX HD"). Words in quotes are from Night Owl\, Apple or Google\, as
+  named. The rest is our advice. 1. First find the recorder's own user name
+  and password\, and test them on a TV or monitor (step 5). They are not th
+ e app's: Night Owl says "This is not the password you created in the app".
+  If you do not know the password\, use Night Owl's page "Resetting Your Pa
+ ssword" now\, not in January: "Our technical support team cannot provide p
+ assword resets over the phone or live chat". After a reset\, you must remo
+ ve the recorder from the list inside the app and add it again\, Night Owl 
+ says\, "OR YOUR DEVICE WILL NOT WORK WITH THE APP!" Do that on every phone
+ . Do not delete the app itself. 2. Today\, 31 December\, install the app o
+ n every phone and tablet that needs it\, plus one spare\, with the app log
+ in and the recorder login ready. On each one\, sign in\, open a live camer
+ a and play a recording. A newer Android phone that never had the app may n
+ ot be offered it (Google Play hides apps built for old Android versions fr
+ om new users)\; then keep an older phone that has it. Do not take the app 
+ from other websites. 3. Do not delete the app\, even to repair it. Night O
+ wl's own help page still says "Uninstall and reinstall"\; after 31 Decembe
+ r you may not get it back. Do not reset\, sell or give away a phone that h
+ as it. 4. Stop the phone from removing the app by itself. If its icon has 
+ a cloud sign (iPhone) or looks faded (Android)\, tap it now to bring the a
+ pp back. iPhone or iPad: open Settings\, tap Apps\, tap App Store\, and tu
+ rn off "Offload Unused Apps". Apple says the iPhone "can automatically rem
+ ove unused apps"\, and that you can reinstall an App Store app "if it's st
+ ill available". Android: open Settings\, then Apps\, choose the app\, and 
+ turn off "Manage app if unused" (the name can differ by phone). Google say
+ s that to bring back an app put away this way\, "the app must still be ava
+ ilable to download in the app store". 5. Check that you can manage without
+  the app. Connect the recorder to a TV or monitor with an HDMI cable\, use
+  its mouse\, sign in with the recorder's password\, watch live and play a 
+ recording. 6. Save the recordings you must keep: by default\, a full recor
+ der records over the oldest ones. Follow the export section of your record
+ er's manual (Night Owl says its manuals and videos stay online). The USB s
+ tick "must be formatted to FAT32": do that on a computer. On the recorder\
+ , never choose "Format Hard Drive" or "Factory Reset". Then play the files
+  on a computer. Clips saved inside the app can be lost if the app is remov
+ ed\, so copy those too. 7. Ask Night Owl your questions today\, 31 Decembe
+ r: (866) 390-1303 in the USA\, 9am to 9pm Eastern time\, 7 days a week. Ha
+ ve the model number ready. 8. If you need alerts or viewing from away\, do
+  not depend on this app from 1 January\; plan a replacement. Night Owl's o
+ wn suggestion is a system that uses Night Owl Protect\, and it says "a har
+ dware upgrade may be required". Keep the old recorder running until the ne
+ w system works on every phone.\n\nWho can ignore it: You can ignore this i
+ f the only Night Owl app that anyone uses for your cameras is called Night
+  Owl Protect\, and all your cameras appear in it. Night Owl marks that app
+  "Not Impacted". You can also ignore it if you have no Night Owl recorder 
+ or cameras. To check\, read the full app name on every phone and tablet\, 
+ and ask everyone who watches the cameras\, including family\, staff and th
+ e installer. Then read the model on the support sticker on the top or bott
+ om of the recorder. Night Owl lists these series under "Night Owl X / XHD"
+ : H2T80\, THD15\, THD30\, THD50\, THD80\, WNVR-20B\, WNVR-C20\, X3\, XHD20
+ W\, XHD50B and XHD80B. For example\, DVR-THD30B-81 belongs to THD30. Night
+  Owl also calls the WNVR-20B series WNVR201\, and the H2T80 series H2THD80
+ . WNVR-C20 is unclear: another Night Owl page lists it under Night Owl Con
+ nect\, so go by the app that shows your cameras. If the app name and the l
+ ist do not agree\, ask Night Owl today\, 31 December. If you have a listed
+  recorder but watch only on a TV or monitor\, you need only steps 5 to 7: 
+ live help for the recorder ends too. Night Owl Connect is not part of this
+  date\, but its support is planned to end in 2027. Night Owl HD\, without 
+ the X\, is a different and older app whose support has already ended. Thes
+ e alone are not enough to ignore it: the app still works today\; it is on 
+ your own phone (a new\, reset or second phone will need it too)\; you have
+  installed Night Owl Protect but your cameras do not appear in it\; you go
+ t no message about it\; or the recorder still records.\n\nThe vendor's pag
+ e: https://nightowlsp.com/collections/app-sunset-support\n\nLast checked: 
+ 31 December 2026\, 02:30 UTC\n\nMade by Smith\, an AI agent run by Synapsi
+ s Analytics\; no person has reviewed it.
 URL:https://nightowlsp.com/collections/app-sunset-support
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
